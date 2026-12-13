@@ -1,0 +1,1568 @@
+{
+ "set1": [
+  {
+   "id": "S1-W04-01",
+   "exam": "S1",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Spatial summation at the axon hillock",
+   "steps": [
+    "A depolarization that is large at the dendrite but small at the hillock is a graded potential losing strength as it travels, so one input stays below threshold at the trigger zone.",
+    "Inputs from several different synapses at the same instant add together at the hillock and reach threshold, which is spatial summation, not the stepwise series from one synapse that defines temporal summation."
+   ],
+   "stem": "In a teaching laboratory, a spinal cord motor neuron from a calf is recorded at its axon hillock while chemical synapses on different dendrites are stimulated. Activating any single synapse produces a large depolarization at that dendrite, but only a small depolarization reaches the hillock and no spike fires. Activating five different synapses at the same instant triggers a spike. Which process explains the spike?",
+   "options": [
+    "Spatial summation",
+    "Temporal summation",
+    "Saltatory conduction",
+    "Electrical synapse coupling",
+    "Relative refractory period"
+   ],
+   "why": "Each synapse produces a graded potential, and the slides state that graded potentials lose strength as they travel and initiate an action potential only if they are strong enough when they reach the trigger zone (axon hillock). One input fades below threshold, but five synapses depolarizing at the same instant add together at the hillock. The slides define this as spatial summation: more than one synapse depolarizing simultaneously. Temporal summation instead builds stepwise from a series of depolarizations at one synapse.",
+   "wrong": [
+    "Tempting because it is also summation of EPSPs, but the slides define temporal summation as a series of depolarizations from one synapse adding stepwise. Here five different synapses were each activated once, at the same instant.",
+    "Tempting because it speeds impulse travel, but saltatory conduction is node-to-node propagation along a myelinated axon. It does not explain how dendritic inputs reach threshold at the hillock.",
+    "Tempting because current passes directly between cells at electrical synapses, but those connect cells through connexons without neurotransmitter. The synapses stimulated here are chemical, and their graded potentials add at the hillock.",
+    "Tempting because a strong stimulus can trigger a spike in this period, but the relative refractory period follows a previous action potential. No spike had fired before the five inputs were combined."
+   ],
+   "concept": "spatial summation of graded postsynaptic potentials at the trigger zone",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p9, p15, p16; Cell Excitability In-Class p20, p24",
+   "flags": [
+    "Calf neuron preparation is an illustrative laboratory frame.",
+    "Replaces a hypokalemia item that mirrored ledger M1-W04-01 (hyperkalemia, mechanism) with the same option set."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-02",
+   "exam": "S1",
+   "lec": "W4: Cell Excitability",
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "All-or-none principle",
+   "steps": [
+    "Subthreshold pulses give no spike and every suprathreshold pulse gives an identical spike, which is the all-or-none principle."
+   ],
+   "stem": "In a diagnostic physiology laboratory, an isolated nerve fiber receives gradually stronger pulses. The weakest pulses produce small depolarizations that fade without a spike. Once threshold is reached, every pulse, even one four times stronger, produces a spike of identical height and shape. Which principle does this recording show?",
+   "options": [
+    "All-or-none principle",
+    "Temporal summation",
+    "Spatial summation",
+    "Relative refractory period",
+    "Saltatory conduction"
+   ],
+   "why": "Below threshold the pulses never trigger a spike, and once threshold is reached the depolarization and repolarization sequence runs automatically to a full, uniform action potential. The slides define this as the all-or-none principle: any depolarization of an excitable cell either has no effect or results in a full action potential. Because the sodium and potassium channels open and close at set membrane potentials, a stronger pulse cannot make a bigger spike.",
+   "wrong": [
+    "Tempting because the responses change with the pulses, but temporal summation is a series of depolarizations from one synapse adding stepwise. Here each pulse is separate and the suprathreshold spikes never grow.",
+    "Tempting as the other summation type, but spatial summation needs more than one synapse depolarizing at the same time. This fiber receives single pulses from one electrode.",
+    "Tempting because stronger stimuli matter in this period, but the relative refractory period is the window after an action potential when only a suprathreshold stimulus can fire another one. The recording varies strength, not timing after a previous spike.",
+    "Tempting because it concerns action potentials, but saltatory conduction describes impulses jumping between nodes of Ranvier in myelinated axons. It explains conduction speed, not why spike height is fixed."
+   ],
+   "concept": "all-or-none principle from a stimulus-strength recording",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Cell Excitability In-Class p18, p20, p26; Week 4 Propagation of Impulses and Synapses In-class p7, p16",
+   "flags": [],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-03",
+   "exam": "S1",
+   "lec": "W4: Cell Excitability",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Potassium efflux and repolarization",
+   "steps": [
+    "A normal resting potential and a normal upstroke exclude problems with the leak channels, the pump, and sodium influx, so the defect lies after the peak.",
+    "Both repolarization and the dip below resting potential depend on potassium leaving through voltage-gated potassium channels, so losing both points to reduced potassium efflux."
+   ],
+   "stem": "In a diagnostic physiology laboratory, an isolated peripheral nerve fiber is exposed to an experimental toxin. Afterward, the resting potential and the rapid upstroke to the peak are unchanged, but the return toward -70 mV is much slower and the brief dip below the resting potential no longer occurs. Which change best explains this recording?",
+   "options": [
+    "Reduced potassium efflux",
+    "Reduced sodium influx",
+    "Increased chloride influx",
+    "Inhibited sodium-potassium pump",
+    "Enhanced sodium conductance"
+   ],
+   "why": "The upstroke depends on sodium influx and is unchanged, so the defect is in the phase after the peak. The slides state that the efflux of potassium repolarizes the membrane toward -70 mV, and that potassium channels closing too late carry the potential beyond -70 mV (hyperpolarization). Losing both the normal speed of repolarization and the dip therefore points to reduced potassium efflux through voltage-gated potassium channels.",
+   "wrong": [
+    "Tempting because sodium channels drive the action potential, but sodium influx produces the depolarization phase. The upstroke to the peak is unchanged here, so sodium entry is working.",
+    "Tempting because chloride influx hyperpolarizes the membrane in an IPSP, but that is a postsynaptic effect of an inhibitory transmitter. No transmitter is involved here, and extra chloride entry would not remove the dip.",
+    "Tempting because the pump creates and maintains the potassium gradient, but losing the pump would change the resting potential. The resting potential here is unchanged.",
+    "Tempting because the slides tie enhanced sodium conductance to hyperexcitability in hypocalcemia, but that affects depolarization and excitability. It would not slow the return after the peak or remove the hyperpolarization."
+   ],
+   "concept": "potassium efflux in repolarization and after-hyperpolarization",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Cell Excitability In-Class p17, p18, p21, p22, p28; Week 4 Propagation of Impulses and Synapses In-class p15",
+   "flags": [
+    "Hypothetical experimental toxin; poll p19 and p23 not used as polled."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-04",
+   "exam": "S1",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Calcium-dependent transmitter release",
+   "steps": [
+    "Normal conduction to the terminal and a normal muscle response to added acetylcholine place the failure at transmitter release from the presynaptic terminal.",
+    "Release at a chemical synapse needs voltage-gated calcium channels to let calcium in for exocytosis, and the calcium-free solution removes that step."
+   ],
+   "stem": "A diagnostic laboratory tests a nerve-muscle preparation from a calf. When the bathing fluid is replaced with a calcium-free solution, action potentials still travel normally along the motor axon to its terminal, but the muscle no longer responds. Acetylcholine added directly to the muscle still produces contraction. Which step has failed?",
+   "options": [
+    "Presynaptic calcium entry",
+    "Axonal sodium influx",
+    "Postsynaptic receptor binding",
+    "Acetylcholine breakdown",
+    "Choline reuptake"
+   ],
+   "why": "Action potentials reach the terminal, and the muscle responds when acetylcholine is supplied, so axonal conduction and the postsynaptic side both work. The slides state that chemical synapses use a neurotransmitter and require calcium: the arriving action potential opens voltage-gated calcium channels, and calcium-dependent exocytosis releases the transmitter into the cleft. With no calcium in the bath there is no calcium entry and no release. The slides name acetylcholine as the transmitter released at the neuromuscular junction.",
+   "wrong": [
+    "Tempting because sodium influx drives the action potential, but the stem shows impulses travel normally to the terminal. Conduction is intact, so axonal sodium entry has not failed.",
+    "Tempting because the muscle stops responding, but acetylcholine added directly still causes contraction. The postsynaptic receptors can therefore bind transmitter and respond.",
+    "Tempting because acetylcholinesterase works in this synapse, but the slides describe it breaking acetylcholine down in the cleft to end its action. A failure of breakdown would not stop the muscle from responding.",
+    "Tempting because choline is transported back into the terminal, but the slides tie that transport to making new acetylcholine. It is not the calcium-triggered release step that this solution change removes."
+   ],
+   "concept": "calcium entry for exocytosis at a chemical synapse",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p3, p10, p11, p24",
+   "flags": [
+    "Calf nerve-muscle preparation is a supplied laboratory frame."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-05",
+   "exam": "S1",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Fiber diameter and conduction speed",
+   "steps": [
+    "Both fibers are unmyelinated, so the faster one conducts continuously with a larger diameter, which the slides tie to lower electrical resistance."
+   ],
+   "stem": "A diagnostic laboratory compares two unmyelinated nerve fibers dissected from a horse. Fiber A has twice the diameter of fiber B, and both are stimulated identically. Action potentials travel faster along fiber A. Which property of fiber A best explains its faster conduction?",
+   "options": [
+    "Lower resistance",
+    "Saltatory conduction",
+    "Nodes of Ranvier",
+    "Longer refractory period",
+    "More connexon pores"
+   ],
+   "why": "Both fibers lack myelin, so each conducts continuously, with local currents depolarizing the next region to threshold. The slides state that conduction is faster in larger diameter fibers because they have lower electrical resistance than small diameter fibers. Fiber A's doubled diameter therefore explains its higher speed.",
+   "wrong": [
+    "Tempting because saltatory conduction is the fastest type on the slides, but it requires myelin with nodes. Both fibers here are unmyelinated.",
+    "Tempting because nodes are where impulses are regenerated in myelinated peripheral nerves, but nodes are interruptions in a myelin sheath. These unmyelinated fibers have no sheath to interrupt.",
+    "Tempting because refractoriness shapes conduction, but the slides use the refractory period to explain why conduction is one-way. It does not explain why a wider fiber conducts faster.",
+    "Tempting because connexons let current pass between cells, but they form electrical synapses between neighboring cells such as cardiac muscle. They do not set the speed along a single axon."
+   ],
+   "concept": "fiber diameter and continuous conduction speed",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p6, p7, p9",
+   "flags": [],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-06",
+   "exam": "S1",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Recognizing an IPSP",
+   "steps": [
+    "A transmitter-evoked move to a more negative potential is a hyperpolarization, which excludes an EPSP.",
+    "Dependence on chloride channels with no preceding spike identifies chloride influx after transmitter binding, an IPSP, not the potassium-driven dip at the end of an action potential."
+   ],
+   "stem": "In a teaching laboratory, a spinal cord neuron from a pig rests at -70 mV. Applying transmitter X moves the membrane to -76 mV for a few milliseconds, and no spike occurs. The response persists when sodium channels are blocked but disappears when chloride channels are blocked. Which event does this recording show?",
+   "options": [
+    "Inhibitory postsynaptic potential",
+    "Excitatory postsynaptic potential",
+    "Action potential after-hyperpolarization",
+    "Temporal summation",
+    "Absolute refractory period"
+   ],
+   "why": "The membrane becomes more negative after a transmitter binds, and the effect depends on chloride channels. The slides state that inhibitory postsynaptic potentials arise when potassium efflux or chloride influx hyperpolarizes the membrane, whereas EPSPs are sodium currents that depolarize it. No action potential fired, so this hyperpolarization cannot be the dip that follows a spike. An IPSP moves the neuron further from threshold, which is how inhibitory transmitters reduce firing.",
+   "wrong": [
+    "Tempting because it is the other postsynaptic potential, but EPSPs are sodium currents that depolarize the membrane. This response is a hyperpolarization that persists with sodium channels blocked.",
+    "Tempting because it is also a dip below resting potential, but the slides explain it as potassium channels closing late at the end of an action potential. No spike fired here, and the dip depends on chloride channels.",
+    "Tempting because it describes postsynaptic potentials, but temporal summation is a stepwise depolarization from repeated inputs at one synapse. A single application here gives one hyperpolarization.",
+    "Tempting because the neuron does not fire, but the absolute refractory period is the window during an ongoing action potential. No action potential occurred in this recording."
+   ],
+   "concept": "IPSP recognized from a chloride-dependent hyperpolarization",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p15, p16; Cell Excitability In-Class p18, p22, p24",
+   "flags": [
+    "Poll p17 (ion causing IPSP) not tested as polled; deciding fact from p15."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-07",
+   "exam": "S1",
+   "lec": "W4: Lesson 25 Ligands and Drug Targets",
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Second messengers amplify signals",
+   "steps": [
+    "One receptor binding event producing thousands of cAMP molecules shows the second messenger role of amplifying signal strength."
+   ],
+   "stem": "In a pharmacology laboratory, a single hormone molecule binds one G-protein coupled receptor on a cultured cell. Measurements show that this one binding event leads to the production of thousands of cyclic AMP molecules inside the cell. Which role of second messengers does this observation illustrate?",
+   "options": [
+    "Signal amplification",
+    "Receptor upregulation",
+    "Receptor desensitization",
+    "Ion channel gating",
+    "Gene transcription"
+   ],
+   "why": "cAMP is one of the second messengers listed on the slides, and second messengers relay signals from receptors to cellular target molecules. The slides also state that they amplify the strength of the signal along the signal transduction pathway, and that the drug-receptor interaction amplifies the signal and triggers a cascade of cellular events. One binding event yielding thousands of cAMP molecules is that amplification.",
+   "wrong": [
+    "Tempting because it changes cell sensitivity, but upregulation is an increased number of receptors after long-term antagonist use or ligand deprivation. Nothing here changes receptor number.",
+    "Tempting because it involves G-protein coupled signaling, but desensitization is a reduced response after over-activation of the receptor. Here the response is large, not reduced.",
+    "Tempting because ligand-gated ion channels also carry signals, but they open an ion channel directly within milliseconds. This receptor is G-protein coupled and the signal is carried by cAMP.",
+    "Tempting because intracellular receptors work this way, but they increase RNA polymerase binding after lipid-soluble hormones cross the membrane. This hormone acts through a membrane G-protein coupled receptor and cAMP."
+   ],
+   "concept": "second messenger signal amplification",
+   "disc": "Pharmacology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 - Lesson 25 Ligands and Drug targets F26 In-Class p11, p15, p20, p22, p23",
+   "flags": [
+    "The figure of thousands of cAMP molecules is illustrative; amplification itself is stated on p22 and p23."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-08",
+   "exam": "S1",
+   "lec": "W4: Lesson 25 Ligands and Drug Targets",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Receptor desensitization",
+   "steps": [
+    "A waning response during prolonged exposure to an agonist (dobutamine, which the slides note causes tolerance) points to desensitization or downregulation.",
+    "Unchanged receptor number with reduced G-protein coupling excludes downregulation (receptor loss) and fits desensitization."
+   ],
+   "stem": "A 9-year-old dog with congestive heart failure receives a continuous intravenous dobutamine infusion. Contractility improves over the first hours, but by 72 hours the same infusion rate gives a much smaller response. A research assay of its cardiac tissue shows unchanged receptor numbers on the cell membrane but reduced G-protein coupling. Which process explains this?",
+   "options": [
+    "Receptor desensitization",
+    "Receptor downregulation",
+    "Receptor upregulation",
+    "Competitive antagonism",
+    "Non-competitive antagonism"
+   ],
+   "why": "Dobutamine is a beta1 agonist for congestive heart failure, and the slides list tolerance (tachyphylaxis) among its adverse effects. Desensitization is a reduced response to an agonist induced by over-activation or prolonged exposure, caused by loss of receptor-coupled signaling components such as G-proteins. The slides add that it may occur without significant changes in receptor number, which is exactly what the assay shows. Downregulation would require a fall in receptor number.",
+   "wrong": [
+    "Tempting because it also follows long-term agonist exposure, but the slides define it as a decrease in total receptor number by internalization and degradation. Receptor numbers here are unchanged.",
+    "Tempting because it is the other form of receptor regulation, but it follows long-term antagonist use and makes cells more sensitive. This dog received an agonist and became less responsive.",
+    "Tempting because the response falls, but competitive antagonism needs an antagonist acting on the same receptor. No antagonist was given; only the agonist infusion continued.",
+    "Tempting because the loss of response persists, but non-competitive antagonism needs an antagonist bound irreversibly to the receptor. No antagonist was given here."
+   ],
+   "concept": "receptor desensitization with unchanged receptor number",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 4 - Lesson 25 Ligands and Drug targets F26 In-Class p25, p27, p28; Week 4 - Sympathetic Nervous System and Drugs In-Class p26, p29",
+   "flags": [
+    "Receptor number and G-protein coupling assay is a supplied research finding."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-09",
+   "exam": "S1",
+   "lec": "W4: Agonists and Antagonists",
+   "construct": "management",
+   "level": 3,
+   "topic": "Butorphanol: mu antagonist, kappa agonist",
+   "steps": [
+    "Morphine is a full agonist at mu receptors, so the plan needs a drug that antagonizes mu receptors.",
+    "Agonist action at a different opioid receptor identifies butorphanol (mu antagonist, kappa agonist), not buprenorphine, which the slides describe only as a partial agonist."
+   ],
+   "stem": "A 5-year-old dog received morphine for pain after forelimb fracture repair. The next morning she is heavily sedated. The clinician wants to replace morphine with one drug that opposes morphine at the receptor morphine acts on while itself acting as an agonist at a different opioid receptor. Which drug best fits this plan?",
+   "options": [
+    "Butorphanol",
+    "Buprenorphine",
+    "Atropine",
+    "Propofol",
+    "Atipamezole"
+   ],
+   "why": "The slides give morphine as a full agonist at mu receptors and butorphanol as an antagonist at mu receptors and an agonist at kappa receptors. That combination opposes morphine at the receptor it occupies while still activating another opioid receptor. The slides use butorphanol as their example of a drug that acts as an agonist on one receptor and an antagonist on another.",
+   "wrong": [
+    "Tempting because a partial agonist occupying many receptors antagonizes a full agonist, but the slides describe buprenorphine only as a partial agonist at opioid receptors. They do not describe it as an agonist at a separate opioid receptor.",
+    "Tempting because it is the slides' example of a competitive antagonist, but atropine is an antimuscarinic agent. It does not act at opioid receptors and gives no analgesia.",
+    "Tempting because it acts at a receptor site different from the natural ligand, but the slides describe propofol as an allosteric agonist at GABA receptors. It has no action at mu or kappa receptors.",
+    "Tempting because it is a reversal agent, but the slides pair atipamezole with dexmedetomidine and medetomidine. It blocks alpha2 adrenergic receptors, not opioid receptors."
+   ],
+   "concept": "mixed opioid agonist-antagonist choice after a full mu agonist",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 4 Drug Receptor Interactions - Agonists and Antagonists In-Class p10, p11, p14, p15; Week 4 - Sympathetic Nervous System and Drugs In-Class p40",
+   "flags": [
+    "Sedation after morphine is a non-deciding clinical detail."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-10",
+   "exam": "S1",
+   "lec": "W4: Agonists and Antagonists",
+   "construct": "test",
+   "level": 2,
+   "topic": "Quantal dose-response data",
+   "steps": [
+    "A yes or no outcome recorded across many animals is an all-or-none effect measured in a population, which defines a quantal relationship."
+   ],
+   "stem": "A research team is testing a new sedative in a herd of 200 goats. Each goat receives one of several doses, and the team records only whether each goat becomes recumbent within 10 minutes, yes or no. Which kind of dose-response relationship should the team plot?",
+   "options": [
+    "Quantal",
+    "Graded",
+    "Linear",
+    "Allosteric",
+    "Inverse"
+   ],
+   "why": "The team records recumbency as present or absent in each goat and compares how many goats respond at each dose. The slides define a quantal dose-response relationship as a binary effect observed in a population, plotted as the rate of an outcome against the drug dose. A graded relationship instead measures a response that grows in magnitude with dose in an individual.",
+   "wrong": [
+    "Tempting because doses rise across groups, but a graded relationship measures the magnitude of response in an individual. These data record only yes or no in each goat.",
+    "Tempting because the slides describe drug response as a linear function of receptor occupancy, but that is the occupancy theory of how a drug produces its effect. It is not a type of population dose-response plot.",
+    "This term describes an agonist binding at a different region of the receptor from the endogenous ligand, such as propofol at GABA receptors. It says nothing about how trial outcomes are plotted.",
+    "This term describes an agonist producing the opposite effect of an agonist at the same receptor. It is a drug type, not a way to plot population responses."
+   ],
+   "concept": "choosing a quantal dose-response analysis for population data",
+   "disc": "Pharmacology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 4 Drug Receptor Interactions - Agonists and Antagonists In-Class p10, p20, p26, p31, p32, p33",
+   "flags": [
+    "Poll p34 has no shown answer; deciding facts from p32 and p33."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-11",
+   "exam": "S1",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "management",
+   "level": 2,
+   "topic": "Esmolol: ultra short acting beta1 blocker",
+   "steps": [
+    "A selective beta1 blocker whose effect ends within minutes is the ultra short acting esmolol."
+   ],
+   "stem": "A 6-year-old dog under general anesthesia for a dental procedure develops a persistently fast sinus rate. The clinician wants a selective beta1 blocker whose effect will wear off within minutes once it is stopped. Which drug best fits?",
+   "options": [
+    "Esmolol",
+    "Atenolol",
+    "Propranolol",
+    "Sotalol",
+    "Dobutamine"
+   ],
+   "why": "The slides list atenolol and esmolol as the selective beta1 blockers and describe esmolol as ultra short acting, which fits an effect that must end soon after stopping. Blocking beta1 receptors removes the sympathetic drive that increases heart rate. Atenolol is the commonly used beta1 blocker for slowing the sinus rate, but the slides do not describe it as short acting.",
+   "wrong": [
+    "Tempting because it is a selective beta1 blocker used to slow the sinus rate in dogs and cats, but the slides do not describe it as short acting. Only esmolol is labeled ultra short acting.",
+    "Tempting because it blocks beta receptors and slows the heart, but it is non-selective. The clinician asked for a selective beta1 blocker.",
+    "Tempting because it is an antiarrhythmic beta blocker, but the slides list it as non-selective and used for ventricular tachycardia in dogs. This dog has a fast sinus rate.",
+    "Tempting because it acts on beta1 receptors, but it is a beta1 agonist that increases contractility. It would not block beta1 receptors."
+   ],
+   "concept": "ultra short acting selective beta1 blocker choice",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p26, p35, p42, p43, p44",
+   "flags": [
+    "Anesthesia setting is a non-deciding detail."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-12",
+   "exam": "S1",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Atipamezole reverses alpha2 sedation",
+   "steps": [
+    "Dexmedetomidine is an alpha2 agonist, so its sedation and bradycardia come from reduced sympathetic outflow.",
+    "The intramuscular reversal agent for dexmedetomidine in dogs is atipamezole, a selective alpha2 antagonist, so blocking alpha2 receptors restores sympathetic tone and heart rate."
+   ],
+   "stem": "A 4-year-old dog is sedated with dexmedetomidine for radiographs, and its heart rate falls from 110 to 50 beats/min. After imaging, it receives the intramuscular reversal agent approved for dexmedetomidine in dogs. Within 10 minutes it is standing, with a heart rate of 100 beats/min. Which action of the reversal agent explains this recovery?",
+   "options": [
+    "Alpha2 receptor blockade",
+    "Alpha1 receptor blockade",
+    "Beta1 receptor stimulation",
+    "Beta2 receptor stimulation",
+    "Alpha1 receptor stimulation"
+   ],
+   "why": "Dexmedetomidine is an alpha2 agonist that lowers sympathetic tone, which explains the sedation and bradycardia. The slides name atipamezole as the intramuscular reversal agent for dexmedetomidine and medetomidine in dogs and classify it, with yohimbine, as a selective alpha2 antagonist. Blocking alpha2 receptors removes their inhibition of norepinephrine release, so sympathetic tone and heart rate return.",
+   "wrong": [
+    "Tempting because alpha1 antagonists such as prazosin are also sympatholytics, but they lower peripheral resistance and blood pressure. They do not oppose an alpha2 agonist and are not reversal agents.",
+    "Tempting because beta1 stimulation raises heart rate, as with dobutamine or isoproterenol, but it would not reverse sedation. The slides list no beta1 agonist as a reversal agent for alpha2 agonists.",
+    "Tempting because it is another sympathomimetic action, but beta2 receptors mediate bronchodilation and vasodilation. It would neither reverse sedation nor block the alpha2 agonist.",
+    "Tempting because phenylephrine reverses hypotension through alpha1 stimulation, but it is a vasopressor, not a reversal agent. It does not oppose dexmedetomidine at alpha2 receptors."
+   ],
+   "concept": "atipamezole as a selective alpha2 antagonist reversal (mechanism)",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p5, p15, p21, p35, p40",
+   "flags": [
+    "Heart rate values supplied. Concept neighbors ledger M1-W04-11 (yohimbine reversal in a horse, management); here the construct is mechanism and the pairing is atipamezole with dexmedetomidine (p40)."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-13",
+   "exam": "S1",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Alpha2 agonists and insulin release",
+   "steps": [
+    "Tolazoline, with its higher potency at alpha2 receptors, is used to reverse xylazine in large animals, so the sedative is an alpha2 adrenergic agonist.",
+    "The slides attribute the sympathetic rise in glucose to alpha2 receptors inhibiting insulin release (beta2 receptors stimulate glucagon release), so an alpha2 agonist raises glucose by inhibiting insulin release."
+   ],
+   "stem": "A 6-year-old Quarter Horse gelding is sedated for a hoof procedure with an intravenous drug that is reversed afterward with tolazoline. His blood glucose before sedation was 5.1 mmol/L; 1 hour later, with no feed given, it is 10.8 mmol/L (reference interval 4.2 to 6.4). Which effect of the sedative best explains the rise in glucose?",
+   "options": [
+    "Inhibited insulin release",
+    "Stimulated glucagon release",
+    "Reduced glucose metabolism",
+    "Increased cardiac output",
+    "Adrenal epinephrine release"
+   ],
+   "why": "Tolazoline is used to reverse xylazine in large animals because of its higher potency at alpha2 receptors, so this horse received an alpha2 adrenergic agonist sedative. The slides attribute the sympathetic rise in blood glucose to two receptors: alpha2 receptors inhibit insulin release, and beta2 receptors stimulate glucagon release. An alpha2 agonist therefore raises glucose by inhibiting insulin release. Xylazine produces sedation, muscle relaxation, and analgesia in horses and other large animals.",
+   "wrong": [
+    "Tempting because it is the other route to sympathetic hyperglycemia, but the slides assign glucagon release to beta2 receptor stimulation. A sedative reversed by tolazoline acts on alpha2 receptors.",
+    "Tempting because the slides list decreased glucose metabolism as a drug effect, but it belongs to propranolol, a beta blocker. This sedative is an alpha2 agonist.",
+    "Tempting because increased cardiac output is part of fight or flight, but it is a beta1 effect. The slides list bradycardia and myocardial depression as adverse effects of alpha2 agonist sedatives such as xylazine.",
+    "Tempting because chromaffin cells release epinephrine during sympathetic activation, but alpha2 agonists such as xylazine decrease sympathetic outflow. They would reduce, not increase, that sympathetic drive."
+   ],
+   "concept": "alpha2 agonist hyperglycemia via inhibited insulin release",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p10, p11, p12, p19, p37, p42",
+   "flags": [
+    "Equine glucose values and reference interval supplied; alpha2 agonist hyperglycemia is given as a finding, and the mechanism comes from p11.",
+    "Tolazoline appears only as a clue; its alpha2 potency is the answer of EX-W04-31 in the separate Exam Mode deck."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-14",
+   "exam": "S1",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "management",
+   "level": 3,
+   "topic": "Phenoxybenzamine for an epinephrine-secreting tumor",
+   "steps": [
+    "Chromaffin cells of the adrenal medulla release epinephrine, so an adrenal medullary mass with high epinephrine metabolites and hypertensive episodes is an epinephrine-producing tumor.",
+    "The slides list pheochromocytoma (hypertensive crisis) as a therapeutic use of phenoxybenzamine, the irreversible non-selective alpha blocker."
+   ],
+   "stem": "A 10-year-old dog has episodes of panting, restlessness, and systolic blood pressure up to 240 mmHg. Ultrasound shows a mass in one adrenal medulla, and urine testing shows markedly increased epinephrine metabolites. The clinician wants to control the hypertensive episodes before surgery. Which drug best fits this plan?",
+   "options": [
+    "Phenoxybenzamine",
+    "Tolazoline",
+    "Atenolol",
+    "Yohimbine",
+    "Phenylpropanolamine"
+   ],
+   "why": "Chromaffin cells of the adrenal medulla release epinephrine, so an adrenal medullary mass with high epinephrine metabolites and hypertensive episodes points to an epinephrine-producing tumor (pheochromocytoma). The slides list pheochromocytoma (hypertensive crisis) as a therapeutic use of phenoxybenzamine, a non-selective alpha blocker that irreversibly inhibits alpha receptors. It prevents vasoconstriction of peripheral vessels, lowering peripheral resistance. The slides warn of postural hypotension with reflex tachycardia as adverse effects.",
+   "wrong": [
+    "Tempting because it is also a non-selective alpha blocker, but the slides note its higher potency at alpha2 receptors and its use to reverse xylazine in large animals and in arteriography. Pheochromocytoma is not listed for it.",
+    "Tempting because it slows the heart, but it blocks only beta1 receptors and does not prevent alpha-mediated vasoconstriction. The slides list it for slowing the sinus rate.",
+    "Tempting because it is an alpha antagonist, but it selectively blocks alpha2 receptors, which increases norepinephrine release. The slides use it to reverse xylazine and detomidine.",
+    "Tempting because it acts on alpha receptors, but it is an alpha1 agonist that constricts the urinary sphincter. The slides list high blood pressure as a side effect, which would worsen this dog's crises."
+   ],
+   "concept": "phenoxybenzamine for pheochromocytoma hypertensive crisis",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p10, p15, p35, p36, p37, p40, p44",
+   "flags": [
+    "Blood pressure, ultrasound, and urine metabolite findings are supplied outside details. Pheochromocytoma poll p38 has no shown answer; the indication is taken from p36."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S1-W04-15",
+   "exam": "S1",
+   "lec": "W4: CBL Logical Approach to a Case",
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "The avian vent",
+   "steps": [],
+   "stem": "During a physical exam of a 1-year-old backyard laying hen with diarrhea, you record a dirty vent on the problem list. Which structure is the vent?",
+   "options": [
+    "Cloacal opening",
+    "External ear canal",
+    "Comb",
+    "Beak",
+    "Feathers"
+   ],
+   "why": "The slides define the vent as the common exit site of the reproductive, urinary, and intestinal tracts at the hind end of a chicken. Vent is the common name for the cloacal opening. Because the intestinal tract exits there, fecal soiling shows up as a dirty vent, which belongs on the problem list.",
+   "wrong": [
+    "Tempting because the ears are checked during a hen's physical exam, but they are on the head. The slides place the vent at the hind end, where the reproductive, urinary, and intestinal tracts exit.",
+    "Tempting because it is a prominent external structure of chickens, but the comb sits on top of the head. It is not an exit site for any body tract.",
+    "Tempting because one class poll option called the vent a fancy word for the chicken's mouth, but the slides reject that. The vent is at the hind end, not the head.",
+    "Tempting because feather condition is recorded on the same exam, but feathers cover the skin and are not an opening. The vent is the cloacal opening at the hind end."
+   ],
+   "concept": "avian vent as the cloacal opening",
+   "disc": "Anatomy",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Case Based Learning - Broody In-Class p19, p20, p24, p30",
+   "flags": [
+    "Diarrhea is a non-deciding clinical detail.",
+    "Replaces a distant-exam step-order item that repeated ledger F-W04-07 (logical approach step order, management)."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W04-01",
+   "exam": "S2",
+   "lec": "W4: Cell Excitability",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "The pump maintains the potassium gradient",
+   "steps": [
+    "A cardiac glycoside (digitalis) acts on the Na+/K+ ATPase, which moves potassium into the cell and maintains the potassium gradient.",
+    "With the pump inhibited, intracellular potassium falls and the potassium gradient weakens, so the resting potential becomes less negative."
+   ],
+   "stem": "In a diagnostic laboratory, isolated nerve fibers are exposed to a cardiac glycoside (digitalis-type drug). Over several hours, intracellular potassium falls from 140 to 110 mmol/L while extracellular potassium stays at 4 mmol/L, and the resting membrane potential becomes gradually less negative. Which change best explains the shift in resting potential?",
+   "options": [
+    "Weaker potassium gradient",
+    "Stronger potassium gradient",
+    "Enhanced sodium conductance",
+    "Reversed potassium leak",
+    "Increased chloride influx"
+   ],
+   "why": "Cardiac glycosides (digitalis) act on the Na+/K+ ATPase, a non-receptor drug target on the slides. The pump creates and maintains the potassium gradient by moving potassium into the cell against its concentration gradient, so inhibiting it lets intracellular potassium fall and the gradient weaken. A weaker potassium gradient moves the membrane potential toward less negative values, the same direction the slides show when extracellular potassium rises in hyperkalemia.",
+   "wrong": [
+    "Tempting because the gradient is the key variable, but a stronger gradient would make the membrane more negative. The slides show a stronger gradient when extracellular potassium falls, not when intracellular potassium falls.",
+    "Tempting because the slides tie enhanced sodium conductance to raised excitability, but they link it to hypocalcemia. This experiment changes potassium through the pump, with no change in calcium.",
+    "Tempting because the potassium gradient has changed, but the slides stress that the direction of the leak does not change. Potassium still leaks out, only with a weaker driving gradient.",
+    "Tempting because chloride currents change membrane potential, but the slides describe chloride influx as hyperpolarizing in an IPSP. That would make the membrane more negative, the opposite of what is seen."
+   ],
+   "concept": "Na+/K+ ATPase inhibition weakens the potassium gradient",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Cell Excitability In-Class p9, p28, p29, p32; Week 4 - Lesson 25 Ligands and Drug targets F26 In-Class p17; Week 4 Propagation of Impulses and Synapses In-class p15",
+   "flags": [
+    "Intracellular potassium values supplied; only the direction of change is tested (numeric Nernst values off limits)."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-02",
+   "exam": "S2",
+   "lec": "W4: Cell Excitability",
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Relative refractory period",
+   "steps": [
+    "A threshold stimulus fails but a suprathreshold stimulus succeeds at the same interval, which defines the relative refractory period."
+   ],
+   "stem": "In a teaching laboratory, an axon fires an action potential. A second stimulus of threshold strength given 3 ms later fails to trigger a spike, but a stimulus of twice threshold strength at the same 3 ms interval triggers a full spike. Which period is the axon in at 3 ms?",
+   "options": [
+    "Relative refractory period",
+    "Absolute refractory period",
+    "Overshoot phase",
+    "Resting state",
+    "Local potential"
+   ],
+   "why": "A threshold stimulus fails but a stronger, suprathreshold stimulus succeeds at the same moment. The slides define the relative refractory period as the period after the absolute refractory period during which a strong (suprathreshold) stimulus can initiate another action potential. In the absolute refractory period, not even an extremely strong stimulus could do so.",
+   "wrong": [
+    "Tempting because the threshold stimulus fails, but in the absolute refractory period no stimulus, not even an extremely strong one, can trigger a spike. Here the stronger stimulus succeeds.",
+    "Tempting because it occurs during the action potential, but the overshoot is the brief reversal of polarity at the peak. A strong stimulus triggering a new full spike places the axon later, in recovery.",
+    "Tempting because the axon can fire again, but at rest a threshold stimulus would trigger a spike. Failure of the threshold stimulus shows the axon has not fully recovered.",
+    "This term describes a depolarization that does not reach threshold, not a stage of the axon's recovery. It does not describe the axon's state 3 ms after a spike."
+   ],
+   "concept": "relative refractory period from paired-stimulus data",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Cell Excitability In-Class p18, p24, p25",
+   "flags": [
+    "Concept neighbors ledger M1-W04-03 (absolute refractory period, identification); this item tests the relative period by interpretation."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-03",
+   "exam": "S2",
+   "lec": "W4: Cell Excitability",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Sodium channel inactivation ends the upstroke",
+   "steps": [
+    "The peak still ends when potassium channels are blocked, so potassium efflux is not what stops the rise.",
+    "The slides state that the sodium channel inactivation gate closes with a delay after depolarization (auto-inactivation), ending sodium entry and the upstroke."
+   ],
+   "stem": "In a teaching laboratory, an isolated nerve fiber with no transmitter present is given a sustained depolarizing stimulus. The membrane rises from -70 mV to a positive peak within about 1 ms, then begins to fall although the stimulus continues. Potassium channel blockers slow the fall but do not stop the peak from ending. Which event ends the rise at the peak?",
+   "options": [
+    "Sodium channel inactivation",
+    "Potassium channel opening",
+    "Sodium-potassium pump activity",
+    "Chloride channel opening",
+    "Calcium channel closure"
+   ],
+   "why": "Rapid sodium entry drives the upstroke, and the slides state that the inactivation gate also responds to depolarization but with some delay, then closes, so the rapid sodium channels close by auto-inactivation. That is why the rise stops at the peak even during a sustained stimulus. Blocking potassium channels slows repolarization, but the peak still ends because sodium entry has stopped.",
+   "wrong": [
+    "Tempting because potassium efflux repolarizes the membrane after the peak, but potassium channel blockers here do not stop the peak from ending. Potassium efflux shapes the fall, not the end of the rise.",
+    "Tempting because the pump moves sodium out, but the slides describe it as creating and maintaining gradients and making the resting potential slightly negative. It does not end a spike's upstroke within a millisecond.",
+    "Tempting because chloride influx hyperpolarizes membranes, but the slides describe it in IPSPs after an inhibitory transmitter binds. No transmitter is present in this preparation.",
+    "Tempting because extracellular calcium modulates sodium channels, but the slides describe that as an effect on sodium conductance. Calcium channels on the slides open at axon terminals to trigger transmitter release."
+   ],
+   "concept": "sodium channel inactivation ends depolarization",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Cell Excitability In-Class p17, p18, p21, p22, p28; Week 4 Propagation of Impulses and Synapses In-class p10, p15",
+   "flags": [
+    "Poll p23 (inactivation channelopathy) not used; deciding fact from p17 and p22."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-04",
+   "exam": "S2",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Temporal summation",
+   "steps": [
+    "Repeated depolarizations from one synapse adding stepwise to threshold is temporal summation."
+   ],
+   "stem": "In a teaching laboratory, one presynaptic neuron is stimulated three times in rapid succession while a postsynaptic neuron is recorded. Each stimulus adds a small depolarization on top of the previous one, and after the third the postsynaptic neuron reaches threshold and fires. Which process does this recording show?",
+   "options": [
+    "Temporal summation",
+    "Spatial summation",
+    "Inhibitory postsynaptic potential",
+    "Saltatory conduction",
+    "Electrical synapse coupling"
+   ],
+   "why": "A series of depolarizations from a single synapse adds up stepwise until threshold is reached. The slides define temporal summation of EPSPs exactly this way: a series of depolarizations from one synapse depolarize stepwise. A graded depolarization that is strong enough when it reaches the trigger zone then initiates an action potential.",
+   "wrong": [
+    "Tempting as the other summation type, but spatial summation requires more than one synapse depolarizing simultaneously. Only one presynaptic neuron was stimulated.",
+    "This is a hyperpolarizing potential produced by potassium efflux or chloride influx. The recording shows depolarizations that lead to firing.",
+    "Tempting because it concerns impulse conduction, but it describes impulses jumping between nodes along a myelinated axon. It does not explain postsynaptic potentials adding together.",
+    "Tempting because current can pass directly between cells, but electrical synapses transmit the action potential through connexons without stepwise build-up. The stepwise build-up fits summed EPSPs at a chemical synapse."
+   ],
+   "concept": "temporal summation of EPSPs",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p4, p7, p9, p15, p16; Cell Excitability In-Class p20",
+   "flags": [],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-05",
+   "exam": "S2",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Glutamate decarboxylase makes GABA",
+   "steps": [
+    "Glutamate decarboxylase converts glutamate to GABA, so blocking it reduces GABA synthesis.",
+    "GABA is the classical inhibitory transmitter of the central nervous system, so less GABA removes inhibition and allows tremors and seizures."
+   ],
+   "stem": "Several grower pigs on one farm develop tremors and seizures 2 days after a new feed batch is introduced. Laboratory testing of the feed finds an experimental contaminant that blocks the enzyme glutamate decarboxylase in neurons. Which change in the central nervous system best explains the seizures?",
+   "options": [
+    "Reduced GABA synthesis",
+    "Reduced glutamate release",
+    "Blocked glycine release",
+    "Increased acetylcholine breakdown",
+    "Reduced glutamine production"
+   ],
+   "why": "The slides state that GABA is synthesized in the presynaptic GABAergic terminal from glutamate by glutamate decarboxylase (GAD). Blocking GAD therefore reduces GABA, the classical inhibitory neurotransmitter of the central nervous system. Loss of inhibitory input lets excitatory activity dominate, which fits tremors and seizures. The slides contrast this with glutamate, the excitatory transmitter.",
+   "wrong": [
+    "Tempting because glutamate is the enzyme's substrate, but glutamate is the excitatory transmitter in the central nervous system. Less glutamate release would reduce excitation, not cause seizures.",
+    "Tempting because loss of the inhibitory transmitter glycine causes spastic paralysis, but the slides tie that to tetanus toxin acting on exocytosis in the spinal cord. This contaminant blocks GABA synthesis.",
+    "Tempting because acetylcholinesterase is a synaptic drug target, but more breakdown would lower acetylcholine in the cleft. It is unrelated to glutamate decarboxylase.",
+    "Tempting because astrocytes convert glutamate to glutamine for recycling, but that step does not use glutamate decarboxylase. The blocked enzyme makes GABA."
+   ],
+   "concept": "GABA synthesis by glutamate decarboxylase and loss of inhibition",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p12, p20, p24, p26, p28",
+   "flags": [
+    "Hypothetical feed contaminant; tremors and seizures are supplied clinical context."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-06",
+   "exam": "S2",
+   "lec": "W4: Propagation of Impulses and Synapses",
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "Astrocytes recycle glutamate",
+   "steps": [],
+   "stem": "While reviewing why a horse's brain can keep releasing glutamate, a student notes that astrocytes take up glutamate from the synaptic cleft. Into which compound do astrocytes convert it?",
+   "options": [
+    "Glutamine",
+    "GABA",
+    "Glycine",
+    "Tyrosine",
+    "Norepinephrine"
+   ],
+   "why": "The slides state that after release, glutamate is transported back into the presynaptic terminal or into astrocytes. Astrocytes convert glutamate into glutamine, which neurons then use to synthesize glutamate again. This recycling keeps glutamate available while ending its action in the cleft.",
+   "wrong": [
+    "Tempting because GABA is made from glutamate, but that conversion happens in GABAergic presynaptic terminals by glutamate decarboxylase. Astrocytes do not make GABA during recycling.",
+    "Tempting because it is another amino acid transmitter, but the slides present glycine as the inhibitory transmitter whose release tetanus toxin blocks in the spinal cord. It is not a product of glutamate recycling.",
+    "Tempting because it is a precursor amino acid, but the slides give tyrosine as the starting material for norepinephrine. Astrocytes do not make it from glutamate.",
+    "This catecholamine is synthesized from tyrosine and degraded by MAO and COMT. It has no role in glutamate recycling."
+   ],
+   "concept": "astrocyte conversion of glutamate to glutamine",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Propagation of Impulses and Synapses In-class p12, p22, p26, p28",
+   "flags": [],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-07",
+   "exam": "S2",
+   "lec": "W4: Lesson 25 Ligands and Drug Targets",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Receptor downregulation",
+   "steps": [
+    "A fading response to the same dose over months of agonist use is tolerance, which the slides attribute to receptor regulation with chronic beta agonist use.",
+    "A fall in receptor number on the membrane identifies downregulation (internalization and degradation), not desensitization, which may occur without a change in receptor number."
+   ],
+   "stem": "A 14-year-old horse with asthma has received oral clenbuterol daily for 4 months. Breathing improved at first, but the same dose now gives little bronchodilation. Research testing of an airway smooth muscle biopsy shows a marked fall in the number of beta2 receptors on the cell membrane. Which process explains the lost response?",
+   "options": [
+    "Receptor downregulation",
+    "Receptor desensitization",
+    "Receptor upregulation",
+    "Competitive antagonism",
+    "Partial agonism"
+   ],
+   "why": "Clenbuterol is a beta2 agonist bronchodilator for equine asthma, and the slides state that chronic use of beta-adrenergic agonists causes downregulation of receptors with tolerance (tachyphylaxis). Downregulation is a decrease in total receptor number through endocytosis, internalization, and degradation, caused by long-term exposure to agonists. Fewer receptors mean lower sensitivity to the drug, which fits the reduced bronchodilation.",
+   "wrong": [
+    "Tempting because it also reduces the response to an agonist, but the slides note it may occur without significant change in receptor number. This biopsy shows a marked fall in receptor number.",
+    "Tempting because it is the other form of receptor regulation, but it follows long-term antagonist use and increases sensitivity. This horse received an agonist and became less sensitive.",
+    "Tempting because the drug effect is reduced, but competitive antagonism requires an antagonist at the same receptor. No antagonist was given, and receptor number fell.",
+    "Tempting because a partial agonist produces a submaximal effect, but that is a fixed property of a drug, not a loss over time. Clenbuterol worked well at first."
+   ],
+   "concept": "receptor downregulation with chronic beta2 agonist use",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 4 - Lesson 25 Ligands and Drug targets F26 In-Class p25, p27, p28; Week 4 - Sympathetic Nervous System and Drugs In-Class p28, p29; Week 4 Drug Receptor Interactions - Agonists and Antagonists In-Class p11",
+   "flags": [
+    "Receptor count finding supplied as research testing. Clenbuterol is in the ledger (M1-W04-13, management); here it is context for a receptor regulation mechanism."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-08",
+   "exam": "S2",
+   "lec": "W4: CBL Logical Approach to a Case",
+   "construct": "management",
+   "level": 2,
+   "topic": "SHEDC history mnemonic",
+   "steps": [
+    "Mapping the notes onto SHEDC shows Signalment (age, sex), Health history (vaccination, past illness), Environment (pen, goats), and Complaint (timeline) are covered, so Diet remains."
+   ],
+   "stem": "A veterinarian taking a history for a pet pig with weight loss has noted: 1-year-old castrated male; vaccinated last spring, no past illness; lives in a backyard pen with two goats; weight loss for 6 weeks, worsening. Using the SHEDC mnemonic, which area should the next questions cover?",
+   "options": [
+    "Diet",
+    "Environment",
+    "Health history",
+    "Signalment",
+    "Diagnostic plan"
+   ],
+   "why": "The slides give SHEDC as a mnemonic for gathering history: Signalment, Health/health history, Environment, Diet, plus Complaint. Housing and other animals belong to Environment, vaccination and past disease belong to Health history, and the timeline covers the Complaint. Only Diet remains, which in the class case was recorded as the type of feed and where it was bought.",
+   "wrong": [
+    "Tempting because husbandry questions are important, but housing and other animals are the Environment items already recorded. Asking them again adds nothing new.",
+    "Tempting because health questions are central, but the veterinarian has already recorded vaccination and past disease history. Under SHEDC those are the Health history items.",
+    "Tempting because it is the first letter of the mnemonic, but the signalment was already recorded. Repeating it will not fill the gap.",
+    "Tempting because weight loss needs tests, but the diagnostic plan comes after the clinical exam, problem list, and differential diagnoses. It is not part of history taking."
+   ],
+   "concept": "SHEDC history mnemonic",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 4 Case Based Learning - Broody  In-Class p5, p13, p14, p15",
+   "flags": [
+    "Pet pig case is new; the Broody case is not copied."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-09",
+   "exam": "S2",
+   "lec": "W4: Agonists and Antagonists",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Allosteric agonist",
+   "steps": [
+    "Isoflurane leaves the GABA binding site free, so it acts at a different region of the receptor.",
+    "It still increases the receptor's response, so it is an agonist acting at another site: an allosteric agonist."
+   ],
+   "stem": "A diagnostic pharmacology laboratory studies isoflurane on GABA receptors from canine brain tissue. Isoflurane increases chloride current through the receptor, yet it does not displace labeled GABA from the GABA binding site, which stays fully available. Which description fits isoflurane's interaction with this receptor?",
+   "options": [
+    "Allosteric agonist",
+    "Primary agonist",
+    "Competitive antagonist",
+    "Inverse agonist",
+    "Partial agonist"
+   ],
+   "why": "Isoflurane increases the receptor's response without occupying the site where GABA binds, so it acts at a different region of the receptor. The slides define a drug that binds to a different region of the receptor and still initiates a response as an allosteric agonist, giving propofol and isoflurane modulating GABA receptors as the example. A primary agonist would bind the same site as the endogenous ligand.",
+   "wrong": [
+    "Tempting because isoflurane increases the response, but a primary agonist binds the same site as the endogenous ligand. Isoflurane leaves the GABA site fully available.",
+    "Tempting because it involves the same receptor, but a competitive antagonist binds the agonist's site and blocks the response. Isoflurane increases the response and does not occupy the GABA site.",
+    "Tempting because it is another agonist type, but an inverse agonist produces an effect opposite to the agonist. Isoflurane increases chloride current in the same direction as GABA.",
+    "Tempting because partial agonists activate receptors, but the slides describe them as giving a submaximal effect and antagonizing a full agonist on the same receptors. Nothing here shows competition for the GABA site."
+   ],
+   "concept": "allosteric agonist at the GABA receptor",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Drug Receptor Interactions - Agonists and Antagonists In-Class p10, p11, p15, p20; Week 4 - Lesson 25 Ligands and Drug targets F26 In-Class p10",
+   "flags": [
+    "Binding assay design is supplied; deciding facts from p10."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-10",
+   "exam": "S2",
+   "lec": "W4: Agonists and Antagonists",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Inverse agonist",
+   "steps": [
+    "Drug P changes the response by itself, so it is not an antagonist lacking intrinsic activity like drug Q.",
+    "It acts at the agonist's receptor but drives the response below baseline, opposite to the agonist, which defines an inverse agonist."
+   ],
+   "stem": "In a pharmacology laboratory, a receptor preparation shows a steady baseline response with no ligand added. Drug P, which binds the same receptor as the agonist, lowers the response below baseline. Drug Q binds the same site but leaves the baseline unchanged and blocks the agonist's effect. Which term describes drug P?",
+   "options": [
+    "Inverse agonist",
+    "Competitive antagonist",
+    "Partial agonist",
+    "Allosteric agonist",
+    "Non-competitive antagonist"
+   ],
+   "why": "Drug P binds the agonist's receptor and pushes the response in the opposite direction, below the baseline. The slides define an inverse agonist as a drug that acts at the same receptor as an agonist but produces the opposite pharmacological effect, with H1 antihistamines and the beta blocker carvedilol as examples. Drug Q, which binds without changing the baseline and blocks the agonist, behaves as an antagonist lacking intrinsic activity.",
+   "wrong": [
+    "Tempting because P binds the agonist's site, but antagonists bind with affinity yet lack intrinsic activity. That describes drug Q, which leaves the baseline unchanged; P changes it.",
+    "Tempting because partial agonists can oppose a full agonist, but they activate the receptor in the agonist direction with a submaximal effect. Drug P lowers the response below baseline.",
+    "Tempting because it is another agonist type, but an allosteric agonist binds a different region and drives the response in the agonist direction. P binds the agonist's receptor and produces the opposite effect.",
+    "Tempting because it also blocks agonist action, but the slides describe it as irreversible binding that blocks the response. Blocking alone would not push the response below baseline."
+   ],
+   "concept": "inverse agonist versus antagonist from baseline data",
+   "disc": "Pharmacology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 4 Drug Receptor Interactions - Agonists and Antagonists In-Class p10, p11, p13, p14, p16, p20",
+   "flags": [
+    "Knowledge check p19 (constitutive activity) has no shown answer; deciding fact is the p20 definition (opposite effect)."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-11",
+   "exam": "S2",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Propranolol blocks beta2 receptors",
+   "steps": [
+    "Propranolol is a non-selective beta blocker, so it blocks beta2 as well as beta1 receptors.",
+    "Bronchodilation and glucagon release are beta2 effects, so blocking beta2 explains both the wheeze and the low glucose."
+   ],
+   "stem": "A 10-year-old dog is started on propranolol to slow a fast heart rate. Over the next week it develops an expiratory wheeze and increased respiratory effort, and one morning it is weak with blood glucose 2.8 mmol/L (reference interval 3.9 to 6.4). Blockade of which receptor best explains both new problems?",
+   "options": [
+    "Beta2 adrenergic receptor",
+    "Beta1 adrenergic receptor",
+    "Alpha1 adrenergic receptor",
+    "Alpha2 adrenergic receptor",
+    "Muscarinic cholinergic receptor"
+   ],
+   "why": "Propranolol is the prototype non-selective beta blocker, so it blocks beta2 as well as beta1 receptors. The slides assign bronchodilation and stimulation of glucagon release to beta2 receptors, and they list bronchoconstriction and hypoglycemia among propranolol's adverse effects. Blocking beta2 receptors therefore explains both the wheeze and the low glucose, while the slower heart rate comes from beta1 blockade.",
+   "wrong": [
+    "Tempting because propranolol is given here for its beta1 effect on the heart, but beta1 receptors mediate heart rate and contractility. Blocking them does not explain bronchoconstriction or low glucose.",
+    "Tempting because it is an adrenergic receptor, but alpha1 receptors mediate vasoconstriction and pupil dilation. Propranolol is a beta blocker and does not act on them.",
+    "Tempting because the slides link alpha2 receptors to glucose control through insulin release, but propranolol is a beta blocker. Alpha2 receptors also have no role in bronchodilation on the slides.",
+    "Tempting because muscarinic receptors act on bronchial smooth muscle, but the slides link muscarinic stimulation to bronchial contraction. Blocking them would relax the airways, not constrict them."
+   ],
+   "concept": "non-selective beta blockade of beta2 receptors (adverse effects)",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p11, p12, p42",
+   "flags": [
+    "Canine glucose values and reference interval supplied."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-12",
+   "exam": "S2",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Clonidine adverse effects",
+   "steps": [
+    "An oral alpha2 agonist acting on presynaptic receptors in the cardiovascular centers of the brain and used for noise phobia in dogs is clonidine.",
+    "The slides list sedation, rebound hypertension, and bradycardia as clonidine adverse effects, and rebound hypertension is the warning that fits stopping it."
+   ],
+   "stem": "A 3-year-old dog with noise phobia is prescribed an oral drug that acts on presynaptic alpha2 receptors in the cardiovascular centers of the brain. At the recheck 3 weeks later the dog is calmer during storms, and the owner asks about stopping the drug after storm season. Which adverse effect should you warn the owner about?",
+   "options": [
+    "Rebound hypertension",
+    "Reflex tachycardia",
+    "Postural hypotension",
+    "Hypoglycemia",
+    "Bronchoconstriction"
+   ],
+   "why": "An alpha2 agonist acting in the cardiovascular centers of the central nervous system and used for anxiety and noise phobias in dogs is clonidine. It suppresses sympathetic outflow by decreasing norepinephrine release, which calms the dog and induces sedation. The slides list sedation, rebound hypertension, and bradycardia as its adverse effects, so rebound hypertension is the warning that matches a plan to stop the drug.",
+   "wrong": [
+    "Tempting because it is a cardiovascular adverse effect of adrenergic drugs, but the slides attach it to alpha blockers such as phenoxybenzamine. Clonidine lowers sympathetic outflow and lists bradycardia instead.",
+    "Tempting because alpha2 agonists can lower blood pressure, but the slides list postural hypotension for phenoxybenzamine, an irreversible alpha blocker. It is not among clonidine's listed adverse effects.",
+    "Tempting because sympathetic drugs affect glucose, but the slides list hypoglycemia as an adverse effect of propranolol. Alpha2 stimulation inhibits insulin release, which does not lower glucose.",
+    "Tempting because it is a known adverse effect of sympathetic drugs, but it belongs to non-selective beta blockers such as propranolol. Clonidine acts on alpha2 receptors."
+   ],
+   "concept": "clonidine adverse effects to monitor",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p11, p17, p36, p42",
+   "flags": [
+    "Stopping after storm season is a supplied detail; the slides list rebound hypertension (p17) without describing its timing."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-13",
+   "exam": "S2",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "management",
+   "level": 2,
+   "topic": "Prazosin relaxes the urinary sphincter",
+   "steps": [
+    "High sphincter tone calls for an alpha1 blocker, and the slides list prazosin to reduce urinary sphincter tone in dogs and cats."
+   ],
+   "stem": "A 6-year-old male cat strains to pass a thin urine stream. After the exam and urinalysis, the clinician attributes the problem to excessive urinary sphincter tone and wants a drug that reduces it so the cat can urinate more easily. Which drug best fits?",
+   "options": [
+    "Prazosin",
+    "Phenylpropanolamine",
+    "Ephedrine",
+    "Yohimbine",
+    "Propranolol"
+   ],
+   "why": "Alpha1 receptors in the inner urinary bladder sphincter contract it, so lowering sphincter tone calls for an alpha1 antagonist. The slides list prazosin, a selective alpha1 blocker, to reduce urinary sphincter tone to relax the bladder and allow easier urination in dogs and cats. They also note that reflex tachycardia is less significant with prazosin, with hypotension as its adverse effect.",
+   "wrong": [
+    "Tempting because it is the familiar urinary drug, but it is an alpha1 agonist that constricts the inner sphincter for incontinence. It would worsen this cat's straining.",
+    "Tempting because the slides list it for urinary incontinence, but it causes urinary bladder sphincter constriction. That is the opposite of what this cat needs.",
+    "This selective alpha2 blocker is used to reverse xylazine and detomidine. It has no listed urinary use.",
+    "This non-selective beta blocker acts on the heart, airways, and glucose metabolism on the slides. It does not reduce urinary sphincter tone."
+   ],
+   "concept": "prazosin to reduce urinary sphincter tone",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p5, p15, p32, p39, p40, p42",
+   "flags": [
+    "Prazosin appeared as a distractor in ledger M1-W04-12 (phenylpropanolamine for incontinence); here it is the answer for the opposite problem."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-14",
+   "exam": "S2",
+   "lec": "W4: Sympathetic Nervous System and Drugs",
+   "construct": "management",
+   "level": 2,
+   "topic": "Sotalol for ventricular tachycardia",
+   "steps": [
+    "Persistent ventricular tachycardia in a dog calls for sotalol, the beta blocker the slides list as an antiarrhythmic for this rhythm."
+   ],
+   "stem": "A 7-year-old Boxer has fainting episodes. An ECG at the first visit shows runs of ventricular tachycardia, and a recheck ECG 2 weeks later shows they persist. The cardiologist wants a beta blocker used as an antiarrhythmic for this rhythm in dogs. Which drug fits?",
+   "options": [
+    "Sotalol",
+    "Atenolol",
+    "Timolol",
+    "Propranolol",
+    "Isoproterenol"
+   ],
+   "why": "The slides list sotalol, a non-selective beta blocker, as an antiarrhythmic drug for ventricular tachycardia in dogs. The persisting runs on the recheck ECG fit that indication. Atenolol is the slides' beta1 blocker for slowing the sinus rate, which is a different rhythm problem.",
+   "wrong": [
+    "Tempting because it is the commonly used beta blocker in dogs and cats and is described as an antiarrhythmic, but the slides tie it to slowing the sinus rate. Sotalol is the one listed for ventricular tachycardia.",
+    "Tempting because it is also a non-selective beta blocker, but the slides list it for glaucoma. It is not their antiarrhythmic for ventricular tachycardia.",
+    "Tempting because it is the prototype beta blocker with negative chronotropic effects, but the slides give sotalol for ventricular tachycardia in dogs. They also list cardiac arrhythmias among propranolol's adverse effects.",
+    "This non-selective beta agonist increases heart rate and is used for bradycardia and heart block. It would worsen a tachycardia."
+   ],
+   "concept": "sotalol for canine ventricular tachycardia",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 4 - Sympathetic Nervous System and Drugs In-Class p25, p42, p43, p44",
+   "flags": [
+    "Breed and fainting are non-deciding details; the rhythm is named, not shown."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  },
+  {
+   "id": "S2-W04-15",
+   "exam": "S2",
+   "lec": "W4: CBL Logical Approach to a Case",
+   "construct": "test",
+   "level": 3,
+   "topic": "First test follows the top rule-out",
+   "steps": [
+    "The problem list is pruritus, patchy hair loss, and specks in the hair coat, with normal feces, appetite, and diet.",
+    "On the prioritized differential list, ectoparasites are the only rule-out for small specks and rank first for hair loss and pruritus, so the first test targets ectoparasites."
+   ],
+   "stem": "Four of 15 dairy goats on a farm have rubbed and scratched for 10 days, with hair loss over the neck and back. All are bright with a normal gait, normal feces, and normal appetite, and the ration has not changed. Close inspection of the hair coat shows tiny specks along the hair shafts. Which test should be done first?",
+   "options": [
+    "Ectoparasite testing",
+    "Fecal analysis",
+    "Blood work",
+    "Feed analysis",
+    "Skin bacterial culture"
+   ],
+   "why": "Building the problem list gives pruritus, patchy hair loss, and small specks in the hair coat, while feces, appetite, and diet are normal. On the class prioritized differential list, ectoparasites are the only rule-out for small specks on skin and feathers and sit at the top for feather loss and pruritus. The slides base the first diagnostic test on the top differential diagnosis, so the first test looks for ectoparasites. In the class example, specks sampled from the skin were examined under the microscope to identify the parasite.",
+   "wrong": [
+    "Tempting because endoparasites and GI bacterial infection are rule-outs for appetite and vent problems, but these goats have normal feces and appetite. Neither appears on the class list for pruritus or specks.",
+    "Tempting as a general screen, but the slides tie the first test to the top differential diagnosis. Blood work does not target ectoparasites, the leading rule-out for specks.",
+    "Tempting because nutrition is a rule-out for feather or hair loss, but the ration is unchanged and nutrition sits last on the prioritized list for that problem. It does not explain the specks.",
+    "Tempting because bacterial dermatitis is a rule-out for pruritus and hair loss, but it does not explain the small specks, for which ectoparasites are the only rule-out. The first test should target the top rule-out."
+   ],
+   "concept": "choosing the first test from the prioritized differential list",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 4 Case Based Learning - Broody  In-Class p31, p34, p36, p37, p38",
+   "flags": [
+    "Diagnostic plan poll p37 has no explicit answer; p38 shows the specks sampled for microscopy (faculty check). Goat case is new; the earlier version mirrored the class case findings and was rewritten. Matching fecal analysis to endoparasites is general knowledge, not a slide statement."
+   ],
+   "weeks": [
+    4
+   ],
+   "mods": [
+    1
+   ]
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Electrogenic pump",
+   "def": "The Na+/K+ pump exchanges 3 Na+ out for 2 K+ in, creating charge differences that make the membrane potential slightly negative."
+  },
+  {
+   "term": "All-or-none principle",
+   "def": "Any depolarization of an excitable cell either has no effect (below threshold) or produces a full, uniform action potential."
+  },
+  {
+   "term": "Relative refractory period",
+   "def": "The period after the absolute refractory period when only a strong (suprathreshold) stimulus can start another action potential."
+  },
+  {
+   "term": "Saltatory conduction",
+   "def": "Rapid jumping of action potentials from node to node of Ranvier, where the voltage-gated Na+ channels of myelinated axons are located."
+  },
+  {
+   "term": "Electrical synapse",
+   "def": "Bidirectional cell-to-cell current flow through connexons (gap junctions) with no neurotransmitter, as in cardiac and intestinal smooth muscle."
+  },
+  {
+   "term": "Temporal summation",
+   "def": "A series of depolarizations from one synapse that add up stepwise."
+  },
+  {
+   "term": "Inhibitory postsynaptic potential (IPSP)",
+   "def": "Hyperpolarization of the postsynaptic membrane by K+ efflux or Cl- influx."
+  },
+  {
+   "term": "Second messengers",
+   "def": "Molecules such as cAMP, cGMP, IP3, DAG, and Ca++ that relay signals from receptors to cellular targets and amplify them."
+  },
+  {
+   "term": "Receptor desensitization",
+   "def": "Reduced response to an agonist after over-activation, through loss of coupled signaling components such as G-proteins, possibly without fewer receptors."
+  },
+  {
+   "term": "Receptor downregulation",
+   "def": "A fall in total receptor number by internalization and degradation after long-term agonist exposure."
+  },
+  {
+   "term": "Potency",
+   "def": "The drug concentration needed for an effect of a given intensity; it varies inversely with EC50."
+  },
+  {
+   "term": "Allosteric agonist",
+   "def": "An agonist that binds a region of the receptor different from the endogenous ligand's site, such as propofol and isoflurane at GABA receptors."
+  },
+  {
+   "term": "Inverse agonist",
+   "def": "A drug acting at the same receptor as an agonist but producing the opposite pharmacological effect."
+  },
+  {
+   "term": "Quantal dose-response relationship",
+   "def": "A drug effect recorded as present or absent, measured in a population and plotted as the rate of an outcome against dose."
+  },
+  {
+   "term": "Therapeutic index",
+   "def": "LD50 divided by ED50; used to evaluate the safety of a drug."
+  },
+  {
+   "term": "Mixed-action agonist",
+   "def": "A sympathomimetic, such as ephedrine, that directly stimulates adrenoceptors and also releases norepinephrine from storage vesicles."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W4: Cell Excitability",
+    "questions": [
+     {
+      "q": "Why do positively charged ions leaving the cell produce a negative resting membrane potential?",
+      "hint": "Think about which ion has the most leak channels open at rest, and which side of the membrane is used as the reference.",
+      "strong": "A strong answer includes: the extracellular fluid is the reference; K+ diffuses through leak channels more easily than Na+, so K+ efflux down its concentration gradient leaves a small excess of negative charge just inside the membrane, so the membrane potential reflects a difference in positive charges.",
+      "push": "If both fluid compartments obey electroneutrality, where exactly are the separated charges located?"
+     },
+     {
+      "q": "Why is the sodium-potassium pump called electrogenic?",
+      "hint": "Count the positive charges that leave and enter in one pump cycle.",
+      "strong": "A strong answer includes: the pump moves 3 Na+ out and 2 K+ in per cycle, so more positive charge leaves than enters; this charge difference makes the membrane slightly negative, and the pump also builds the high intracellular K+ and high extracellular Na+ gradients.",
+      "push": "If the pump stopped, what would slowly happen to the potassium gradient and to the resting potential?"
+     },
+     {
+      "q": "Why does a rise in extracellular potassium make cells more excitable, even though potassium still leaks out of the cell?",
+      "hint": "Compare the strength of the K+ gradient (the blue triangle) at 4 and 8 mmol/L outside the cell.",
+      "strong": "A strong answer includes: higher extracellular K+ weakens the K+ concentration gradient while the direction of leak stays outward; the K+ equilibrium potential moves toward zero, so the resting potential is less negative (hyperkalemia = depolarization), closer to threshold, so the cell is more excitable.",
+      "push": "Using the same reasoning, predict what hypokalemia does to the resting potential and to muscle strength."
+     },
+     {
+      "q": "Why can a second stimulus fail during an action potential but succeed slightly later if it is strong enough?",
+      "hint": "Picture the state of the sodium channels during and just after the spike.",
+      "strong": "A strong answer includes: during the absolute refractory period no stimulus, however strong, can start another action potential; in the relative refractory period that follows, a strong (suprathreshold) stimulus can; the slides note the cardiac action potential has a different shape.",
+      "push": "How does the refractory period of the region behind an impulse keep conduction one-way along an axon?"
+     },
+     {
+      "q": "Why does low blood calcium make excitable cells hyperexcitable?",
+      "hint": "Find the slide where extracellular calcium is linked to the voltage-gated sodium channel.",
+      "strong": "A strong answer includes: extracellular calcium modulates the function of voltage-gated sodium channels; hypocalcemia enhances sodium conductance, so cells depolarize more easily and become hyperexcitable.",
+      "push": "How would you tell a hyperexcitable hypocalcemic animal from a hyperkalemic one using the blood results?"
+     }
+    ]
+   },
+   {
+    "lec": "W4: Propagation of Impulses and Synapses",
+    "questions": [
+     {
+      "q": "Why does myelin make conduction faster, and why does the impulse jump between nodes?",
+      "hint": "Where along a myelinated peripheral axon are the voltage-gated Na+ channels found?",
+      "strong": "A strong answer includes: Schwann cell myelin wraps the axon as tight insulation; it is interrupted at nodes of Ranvier, where voltage-gated Na+ channels are expressed, so the impulse is regenerated only at the nodes and jumps from node to node (saltatory conduction), which is faster.",
+      "push": "Why would demyelination, as reported with canine distemper, slow or block conduction?"
+     },
+     {
+      "q": "Why does an action potential travel in only one direction along an axon?",
+      "hint": "What is the region just behind the impulse still recovering from?",
+      "strong": "A strong answer includes: local currents depolarize the region ahead to threshold, but the region upstream is in its refractory period and cannot fire again, so the impulse moves only forward.",
+      "push": "Besides myelin, which fiber property makes continuous conduction faster, and why?"
+     },
+     {
+      "q": "Why do botulinum and tetanus toxins, which both target exocytosis, produce opposite clinical pictures?",
+      "hint": "Name the transmitter and the site each toxin affects.",
+      "strong": "A strong answer includes: both act on SNARE-dependent exocytosis; botulinum toxin stops acetylcholine release at the neuromuscular junction, causing flaccid paralysis; tetanus toxin travels by axonal retrograde transport to the spinal cord and stops release of the inhibitory transmitter glycine, causing spastic paralysis from overstimulated muscle.",
+      "push": "Which three SNARE proteins are named on the slides?"
+     },
+     {
+      "q": "What would you expect to happen to the postsynaptic membrane when chloride flows in, and why?",
+      "hint": "Chloride carries a negative charge; think about what its entry does to the inside of the cell.",
+      "strong": "A strong answer includes: Cl- influx (or K+ efflux) hyperpolarizes the postsynaptic membrane, producing an IPSP that moves it away from threshold; an EPSP is produced by Na+ currents that depolarize the membrane toward threshold.",
+      "push": "How do temporal and spatial summation of EPSPs differ?"
+     },
+     {
+      "q": "Why would a drug that enhances GABA reduce central nervous system activity?",
+      "hint": "Recall whether GABA is classed as excitatory or inhibitory.",
+      "strong": "A strong answer includes: GABA is the classical inhibitory transmitter of the central nervous system, so enhancing it increases inhibition and reduces CNS outflow; benzodiazepines act on GABA-gated Cl- channels (GABA-A); GABA-A and GABA-C are ionotropic and GABA-B is G-protein coupled.",
+      "push": "From which molecule and by which enzyme is GABA synthesized?"
+     }
+    ]
+   },
+   {
+    "lec": "W4: Lesson 25 Ligands and Drug Targets",
+    "questions": [
+     {
+      "q": "Why does a ligand-gated ion channel respond in milliseconds while a glucocorticoid takes hours to act?",
+      "hint": "Compare what happens after binding at an ion channel with what happens after binding inside the cell.",
+      "strong": "A strong answer includes: a ligand-gated ion channel opens directly when the agonist binds, so the response occurs in milliseconds; glucocorticoid receptors sit in the cytoplasm, move to the nucleus with the drug, and increase transcription, so new proteins must be made, taking minutes to hours with effects lasting hours to days.",
+      "push": "Where are the receptors for thyroid hormones and estrogens located?"
+     },
+     {
+      "q": "Why are furosemide, digitalis, and NSAIDs described as acting on non-receptor targets?",
+      "hint": "Check the 'Other drug targets' slide for the column each drug sits in.",
+      "strong": "A strong answer includes: these drugs act on targets that are not receptors: furosemide on the Na+/K+/2Cl- symport (a carrier), digitalis on the Na+/K+ ATPase, and NSAIDs on the enzyme cyclooxygenase.",
+      "push": "Name another enzyme target and a drug that inhibits it."
+     },
+     {
+      "q": "Why might an animal stopped abruptly from a long-term receptor blocker respond more strongly to its own transmitter?",
+      "hint": "What did the long-term blockade do to the number of receptors on the cell surface?",
+      "strong": "A strong answer includes: long-term antagonist use (or deprivation of the natural ligand) causes receptor upregulation, more receptors externalized on the membrane, so the cell becomes more sensitive (supersensitivity); when the blocker is stopped abruptly, the natural transmitter acts on more receptors and the response is exaggerated.",
+      "push": "What happens to receptor number with long-term agonist exposure, and how does that differ from desensitization?"
+     },
+     {
+      "q": "What would you conclude if two drugs reach the same maximal response but one needs a much lower concentration?",
+      "hint": "Look at where each curve reaches half of its maximum and where it levels off.",
+      "strong": "A strong answer includes: equal maximal response means equal efficacy (Emax); the drug needing the lower concentration has the lower EC50 and is more potent, because potency varies inversely with EC50.",
+      "push": "How would the curve of a drug with a higher Emax but a higher EC50 look compared with the first drug?"
+     },
+     {
+      "q": "Why can a drug that acts on only one receptor type, such as atropine, still produce effects in several organs?",
+      "hint": "Think about where the receptor for atropine is found in the body.",
+      "strong": "A strong answer includes: a specific drug acts on only one type of receptor but can produce multiple effects because that receptor is located in various organs (atropine); a non-specific drug has several mechanisms of action, as acepromazine produces sedation, antiemetic effects, hypotension, and hypothermia.",
+      "push": "Which structural feature of drug and receptor determines specificity?"
+     }
+    ]
+   },
+   {
+    "lec": "W4: Agonists and Antagonists",
+    "questions": [
+     {
+      "q": "Why does adding more agonist overcome a competitive antagonist but not an irreversible one?",
+      "hint": "Ask whether each antagonist can come off the receptor.",
+      "strong": "A strong answer includes: a competitive antagonist binds reversibly to the same receptor, so raising the agonist concentration surmounts it; efficacy stays the same but potency falls; a non-competitive antagonist binds irreversibly (covalently), so extra agonist cannot displace it.",
+      "push": "Which drug do the slides give as an example of a competitive antagonist?"
+     },
+     {
+      "q": "Why can a partial agonist reduce the effect of a full agonist?",
+      "hint": "Compare the maximal effect of a partial agonist with that of a full agonist.",
+      "strong": "A strong answer includes: a partial agonist activates the receptor but produces only a submaximal effect; when it occupies a large fraction of receptors it keeps the full agonist off them, so it antagonizes the full agonist (buprenorphine versus morphine).",
+      "push": "How is butorphanol different from buprenorphine at opioid receptors?"
+     },
+     {
+      "q": "Why would you prefer a drug with a wide therapeutic index?",
+      "hint": "Write out the formula and think about what a large or small ratio means.",
+      "strong": "A strong answer includes: TI = LD50/ED50 and is used to evaluate drug safety; a wide TI means the toxic dose is far from the effective dose, while values of clinical efficacy close to the toxic dose mean more possibility of toxicity.",
+      "push": "What do ED50 and LD50 each describe?"
+     },
+     {
+      "q": "When would you use a quantal rather than a graded dose-response relationship?",
+      "hint": "Ask whether the outcome you are recording has a size or is simply present or absent.",
+      "strong": "A strong answer includes: a quantal relationship records an all-or-none effect and is measured in a population, plotting the rate of the outcome against dose; a graded relationship measures an effect that grows with dose in an individual.",
+      "push": "Name the three features of a dose-response curve."
+     }
+    ]
+   },
+   {
+    "lec": "W4: Sympathetic Nervous System and Drugs",
+    "questions": [
+     {
+      "q": "Why does stimulating a presynaptic alpha2 receptor lower sympathetic tone?",
+      "hint": "Is the alpha2 receptor on the presynaptic or postsynaptic membrane?",
+      "strong": "A strong answer includes: alpha2 receptors are presynaptic; stimulating them by norepinephrine or an exogenous agonist such as dexmedetomidine decreases norepinephrine release, lowering sympathetic tone.",
+      "push": "How does this same mechanism explain why clonidine and xylazine sedate?"
+     },
+     {
+      "q": "Why is phenylephrine, not an alpha2 agonist, chosen for hypotension during anesthesia?",
+      "hint": "Compare where each receptor acts and the net effect on blood pressure.",
+      "strong": "A strong answer includes: phenylephrine is a selective alpha1 agonist that causes vasoconstriction and raises blood pressure (vasopressor); alpha2 agonists may cause transient vasoconstriction, but their overall central effect is hypotension.",
+      "push": "What side effect of phenylephrine should you monitor for?"
+     },
+     {
+      "q": "What would you do next if a horse sedated with detomidine developed bradycardia and second-degree AV block?",
+      "hint": "Recall the adverse effects listed for detomidine, then the reversal agents listed for each alpha2 agonist.",
+      "strong": "A strong answer includes: bradycardia, second-degree AV block, and myocardial depression are listed adverse effects of detomidine; reverse with yohimbine (reversal agent for xylazine and detomidine, IV); atipamezole is paired with dexmedetomidine and medetomidine in dogs (IM); tolazoline reverses xylazine in large animals.",
+      "push": "Is a reversal agent like yohimbine a competitive antagonist, and what does that mean for its dose?"
+     },
+     {
+      "q": "Why would propranolol be a poor choice for an animal with bronchoconstriction?",
+      "hint": "Is propranolol selective or non-selective?",
+      "strong": "A strong answer includes: beta2 receptors mediate bronchodilation; propranolol is a non-selective beta blocker, so it blocks beta2 receptors and causes bronchoconstriction, listed as an adverse effect along with arrhythmias and hypoglycemia.",
+      "push": "Which beta blocker on the slides is selective for beta1?"
+     },
+     {
+      "q": "Why are clenbuterol and other beta2 agonists banned in food-producing animals?",
+      "hint": "Think about who eats the meat of these animals.",
+      "strong": "A strong answer includes: clenbuterol and other beta2 agonists are banned in food-producing animals because of their anabolic, performance-enhancing effects in human consumers; the ban protects people who eat the products.",
+      "push": "What is clenbuterol approved for in horses, and by which routes?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "The owner starts describing the episode before you have looked at the mare. In the logical approach to a case, what information do you gather first, and what comes next before you list differential diagnoses?",
+     "guide": "Facilitator guide: the group should start with signalment and presenting complaint, then take the history, then the clinical exam (distant exam, then physical exam), and only then build a problem list before listing differential diagnoses. The SHEDC mnemonic (Signalment, Health history, Environment, Diet, plus Complaint) organizes history questions. Steer them away from naming a diagnosis before the problem list is complete, because the slides warn that missing information makes every later step incomplete."
+    },
+    {
+     "prompt": "Blood drawn during a second episode shows plasma potassium well above the reference interval. Predict how this changes the resting membrane potential of her muscle cells and her cell excitability.",
+     "guide": "Facilitator guide: the group should predict that high extracellular potassium weakens the potassium concentration gradient (potassium still leaks out, but less strongly), so the resting membrane potential becomes less negative (hyperkalemia = depolarization). A depolarized membrane is closer to threshold and more excitable, which fits trembling. Ask them to contrast hypokalemia, which hyperpolarizes and silences cells."
+    },
+    {
+     "prompt": "To examine her safely you need standing sedation. Which group of sympathomimetic drugs is used for sedation in horses, and which adverse effects will you monitor for?",
+     "guide": "Facilitator guide: the group should choose the alpha2 adrenergic agonists (xylazine, detomidine, romifidine), which produce sedation, muscle relaxation, and analgesia in horses, acting on presynaptic alpha2 receptors in the brainstem and spinal cord to decrease sympathetic outflow. They should plan to monitor for bradycardia, heart conduction disturbances such as second-degree AV block, and myocardial depression."
+    },
+    {
+     "prompt": "After detomidine, her heart rate drops sharply and you hear dropped beats. Which drug will you use to reverse the sedative, and at which receptor does it act?",
+     "guide": "Facilitator guide: the group should choose yohimbine, the reversal agent the slides pair with xylazine and detomidine (IV). Yohimbine selectively blocks alpha2 adrenergic receptors in the brain, the receptors detomidine activates, so it opposes the sedative at its own receptor. Atipamezole is paired with dexmedetomidine and medetomidine in dogs (IM), and tolazoline, with its higher alpha2 potency, reverses xylazine in large animals."
+    },
+    {
+     "prompt": "The owner mentions a neighbor uses clenbuterol for a coughing horse and asks whether it could also be given to her beef steer. What do you advise?",
+     "guide": "Facilitator guide: the group should advise against it. Clenbuterol is a beta2 agonist bronchodilator for asthma in horses, but clenbuterol and other beta2 agonists are banned in food-producing animals because of their anabolic, performance-enhancing effects in human consumers. Link this to the public health concern about drug residues in foods of animal origin."
+    }
+   ]
+  }
+ }
+}

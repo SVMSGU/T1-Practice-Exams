@@ -1,0 +1,1611 @@
+{
+ "set1": [
+  {
+   "id": "S1-W12-01",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Regular P waves and regular QRS complexes at different rates with no consistent relationship describe AV dissociation, so this is third-degree (complete) AV block.",
+    "Third-degree AV block often requires pacemaker implantation; atropine is matched to AV block caused by increased vagal tone."
+   ],
+   "stem": "A 10-year-old dog has collapsed during walks three times this month. Heart rate is 40 beats per minute. The ECG shows regular P waves at 140 per minute and regular QRS complexes at 40 per minute, with no consistent relationship between them and PR intervals that vary from beat to beat. Which management is most appropriate?",
+   "options": [
+    "Pacemaker implantation",
+    "Atropine injection",
+    "Oral terbutaline therapy",
+    "Diltiazem infusion",
+    "Lidocaine infusion"
+   ],
+   "why": "Regular P waves and regular QRS complexes that run at different rates with no consistent relationship describe AV dissociation, the hallmark of third-degree (complete) AV block, in which no atrial impulses reach the ventricles. The slow ventricular rate explains the collapse episodes. The lecture states that high-grade and third-degree AV block often require pacemaker implantation. Anticholinergics such as atropine are matched on the slides to AV block caused by increased vagal tone, a different mechanism.",
+   "wrong": [
+    "Atropine is tempting because it blocks M2 receptors, increases AV nodal conduction, and appears on the AV block slide. That pairing is for AV block caused by increased vagal tone; for complete block with AV dissociation, the lecture states that a pacemaker is often required.",
+    "Terbutaline is tempting because it is a beta-agonist listed for chronic management of bradyarrhythmias. This dog's atria already fire at 140 per minute and no atrial impulse reaches the ventricles, which is the high-grade block the lecture sends to pacemaker implantation.",
+    "Diltiazem is tempting as a familiar antiarrhythmic, but it is a calcium channel blocker that slows the sinus and AV nodes and prolongs the PR interval. Slowing AV conduction would worsen a block that already stops every atrial impulse.",
+    "Lidocaine is tempting because it treats ventricular tachycardia from delayed afterdepolarizations. This dog has a slow ventricular rate, not ectopic ventricular activity, and sodium channel blockers slow conduction rather than restore it."
+   ],
+   "concept": "third-degree AV block management",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p13, p25, p28, p29, p37",
+   "flags": [
+    "Collapse during walks and the specific atrial and ventricular rates are outside, non-deciding details."
+   ],
+   "topic": "Complete AV block management"
+  },
+  {
+   "id": "S1-W12-02",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A P wave before every normal QRS at a fast rate in a cat with high thyroid hormone is sinus tachycardia from enhanced SA node automaticity (hyperthyroidism is on the enhanced list).",
+    "Enhanced automaticity is targeted at beta1 receptors; a Group II beta-blocker such as atenolol flattens the phase 4 slope."
+   ],
+   "stem": "A 12-year-old cat has lost weight despite a strong appetite. Serum thyroid hormone is above the reference interval. Heart rate is 260 beats per minute, and the ECG shows a P wave before every QRS complex, with narrow, upright QRS complexes of normal shape. Which drug best targets the mechanism of this rhythm?",
+   "options": [
+    "Atenolol",
+    "Diltiazem",
+    "Lidocaine",
+    "Amiodarone",
+    "Glycopyrrolate"
+   ],
+   "why": "A P wave before every normal QRS complex at a fast rate is a sinus tachycardia, and the lecture lists hyperthyroidism among the causes of enhanced automaticity of the SA node. For enhanced automaticity, the therapeutic target is the beta1 receptor. Group II beta-blockers such as atenolol lower cAMP, reduce the If and calcium currents, and flatten the phase 4 depolarization slope, which slows automaticity and heart rate.",
+   "wrong": [
+    "Diltiazem slows heart rate and is tempting for any tachycardia. The lecture places calcium channel blockers against early afterdepolarizations and supraventricular reentry through the AV node, while this sinus tachycardia is driven by enhanced automaticity, which is targeted with beta-blockers.",
+    "Lidocaine is tempting as a standard antiarrhythmic, but sodium channel blockers suppress ventricular ectopic activity from delayed afterdepolarizations. These complexes are normal sinus beats, not ectopic ventricular beats.",
+    "Amiodarone is tempting because it treats tachyarrhythmias. As a potassium channel blocker it prolongs repolarization and refractoriness to interrupt reentrant circuits, while the problem here is a faster pacemaker, not reentry.",
+    "Glycopyrrolate is tempting because it acts on cardiac autonomic receptors. It blocks M2 receptors and increases sinus node automaticity and heart rate, so it would worsen this tachycardia."
+   ],
+   "concept": "enhanced automaticity beta-blocker target",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p4, p11, p27, p28, p29, p31, p26",
+   "flags": [
+    "Weight loss despite a strong appetite is an outside, non-deciding clinical detail. Sotalol and propranolol (also Group II) were kept out of the options."
+   ],
+   "topic": "Enhanced automaticity treatment"
+  },
+  {
+   "id": "S1-W12-03",
+   "exam": "W",
+   "lec": "W12: Lesson 75 Cardiac Cycle and Heart Murmurs",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "A murmur that starts with S2 and fills only diastole means AV valve stenosis or semilunar valve insufficiency.",
+    "Maximal intensity over the semilunar valve area, not the mitral area at the left 5th intercostal space, points to aortic insufficiency."
+   ],
+   "stem": "A 6-year-old dog without clinical signs has a murmur. On a simultaneous phonocardiogram and ECG, it begins with the second heart sound and fades before the next first heart sound; systole is silent. It is loudest over the semilunar valve area, where S2 is loudest, and soft at the left 5th intercostal space. Which lesion best explains it?",
+   "options": [
+    "Aortic insufficiency",
+    "Aortic stenosis",
+    "Mitral stenosis",
+    "Mitral insufficiency",
+    "Patent ductus arteriosus"
+   ],
+   "why": "A murmur that starts with S2 and occupies only diastole points to AV valve stenosis or semilunar valve insufficiency, because the lecture places AV stenosis murmurs in diastole (when those valves open) and semilunar insufficiency murmurs in diastole (when those valves close). Its maximal intensity over the semilunar valve area, where S2 is loudest, rather than at the left 5th intercostal space over the mitral valve, favors leakage of a semilunar valve such as the aortic valve. Blood squeezing backward between the leaflets in the wrong direction generates the murmur.",
+   "wrong": [
+    "Aortic stenosis is tempting because it involves the same valve area. Stenosis of a semilunar valve produces its murmur when the valve opens during ejection, so it would be systolic, not limited to diastole.",
+    "Mitral stenosis is tempting because AV valve stenosis does produce a diastolic murmur. It would be loudest over the mitral area at the left 5th intercostal space, where this murmur is soft.",
+    "Mitral insufficiency is the classic murmur at the left 5th intercostal space and is tempting for that reason. It begins during the QRS complex and ends with the T wave because the leak occurs in systole, while this murmur leaves systole silent.",
+    "A patent ductus arteriosus is tempting because it has a diastolic component. Its machinery murmur is continuous through systole and diastole, while this murmur has a silent systole."
+   ],
+   "concept": "diastolic semilunar insufficiency murmur timing",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Student Version Lesson 75 Cardiac Cycle and Heart murmurs.pdf p19, p21, p24, p26; Ivy In-Class.pdf p4, p14",
+   "flags": [
+    "Slides state that S2 is loudest over the semilunar valve areas but give a specific chest location only for the mitral valve (left 5th intercostal space, Ivy); aortic versus pulmonic location is not distinguished, so pulmonic insufficiency is not offered."
+   ],
+   "topic": "Diastolic murmur timing"
+  },
+  {
+   "id": "S1-W12-04",
+   "exam": "W",
+   "lec": "W12: Lesson 75 Cardiac Cycle and Heart Murmurs",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A rise in end-diastolic volume (preload) raising stroke volume with no change in heart rate, arterial pressure, or adrenergic input is the Frank-Starling mechanism.",
+    "At the sarcomere, stretch optimizes the length-tension relationship and increases troponin C calcium sensitivity."
+   ],
+   "stem": "A 7-year-old horse is anesthetized for a short procedure and receives no inotropic or adrenergic drugs. After an IV crystalloid bolus, echocardiography shows that end-diastolic volume has increased and stroke volume has risen, while heart rate and arterial pressure are unchanged from before the bolus. At the sarcomere level, which change best explains the stronger contraction?",
+   "options": [
+    "Stretch-sensitized troponin C",
+    "Beta1-receptor cAMP signaling",
+    "Phosphodiesterase III inhibition",
+    "Reduced systemic afterload",
+    "Faster heart rate"
+   ],
+   "why": "The bolus raised end-diastolic volume, which is preload, and stroke volume rose with no change in heart rate, arterial pressure, or adrenergic input: the Frank-Starling mechanism. The lecture explains that as filling stretches the sarcomeres, their length-tension relationship is optimized and troponin C becomes more sensitive to calcium. This accelerates actin and myosin interaction and produces more force. The mechanism is independent of neurohumoral stimuli, although those stimuli can adjust its intensity.",
+   "wrong": [
+    "Beta1 stimulation is tempting because it raises contractility during exercise. That is a neurohumoral effect, and this horse received no adrenergic drugs and showed no heart rate change.",
+    "This is tempting because pimobendan also raises troponin C calcium sensitivity and contractility. Phosphodiesterase III inhibition is a drug action, and no such drug was given; the change here came from stretch alone.",
+    "Lower afterload can increase stroke volume and is tempting for that reason. Arterial pressure, which is close to the afterload the ventricle faces, did not change.",
+    "A faster rate is tempting because it raises cardiac output. Heart rate did not change, and rate changes output per minute rather than the force of each contraction."
+   ],
+   "concept": "Frank-Starling sarcomere mechanism",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Student Version Lesson 75 Cardiac Cycle and Heart murmurs.pdf p14, p15; L79- CVR T1 hypo-Hypertension.pdf p14",
+   "flags": [
+    "Anesthesia and echocardiographic volume measurement in the horse are outside, non-deciding details."
+   ],
+   "topic": "Frank-Starling mechanism"
+  },
+  {
+   "id": "S1-W12-05",
+   "exam": "W",
+   "lec": "W12: Lesson 76 Blood Vessels and Lymphatics",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "identification",
+   "level": 2,
+   "steps": [
+    "The ischemic stomach, spleen, and liver with all intestine and kidneys spared is the territory of the unpaired celiac artery."
+   ],
+   "stem": "A 9-year-old dog undergoes emergency abdominal surgery for acute vomiting and collapse. The stomach, spleen, and part of the liver are dark and poorly perfused, while the small and large intestine are pink with strong pulses, and the kidneys appear normal. Blockage of which single aortic branch best explains this?",
+   "options": [
+    "Celiac artery",
+    "Cranial mesenteric artery",
+    "Caudal mesenteric artery",
+    "Renal artery",
+    "Phrenicoabdominal artery"
+   ],
+   "why": "The poorly perfused organs are the stomach, spleen, and liver, while the whole intestinal tract and the kidneys are spared. The lecture lists the celiac artery as an unpaired visceral branch of the abdominal aorta that supplies the stomach, liver, spleen, part of the pancreas, and part of the esophagus. A single blockage at its origin matches this pattern, and the normal intestine rules out the mesenteric arteries.",
+   "wrong": [
+    "The cranial mesenteric artery is tempting because it is the next unpaired visceral branch and also supplies part of the pancreas. It supplies the entire small intestine and part of the large intestine, which are normal here.",
+    "The caudal mesenteric artery is tempting as another unpaired visceral branch. It supplies the later part of the large intestine, which is well perfused in this dog.",
+    "The renal arteries are tempting because they are visceral branches arising nearby. They are paired and supply the kidneys, which appear normal, not the stomach, spleen, or liver.",
+    "This paired branch is tempting because it arises from the cranial abdominal aorta. It is a parietal branch supplying the craniodorsal abdominal wall and diaphragm, not the abdominal organs."
+   ],
+   "concept": "celiac artery territory",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 76 Blood Vessels and Lymphatics In-class.pdf p17, p19",
+   "flags": [
+    "Emergency surgery for an arterial blockage is an outside, non-deciding clinical frame."
+   ],
+   "topic": "Visceral aortic branches"
+  },
+  {
+   "id": "S1-W12-06",
+   "exam": "W",
+   "lec": "W12: Lesson 77 Hemodynamics and Biophysics",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Ascites syndrome in broilers with an enlarged right ventricle reflects pulmonary hypertension and a higher right ventricular afterload.",
+    "Blood dams up before the failing right side, raising venous and capillary hydrostatic pressure in the abdomen; normal protein and no inflammation exclude oncotic and permeability causes."
+   ],
+   "stem": "A broiler flock has rising mortality among fast-growing birds. Affected birds have distended abdomens with clear fluid, and necropsy shows an enlarged right ventricle with no inflammatory lesions in the abdomen. Serum protein in sick birds is within the reference interval, and liver tissue is normal. Which Starling force change best explains the abdominal fluid?",
+   "options": [
+    "Raised capillary hydrostatic pressure",
+    "Reduced plasma oncotic pressure",
+    "Increased capillary permeability",
+    "Reduced lymphatic drainage",
+    "Higher interstitial colloid osmotic pressure"
+   ],
+   "why": "The lecture identifies ascites syndrome in broilers as a form of pulmonary hypertension, which raises the afterload on the right ventricle, consistent with its enlargement here. When the right side fails, blood dams up before it, and the edema lecture links right heart failure to high portal venous pressure and ascites. The increased capillary hydrostatic pressure drives filtration and reduces reabsorption. Normal serum protein and the absence of inflammation exclude the oncotic and permeability mechanisms.",
+   "wrong": [
+    "Low oncotic pressure is tempting because it is a classic cause of ascites, for example in protein-losing disease. Serum protein is within the reference interval and the liver is normal, so albumin is not low.",
+    "Increased permeability is tempting because it is the first of the four basic causes of edema. It is an inflammatory process, and these birds have no inflammatory lesions.",
+    "Reduced lymphatic drainage is tempting as a cause of fluid accumulation, but the lecture links it to compressing masses, lymphangiectasia, or lymphangitis. Nothing here blocks lymph flow, while the enlarged right ventricle points to a pressure problem.",
+    "This is tempting because the lecture lists it among the Starling changes that increase filtration. Nothing suggests protein leaking into the interstitium; the change starts on the vascular side with raised pressure."
+   ],
+   "concept": "broiler ascites Starling force",
+   "disc": "Cardiovascular",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Student Version Lesson 77 Biophysics and CVR.pdf p11, p23; CVR in class Lesson 80 EDEMA.pdf p12, p20, p26",
+   "flags": [
+    "Rising mortality in fast-growing birds and serum protein measurement are outside, non-deciding details. The slides name broiler ascites as pulmonary hypertension (L77 p11); the right heart to portal pressure link is taken from L80 p12 and p26."
+   ],
+   "topic": "Broiler ascites mechanism"
+  },
+  {
+   "id": "S1-W12-07",
+   "exam": "W",
+   "lec": "W12: Lesson 78 Blood Pressure and Venous Return",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "PaO2 below 80 mmHg with high PaCO2 and low pH are the stimuli of the chemoreceptor reflex, which raises arterial pressure through sympathetic vasoconstriction.",
+    "Pressure was normal and then rose, so reduced baroreceptor firing is not the trigger; the sensors are the carotid and aortic bodies."
+   ],
+   "stem": "A ewe recovering from anesthesia develops partial upper airway obstruction. Mean arterial pressure was 85 mmHg beforehand. Five minutes later, arterial blood shows PaO2 52 mmHg, PaCO2 68 mmHg, and pH 7.18, and mean arterial pressure has risen to 105 mmHg with peripheral vasoconstriction. Which receptors initiated this pressure response?",
+   "options": [
+    "Carotid and aortic bodies",
+    "Carotid and aortic baroreceptors",
+    "Macula densa cells",
+    "Arteriolar stretch receptors",
+    "Endothelial shear sensors"
+   ],
+   "why": "The ewe's PaO2 is below 80 mmHg with high PaCO2 and low pH, which are the stimuli of the chemoreceptor reflex. The lecture places these chemoreceptors in the carotid and aortic bodies, which signal through the glossopharyngeal and vagus nerves to the brainstem cardiovascular centers. Increased sympathetic output then produces vasoconstriction and raises arterial pressure. The rise began while pressure was normal, so a fall in baroreceptor firing did not start it.",
+   "wrong": [
+    "Baroreceptors share the same locations and nerves, which makes them tempting. They drive a pressor response when arterial pressure falls, but this ewe's pressure was normal and then rose; the trigger was the blood gas change.",
+    "The macula densa is tempting because decreased NaCl delivery triggers renin release and raises pressure. That hormonal pathway acts over minutes to hours in response to renal hypoperfusion, not to blood gases.",
+    "Myogenic stretch responses are tempting as fast vascular reflexes. They control local flow to an organ in response to stretch and do not sense oxygen, carbon dioxide, or pH.",
+    "Endothelial mechanisms are tempting because they respond quickly to shear stress. They regulate local flow, often producing vasodilation, and do not detect falling PaO2 or pH."
+   ],
+   "concept": "chemoreceptor reflex trigger",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 78- Blood pressure and venous return -.pdf p19, p23, p25, p27, p29",
+   "flags": [
+    "Blood gas and pressure values are supplied. Recovery airway obstruction in a ewe is an outside, non-deciding detail. Heart rate direction is not tested because L78 p25 lists it as variable."
+   ],
+   "topic": "Chemoreceptor reflex"
+  },
+  {
+   "id": "S1-W12-08",
+   "exam": "W",
+   "lec": "W12: Lesson 79 Hypotension and Hypertension",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Persistent hypotension with hemoabdomen and a falling PCV after crystalloids is hypovolemia from significant blood loss (a fluid content problem).",
+    "Blood transfusion is indicated when hypovolemia follows significant blood loss because it restores volume and oxygen-carrying capacity."
+   ],
+   "stem": "A 4-year-old dog hit by a car has nonclotting hemorrhagic fluid on abdominocentesis. After a crystalloid bolus, mean arterial pressure is still 55 mmHg and heart rate is 170 beats per minute. Packed cell volume has fallen from 42% to 19% over 2 hours (reference interval 37 to 55%). Echocardiography shows normal contractility. Which treatment is indicated next?",
+   "options": [
+    "Blood transfusion",
+    "Further crystalloid bolus",
+    "Dobutamine infusion",
+    "Phenylephrine infusion",
+    "Atropine injection"
+   ],
+   "why": "Persistent hypotension (MAP below 60 mmHg) with a falling packed cell volume and blood in the abdomen identifies hypovolemia from significant blood loss. Crystalloids are first-line for most acute hypovolemia, but the lecture states that blood transfusion is indicated when hypovolemia is associated with significant blood loss. A transfusion restores intravascular volume and oxygen-carrying capacity, which crystalloids cannot replace. Normal contractility and a fast heart rate point away from inotropes and anticholinergics.",
+   "wrong": [
+    "More crystalloid is tempting because it is first-line for acute hypovolemia. It cannot restore oxygen-carrying capacity, and the packed cell volume is falling from ongoing blood loss.",
+    "Dobutamine is tempting for hypotension, but the lecture matches it to hypotension with low cardiac output from poor contractility. Contractility is normal; the problem is the fluid content, not the pump.",
+    "Phenylephrine raises pressure by vasoconstriction and is tempting for a low MAP. The lecture uses it for vasodilatory hypotension, while this dog has lost blood rather than tone.",
+    "Atropine is tempting as a quick hemodynamic drug, but it is first-line for vagally mediated bradycardia. This dog's heart rate is already 170 beats per minute."
+   ],
+   "concept": "transfusion for hemorrhagic hypovolemia",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L79- CVR T1 hypo-Hypertension.pdf p4, p6, p9, p14, p15, p16",
+   "flags": [
+    "Trauma history and PCV values with a reference interval are supplied, outside, non-deciding details."
+   ],
+   "topic": "Hemorrhagic hypotension therapy"
+  },
+  {
+   "id": "S1-W12-09",
+   "exam": "W",
+   "lec": "W12: Lesson 80 Edema",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "Diarrhea with low albumin and globulin (panhypoproteinemia), hypocholesterolemia, and lymphopenia is the slide triad of lymph lost into the intestine.",
+    "Negative urine protein, normal heart, normal liver values, and a complete diet exclude the other causes, leaving intestinal lymphangiectasia."
+   ],
+   "stem": "A 5-year-old dog with a good appetite on a complete diet has had small bowel diarrhea for 2 months and now has pitting edema of the ventral abdomen. Albumin is 1.3 g/dL (2.7 to 3.8), globulin 1.7 g/dL (2.5 to 4.5), cholesterol is low, and lymphocytes are decreased. Urine protein is negative, and heart sounds and liver values are normal. Which condition best explains these findings?",
+   "options": [
+    "Intestinal lymphangiectasia",
+    "Protein-losing renal disease",
+    "Severe hepatic disease",
+    "Right heart failure",
+    "Malnutrition"
+   ],
+   "why": "Chronic diarrhea with panhypoproteinemia (low albumin and globulin), hypocholesterolemia, and lymphopenia is the combination the lecture lists for intestinal lymphangiectasia. In this protein-losing enteropathy, dilated intestinal lymphatics leak lymph into the gut, so proteins, lipids, and lymphocytes are lost together. The low albumin reduces intravascular oncotic pressure, which explains the pitting edema; the lecture adds that hypoalbuminemia is a consistent finding (about 80%) that reflects severity. Negative urine protein and normal heart and liver findings exclude the main alternatives.",
+   "wrong": [
+    "Protein-losing renal disease (nephropathy) is tempting because it causes albumin loss and edema. Urine protein is negative, and kidney loss would not explain diarrhea, lymphopenia, and low cholesterol.",
+    "Severe hepatic disease is tempting because it reduces albumin production. Liver values are normal, and failing production would not explain lost lymphocytes with chronic diarrhea.",
+    "Right heart failure is tempting because it causes peripheral edema through high venous pressure. Heart sounds are normal, and congestion would not lower albumin, globulin, cholesterol, and lymphocytes.",
+    "Malnutrition is tempting because it decreases albumin production. This dog eats a complete diet well, and malnutrition would not explain lymphopenia and low cholesterol with diarrhea."
+   ],
+   "concept": "intestinal lymphangiectasia recognition",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 80 EDEMA.pdf p13, p15",
+   "flags": [
+    "Laboratory values and reference intervals are supplied; liver values and urine protein are outside, non-deciding exclusion details. Case differs from the lecture's think-pair-share dog."
+   ],
+   "topic": "Protein-losing enteropathy"
+  },
+  {
+   "id": "S1-W12-10",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Low serum thyroid hormone identifies hypothyroidism, an endocrine cause on the depressed automaticity list.",
+    "A P wave for every QRS with a constant PR interval and narrow QRS complexes is a sinus rhythm, so the slow rate comes from the SA node itself rather than from AV block or a ventricular focus."
+   ],
+   "stem": "A 9-year-old dog is presented for lethargy, weight gain, and symmetric hair loss on the trunk. Serum thyroid hormone is below the reference interval. Heart rate is 50 beats per minute. The ECG shows a P wave before every QRS complex, a QRS after every P wave, a constant PR interval, and narrow, upright QRS complexes. Which mechanism best explains the slow rate?",
+   "options": [
+    "Depressed sinus automaticity",
+    "Third-degree AV block",
+    "Ventricular ectopic focus",
+    "Reentry circuit",
+    "Delayed afterdepolarizations"
+   ],
+   "why": "Low serum thyroid hormone identifies hypothyroidism, and the lecture lists hypothyroidism among the endocrine causes of depressed automaticity in SA node pacemaker cells, which produces bradyarrhythmia. A P wave for every QRS, a QRS for every P wave, and a constant relationship between them define a sinus rhythm, so the slow rate comes from the SA node itself. Conduction through the AV node and ventricles is normal, as the constant PR interval and narrow QRS complexes show.",
+   "wrong": [
+    "Complete AV block is tempting for a slow ventricular rate. In it atria and ventricles beat independently, while here every P wave is followed by a QRS at a constant PR interval.",
+    "A ventricular focus is tempting as a source of abnormal beats. Ventricular complexes are wide and bizarre and not linked to P waves, while these are narrow and each follows a P wave.",
+    "Reentry is tempting because it is the most common arrhythmia mechanism. It produces tachyarrhythmias, not a slow sinus rhythm.",
+    "Delayed afterdepolarizations are tempting as abnormal impulse formation. They come from calcium overload and cause ventricular tachyarrhythmias rather than slowing the sinus node."
+   ],
+   "concept": "depressed SA node automaticity",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p4, p9, p11, p13, p16",
+   "flags": [
+    "Weight gain and symmetric hair loss are outside, non-deciding clinical details; the low thyroid hormone value is supplied."
+   ],
+   "topic": "Sinus bradycardia mechanism"
+  },
+  {
+   "id": "S1-W12-11",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Varying P wave shape and height with every P conducted to a normal QRS, in a healthy relaxed dog with rate changes on breathing, is a wandering pacemaker."
+   ],
+   "stem": "A relaxed, healthy 3-year-old dog has an ECG in which every QRS complex is narrow and preceded by a P wave, but the P waves change in shape and height from beat to beat. Heart rate rises and falls slightly with breathing. Which finding does this trace show?",
+   "options": [
+    "Wandering pacemaker",
+    "Atrial fibrillation",
+    "Supraventricular premature complexes",
+    "Second-degree AV block",
+    "Ventricular premature complexes"
+   ],
+   "why": "Varying P wave morphology and amplitude, with each P wave still followed by a normal QRS, is the lecture's description of a wandering pacemaker: a physiologic variation in the site of impulse formation within the atria. It is commonly seen in healthy, relaxed dogs. It is often associated with sinus arrhythmia, which fits the rate changes with breathing.",
+   "wrong": [
+    "Atrial fibrillation is tempting because the atrial activity looks unsettled. It has no consistent recognizable P waves, while this trace has a P wave before every QRS.",
+    "Supraventricular premature complexes are tempting because their QRS complexes are also normal in shape. They are ectopic beats that occur prematurely, while here every beat belongs to a regular pattern linked to breathing.",
+    "Second-degree AV block is tempting because the P to QRS pattern looks unusual. In it some P waves are not followed by a QRS, while here every P wave is conducted.",
+    "Ventricular premature complexes are tempting as a common ECG finding. They are wide and bizarre and not preceded by P waves, while these QRS complexes are narrow and each follows a P wave."
+   ],
+   "concept": "wandering pacemaker recognition",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p12, p13, p16, p17, p18",
+   "flags": [],
+   "topic": "Physiologic canine rhythms"
+  },
+  {
+   "id": "S1-W12-12",
+   "exam": "W",
+   "lec": "W12: Lesson 75 Cardiac Cycle and Heart Murmurs",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "The extra sounds are S3 (rapid ventricular filling) and S4 (atrial contraction); these are audible in normal horses and pathological only in small animals."
+   ],
+   "stem": "At a pre-purchase examination, a healthy 6-year-old horse has a regular rhythm. Besides S1 and S2, the veterinarian hears a soft, low-frequency sound early in diastole during rapid ventricular filling and another just before S1, during atrial contraction. No murmur is heard. How should these extra sounds be interpreted?",
+   "options": [
+    "Normal equine findings",
+    "Pathological filling sounds",
+    "Atrial fibrillation",
+    "Mitral insufficiency",
+    "Patent ductus arteriosus"
+   ],
+   "why": "The two extra sounds are S3, linked to rapid ventricular filling, and S4, linked to atrial contraction. The lecture shows S3 and S4 as audible in horses, while the same low-frequency diastolic sounds are pathological in small animals. In a healthy horse with a regular rhythm and no murmur, they are normal findings.",
+   "wrong": [
+    "This is tempting because S3 and S4 are pathological in dogs and cats. The species matters: in horses both sounds are normally audible.",
+    "Atrial fibrillation is tempting because it is common in horses. It causes functional failure of atrial pumping and an irregular rhythm, while this horse has a regular rhythm and a sound from atrial contraction.",
+    "Mitral insufficiency is tempting as a common cause of abnormal sounds. It produces a systolic murmur from the QRS to the T wave, while these are brief diastolic sounds with no murmur.",
+    "A patent ductus arteriosus is tempting because it adds sound in diastole. Its machinery murmur is continuous through systole and diastole, and no murmur is heard here."
+   ],
+   "concept": "S3 and S4 species interpretation",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Student Version Lesson 75 Cardiac Cycle and Heart murmurs.pdf p7, p19, p24, p26; CVR in class Lesson 74 -Arrhytmias.pdf p18",
+   "flags": [
+    "Pre-purchase setting is an outside, non-deciding detail."
+   ],
+   "topic": "Equine heart sounds"
+  },
+  {
+   "id": "S1-W12-13",
+   "exam": "W",
+   "lec": "W12: Lab 14 Blood Vessels, Venipuncture and Pulse Sites",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "With the head and neck out of reach, the jugular is unavailable, and the slides list the tail (coccygeal) vein as a site often used in cattle."
+   ],
+   "stem": "A dairy herd health program requires blood samples from 40 cows restrained in a milking parlor, where the veterinarian works from behind the cows and cannot reach their heads or necks. Which vessel is the most practical collection site?",
+   "options": [
+    "Coccygeal vein",
+    "Cephalic vein",
+    "Lateral saphenous vein",
+    "Cranial vena cava",
+    "Cutaneous ulnar vein"
+   ],
+   "why": "With the head and neck out of reach, the external jugular vein is not available. The lecture lists the tail vein, also called the caudal or coccygeal vein, as a site often used in cattle. The tail is within easy reach of a veterinarian working behind cows in a parlor, which makes it practical for sampling many animals.",
+   "wrong": [
+    "The cephalic vein is tempting because it is the first-choice site in dogs and cats. It lies on the cranial aspect of the forelimb, out of reach from behind a cow, and is not the site listed for cattle.",
+    "The lateral saphenous vein is tempting because it is a hindlimb vein reachable from behind. The lecture lists it as a site in the dog, not in cattle.",
+    "The cranial vena cava is tempting as a large-volume site. It is used in sedated pigs, approached blind by topography, and these cows are neither sedated nor in need of large volumes.",
+    "The cutaneous ulnar vein is tempting as a named venipuncture site. It is the wing vein used in birds."
+   ],
+   "concept": "bovine tail vein collection site",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 76 Blood Vessels and Lymphatics In-class.pdf p25; Week 13 lab 14 Inclass Display slides Students.pdf p4, p5; Week 13 in class lab document.pdf p1",
+   "flags": [
+    "Milking-parlor restraint and herd size are outside, non-deciding details."
+   ],
+   "topic": "Bovine venipuncture site"
+  },
+  {
+   "id": "S1-W12-14",
+   "exam": "W",
+   "lec": "W12: Lesson 79 Hypotension and Hypertension",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Lowering venous pressure to cut capillary filtration means reducing preload, the stated goal of venodilators (nitrovasodilators), not the afterload goal of arteriodilators."
+   ],
+   "stem": "A 12-year-old dog has left-sided congestive heart failure, and radiographs confirm cardiogenic pulmonary edema from high pulmonary capillary hydrostatic pressure. The clinician wants to lower the venous pressure that is pushing fluid out of the lung capillaries, rather than change heart rate or contractility. Which drug category best fits this goal?",
+   "options": [
+    "Venodilator",
+    "Arteriodilator",
+    "Vasopressor",
+    "Positive inotrope",
+    "Anticholinergic"
+   ],
+   "why": "Reducing preload means lowering venous pressure and the volume returning to the heart. The lecture lists the therapeutic goals of venodilators such as nitrovasodilators as reducing venous pressure and therefore cardiac preload, and reducing capillary fluid filtration and tissue edema. That lowers the hydrostatic pressure driving fluid into the lung interstitium in left heart failure.",
+   "wrong": [
+    "Arteriodilators such as hydralazine and amlodipine are tempting because they also lower pressure. Their stated goal is reducing arterial pressure and afterload to improve cardiac output, not reducing preload.",
+    "Vasopressors are tempting because they act on vessels. Their alpha1 effect constricts arterioles and veins, raising vascular resistance and venous return, which would worsen filtration.",
+    "Positive inotropes are tempting in heart failure because they improve contractility. Their target is the force of the pump, not the venous pressure that drives filtration.",
+    "Anticholinergics are tempting as a common cardiovascular drug category. They block M2 receptors to raise heart rate and do not lower venous pressure or preload."
+   ],
+   "concept": "venodilator for cardiogenic edema",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L79- CVR T1 hypo-Hypertension.pdf p24, p26, p27; CVR in class Lesson 80 EDEMA.pdf p12, p26; CVR in class Lesson 78- Blood pressure and venous return -.pdf p21",
+   "flags": [],
+   "topic": "Preload reduction therapy"
+  },
+  {
+   "id": "S1-W12-15",
+   "exam": "W",
+   "lec": "W12: Lesson 78 Blood Pressure and Venous Return",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "identification",
+   "level": 1,
+   "steps": [
+    "Recall: arterioles provide the greatest resistance to blood flow."
+   ],
+   "stem": "In a dog, blood pressure falls progressively as blood moves from the aorta toward the capillaries. Which vessel segment provides the greatest resistance to blood flow?",
+   "options": [
+    "Arterioles",
+    "Aorta",
+    "Large veins",
+    "Pulmonary arteries",
+    "Capillaries"
+   ],
+   "why": "The lecture shows blood pressure gradually decreasing as blood moves away from the heart to the capillaries and states that arterioles provide the greatest resistance to blood flow. As high-resistance vessels, arterioles regulate how flow is distributed to the various capillary beds. Changing arteriolar tone is how total peripheral resistance changes in BP = CO x TPR.",
+   "wrong": [
+    "The aorta is tempting because it carries the highest pressure. Its elastin-rich wall is highly compliant and dampens pulsatile flow rather than resisting it.",
+    "Large veins are tempting because flow returns slowly on the venous side. The lecture states that resistance in large veins is almost absent.",
+    "The pulmonary arteries are tempting because they feed a large capillary bed. The pulmonary circulation is a low-resistance, low-pressure system.",
+    "Capillaries are tempting because they are the smallest vessels and pressure is lowest there. The lecture places the greatest resistance in the arterioles upstream, which control flow into the capillary beds."
+   ],
+   "concept": "arteriolar resistance",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 78- Blood pressure and venous return -.pdf p4, p10, p14; Student Version Lesson 77 Biophysics and CVR.pdf p5, p7",
+   "flags": [],
+   "topic": "Site of peripheral resistance"
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W12-01",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Runs of wide QRS complexes whose shape and height change beat to beat describe polymorphic ventricular tachycardia (torsades de pointes).",
+    "A slow rate with a prolonged QT and no digoxin, catecholamines, or ischemia points to early afterdepolarizations rather than delayed afterdepolarizations."
+   ],
+   "stem": "A 9-year-old dog has a slow heart rate and a prolonged QT interval on its ECG. Over the next hour, runs of rapid, wide QRS complexes appear whose shape and height change from beat to beat. The dog has received no digoxin or catecholamines, and there is no history of ischemia. Which mechanism best explains these runs?",
+   "options": [
+    "Early afterdepolarizations",
+    "Delayed afterdepolarizations",
+    "Atrial dilation with reentry",
+    "Enhanced sinus automaticity",
+    "Sodium channel inactivation"
+   ],
+   "why": "Runs of wide QRS complexes whose shape varies from beat to beat describe polymorphic ventricular tachycardia. The lecture states that early afterdepolarizations arise when slow repolarization allows abnormal depolarizations in phases 2 to 3 through reactivation of L-type calcium channels. They develop more easily at slow heart rates and with long QT syndrome, and they can lead to polymorphic ventricular tachycardia (torsades de pointes). The absence of digoxin, catecholamines, and ischemia removes the listed causes of delayed afterdepolarizations.",
+   "wrong": [
+    "Delayed afterdepolarizations are tempting because they also cause ventricular tachyarrhythmias. They come from intracellular calcium overload with digoxin toxicity, excess catecholamines, or ischemia-reperfusion, none of which applies here.",
+    "Atrial dilation with reentry is tempting because reentry is the most common tachyarrhythmia mechanism. It produces atrial fibrillation with normal-shaped QRS complexes, not wide, changing ventricular complexes.",
+    "Enhanced sinus automaticity is tempting for any rapid rhythm. It produces sinus tachycardia with a P wave before each normal QRS, while this dog's baseline rate is slow and the runs are ventricular.",
+    "Sodium channel inactivation is tempting as a membrane-level mechanism. The lecture links it to hyperkalemia, which slows depolarization and causes bradyarrhythmia, not runs of rapid ectopic beats."
+   ],
+   "concept": "early afterdepolarization torsades mechanism",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p4, p7, p14, p16, p18",
+   "flags": [
+    "A prolonged QT interval is given as a finding; QT reference values are not on the slides."
+   ],
+   "topic": "Triggered activity: EADs"
+  },
+  {
+   "id": "S2-W12-02",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Runs of four or more premature complexes with normal QRS shape arise above the ventricles: supraventricular tachycardia, and re-entry is the most common tachyarrhythmia mechanism.",
+    "Supraventricular re-entry is treated by slowing AV nodal conduction and raising AV nodal refractoriness, the action of the Group IV calcium channel blocker diltiazem."
+   ],
+   "stem": "A 6-year-old dog has had recurrent episodes of sudden weakness over several weeks. During one episode, the ECG shows runs of more than ten premature complexes at a very rapid rate. Each premature QRS complex is narrow and has the same shape as the dog's normal sinus complexes. Which drug best targets the most likely mechanism of these runs?",
+   "options": [
+    "Diltiazem",
+    "Lidocaine",
+    "Atropine",
+    "Isoproterenol",
+    "Mexiletine"
+   ],
+   "why": "Runs of four or more premature complexes with normal QRS morphology are supraventricular tachycardia, because activation still passes through the AV node, and the lecture names re-entry as the most common mechanism of tachyarrhythmia. For supraventricular re-entry, the therapeutic goal is to slow or interrupt AV nodal conduction and increase AV nodal refractoriness. Group IV calcium channel blockers such as diltiazem act on cells of the AV and sinus nodes, slowing AV conduction and increasing the PR and RR intervals.",
+   "wrong": [
+    "Lidocaine is tempting because sodium channel blockers treat reentry. The lecture places them against ventricular tachycardia, where they slow conduction in rapidly conducting tissue, not at the AV node.",
+    "Atropine is tempting because it acts on the AV node. It blocks M2 receptors and increases AV nodal conduction, which would speed the circuit rather than interrupt it.",
+    "Isoproterenol is tempting as a potent cardiac drug. It is a beta-agonist for acute management of bradyarrhythmias and increases AV node conduction and heart rate.",
+    "Mexiletine is tempting as another antiarrhythmic. It is a sodium channel blocker used to suppress ventricular ectopic activity from delayed afterdepolarizations, while these narrow complexes arise above the ventricles."
+   ],
+   "concept": "supraventricular reentry AV nodal target",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p8, p17, p25, p26, p29, p32, p33",
+   "flags": [
+    "Atenolol, esmolol, and verapamil (also listed for supraventricular reentry) were kept out of the options. SVT rate cut-offs are not used (offlimits)."
+   ],
+   "topic": "Supraventricular reentry treatment"
+  },
+  {
+   "id": "S2-W12-03",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Occasional single wide, bizarre QRS complexes without P waves are ventricular premature complexes.",
+    "An arrhythmia without cardiac enlargement is likely not hemodynamically important but may indicate underlying heart disease, which demands echocardiographic evaluation."
+   ],
+   "stem": "A 6-year-old dog with no clinical signs has an irregular rhythm at a vaccination visit. The ECG shows normal sinus complexes with occasional single QRS complexes that are wide and bizarre and not preceded by P waves. Thoracic radiographs show normal heart size, and femoral pulses are strong. What is the most appropriate next step?",
+   "options": [
+    "Echocardiography",
+    "No further evaluation",
+    "Lidocaine infusion",
+    "Pacemaker implantation",
+    "Atropine response test"
+   ],
+   "why": "Single wide, bizarre QRS complexes without preceding P waves are ventricular premature complexes. The lecture's take-home message is to decide first whether an arrhythmia is hemodynamically important. An arrhythmia that has not caused cardiac enlargement is likely not affecting the patient hemodynamically, but it might indicate underlying heart disease, which demands echocardiographic evaluation. Normal heart size and strong pulses therefore point to echocardiography rather than drug treatment.",
+   "wrong": [
+    "This is tempting because normal heart size suggests the beats are not hemodynamically important. The lecture warns that such an arrhythmia might still signal underlying heart disease that needs echocardiographic evaluation.",
+    "Lidocaine is tempting because it suppresses ventricular ectopic activity. Isolated premature complexes with normal heart size and strong pulses are not hemodynamically important, and the cause has not yet been evaluated.",
+    "A pacemaker is tempting as a definitive rhythm therapy. The lecture reserves it for high-grade and third-degree AV block, while this dog has extra ventricular beats, not failed AV conduction.",
+    "An atropine test is tempting as a quick bedside step. Atropine targets vagally mediated slow rhythms and does not assess the heart disease that these ventricular beats may signal."
+   ],
+   "concept": "incidental arrhythmia hemodynamic workup",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p15, p16, p19, p29, p37",
+   "flags": [
+    "Femoral pulse quality is an outside, non-deciding detail supporting the absence of hemodynamic effect."
+   ],
+   "topic": "Arrhythmia workup"
+  },
+  {
+   "id": "S2-W12-04",
+   "exam": "W",
+   "lec": "W12: CBL Ivy, the Wellness Check",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Vertebral heart score and vertebral left atrial size now above normal mean the left side of the heart has enlarged.",
+    "A louder murmur with left-sided enlargement but no breathing difficulty or exercise intolerance is stage B2, not B1 or C."
+   ],
+   "stem": "An 8-year-old small-breed dog with myxomatous mitral valve disease had a soft murmur, a normal vertebral heart score and vertebral left atrial size, and no clinical signs last year. Now the murmur is louder and both radiographic measurements are above normal. Breathing at rest and exercise tolerance are normal. Which ACVIM stage applies now?",
+   "options": [
+    "Stage B2",
+    "Stage B1",
+    "Stage A",
+    "Stage C",
+    "Stage D"
+   ],
+   "why": "The vertebral heart score and vertebral left atrial size are radiographic methods for measuring heart size and left atrial size, so values that have risen above normal show left-sided enlargement. The ACVIM consensus table separates stage B1 from B2 by heart enlargement: B2 has a louder murmur with enlargement on radiographs or echocardiography. This dog has no difficulty breathing at rest and no exercise intolerance, so it has not reached stage C heart failure.",
+   "wrong": [
+    "Stage B1 is tempting because it was last year's stage and the dog still has no clinical signs. B1 requires no heart enlargement, and both radiographic heart measurements are now above normal.",
+    "Stage A is tempting for a dog without clinical signs. It describes dogs at risk from breed predisposition, while this dog already has a murmur and structural change.",
+    "Stage C is tempting because the murmur is louder and the heart is enlarged. It requires heart failure with difficulty breathing at rest and exercise intolerance, which this dog does not have.",
+    "Stage D is tempting because the chambers are enlarged. It is end-stage disease with fluid accumulation, collapse, and organ deterioration, while this dog breathes and exercises normally."
+   ],
+   "concept": "MMVD stage B2 recognition",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Ivy In-Class.pdf p42, p50, p52",
+   "flags": [
+    "Case is new (not the CBL patient); staging table from the CBL slides. Radiographic reference ranges are not given, so the stem states only above normal."
+   ],
+   "topic": "MMVD staging"
+  },
+  {
+   "id": "S2-W12-05",
+   "exam": "W",
+   "lec": "W12: Lesson 77 Hemodynamics and Biophysics",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Splanchnic flow falling while muscle flow rises in exercise is flow redistribution, and the splanchnic part is sympathetic vasoconstriction."
+   ],
+   "stem": "During a treadmill test at moderate speed, a horse's cardiac output rises several-fold. Blood flow to the working skeletal muscles increases sharply, while blood flow to the intestines and other splanchnic organs falls. Systemic blood pressure stays relatively constant. Which mechanism reduces splanchnic flow during this exercise?",
+   "options": [
+    "Sympathetic vasoconstriction",
+    "Local metabolic vasodilation",
+    "Myogenic arteriolar constriction",
+    "Baroreceptor-mediated vasodilation",
+    "Endothelial nitric oxide release"
+   ],
+   "why": "During exercise the lecture describes blood flow redistribution: splanchnic vasoconstriction, a sympathetic effect, combined with local vasodilation in skeletal muscle. Norepinephrine acting on alpha1 receptors of vascular smooth muscle constricts splanchnic vessels, diverting cardiac output toward working muscle. Venoconstriction in the same region also mobilizes splanchnic blood volume to support venous return and stroke volume.",
+   "wrong": [
+    "Local metabolic vasodilation is tempting because it is the key local change during exercise. It explains the rise in muscle flow, not the fall in splanchnic flow.",
+    "Myogenic constriction is tempting because it narrows arterioles. It is a local response to stretch, while the lecture attributes the splanchnic reduction in exercise to sympathetic activity.",
+    "This is tempting because the baroreceptor reflex keeps systemic pressure relatively constant during submaximal exercise. Vasodilation would increase splanchnic flow, not reduce it.",
+    "Endothelial nitric oxide is tempting as a regulator of local flow. It produces vasodilation, so it cannot explain falling splanchnic flow."
+   ],
+   "concept": "exercise splanchnic flow redistribution",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Student Version Lesson 77 Biophysics and CVR.pdf p17, p19, p20; CVR in class Lesson 78- Blood pressure and venous return -.pdf p21, p29",
+   "flags": [
+    "Treadmill testing is an outside, non-deciding detail."
+   ],
+   "topic": "Exercise flow redistribution"
+  },
+  {
+   "id": "S2-W12-06",
+   "exam": "W",
+   "lec": "W12: Lesson 79 Hypotension and Hypertension",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Hypotension with normal contractility and a well-filled ventricle after fluids is a container problem: vasodilatory (distributive) hypotension.",
+    "Vasodilatory shock refractory to norepinephrine calls for vasopressin, a non-adrenergic V1 vasopressor."
+   ],
+   "stem": "A 7-year-old dog with peritonitis from a ruptured intestine has received adequate crystalloids and a norepinephrine infusion at increasing rates for 3 hours. Mean arterial pressure remains 52 mmHg, heart rate is 150 beats per minute, and echocardiography shows normal contractility with a well-filled ventricle. Which drug should be added next?",
+   "options": [
+    "Vasopressin",
+    "Dobutamine",
+    "Ephedrine",
+    "Atropine",
+    "Lactated Ringer's solution"
+   ],
+   "why": "Hypotension with normal contractility and adequate filling after fluids is a container problem: distributive hypotension from vasodilation, as expected with sepsis from peritonitis. The pressure has not responded to norepinephrine. The lecture lists vasopressin, a non-adrenergic vasopressor that constricts vascular smooth muscle through V1 receptors independent of adrenergic receptors, for vasodilatory shock and septic shock refractory to norepinephrine.",
+   "wrong": [
+    "Dobutamine is tempting for shock because it raises cardiac output. The lecture matches it to hypotension from low cardiac output, and contractility here is normal.",
+    "Ephedrine is tempting because it raises pressure through cardiac output and vasoconstriction. Its effect is not profound and the lecture calls it ideal for mild hypotension, not refractory septic shock.",
+    "Atropine is tempting as a fast hemodynamic drug. It treats vagally mediated bradycardia, and the heart rate is already 150 beats per minute.",
+    "More crystalloid is tempting because fluid therapy is first-line for hypovolemia. The ventricle is already well filled; the problem is the dilated container, not the fluid content."
+   ],
+   "concept": "vasopressin for norepinephrine-refractory shock",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L79- CVR T1 hypo-Hypertension.pdf p6, p7, p9, p10, p11, p14, p15, p16",
+   "flags": [
+    "Peritonitis from a ruptured intestine and the supplied pressure values are outside, non-deciding details. Phenylephrine was kept out of the options because L79 lists it and norepinephrine for the same indication."
+   ],
+   "topic": "Refractory vasodilatory shock"
+  },
+  {
+   "id": "S2-W12-07",
+   "exam": "W",
+   "lec": "W12: Lesson 80 Edema",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Mitral valve disease with left heart failure raises pulmonary capillary hydrostatic pressure, giving high-pressure (cardiogenic) edema that first collects in the interstitium.",
+    "When filtered volume exceeds the lymphatic vessels' capacity to drain it, fluid floods the alveoli."
+   ],
+   "stem": "A 10-year-old dog with mitral valve disease develops cough and tachypnea. Radiographs show an interstitial lung pattern with perivascular and peribronchial expansion. Twenty-four hours later the dog has severe respiratory distress, and radiographs now show alveolar flooding. Which change best explains this progression?",
+   "options": [
+    "Lymphatic capacity exceeded",
+    "Increased capillary permeability",
+    "Reduced plasma oncotic pressure",
+    "Right heart failure",
+    "Lymphatic vessel obstruction"
+   ],
+   "why": "Mitral valve disease leads to left heart failure, which raises pulmonary venous and capillary hydrostatic pressure and produces high-pressure (cardiogenic) pulmonary edema. The lecture explains that fluid first collects in the interstitium, with perivascular and peribronchial expansion and increased lymphatic flow. When the filtered volume exceeds the lymphatic vessels' capacity to drain it, fluid is filtered into the alveolar lumen, which fills with liquid instead of air. Alveolar edema may become life-threatening, matching this dog's decline.",
+   "wrong": [
+    "Increased permeability is tempting because it also causes pulmonary edema. It defines low-pressure, noncardiogenic edema, while this dog's mitral disease points to high-pressure edema.",
+    "Low oncotic pressure is tempting as one of the four basic causes of edema. Nothing suggests albumin loss or failed production; the driving force is rising hydrostatic pressure from the left heart.",
+    "Right heart failure is tempting because heart failure can involve both sides. Right failure causes peripheral edema such as ascites, not alveolar flooding.",
+    "Lymphatic obstruction is tempting because lymphatic drainage is central to this progression. Here the lymphatics are working but overwhelmed, not blocked by a mass, lymphangiectasia, or lymphangitis."
+   ],
+   "concept": "interstitial to alveolar edema progression",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 80 EDEMA.pdf p12, p15, p21, p22, p25, p26",
+   "flags": [
+    "Interstitial and alveolar stages are read from the text of L80 p21 and p25; the garbled pressure numbers on p24 and p25 are not used."
+   ],
+   "topic": "Pulmonary edema progression"
+  },
+  {
+   "id": "S2-W12-08",
+   "exam": "W",
+   "lec": "W12: Lesson 80 Edema",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Fever with warm, painful swelling and Erysipelothrix (a listed cause of increased permeability) means inflammatory edema.",
+    "Inflammatory stimuli make endothelial cells contract and dissociate their junctional complexes, opening gaps for fluid and protein."
+   ],
+   "stem": "Several grower pigs on a farm have fever, reduced appetite, and warm, painful, swollen skin patches. Erysipelothrix rhusiopathiae is isolated from an affected pig. Serum albumin is within the reference interval, and heart sounds are normal. Which change at the vessel wall best explains the swelling?",
+   "options": [
+    "Endothelial junction opening",
+    "Passive venous congestion",
+    "Lymphatic vessel compression",
+    "Reduced albumin production",
+    "Tumor neovascularization"
+   ],
+   "why": "Fever with warm, painful swelling and a bacterium the lecture lists among infectious causes of increased vascular permeability point to inflammatory edema, an active process in which the vessel wall changes and fluid leaves the vessels. The lecture explains that stimuli such as platelet-activating factor, thrombin, histamine, and bradykinin make endothelial cells contract and dissociate their zipper-like junctional complexes. The resulting gaps let fluid and protein escape. Normal albumin and normal heart sounds exclude the oncotic and congestive mechanisms.",
+   "wrong": [
+    "Congestion is tempting because it also raises fluid filtration. It is a passive, non-inflammatory process from decreased outflow, as in heart failure, and does not explain fever with warm, painful swelling.",
+    "Lymphatic compression is tempting as a cause of localized swelling. The lecture links it to inflammatory or neoplastic masses, while these pigs have an acute bacterial infection without a mass.",
+    "Low albumin is tempting as a cause of edema, but serum albumin is normal. Decreased production follows malnutrition, debilitating disease, or severe hepatic disease.",
+    "Neovascularization is tempting because the lecture lists it under increased permeability. It is associated with cancer, not with an acute bacterial infection."
+   ],
+   "concept": "inflammatory edema endothelial mechanism",
+   "disc": "General pathology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 80 EDEMA.pdf p7, p8, p9, p13, p15",
+   "flags": [
+    "Fever and skin lesions in pigs with Erysipelothrix infection are outside, non-deciding details; the slides list Erysipelothrix only as a cause of increased permeability. Serum albumin measurement in pigs is supplied."
+   ],
+   "topic": "Inflammatory edema mechanism"
+  },
+  {
+   "id": "S2-W12-09",
+   "exam": "W",
+   "lec": "W12: Lesson 78 Blood Pressure and Venous Return",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A correction over days through urine output and volume loss is long-term renal regulation, too slow for the neural reflexes.",
+    "Raised pressure itself increases renal sodium and water excretion (pressure natriuresis and diuresis), whereas RAAS activation would retain sodium and raise pressure."
+   ],
+   "stem": "A horse with healthy kidneys mistakenly received a large excess of IV fluids overnight, and its arterial pressure rose. The fluids were stopped. Over the next 2 days, without drugs, the horse urinated large volumes, its body weight fell, and arterial pressure gradually returned to normal. Which mechanism produced this correction?",
+   "options": [
+    "Pressure natriuresis",
+    "Baroreceptor reflex",
+    "Chemoreceptor reflex",
+    "Renin-angiotensin-aldosterone activation",
+    "VEGF-driven angiogenesis"
+   ],
+   "why": "The correction took days and worked through the kidneys, which matches long-term regulation of arterial pressure. The lecture explains pressure natriuresis and diuresis: increased blood pressure increases renal sodium and water excretion, lowering blood volume, cardiac output, and finally blood pressure. Because the kidney controls body water mainly by controlling sodium, and wherever sodium goes water follows, the large urine volumes carried the excess fluid away.",
+   "wrong": [
+    "The baroreceptor reflex is tempting because it responds to raised arterial pressure. It is a rapid neural mechanism acting in seconds to minutes through heart rate and vascular tone, not a multi-day correction of blood volume.",
+    "The chemoreceptor reflex is tempting as another neural reflex. It responds to low PaO2, high PCO2, and low pH, and it raises rather than lowers arterial pressure.",
+    "The RAAS is tempting because it acts through the kidney. It is activated by low pressure and renal hypoperfusion, retains sodium and water, and would raise pressure.",
+    "Angiogenesis is tempting as a long-term mechanism. It is local control of blood flow driven by chronic tissue hypoxia and does not change blood volume."
+   ],
+   "concept": "pressure natriuresis long-term control",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 78- Blood pressure and venous return -.pdf p19, p23, p25, p26, p28, p30",
+   "flags": [
+    "Accidental fluid overload in a horse is an outside, non-deciding clinical frame."
+   ],
+   "topic": "Long-term BP regulation"
+  },
+  {
+   "id": "S2-W12-10",
+   "exam": "W",
+   "lec": "W12: Lab 14 Blood Vessels, Venipuncture and Pulse Sites",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "With both cephalic veins unavailable, the listed feline hindlimb site is the medial saphenous vein (lateral saphenous is the dog's)."
+   ],
+   "stem": "A 10-year-old cat needs a blood sample, but both cephalic veins are in use for an IV catheter and a bandage. The veterinarian decides to sample from a hindlimb vein rather than the jugular. Which vessel is the usual choice in the cat?",
+   "options": [
+    "Medial saphenous vein",
+    "Lateral saphenous vein",
+    "Coccygeal vein",
+    "Cutaneous ulnar vein",
+    "Transverse facial vein"
+   ],
+   "why": "The cephalic vein is the primary venipuncture choice in cats, and with both unavailable the next listed feline site is the medial saphenous vein. The lecture contrasts the species: the saphenous vein used is lateral in the dog and medial in the cat. The lab notes that the lateral saphenous and femoral veins can be poor choices in cats, used only if the primary choices are unavailable.",
+   "wrong": [
+    "The lateral saphenous vein is tempting because it is a hindlimb vein and the secondary choice in dogs. In cats the medial saphenous is the listed site, and the lateral saphenous is considered a poor choice.",
+    "The tail vein is tempting because it is easy to reach. The lecture lists it for cattle and laboratory mice and rats, not cats.",
+    "The cutaneous ulnar vein is tempting as a named limb vein. It is the wing vein used in birds.",
+    "The transverse facial vein is tempting as an alternative site to the jugular. It is listed for horses, not cats."
+   ],
+   "concept": "feline hindlimb venipuncture site",
+   "disc": "Anatomy",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 76 Blood Vessels and Lymphatics In-class.pdf p25; Week 13 in class lab document.pdf p1",
+   "flags": [],
+   "topic": "Feline venipuncture site"
+  },
+  {
+   "id": "S2-W12-11",
+   "exam": "W",
+   "lec": "W12: Lesson 76 Blood Vessels and Lymphatics",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "With the cortex destroyed, no cortisol-enriched blood reaches the medulla through the corticomedullary portal flow, so cortisol no longer enhances conversion of norepinephrine to epinephrine."
+   ],
+   "stem": "A 9-year-old dog has bilateral destruction of the adrenal cortex, while the adrenal medulla appears histologically normal. Measured catecholamines show less epinephrine relative to norepinephrine than expected. Loss of which normal process best explains this change?",
+   "options": [
+    "Cortisol-enhanced epinephrine synthesis",
+    "Releasing hormone delivery to the pituitary",
+    "Hepatic screening of absorbed nutrients",
+    "Renal bypass under autonomic control",
+    "Aldosterone delivery to the kidney"
+   ],
+   "why": "The adrenal gland has a corticomedullary portal system in which blood flows from the cortex to the medulla. The lecture's example is cortisol-enriched blood reaching the medulla, where cortisol enhances the conversion of norepinephrine to epinephrine. With the cortex destroyed, that cortisol supply is lost, so relatively less epinephrine is made.",
+   "wrong": [
+    "This is tempting because it describes another portal system. The hypothalamo-hypophyseal system delivers releasing and inhibiting hormones to the anterior pituitary, not cortisol to the adrenal medulla.",
+    "This is tempting because the hepatic portal system is the best-known portal system. It carries gut blood to the liver for quality assurance and is unrelated to the adrenal gland.",
+    "This is tempting because the renal portal system has valves under autonomic control. It exists in birds and reptiles and concerns the kidney, not the adrenal gland.",
+    "This is tempting because the adrenal cortex is part of the RAAS story. Corticomedullary flow carries cortical blood inward to the medulla, not out to the kidney."
+   ],
+   "concept": "adrenal corticomedullary portal function",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 76 Blood Vessels and Lymphatics In-class.pdf p6, p10, p12, p14",
+   "flags": [
+    "Adrenal cortical destruction and the catecholamine measurement are outside clinical details; the deciding fact (cortisol enhances norepinephrine to epinephrine conversion) is on L76."
+   ],
+   "topic": "Adrenal portal system"
+  },
+  {
+   "id": "S2-W12-12",
+   "exam": "W",
+   "lec": "W12: Lesson 79 Hypotension and Hypertension",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "A fall in pressure with a new rise in heart rate on an arteriodilator matches the listed adverse effects of hydralazine (tachycardia, hypotension), not amlodipine (bradycardia, heart block)."
+   ],
+   "stem": "A 13-year-old cat with persistent systemic hypertension was started on one arteriodilator. At the 1-week recheck, systolic pressure has fallen from 180 to 140 mmHg, but heart rate has risen from 190 to 250 beats per minute with a sinus rhythm. Which drug was most likely started?",
+   "options": [
+    "Hydralazine",
+    "Amlodipine",
+    "Prazosin",
+    "Benazepril",
+    "Telmisartan"
+   ],
+   "why": "Hydralazine is an arteriodilator, with an unknown mechanism that may involve calcium regulation, and the lecture lists its adverse effects as tachycardia and hypotension. A lower pressure with a heart rate that has climbed to 250 beats per minute fits that profile. The other arteriodilator, amlodipine, is expected to slow the heart instead.",
+   "wrong": [
+    "Amlodipine is tempting because it is the other arteriodilator listed for hypertension. Its adverse effects are a negative inotropic effect, sinus bradycardia, and heart block, the opposite of this rising heart rate.",
+    "Prazosin is tempting because it lowers vascular resistance. It is an alpha-1 receptor antagonist grouped with the mixed or balanced vasodilators, has limited use as a vasodilator, and is not the arteriodilator linked to tachycardia.",
+    "Benazepril is tempting because ACE inhibitors are common antihypertensives. It is a mixed or balanced vasodilator that blocks angiotensin II formation, not an arteriodilator with tachycardia as its listed adverse effect.",
+    "Telmisartan is tempting as a common treatment for hypertensive cats. It is an angiotensin receptor blocker grouped with the balanced vasodilators, not the arteriodilator whose listed adverse effect is tachycardia."
+   ],
+   "concept": "hydralazine adverse effect recognition",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L79- CVR T1 hypo-Hypertension.pdf p20, p27, p28; CVR in class Lesson 74 -Arrhytmias.pdf p26, p29",
+   "flags": [
+    "The heart rate values are supplied; feline reference heart rates are not on the slides, so the stem gives the rise from baseline."
+   ],
+   "topic": "Arteriodilator adverse effects"
+  },
+  {
+   "id": "S2-W12-13",
+   "exam": "W",
+   "lec": "W12: Lesson 79 Hypotension and Hypertension",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "The non-sympathomimetic inodilator is pimobendan, which causes vasodilation by inhibiting phosphodiesterase III and raising cAMP."
+   ],
+   "stem": "A 10-year-old dog with poor myocardial contractility is prescribed a non-sympathomimetic inodilator so that afterload falls while contractility improves. The owner asks how the drug widens the vessels. Which molecular target explains the vasodilation?",
+   "options": [
+    "Phosphodiesterase III",
+    "Angiotensin-converting enzyme",
+    "Alpha-1 receptor",
+    "Aldosterone receptor",
+    "Angiotensin II receptor"
+   ],
+   "why": "The non-sympathomimetic inodilator in the lecture is pimobendan, a mixed or balanced vasodilator. It inhibits phosphodiesterase III, raising cAMP and causing vasodilation that decreases afterload, with a mild decrease in preload. Separately, it increases the calcium sensitivity of troponin C to increase contractility.",
+   "wrong": [
+    "ACE is tempting because ACE inhibitors are also balanced vasodilators. Benazepril and enalapril block it; pimobendan does not.",
+    "The alpha-1 receptor is tempting because prazosin blocks it to cause vasodilation. Prazosin is a different drug with limited use as a vasodilator.",
+    "The aldosterone receptor is tempting as a RAAS target. It is blocked by spironolactone, a mineralocorticoid receptor antagonist.",
+    "The angiotensin II receptor is tempting because blocking it lowers vascular resistance. It is the target of ARBs such as telmisartan, not pimobendan."
+   ],
+   "concept": "pimobendan PDE III vasodilation",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L79- CVR T1 hypo-Hypertension.pdf p14, p24, p25, p29, p30",
+   "flags": [],
+   "topic": "Inodilator mechanism"
+  },
+  {
+   "id": "S2-W12-14",
+   "exam": "W",
+   "lec": "W12: Lesson 80 Edema",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Cool, painless one-limb swelling in an afebrile dog with normal albumin and heart rules out inflammatory permeability, oncotic, and congestive causes.",
+    "Edema confined to the limb beside a firm axillary mass points to lymphatic obstruction or compression by a neoplastic mass: decreased lymphatic drainage."
+   ],
+   "stem": "A 9-year-old dog has a firm mass in the left axilla. The left forelimb has become swollen with pitting edema, while the right forelimb is normal. The dog is afebrile, the swelling is cool and painless, and serum albumin and heart sounds are normal. Which mechanism best explains the swelling?",
+   "options": [
+    "Reduced lymphatic drainage",
+    "Increased capillary permeability",
+    "Reduced plasma oncotic pressure",
+    "Right heart congestion",
+    "Water intoxication"
+   ],
+   "why": "One-sided limb edema beside a firm mass, with no signs of inflammation, normal albumin, and a normal heart, fits decreased lymphatic drainage. The lecture lists lymphatic obstruction or compression by inflammatory or neoplastic masses as one of the four basic causes of edema. The lymphatics normally return interstitial fluid and proteins to the blood, so compressing them lets fluid accumulate in the tissue they drain.",
+   "wrong": [
+    "Increased permeability is tempting because it is the main inflammatory cause of edema. This swelling is cool and painless in an afebrile dog, with no sign of inflammation.",
+    "Low oncotic pressure is tempting as a cause of pitting edema. Serum albumin is normal, and the edema is limited to one limb.",
+    "Right heart congestion is tempting because it raises hydrostatic pressure. It causes ascites and peripheral edema rather than swelling of one limb, and heart sounds are normal.",
+    "Water intoxication is tempting as a cause of lowered oncotic pressure. It is rare and would not confine edema to one limb."
+   ],
+   "concept": "lymphatic compression edema",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 80 EDEMA.pdf p5, p7, p12, p13, p15, p26",
+   "flags": [
+    "Axillary mass location and pitting edema are outside, non-deciding details."
+   ],
+   "topic": "Lymphatic obstruction edema"
+  },
+  {
+   "id": "S2-W12-15",
+   "exam": "W",
+   "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+   "weeks": [
+    12
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [
+    "Recall: reentry requires multiple parallel pathways, a unidirectional block, and conduction time longer than the refractory period."
+   ],
+   "stem": "While interpreting a dog's ECG, a resident reviews why reentry is the most common mechanism of tachyarrhythmia. Besides multiple parallel pathways, which condition must be present for a reentrant circuit to form?",
+   "options": [
+    "Unidirectional block",
+    "Bidirectional conduction block",
+    "Shortened conduction time",
+    "Intracellular calcium overload",
+    "Depressed sinus automaticity"
+   ],
+   "why": "The lecture lists three requirements for reentry: multiple parallel pathways, a unidirectional block, and a conduction time in the circuit longer than the effective or absolute refractory period. When a premature beat meets a unidirectional block in the fast pathway, the impulse travels down the slow pathway and returns retrogradely up the recovered fast pathway. This sets up a self-sustaining circuit.",
+   "wrong": [
+    "This is tempting because a block is required. If conduction failed in both directions, the impulse could not travel back up the blocked pathway to re-enter the circuit.",
+    "This is tempting because timing matters in reentry. The conduction time in the circuit must be longer, not shorter, than the refractory period so the tissue has recovered when the impulse returns.",
+    "Calcium overload is tempting as an arrhythmia mechanism. It causes delayed afterdepolarizations, which can supply the premature beat but are not a requirement of the circuit itself.",
+    "Depressed automaticity is tempting as an abnormal impulse mechanism. It causes bradyarrhythmia and is not one of the three requirements for reentry."
+   ],
+   "concept": "reentry requirements",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 74 -Arrhytmias.pdf p3, p4, p7, p9, p10",
+   "flags": [],
+   "topic": "Reentry requirements"
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Preload",
+   "def": "Stretch of the ventricular muscle at the end of diastole as it begins to contract (left ventricular end-diastolic pressure)."
+  },
+  {
+   "term": "Afterload",
+   "def": "The load the ventricle must overcome to open the aortic valve and eject blood; clinically, systemic vascular resistance."
+  },
+  {
+   "term": "Frank-Starling mechanism",
+   "def": "More ventricular filling stretches the sarcomeres and raises troponin C calcium sensitivity, giving a stronger contraction and larger stroke volume."
+  },
+  {
+   "term": "Stenosis",
+   "def": "An undersized valve or vessel; its murmur occurs when the valve opens (systolic for semilunar, diastolic for AV valves)."
+  },
+  {
+   "term": "Insufficiency",
+   "def": "Leakage of a valve during closure; its murmur is systolic for AV valves and diastolic for semilunar valves."
+  },
+  {
+   "term": "Reentry",
+   "def": "Most common mechanism of tachyarrhythmia; needs parallel pathways, a unidirectional block, and conduction time longer than the refractory period."
+  },
+  {
+   "term": "Early afterdepolarization",
+   "def": "Abnormal depolarization in phases 2 to 3 from slow repolarization; favored by slow heart rates and long QT; can cause torsades de pointes."
+  },
+  {
+   "term": "Delayed afterdepolarization",
+   "def": "Abnormal phase 4 depolarization from intracellular calcium overload (digoxin toxicity, excess catecholamines, ischemia-reperfusion)."
+  },
+  {
+   "term": "Third-degree AV block",
+   "def": "No atrial impulses reach the ventricles, so atria and ventricles beat independently (AV dissociation)."
+  },
+  {
+   "term": "Portal system",
+   "def": "Veins that begin in the capillaries of one organ and divide into a second capillary network in another organ on the way to the heart."
+  },
+  {
+   "term": "Windkessel effect",
+   "def": "Elastic large arteries distend in systole and recoil in diastole, turning intermittent cardiac output into steady capillary flow."
+  },
+  {
+   "term": "Mean arterial pressure",
+   "def": "Average aortic pressure over a cardiac cycle: diastolic pressure plus one third of pulse pressure."
+  },
+  {
+   "term": "Hypotension",
+   "def": "Arterial pressure too low for adequate organ perfusion: SAP below 90 mmHg or MAP below 60 mmHg (70 in horses)."
+  },
+  {
+   "term": "Pressure natriuresis",
+   "def": "Long-term renal control: higher blood pressure increases sodium and water excretion, lowering blood volume and pressure."
+  },
+  {
+   "term": "Edema",
+   "def": "Abnormal accumulation of fluid in the interstitial spaces of tissues or in body cavities, leading to swelling."
+  },
+  {
+   "term": "Noncardiogenic pulmonary edema",
+   "def": "Low-pressure lung edema from increased vascular permeability, with protein-rich fluid and normal capillary wedge pressure."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W12: Lesson 74 Arrhythmias and Therapeutic Targets",
+    "questions": [
+     {
+      "q": "Why do increased parasympathetic tone or hypothermia slow the sinus node, while fever or catecholamines speed it up?",
+      "hint": "Sort each factor onto the two lists on the pathogenesis slide: depressed versus enhanced automaticity of the SA node.",
+      "strong": "A strong answer includes that parasympathetic tone, hypothermia, hypothyroidism, and hyperkalemia are listed causes of depressed SA node automaticity (bradyarrhythmia), while sympathetic tone, fever, hyperthyroidism, hypovolemia, and drugs such as catecholamines and atropine enhance automaticity (tachyarrhythmia). Beta stimulation raises cAMP and steepens the phase 4 slope in pacemaker cells, speeding impulse generation; anticholinergics block M2 receptors and remove vagal slowing.",
+      "push": "Atropine blocks a receptor while catecholamines stimulate one, yet both appear on the enhanced automaticity list. How can that be?"
+     },
+     {
+      "q": "Why is a ventricular premature complex wide and bizarre, while a supraventricular premature complex keeps a normal QRS shape?",
+      "hint": "Ask where each impulse starts and whether it travels through the AV node.",
+      "strong": "A strong answer includes that VPCs arise from an ectopic focus in the ventricular myocardium, so activation does not use the AV node and the QRS is wide and bizarre and not linked to a P wave. SVPCs arise above the ventricles (atria, AV node, bundle of His), so ventricular activation follows the normal path and the QRS keeps a normal shape, only premature. Four or more in a row define ventricular or supraventricular tachycardia.",
+      "push": "The lecture calls ventricular arrhythmias more dangerous. Which take-home question would you ask next about a dog with frequent VPCs: is the arrhythmia hemodynamically important, and how would you find out?"
+     },
+     {
+      "q": "Why might a cat with a urethral obstruction develop a slow heart rhythm?",
+      "hint": "Follow the potassium: what happens to urinary potassium excretion when urine cannot leave the bladder?",
+      "strong": "A strong answer includes that urethral obstruction (or oliguric or anuric renal injury) reduces urinary potassium excretion, causing hyperkalemia. Hyperkalemia depolarizes the resting membrane potential; sodium channel activation gates partly open, then inactivation gates close, so sodium currents are blocked (they become tired) and depolarization slows. The result is conduction abnormalities and bradyarrhythmia, along with muscle weakness.",
+      "push": "The lecture footnote says the net effect of potassium on automaticity depends on concentration and cell type. Why should you be careful about predicting the rhythm from the potassium value alone?"
+     },
+     {
+      "q": "A relaxed dog's ECG shows a rate that speeds up and slows down in a regular pattern. What would you check before calling it normal, and why would your answer differ in a cat?",
+      "hint": "Compare the heart rate during inspiration and expiration, then check the P to QRS relationship.",
+      "strong": "A strong answer includes that sinus arrhythmia is a regularly irregular rhythm with tachycardia on inspiration and bradycardia on expiration (BETI), linked to vagal tone. Before calling it normal, confirm a sinus rhythm: a P wave for each QRS, a QRS for each P wave, a consistent relationship, and upright, narrow QRS complexes. It is physiological in dogs and horses but not in cats, so the same pattern in a cat needs further investigation.",
+      "push": "A wandering pacemaker is often seen with sinus arrhythmia. How would it change the appearance of the P waves on the same trace?"
+     }
+    ]
+   },
+   {
+    "lec": "W12: Lesson 75 Cardiac Cycle and Heart Murmurs",
+    "questions": [
+     {
+      "q": "Why does S1 occur at the start of isovolumetric ventricular contraction, with the pulse felt just after it?",
+      "hint": "Which valves must close before ventricular pressure can rise while volume stays the same?",
+      "strong": "A strong answer includes that as the ventricles start to contract, the AV valves close (S1, lub), loudest over the mitral and tricuspid areas. With all valves closed, the ventricle contracts isovolumetrically (B to C on the pressure-volume loop) until its pressure exceeds arterial pressure; then the semilunar valves open and ejection begins (C to D), so the pulse is felt just after S1. S2 marks closure of the semilunar (aortic and pulmonic) valves.",
+      "push": "On a simultaneous ECG, where does a mitral insufficiency murmur begin and end, and why does it die out in diastole?"
+     },
+     {
+      "q": "Why can you hear S3 and S4 in a normal horse but treat the same sounds as abnormal in a dog or cat?",
+      "hint": "Name the cardiac cycle event behind each sound, then check which species normally lets you hear it.",
+      "strong": "A strong answer includes that S3 is a low-frequency diastolic sound with rapid ventricular filling and S4 is a low-frequency diastolic sound with atrial contraction. Both are audible in normal horses but pathological in small animals, so the species decides the interpretation.",
+      "push": "If a horse develops atrial fibrillation, which of the four heart sounds would you expect to lose, and why?"
+     },
+     {
+      "q": "Why does an IV crystalloid bolus that increases preload also increase stroke volume?",
+      "hint": "Define preload, then trace what happens at the sarcomere when the ventricle fills more.",
+      "strong": "A strong answer includes that preload is the stretch of the ventricle at the end of diastole (LVEDP). A crystalloid bolus increases filling, stretching sarcomeres toward an optimal length-tension relationship and making troponin C more sensitive to calcium, so actin and myosin interact faster and contraction is stronger (Frank-Starling mechanism). The mechanism is independent of neurohumoral stimuli, although those stimuli, afterload, and inotropy can modify it.",
+      "push": "Pimobendan also increases troponin C calcium sensitivity. How does its action differ from the Frank-Starling mechanism?"
+     },
+     {
+      "q": "Why is stenosis of an AV valve heard in diastole, while insufficiency of the same valve is heard in systole?",
+      "hint": "Ask whether the murmur is made by the valve opening or by the valve failing to close, and when that valve opens.",
+      "strong": "A strong answer includes that stenosis murmurs occur when the narrowed valve opens and blood is pushed through it; AV valves open in diastole, so AV stenosis is diastolic. Insufficiency murmurs occur when the valve should be closed and blood leaks backward; AV valves are closed in systole, so AV insufficiency is systolic (mitral regurgitation runs from the QRS to the T wave). For semilunar valves it reverses: stenosis is systolic and insufficiency is diastolic.",
+      "push": "A PDA produces a machinery murmur. How does its timing differ from any single valve lesion?"
+     },
+     {
+      "q": "A young dog of a predisposed breed has a soft mitral murmur, normal heart size, and no clinical signs. What would you recommend for monitoring and breeding, and why?",
+      "hint": "Stage the dog with the ACVIM table first, then apply the recommendations for that stage.",
+      "strong": "A strong answer includes that a mild murmur with no heart enlargement and no clinical signs is stage B1. Recommend reevaluation every 6 to 12 months, avoiding overexertion, and owner monitoring for increased resting respiratory rate, coughing, fatigue or weakness, exercise intolerance, syncope, tachypnea or dyspnea, and tachycardia. Because MMVD is highly heritable, breeding dogs of predisposed breeds should be screened every 6 to 12 months and not bred once a murmur is detected, and the owner should inform the breeder and littermates' owners. Care options are tailored across the spectrum of care to patient and client factors.",
+      "push": "Why is the prognosis guarded even though this dog has no clinical signs?"
+     }
+    ]
+   },
+   {
+    "lec": "W12: Lesson 76 Blood Vessels and Lymphatics",
+    "questions": [
+     {
+      "q": "Why does venous blood from the gut pass through the liver before it reaches the caudal vena cava?",
+      "hint": "Define a portal system, then ask what the liver does with what the gut absorbs.",
+      "strong": "A strong answer includes that the hepatic portal vein carries blood from the GI tract, pancreas, and spleen to the liver, where it divides into capillaries before reuniting as hepatic veins that drain to the caudal vena cava. The liver performs quality assurance (nutrient metabolism and detoxification) before absorbed substances reach the general circulation. A portosystemic shunt connects portal blood to the caudal vena cava, so absorbed substances bypass this processing.",
+      "push": "How does the hypothalamo-hypophyseal portal system use the same two-capillary-bed design for a different purpose?"
+     },
+     {
+      "q": "Why should you be cautious about injecting drugs into a bird's leg or caudal body?",
+      "hint": "Trace venous blood from a bird's hindlimb: where does it go before it reaches the heart?",
+      "strong": "A strong answer includes that birds and reptiles have a renal portal system: the external iliac and ischiatic veins from the limbs and caudal body enter the kidney and form a capillary bed, adding blood supply to the kidneys. Drugs given IV or IM in the hindlimb or caudal body may pass through the renal portal system. Renal portal valves under autonomic control can let blood bypass the kidney, so the route a drug takes can vary.",
+      "push": "Which veins would you use in a bird instead, and why is the right jugular a good option?"
+     },
+     {
+      "q": "Which vessel would you choose to collect blood from a dog, a cat, a horse, a cow, a pig, and a small caged bird, and why?",
+      "hint": "Start with the lab station list for each species, then ask what makes each site practical.",
+      "strong": "A strong answer includes dog: cephalic first, lateral saphenous second, external jugular for large volumes; cat: cephalic first, then medial saphenous; horse: external jugular in the jugular groove (brachiocephalicus dorsally, sternocephalicus ventrally, omohyoideus as the floor); cow: external jugular or tail (coccygeal) vein; pig: cranial vena cava under sedation for large volumes, or the easily seen ear vein; bird: right jugular or cutaneous ulnar (wing) vein, with comb or claw for very small samples. Many small caged birds lack a left jugular.",
+      "push": "Why must you rely on topography rather than sight when sampling from a pig's cranial vena cava?"
+     },
+     {
+      "q": "Why should you palpate the femoral pulse while auscultating the heart?",
+      "hint": "Count what you hear and what you feel at the same moment.",
+      "strong": "A strong answer includes that the femoral artery, high on the medial thigh in the femoral triangle, is the primary pulse site in dogs and cats. Auscultating the heart while palpating the femoral pulse detects pulse deficits (beats heard with no matching pulse), which indicate arrhythmia. Let the animal rest quietly first, count over 15 or 30 seconds, and note rate, rhythm, and pulse strength.",
+      "push": "Which pulse sites would you use in a horse, a cow, and a sheep?"
+     },
+     {
+      "q": "Why does an enlarged superficial lymph node direct your attention to a particular body region?",
+      "hint": "Every node drains a defined territory. What does swelling of that node tell you about its territory?",
+      "strong": "A strong answer includes that each lymph node or lympho-center drains a specific territory, and lymph passes from tissue capillaries through afferent vessels to the node for regional filtration. Swelling of a specific node indicates infection, inflammation, or neoplasia in its drainage territory, which is why superficial nodes are palpated routinely.",
+      "push": "How does lymph node organization differ between a horse and a dog?"
+     }
+    ]
+   },
+   {
+    "lec": "W12: Lesson 77 Hemodynamics and Biophysics",
+    "questions": [
+     {
+      "q": "Why must the pulmonary circulation run at a lower pressure than the systemic circulation when both ventricles pump the same output?",
+      "hint": "Apply Ohm's law: if flow is the same on both sides, what must differ to keep pulmonary pressure low?",
+      "strong": "A strong answer includes that both ventricles pump a similar cardiac output, so the pulmonary circulation needs a lower vascular resistance to stay a low-pressure system. Low pressure prevents high hydraulic pressure in the lung capillaries, which could cause interstitial lung edema, while systemic pressure must be higher to perfuse the whole body.",
+      "push": "During exercise, how does the lung keep pulmonary pressure close to resting values despite a much higher output?"
+     },
+     {
+      "q": "Why do cattle grazing above 5,000 feet develop brisket edema?",
+      "hint": "Start with altitude and hypoxia, then follow the pressure from the pulmonary artery to the capillaries.",
+      "strong": "A strong answer includes that hypoxia at high altitude (above 5,000 feet) induces pulmonary hypertension. The higher pulmonary arterial pressure means more resistance and a higher afterload for the right ventricle, leading to higher capillary hydrostatic pressure and edema in the brisket and chest. The Starling force is high capillary hydrostatic pressure.",
+      "push": "Which bird condition does the lecture link to the same pulmonary hypertension mechanism, and where does the fluid collect?"
+     },
+     {
+      "q": "How is stroke volume maintained during exercise when filling time shortens at high heart rates?",
+      "hint": "The lecture names three mechanisms: think heart muscle, veins, and filling.",
+      "strong": "A strong answer includes increased contractility from sympathetic catecholamines acting on beta1 receptors; increased venous return from splanchnic venoconstriction plus the skeletal muscle and thoracic pumps; and the Frank-Starling mechanism, as the heart ejects more of the blood it receives. Together these maintain stroke volume despite shorter filling time at high heart rates. Flow is redistributed by sympathetic splanchnic vasoconstriction and local vasodilation in skeletal muscle.",
+      "push": "Why does systemic blood pressure stay relatively constant during submaximal exercise but tend to rise during maximal exercise?"
+     }
+    ]
+   },
+   {
+    "lec": "W12: Lesson 78 Blood Pressure and Venous Return",
+    "questions": [
+     {
+      "q": "Using BP = CO x TPR, why does chronic kidney disease raise blood pressure?",
+      "hint": "Write BP = CO x TPR, then ask which term salt and water retention changes and which term the RAAS changes.",
+      "strong": "A strong answer includes that chronic kidney disease is the most common cause of hypertension in dogs and cats. Retained water and salt increase cardiac output, while the renin-angiotensin-aldosterone system increases total vascular resistance, so both terms of BP = CO x TPR rise.",
+      "push": "Which target organs make hypertension clinically important, and how would that shape your monitoring?"
+     },
+     {
+      "q": "Why does a sudden fall in arterial pressure raise heart rate within seconds?",
+      "hint": "Follow the baroreceptor reflex arc from stretch receptor to effector.",
+      "strong": "A strong answer includes that baroreceptors in the carotid and aortic arch walls sense arterial wall stretch. When pressure falls, stretch and firing frequency fall; signals travel in the glossopharyngeal nerve (CN IX, carotid) and vagus nerve (CN X, aortic) to the nucleus tractus solitarius. The brainstem raises sympathetic and lowers parasympathetic outflow, increasing heart rate and contractility (beta1) and causing vasoconstriction (alpha1), within seconds to minutes.",
+      "push": "Which reflex responds when PaO2 falls below 80 mmHg, and what are its other stimuli?"
+     },
+     {
+      "q": "Why does a hypoxic tissue dilate its own arterioles?",
+      "hint": "Look at the local metabolic control box: what does a hypoxic or working tissue release or accumulate?",
+      "strong": "A strong answer includes that metabolic local control responds to low O2, high CO2, H+, K+, and adenosine with local vasodilation, matching blood flow to need; this matters for critical organs and for skeletal muscle in exercise. Chronic tissue hypoxia stimulates VEGF release, promoting angiogenesis, new capillary growth, and better perfusion and oxygen delivery.",
+      "push": "How does the myogenic mechanism differ from the metabolic mechanism in its stimulus and its response?"
+     }
+    ]
+   },
+   {
+    "lec": "W12: Lesson 79 Hypotension and Hypertension",
+    "questions": [
+     {
+      "q": "A hypotensive patient may have a pump, fluid content, or container problem. How would you decide which one applies?",
+      "hint": "Map each part of the hydraulic model (pump, fluid, container) onto BP = CO x SVR.",
+      "strong": "A strong answer includes that the heart is the pump (cardiogenic: contractility, heart rate), blood volume is the fluid content (hypovolemic: preload), and the vessels are the container (distributive: low SVR from vasodilation). Poor contractility calls for positive inotropes such as dobutamine; fluid loss calls for crystalloids, or blood transfusion with significant blood loss; vasodilation calls for vasopressors; bradycardia calls for anticholinergics.",
+      "push": "Why does the AAHA guideline list positive inotropes and vasoconstrictors as answers to two different problems?"
+     },
+     {
+      "q": "Why is ephedrine preferred for mild hypotension while epinephrine is reserved for life-threatening situations?",
+      "hint": "Compare how strongly each drug acts and through which receptors.",
+      "strong": "A strong answer includes that ephedrine stimulates release of endogenous noradrenaline, acting on beta1 (heart rate, contractility) and alpha1 (vasoconstriction); its effect is not profound, so it is ideal for mild hypotension. Epinephrine is a powerful inotrope, chronotrope, and vasopressor on alpha1, beta1, and beta2 receptors with dose-dependent effects, reserved for severe hypotension, anaphylactic shock, or cardiac arrest. Phenylephrine is a pure alpha1 agonist that raises SVR and can cause reflex bradycardia; with epinephrine the beta2 effect can keep DAP and MAP constant or lower, so the baroreceptor reflex is not triggered.",
+      "push": "Why can high infusion rates of noradrenaline limit cardiac output and reduce perfusion of the liver, kidneys, and muscles?"
+     },
+     {
+      "q": "Why should blood pressure be measured in a cat with chronic kidney disease?",
+      "hint": "Think about the most common cause of hypertension in cats and what chronic hypertension does.",
+      "strong": "A strong answer includes that chronic kidney disease is the most common cause of hypertension in dogs and cats, through salt and water retention and RAAS activation. Hypertension matters because chronic elevation damages target organs: the eyes, kidneys, heart, and brain. ACVIM staging by systolic pressure: below 140 normal, 140 to 159 prehypertension, 160 to 179 hypertension, and 180 or more severe.",
+      "push": "Which drug classes would act on the RAAS in this cat, and where does each act?"
+     },
+     {
+      "q": "How do ACE inhibitors, angiotensin receptor blockers, and spironolactone act at different points of the RAAS?",
+      "hint": "Draw the RAAS cascade from renin to aldosterone and place each drug on it.",
+      "strong": "A strong answer includes that ACE inhibitors (benazepril, enalapril) competitively inhibit ACE, blocking conversion of angiotensin I to angiotensin II; ARBs (telmisartan, losartan) block the actions of angiotensin II; and spironolactone is a mineralocorticoid (aldosterone) receptor antagonist. Pimobendan inhibits phosphodiesterase III, raising cAMP for vasodilation (lower afterload, mildly lower preload), and increases troponin C calcium sensitivity for contractility.",
+      "push": "If the goal were to lower afterload while also supporting contractility, which of these drugs fits, and why?"
+     },
+     {
+      "q": "Why would you watch heart rate and rhythm in a cat that has just started amlodipine?",
+      "hint": "Recall amlodipine's drug class and what that class does to the heart.",
+      "strong": "A strong answer includes that amlodipine is a calcium channel blocker arteriodilator whose adverse effects include a negative inotropic effect with reduced cardiac output and hypotension, sinus bradycardia, and heart block. Hydralazine's listed adverse effects are tachycardia and hypotension.",
+      "push": "On an ECG, how would you recognize a second-degree AV block if one developed?"
+     }
+    ]
+   },
+   {
+    "lec": "W12: Lesson 80 Edema",
+    "questions": [
+     {
+      "q": "How would you tell inflammatory edema from non-inflammatory edema?",
+      "hint": "Ask whether the vessel wall itself changed or whether pressure pushed fluid through a normal wall.",
+      "strong": "A strong answer includes that inflammatory edema comes from increased vascular permeability in inflammation (infection, tissue injury): an active process in which vessel morphology changes and fluid leaves the vessels. Non-inflammatory edema comes from mechanical or metabolic dysfunction such as heart failure or hypoproteinemia. Congestion is passive: decreased outflow causes stasis and higher hydrostatic pressure, which pushes fluid through the vessel wall.",
+      "push": "Which mediators open the endothelial barrier in inflammation, and what happens to the junctional complexes?"
+     },
+     {
+      "q": "Why does a sheep heavily parasitized with Haemonchus develop edema?",
+      "hint": "Which Starling force depends on albumin?",
+      "strong": "A strong answer includes that haemonchosis causes excessive albumin loss, lowering intravascular oncotic (colloid osmotic) pressure so less fluid is held in the vessels and edema forms. Decreased production follows malnutrition, debilitating disease, or severe hepatic disease; increased loss follows protein-losing enteropathy, parasitism (haemonchosis, trichostrongylosis), protein-losing nephropathy, or severe burns; water intoxication is a rare cause.",
+      "push": "The lecture lists four Starling changes that increase filtration and lymph flow. Which one applies to this sheep?"
+     },
+     {
+      "q": "Why does left heart failure cause pulmonary edema, while right heart failure causes ascites?",
+      "hint": "Find where blood dams up: before or after the failing side?",
+      "strong": "A strong answer includes that blood dams up before the failing side, a backward pressure gradient, so edema forms before the failing side. Left heart failure raises pulmonary venous pressure and causes pulmonary edema; right heart failure raises portal venous pressure and causes peripheral edema such as ascites. Left failure is more common because of the left heart's higher workload, and right failure usually occurs together with left failure.",
+      "push": "Why does interstitial pulmonary edema progress to alveolar edema?"
+     },
+     {
+      "q": "Why can a dog develop pulmonary edema after seizures even when its heart is normal?",
+      "hint": "If the heart is normal, which of the two pulmonary edema mechanisms is left?",
+      "strong": "A strong answer includes that noncardiogenic (low-pressure) edema occurs without cardiac disease or raised left atrial pressure. After seizures, a massive catecholamine release raises pulmonary capillary pressure and microvascular permeability. The fluid has a higher protein concentration and pulmonary capillary wedge pressure stays normal (below 18 mmHg), unlike cardiogenic edema from left heart failure.",
+      "push": "Which other underlying conditions in the lecture can cause this same type of edema?"
+     },
+     {
+      "q": "Why can intestinal lymphangiectasia cause both ascites and low albumin?",
+      "hint": "Follow the lymph: where does it go when intestinal lymphatics dilate and leak?",
+      "strong": "A strong answer includes that intestinal lymphangiectasia is primary or secondary dilation of intestinal lymphatics with loss of lymph into the intestine, a cause of protein-losing enteropathy. It produces panhypoproteinemia (low albumin lowers oncotic pressure), lymphopenia, and hypocholesterolemia; ascites is present in about half of dogs at presentation, and hypoalbuminemia (about 80%) reflects severity.",
+      "push": "Is this condition more likely in a dog or a cat with similar signs, and what are the most common clinical signs?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "On auscultation, a murmur starts with S1 and ends before S2, loudest at the left 5th intercostal space. Which valve lesion goes at the top of your list, and what about the timing supports it?",
+     "guide": "Facilitator guide: the group should put mitral insufficiency at the top. AV valve insufficiency is heard in systole, starting with S1 (during the QRS) and dying out by S2 because the AV valves open in diastole, and the left 5th intercostal space is the mitral valve area. A senior small-breed dog fits myxomatous mitral valve disease. Imaging support: echocardiography showing incomplete mitral closure with regurgitation and left atrial enlargement."
+    },
+    {
+     "prompt": "Thoracic radiographs show left atrial enlargement and fluid in the lung interstitium and alveoli. Which edema mechanism is operating?",
+     "guide": "Facilitator guide: the group should identify high-pressure (cardiogenic) pulmonary edema from left heart failure, caused by increased hydrostatic pressure. Blood dams up before the failing left side (backward pressure gradient), so fluid collects in the lungs; ascites would point to right heart failure. Fluid in the alveoli means filtration has exceeded the lymphatic vessels' capacity, and the dog now has heart failure signs (ACVIM stage C)."
+    },
+    {
+     "prompt": "The ECG now shows normal-shaped QRS complexes at a fast, irregular rate, no P waves, and a wavy baseline. What rhythm is this, and what drove it?",
+     "guide": "Facilitator guide: the group should name atrial fibrillation: normal-shaped QRS complexes at a normal to fast rate, no consistent P waves, and fine baseline f waves. It is a supraventricular arrhythmia that most commonly develops from atrial dilation and reentry, here from the enlarged left atrium, and once it develops it is nearly always permanent. The atria fail functionally while the ventricles keep pumping."
+    },
+    {
+     "prompt": "Which therapeutic goal and drug target would you choose for this rhythm?",
+     "guide": "Facilitator guide: the group should commit to one of the two lecture goals for atrial fibrillation. To increase refractoriness: Group I sodium channel blocker quinidine or Group III potassium channel blocker amiodarone (ketodoxapram, a TASK-1 blocker, is still research, mainly in horses). To slow the ventricular response: the slides list no drug under that goal, so the group should apply the AV nodal drugs from the supraventricular reentry slide, Group IV calcium channel blockers (diltiazem) or Group II beta-blockers (atenolol), which slow AV conduction and lengthen the PR and RR intervals. Do not rely on the goal headings of the ventricular reentry slide, which appear swapped."
+    },
+    {
+     "prompt": "Weeks later, the dog is sedated for a procedure, and its MAP falls to 55 mmHg with a normal heart rate. Which drug category best matches the hemodynamic problem you suspect?",
+     "guide": "Facilitator guide: a MAP of 55 mmHg is hypotension (below 60 mmHg). A normal heart rate argues against a bradycardia needing an anticholinergic. If the group suspects excessive vasodilation from sedation (a container problem), the AAHA guidance points to a vasoconstrictor (vasopressor); because this dog has heart failure, findings of poor contractility or low cardiac output would favor a positive inotrope such as dobutamine instead. Continuous, real-time values come from an invasive arterial catheter (the dorsal pedal artery is a dog site); Doppler or oscillometric methods give indirect values."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1506 @@
+{
+ "set1": [
+  {
+   "id": "S1-W16-01",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A notch midway along an otherwise square plateau, with a zero baseline and a stable EtCO2, is the curare cleft pattern.",
+    "The slides define the curare cleft as spontaneous ventilation occurring while mechanical ventilation is used."
+   ],
+   "stem": "A 7-year-old Warmblood gelding is mechanically ventilated at 8 breaths/min during colic surgery. For an hour the capnogram shows square waveforms, EtCO2 40 mmHg, and an inspiratory baseline of 0. During abdominal closure, a brief downward notch appears midway along each plateau, while EtCO2 stays at 42 mmHg and the baseline remains 0. What does this change most likely indicate?",
+   "options": [
+    "Spontaneous breathing efforts",
+    "CO2 rebreathing",
+    "Upper or lower airway obstruction",
+    "Cardiovascular collapse",
+    "Hyperventilation"
+   ],
+   "why": "A notch (cleft) in the plateau of an otherwise normal, square capnogram is the curare cleft, which the slides label as spontaneous ventilation when mechanical ventilation is used. The horse is starting to take its own breath against the ventilator, so a brief dip interrupts the alveolar plateau. A baseline that stays at 0 and an unchanged EtCO2 rule out problems that alter inspired CO2 or CO2 elimination. In the slide example of this waveform, EtCO2 is 42 mmHg and the cleft is marked by an arrow on the plateau.",
+   "wrong": [
+    "CO2 rebreathing is tempting because it is another abnormal capnogram shape seen under anesthesia. It fails here because rebreathing gives waveforms that do not return to baseline (FiCO2 above 0), while this baseline stays at 0.",
+    "Obstruction changes waveform shape, so it is a natural suspect. On the slides it produces a slow, sloping upstroke without a square plateau, not a notch in an otherwise square waveform.",
+    "Collapse is a real risk during a long colic surgery. The slides show it as waveforms that become progressively shorter as less CO2 is eliminated, whereas EtCO2 here holds at 42 mmHg.",
+    "Hyperventilation is tempting because the breathing pattern seems to be changing. It lowers EtCO2 and narrows the waveforms, but the ventilator rate is fixed and EtCO2 has not fallen."
+   ],
+   "concept": "curare cleft capnogram from spontaneous breaths during mechanical ventilation",
+   "disc": "Respiratory",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p14, p17, p21",
+   "flags": [
+    "Horse and colic surgery context are non-deciding outside details; the slide waveforms are not species specific."
+   ],
+   "topic": "Curare cleft on the capnogram"
+  },
+  {
+   "id": "S1-W16-02",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A low pH with a low HCO3- identifies the primary problem as a metabolic acidosis.",
+    "A low PaCO2 alongside metabolic acidosis, with no pain or stress, is compensation for the metabolic acidosis rather than primary hyperventilation."
+   ],
+   "stem": "A 6-year-old dog that has vomited for 3 days is tachypneic but calm, with no signs of pain or distress. Arterial blood gas on room air: pH 7.22 (7.31 to 7.46), PaCO2 26 mmHg (32 to 43), PaO2 96 mmHg (80 to 105), HCO3- 12 mmol/L (18 to 24). How is the low PaCO2 best interpreted?",
+   "options": [
+    "Compensation for metabolic acidosis",
+    "Primary hyperventilation from pain or stress",
+    "Hypoventilation",
+    "Severe hypoxemia",
+    "CO2 rebreathing"
+   ],
+   "why": "PaCO2 is below the dog reference range, and the slides give two causes of a low PaCO2: hyperventilation or compensation for metabolic acidosis. The pH of 7.22 is acidemic and the calculated bicarbonate is low, so the primary disturbance is metabolic, and the extra ventilation is the response to it. The slides state that acid-base parameters (pH, HCO3-) are what help determine metabolic versus respiratory imbalances. The calm dog with no pain or distress removes the other listed driver of hyperventilation.",
+   "wrong": [
+    "Pain and stress are listed causes of hyperventilation with low CO2, so this is the nearest neighbor. Here the dog is calm and pain free, and the low pH with low HCO3- shows the ventilation is answering a metabolic acidosis.",
+    "Hypoventilation is a common cause of abnormal CO2. It raises PaCO2, because PaCO2 is inversely proportional to alveolar ventilation, which is the opposite of the 26 mmHg found here.",
+    "Tachypnea can suggest an oxygenation problem. Severe hypoxemia is a PaO2 below 60 mmHg, and this dog's PaO2 of 96 mmHg on room air is within the reference interval.",
+    "Rebreathing is a ventilation-related cause of abnormal CO2 values. It adds inspired CO2 and would raise rather than lower CO2, and this dog is not attached to a breathing system."
+   ],
+   "concept": "low PaCO2 as compensation for metabolic acidosis on blood gas",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p3, p50, p51, p55",
+   "flags": [
+    "HCO3- reference interval (18 to 24 mmol/L) supplied; not on the slides.",
+    "Reading low pH with low HCO3- as metabolic acidosis relies on prior acid-base teaching; the slides state only that pH and HCO3- distinguish metabolic from respiratory imbalances."
+   ],
+   "topic": "Low PaCO2 with metabolic acidosis"
+  },
+  {
+   "id": "S1-W16-03",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Both PaO2 values (480 and 140 mmHg) are above 100 mmHg, on the flat part of the sigmoid oxyhemoglobin dissociation curve.",
+    "On the flat part, large changes in PaO2 cause no discernible change in SpO2, so the pulse oximeter cannot show this fall."
+   ],
+   "stem": "A 9-year-old dog breathing 100% oxygen is anesthetized for a lung lobectomy. An arterial sample after induction shows PaO2 480 mmHg with SpO2 99%. Ninety minutes later, a second sample shows PaO2 140 mmHg, yet SpO2 still reads 99% with a tall, well-defined pleth waveform from a probe on a pink tongue. What best explains the unchanged SpO2?",
+   "options": [
+    "Flat upper curve segment",
+    "Low peripheral perfusion",
+    "Carboxyhemoglobin formation",
+    "Pigmented probe site",
+    "Ambient light artifact"
+   ],
+   "why": "The oxyhemoglobin dissociation curve is sigmoid and becomes flat at higher PaO2 values, so the slides state that at PaO2 above 100 mmHg, large changes in PaO2 do not cause discernible changes in SpO2. In anesthetized patients on oxygen-enriched gas, SpO2 stays high until PaO2 falls below 60 mmHg. A drop from 480 to 140 mmHg therefore stays on the flat part and is invisible to a device that measures saturation, not PaO2. The tall pleth on a pink tongue shows the reading is technically sound; it is accurate, just insensitive in this range.",
+   "wrong": [
+    "Poor perfusion is a common reason for an unreliable SpO2. It gives a small, poorly defined pleth waveform, whereas this pleth is tall and well defined.",
+    "Carboxyhemoglobin falsely raises SpO2, which could explain a reading that seems too high. It follows carbon monoxide exposure such as smoke inhalation, which this surgical patient has not had.",
+    "Pigmentation is a listed cause of erroneous readings. The probe sits on a pink tongue, so pigmentation does not apply.",
+    "Ambient light interference is a listed artifact. Here the 99% is genuinely accurate, as the arterial samples confirm high saturation; the flat curve, not an artifact, is why it did not fall."
+   ],
+   "concept": "flat upper oxyhemoglobin dissociation curve hides falling PaO2 on 100% oxygen",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p26, p31, p32, p35, p40",
+   "flags": [
+    "Lung lobectomy context is a non-deciding outside detail."
+   ],
+   "topic": "Why SpO2 misses a falling PaO2 on oxygen"
+  },
+  {
+   "id": "S1-W16-04",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Clenbuterol is a beta2-agonist bronchodilator.",
+    "With unchanged environment and no other beta2 adverse effects, a waning response to the same dose fits receptor down-regulation, a listed adverse effect of beta2-agonists."
+   ],
+   "stem": "A 13-year-old Arabian mare with equine asthma starts oral clenbuterol, and her breathing improves markedly over the first 2 weeks. By week 8, on the same dose, housing, and hay, the bronchodilator response is clearly smaller. She is not sweating or excited, and her heart rate is 36 beats/min. Which effect best explains the waning response?",
+   "options": [
+    "Receptor down-regulation",
+    "Tocolytic action",
+    "Muscarinic receptor blockade",
+    "Phospholipase A2 inhibition",
+    "Sodium channel blockade"
+   ],
+   "why": "Clenbuterol is one of the beta2-specific and non-specific adrenergic agonists listed on the slides, and receptor down-regulation is one of the adverse effects listed for this group. Continued stimulation leaves fewer responsive receptors, so the same dose gives less bronchial smooth muscle relaxation over time. Unchanged housing and hay make an environmental flare unlikely, and the absence of sweating, excitement, or tachycardia shows the other beta2 adverse effects are not in play. The slides list clenbuterol routes as IV or PO.",
+   "wrong": [
+    "Tocolytic effects are also on the beta2-agonist adverse effect list, so the drug class is right. They are listed as a separate effect, not as the fading bronchodilator response seen here in a horse kept on a steady dose.",
+    "Muscarinic antagonists also relax bronchial smooth muscle, so this sounds like a bronchodilator mechanism. Clenbuterol works by stimulating beta2 receptors, not by blocking muscarinic receptors, and blockade would not explain a fading effect.",
+    "Phospholipase A2 inhibition is the anti-inflammatory action of glucocorticoids used in equine asthma. Clenbuterol is a bronchodilator, and this mechanism does not describe a loss of its effect.",
+    "Sodium channel blockade is how lidocaine acts on the cough reflex. It plays no part in the action of clenbuterol on bronchial smooth muscle."
+   ],
+   "concept": "beta2-agonist receptor down-regulation causing loss of bronchodilator effect",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p25, p31, p32, p33",
+   "flags": [
+    "The 8-week time course is illustrative; the slides list receptor down-regulation without a time course."
+   ],
+   "topic": "Waning response to a beta2-agonist"
+  },
+  {
+   "id": "S1-W16-05",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A productive cough that expels purulent material in a febrile goat with a bacterial isolate is a purposeful cough.",
+    "The slides state that a purposeful cough is treated by treating the underlying problem, not by suppressing it."
+   ],
+   "stem": "A 2-year-old Boer goat has fever, depression, and a moist, productive cough that brings up purulent material. Thoracic radiographs show a lung pattern, and a transtracheal aspirate grows Pasteurella multocida. The owner asks for a drug to stop the coughing so the goat can rest. What is the most appropriate approach to the cough?",
+   "options": [
+    "Antimicrobial treatment",
+    "Opioid antitussive",
+    "Neurokinin-1 antagonist",
+    "Inhaled glucocorticoid",
+    "Oral bronchodilator"
+   ],
+   "why": "A productive cough that brings up purulent material in a febrile goat with a bacterial isolate is a purposeful cough, which the slides define as a beneficial cough that expels material and air from the airways and helps eliminate the underlying problem. Bacterial pneumonia, expelling purulent material, is the slide example of this type, and the listed treatment is to treat the underlying problem, here with antibiotics, which the slides list among treatments for respiratory disease. Suppressing the cough would leave purulent material in the airways. The slides reserve cough suppression for a nuisance cough, such as chronic bronchitis or mild allergic airway disease.",
+   "wrong": [
+    "Opioid agonists (codeine, hydrocodone, butorphanol) are listed cough reflex drugs, so they answer the owner's request. Suppression is indicated only for a nuisance cough, and this cough is clearing purulent material.",
+    "Maropitant, the listed neurokinin-1 receptor antagonist, also acts on the cough reflex. Like the opioids, it would stop a purposeful cough that the goat needs to clear its airways.",
+    "Glucocorticoids manage inflammation in inflammatory pulmonary disease such as asthma and chronic bronchitis. They do not address a bacterial cause, which is the target for a purposeful cough.",
+    "Bronchodilators relieve bronchoconstriction, another listed consequence of airway disease. Nothing here points to bronchoconstriction as the problem, and a bronchodilator leaves the bacterial cause of the cough untreated."
+   ],
+   "concept": "purposeful cough in bacterial pneumonia is not suppressed",
+   "disc": "Pharmacology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p6, p7, p19, p20, p23, p28, p31",
+   "flags": [
+    "Goat species and a Pasteurella multocida isolate are drawn from the slide livestock list (sheep, goats); the radiographic lung pattern is a non-deciding outside detail."
+   ],
+   "topic": "Purposeful cough management"
+  },
+  {
+   "id": "S1-W16-06",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Black pigment in the lung interstitium of a cat chronically exposed to wood smoke is soot (carbon) deposited in the lung, as in anthracosis.",
+    "The slides state that soot and smoke particles are too big for transport by the mucociliary escalator and are moved into the interstitium and deposited."
+   ],
+   "stem": "A 13-year-old cat spent its whole life in a small cabin heated by a smoky wood stove. At necropsy after a road accident, the lungs have grey-black streaks. Histology shows black pigment granules packed in the interstitium around the airways, with little inflammation. Why did this material accumulate there instead of being removed?",
+   "options": [
+    "Size beyond escalator transport",
+    "Gravitational settlement",
+    "Diffusion into alveoli",
+    "Mucociliary transport to the pharynx",
+    "Alveolar macrophage digestion"
+   ],
+   "why": "Black pigment packed in the interstitium of a cat chronically exposed to smoke match anthracosis, which the slides illustrate with carbon pigment in lung tissue at 20x. The slides explain that larger particles such as soot or cigarette smoke components are too big for transport by the mucociliary escalator, so they are moved into the interstitium and deposited there. Chronic exposure also destroys the mucociliary epithelium, further reducing removal. The same slide carries the message to stop smoking for your health and your pets' health.",
+   "wrong": [
+    "Gravitational settlement is a real deposition mechanism, so it explains how some particles land. It describes sedimentation against the walls of smaller airways, not why particles end up in the interstitium rather than being cleared.",
+    "Diffusion explains deposition of the smallest particles (under 0.1 micrometers) in small airways and alveoli. It does not explain movement of soot into the interstitium.",
+    "This is the normal clearance route for particles trapped in mucus, which is why it is tempting. Had it worked, the particles would have been swallowed, not retained in the interstitium.",
+    "Alveolar macrophages phagocytize particles and are the first line of defense. Digestion would remove particles, whereas the histology shows they persisted as pigment in the interstitium."
+   ],
+   "concept": "soot too large for the mucociliary escalator deposits in the interstitium (anthracosis)",
+   "disc": "General pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p7, p8, p9, p10",
+   "flags": [
+    "The slide anthracosis micrograph is human; the cat case follows the slide statement about pets' health.",
+    "Wood-stove smoke as the soot source is an outside, non-deciding detail; the slides name soot (carbon particles) and cigarette smoke."
+   ],
+   "topic": "Anthracosis and limits of mucociliary clearance"
+  },
+  {
+   "id": "S1-W16-07",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Prolonged, forceful expiration in a horse with hay-associated coughing indicates an obstructive lung disease with expiratory difficulty.",
+    "In forced expiration the intrapleural pressure becomes positive and exceeds airway pressure, compressing the intrathoracic airways (dynamic airway compression)."
+   ],
+   "stem": "An 11-year-old Standardbred mare coughs whenever she is stabled on hay. At rest she breathes out with a strong abdominal push at the end of each breath, and expiration takes far longer than inspiration. Inspiration looks easy. Which change during this forced expiration most narrows her intrathoracic airways?",
+   "options": [
+    "Positive pleural pressure",
+    "Negative intrapleural pressure",
+    "Loss of alveolar surfactant",
+    "Decreased lung compliance",
+    "Diaphragmatic weakness"
+   ],
+   "why": "Prolonged, forceful expiration with easy inspiration in a horse that coughs on hay fits an obstructive lung disease, in which effort occurs during expiration. The slides explain that in forced expiration the chest wall and diaphragm push the pleural membranes together, so intrapleural pressure becomes positive (25 cm H2O in the slide example, and as much as 120 cm H2O). Where airway pressure falls below this pleural pressure along the airway, the intrathoracic airways are compressed or collapse. Because of higher resistance in narrowed airways, the pressure outside the airways exceeds the pressure inside, which is dynamic airway compression.",
+   "wrong": [
+    "Negative intrapleural pressure (about -8 cm H2O) is present at the start of passive expiration, so it belongs to this topic. The slides state that it helps keep the airways open, the opposite of narrowing them.",
+    "Surfactant prevents alveolar collapse at low lung volumes, so its loss sounds like a collapse mechanism. It acts at the alveoli, not on intrathoracic airways during forced expiration, and nothing here suggests surfactant loss.",
+    "Decreased compliance is the hallmark of restrictive disease. Restrictive disease causes inspiratory difficulty, whereas this mare breathes in easily and struggles to breathe out.",
+    "Muscle or nerve damage is a listed cause of restrictive disease. A weak diaphragm would not produce this strong expiratory push, and it impairs inspiration rather than narrowing airways in expiration."
+   ],
+   "concept": "dynamic airway compression from positive pleural pressure in forced expiration",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p4 (surfactant, Lesson 96), p19, p20, p21, p22, p26",
+   "flags": [
+    "Surfactant role is taken from Lesson 96 p4 (Functional Zones slide)."
+   ],
+   "topic": "Dynamic airway compression"
+  },
+  {
+   "id": "S1-W16-08",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "No response to antibiotics, no organisms on cytology, and a negative culture point to a non-infectious inflammatory airway disease such as chronic bronchitis.",
+    "The slides list prednisone or prednisolone as the glucocorticoid for chronic bronchitis in dogs, and it can be given orally."
+   ],
+   "stem": "A 10-year-old Cocker Spaniel has had a dry, harsh cough for 4 months. A 2-week antibiotic course made no difference. Thoracic radiographs show thickened bronchial walls, and an airway wash shows no organisms on cytology or culture. The clinician now wants an oral drug to control airway inflammation. Which drug is the best fit?",
+   "options": [
+    "Prednisolone",
+    "Fluticasone",
+    "Dexamethasone",
+    "Theophylline",
+    "Acetylcysteine"
+   ],
+   "why": "Failure of antibiotics, plus a wash with no organisms and a negative culture, points away from infection toward a non-infectious inflammatory airway disease such as chronic bronchitis. The therapeutic target is now inflammation, which glucocorticoids manage in inflammatory pulmonary disease. The slides list prednisone or prednisolone for chronic bronchitis in dogs, given orally. Inflammation, bronchoconstriction, and excess mucus are separate targets on the slides, so the drug must match the target chosen.",
+   "wrong": [
+    "Fluticasone is a glucocorticoid on the slides, so the drug group is right. It is listed for use per inhalation, not as the oral drug the clinician wants.",
+    "Dexamethasone is an oral glucocorticoid on the slides, which makes it the closest neighbor. It is listed for equine asthma, while prednisone or prednisolone is the listed choice for canine chronic bronchitis.",
+    "Theophylline is an oral drug used in small animals, which makes it tempting. It is a bronchodilator that relaxes bronchial smooth muscle, not an anti-inflammatory.",
+    "Acetylcysteine helps clear airway mucus by hydrolysing disulphide bonds in mucin. It is a nebulised mucolytic and does not control airway inflammation."
+   ],
+   "concept": "oral glucocorticoid choice for canine chronic bronchitis",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p8, p28, p29, p31, p35, p40",
+   "flags": [
+    "Bronchial wall thickening is an outside, non-deciding radiographic detail."
+   ],
+   "topic": "Anti-inflammatory choice in canine chronic bronchitis"
+  },
+  {
+   "id": "S1-W16-09",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Ammonia is a highly soluble gas; at low concentration it dissolves in the upper airways (nose, pharynx) and causes irritation there.",
+    "Of the protective responses stimulated by irritants (bronchospasm, mucus hypersecretion, cough, sneeze), sneezing is the upper airway response; cough arises from irritant receptors in the bronchial epithelium of the large intrathoracic airways."
+   ],
+   "stem": "In a nursery barn, the herd veterinarian notices a faint ammonia smell at pig level from wet bedding, and a gas meter confirms a low concentration. Dust levels are low, and no infectious agents are found in the herd. The weaned pigs breathe normally at rest. Which protective response is this exposure most expected to trigger?",
+   "options": [
+    "Sneezing",
+    "Coughing",
+    "Bronchospasm",
+    "Bronchial mucus hypersecretion",
+    "Alveolar macrophage phagocytosis"
+   ],
+   "why": "Ammonia is listed as a highly soluble gas, and the slides state that highly soluble gases in low concentration dissolve in the upper airways (nose, pharynx), causing irritation there. Irritants stimulate protective mechanisms including bronchospasm, mucus hypersecretion, cough, and sneeze, and sneezing is the one listed among upper airway signs. Cough, by contrast, removes material from the trachea and large intrathoracic bronchi through irritant receptors in the bronchial epithelium. Only soluble gases at high concentration, or less soluble gases such as nitrogen dioxide, penetrate deeper toward the alveoli.",
+   "wrong": [
+    "Cough is a listed protective response to irritant gases, so it is the closest neighbor. It is triggered by irritant receptors in the bronchial epithelium of the trachea and large bronchi, which a low concentration of a highly soluble gas does not reach.",
+    "Bronchospasm is stimulated by allergens and pollutants, which makes it tempting. It is a response of the lower airways, and this gas dissolves in the nose and pharynx before getting there.",
+    "Mucus hypersecretion is a listed protective response. The bronchial mucosa lies beyond the upper airways where a low concentration of ammonia dissolves.",
+    "Alveolar macrophages are the first line of defense in the alveoli. A low concentration of ammonia does not reach the alveoli, and macrophages phagocytize particles and microorganisms rather than dissolved gas."
+   ],
+   "concept": "upper airway protective response to a low concentration of a highly soluble gas",
+   "disc": "Respiratory",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p5, p9, p11, p23; Respiratory drugs Lesson 96 In Class Presentation.pdf p6",
+   "flags": [
+    "Nursery barn and wet-bedding source are non-deciding outside details.",
+    "Concept area (gas solubility) overlaps ledger item M3-W16-11, but this item tests the protective response at a low concentration, not the depth reached at high concentration."
+   ],
+   "topic": "Protective response to a soluble irritant gas"
+  },
+  {
+   "id": "S1-W16-10",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "The owner needs an inhaled bronchodilator; of the listed beta2-agonists, only albuterol is given by inhalation."
+   ],
+   "stem": "A 5-year-old cat has just been diagnosed with feline asthma and is starting anti-inflammatory therapy. The owner, who can use a spacer and face mask at home, wants a bronchodilator that can be given by inhalation during episodes. Which drug fits this route?",
+   "options": [
+    "Albuterol",
+    "Terbutaline",
+    "Clenbuterol",
+    "Theophylline",
+    "Fluticasone"
+   ],
+   "why": "The slides list three beta2-agonist bronchodilators with different routes: terbutaline IV, clenbuterol IV or PO, and albuterol by inhalation. Because the owner needs an inhaled bronchodilator for home use, albuterol matches. Beta2-agonists relax bronchial smooth muscle by receptor stimulation. The slides also stress that treating asthma in cats is not a one-drug approach, so the bronchodilator is added to anti-inflammatory therapy.",
+   "wrong": [
+    "Terbutaline is a beta2-agonist suited to bronchodilation, so the class is right. The slides list it for IV use, not for inhalation at home.",
+    "Clenbuterol is also a beta2-agonist bronchodilator. Its listed routes are IV or PO, not inhalation.",
+    "Theophylline relaxes bronchial smooth muscle and is used in small animals. It is given orally, not by inhalation.",
+    "Fluticasone is given by inhalation, so the route fits. It is a glucocorticoid for inflammation, not a bronchodilator."
+   ],
+   "concept": "inhaled beta2-agonist route choice",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p28, p31, p32, p33, p35, p41",
+   "flags": [
+    "Spacer and face mask are outside, non-deciding details."
+   ],
+   "topic": "Choosing an inhaled bronchodilator"
+  },
+  {
+   "id": "S1-W16-11",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "steps": [
+    "Pigmentation and a drying tongue are listed causes of erroneous readings, so the probe needs a hairless, minimally pigmented site over a pulsating arteriolar bed, such as the prepuce."
+   ],
+   "stem": "A 4-year-old male Chow Chow is anesthetized for a 3-hour orthopedic procedure. Its lips and tongue are darkly pigmented, and the pulse oximeter clip on the tongue gives no stable reading, and the tongue surface is drying. Blood pressure and temperature are normal. Which site is the best alternative for the probe?",
+   "options": [
+    "Prepuce",
+    "Thigh skin",
+    "Pigmented lip",
+    "Dorsal neck",
+    "Tail base"
+   ],
+   "why": "The slides require a hairless, minimally pigmented area over a pulsating arteriolar bed, and list tongue, lip, pinna, toe, prepuce or vulva, abdominal fat, and Achilles tendon as sites. Pigmentation of skin or mucous membranes and drying of the tongue are both listed causes of erroneous measurements, so the tongue must be abandoned. In this male dog the prepuce meets every requirement. Normal blood pressure and temperature make low perfusion an unlikely cause of the failure.",
+   "wrong": [
+    "The thigh has a good blood supply, which is tempting. In this heavily coated dog it is haired, and the slides call for a hairless site.",
+    "The lip is on the slide list of probe sites, so it is the closest neighbor. In this dog it is darkly pigmented, and pigmentation is a listed cause of erroneous readings.",
+    "The neck is easy to reach during surgery. It is covered by hair and is not one of the listed sites with a suitable pulsating arteriolar bed.",
+    "The tail base is accessible and away from the surgical field. It is haired, so it fails the hairless, minimally pigmented requirement."
+   ],
+   "concept": "pulse oximeter probe site selection",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p33, p34, p35",
+   "flags": [
+    "Chow Chow tongue pigmentation is breed knowledge; the stem states the pigmentation directly."
+   ],
+   "topic": "Pulse oximeter probe placement"
+  },
+  {
+   "id": "S1-W16-12",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "steps": [
+    "Transport and weaning are listed triggers of bovine respiratory disease complex, so the preventive step is to reduce weaning and transport stress."
+   ],
+   "stem": "Each autumn, a producer's beef calves develop bovine respiratory disease complex within 10 days of leaving the farm. He weans them at the farm gate and loads them for a 12-hour truck haul on the same day. Which management change best targets the triggers of this disease?",
+   "options": [
+    "Less weaning and transport stress",
+    "Cough suppression for all calves",
+    "Inhaled bronchodilators",
+    "Oral mucolytics",
+    "Higher stocking density on arrival"
+   ],
+   "why": "The slides describe bovine respiratory disease complex as triggered by transport, weaning, or crowding alongside viral and bacterial pathogens such as Mannheimia haemolytica and Pasteurella multocida. This producer stacks two of these triggers on one day. The prevention list includes stress reduction and transport, ventilation, vaccination, and avoiding crowded housing. Separating weaning from shipping and easing transport targets the stress that weakens airway defenses and lets secondary bacteria cause pneumonia.",
+   "wrong": [
+    "Cough suppression is a recognized treatment, so it can seem useful for coughing calves. It is indicated only for a nuisance cough and prevents nothing.",
+    "Bronchodilators relieve bronchoconstriction, one consequence of airway disease. They are treatment rather than prevention and do not touch weaning or transport.",
+    "Mucolytics help clear airway secretions once disease is present. They are not on the prevention list and leave the stress triggers in place.",
+    "Changing the pen is a management step, which makes this tempting. Crowding is itself a trigger, and the slides advise avoiding crowded housing."
+   ],
+   "concept": "prevention of bovine respiratory disease complex by reducing stress triggers",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p5, p6, p7",
+   "flags": [],
+   "topic": "Preventing bovine respiratory disease complex"
+  },
+  {
+   "id": "S1-W16-13",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Only the venous infusion passes through the pulmonary capillary bed before reaching the arteries, so the lung removed the substance almost completely in one pass; of the listed vasoactive substances, the one cleared almost totally is serotonin."
+   ],
+   "stem": "In an anesthetized pig, a physiologist infuses the same vasoactive substance on two occasions. Infused into a jugular vein, almost none of it is detected in femoral arterial blood. Infused directly into the left atrium at the same rate, arterial levels are high. Histamine infused into the jugular vein reaches arterial blood unchanged. Which substance was infused?",
+   "options": [
+    "Serotonin",
+    "Norepinephrine",
+    "Epinephrine",
+    "Acetylcholine",
+    "Angiotensin II"
+   ],
+   "why": "All blood returning from the systemic circulation flows through the lung, whose large capillary bed is ideal for cleansing blood of agents produced or released by other tissues. A jugular infusion passes through the lung before reaching the arteries, while a left atrial infusion bypasses it, so the difference shows the lung removed the substance almost entirely. The slides state that serotonin is cleared almost totally, norepinephrine only partially, and acetylcholine, epinephrine, and histamine are not removed. The unchanged histamine fits that list.",
+   "wrong": [
+    "Norepinephrine is cleared by the lung, which makes it the nearest neighbor. The slides describe its removal as partial, not almost total.",
+    "Epinephrine is a vasoactive catecholamine like norepinephrine. The slides list it among substances the lung does not remove.",
+    "Acetylcholine is a vasoactive mediator in the circulation. The slides state it passes through the lung without removal.",
+    "Angiotensin II is linked to lung metabolism because angiotensin I is converted to it there. The lung produces it rather than removing it, so the venous infusion would not disappear on passing through."
+   ],
+   "concept": "lung clearance of serotonin versus other vasoactive substances",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p13",
+   "flags": [
+    "Pig infusion model is an outside, non-deciding frame."
+   ],
+   "topic": "Metabolic clearance by the lung"
+  },
+  {
+   "id": "S1-W16-14",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Viral infection damages the airway epithelium, which becomes hyper-responsive, so coughing persists after the infection has cleared."
+   ],
+   "stem": "A 1-year-old dog recovered from kennel cough 3 weeks ago. Fever and nasal discharge have resolved, and thoracic radiographs are normal, but brief coughing fits still follow excitement or cold air. Which mechanism best explains the persistent coughing?",
+   "options": [
+    "Airway epithelial injury",
+    "Secondary bacterial pneumonia",
+    "Cardiogenic pulmonary edema",
+    "Restrictive lung disease",
+    "Anthracosis from smoke"
+   ],
+   "why": "Kennel cough involves Bordetella bronchiseptica and viruses, and the slides state that injured epithelia become hyper-responsive: viral infection can damage the epithelium and cause coughing. The cough receptors in the bronchial epithelium have their sensitivity increased by inflammation, so mild stimuli now trigger the reflex. Resolved fever and normal radiographs show the infection itself has cleared.",
+   "wrong": [
+    "Infections can weaken airway defenses and allow secondary bacteria to cause pneumonia, so this is a reasonable concern. Normal radiographs and no fever argue against pneumonia here.",
+    "Pulmonary edema causes a warning cough from a serious underlying process. A 1-year-old dog with normal radiographs and a recent viral illness does not fit.",
+    "Restrictive disease prevents full lung expansion and causes inspiratory difficulty. This dog only coughs with triggers and otherwise breathes normally, with normal radiographs.",
+    "Smoke particles can damage the mucociliary epithelium over time. This dog has no history of smoke exposure, and its cough began with an infectious illness."
+   ],
+   "concept": "viral epithelial injury causing hyper-responsive airways",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p8, p23; Respiratory drugs Lesson 96 In Class Presentation.pdf p6",
+   "flags": [
+    "Triggers (excitement, cold air) are outside, non-deciding details."
+   ],
+   "topic": "Persistent cough after viral airway injury"
+  },
+  {
+   "id": "S1-W16-15",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [],
+   "stem": "During endoscopy of a horse, a band of mucus carrying trapped dust moves steadily up the trachea. Where does the mucociliary escalator deliver this material?",
+   "options": [
+    "Pharynx for swallowing",
+    "Alveolar interstitium",
+    "Regional lymph nodes",
+    "Terminal bronchioles and alveoli",
+    "Nasal turbinates"
+   ],
+   "why": "The slides state that particles trapped in the mucus layer on top of the ciliated epithelium are transported by the mucociliary escalator to the pharynx and swallowed. More hazardous, irritating mucus is cleared by coughing instead. Goblet cells produce the mucus and the ciliated epithelium sweeps it toward the pharynx.",
+   "wrong": [
+    "The interstitium is where soot too large for the escalator ends up (anthracosis). Material moving on the escalator is cleared, not deposited there.",
+    "Macrophages carry antigen to lymphoid tissues as antigen-presenting cells, which makes this tempting. The escalator moves mucus up the airway, not to lymph nodes.",
+    "These are deep regions where small particles deposit. The escalator moves material away from them, up toward the pharynx.",
+    "The turbinates warm, humidify, and filter incoming air. Tracheal mucus is moved to the pharynx, not forward into the nasal cavity."
+   ],
+   "concept": "destination of mucociliary escalator transport",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p8, p9, p10; Respiratory drugs Lesson 96 In Class Presentation.pdf p4",
+   "flags": [],
+   "topic": "The mucociliary escalator"
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W16-01",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A falling EtCO2 below 35 mmHg with a rising rate and narrower waveforms means more CO2 is being blown off (hyperventilation).",
+    "A strong pulse, good pleth, square waveforms, and zero baseline exclude cardiopulmonary arrest, rebreathing, and obstruction; surgical stimulation under light anesthesia is a pain trigger."
+   ],
+   "stem": "A 5-year-old dog is under light inhalant anesthesia for skin mass removal, breathing spontaneously with EtCO2 40 mmHg. When the surgeon starts cutting, respiratory rate rises from 12 to 30 breaths/min. The capnogram waveforms become narrower but stay square with a zero baseline, and EtCO2 falls to 27 mmHg. Pulse is strong and the pleth well defined. What best explains this change?",
+   "options": [
+    "Hyperventilation",
+    "Cardiopulmonary arrest",
+    "CO2 rebreathing",
+    "Airway obstruction",
+    "Reduced alveolar ventilation"
+   ],
+   "why": "EtCO2 below 35 mmHg is hypocapnia, and with a rising respiratory rate and narrower waveforms the cause is increased ventilation. The slides define hyperventilation as increased ventilation lowering CO2, associated with stress, pain, or compensation for metabolic acidosis, and surgical stimulation under light anesthesia is a pain trigger. The slides separate this from cardiopulmonary arrest: both lower EtCO2, but hyperventilation typically gives narrower waveforms. PaCO2 (estimated by EtCO2) is inversely proportional to alveolar ventilation, so more ventilation lowers CO2.",
+   "wrong": [
+    "Cardiopulmonary arrest also lowers EtCO2, so it is the main neighbor. The slides describe progressively shorter waveforms as less CO2 is eliminated, whereas this dog has a strong pulse, a good pleth, and narrower waveforms at a faster rate.",
+    "Rebreathing is another anesthetic capnogram problem. It raises inspired CO2 so the waveform fails to return to baseline, and here the baseline stays at zero.",
+    "Obstruction alters capnogram shape. It produces sloped rather than square waveforms, and these remain square.",
+    "Reduced ventilation is the classic anesthetic ventilation problem. It raises EtCO2 and PaCO2, the opposite of the fall to 27 mmHg."
+   ],
+   "concept": "hyperventilation capnogram versus cardiopulmonary arrest",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p3, p10, p15, p17, p20, p21",
+   "flags": [
+    "Surgical stimulation as a pain trigger under light anesthesia is outside framing; the slides list pain as a cause of hyperventilation."
+   ],
+   "topic": "Hyperventilation on the capnogram"
+  },
+  {
+   "id": "S2-W16-02",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A capnogram that rises in a slow sloping curve with no flat plateau, a zero baseline, and a normal EtCO2 matches the slide pattern for airway obstruction.",
+    "Zero baseline and FiCO2 0 exclude rebreathing; a normal, stable EtCO2 and slow rate exclude collapse and hyperventilation."
+   ],
+   "stem": "A 2-year-old cat is intubated for ovariohysterectomy. Partway through, the capnogram changes: each waveform now rises slowly in a sloping curve instead of a steep upstroke, has no flat plateau, then returns to a zero baseline. EtCO2 reads 44 mmHg, FiCO2 0, and rate 8 breaths/min. Pulse and pleth are normal. What does this pattern indicate?",
+   "options": [
+    "Airway obstruction",
+    "CO2 rebreathing",
+    "Cardiovascular collapse",
+    "Hyperventilation",
+    "Spontaneous ventilator breaths"
+   ],
+   "why": "The slides show upper or lower airway obstruction as a capnogram whose upstroke slopes gradually instead of rising steeply to a square plateau, with EtCO2 still near normal (44 mmHg in the slide example) and a baseline at zero. In a normal capnogram the trace rises sharply as dead space gas gives way to alveolar gas and then forms a plateau. A zero baseline and FiCO2 of 0 rule out rebreathing, and a normal EtCO2 rules out collapse or hyperventilation.",
+   "wrong": [
+    "Rebreathing is a common anesthetic waveform change. It shows a baseline that does not return to zero and an FiCO2 above 0, neither of which is present.",
+    "Collapse changes waveform height over time. It gives progressively shorter waveforms and a falling EtCO2, while this EtCO2 is 44 mmHg.",
+    "Hyperventilation changes waveform width. It narrows the waveforms and lowers EtCO2, but here the rate is only 8 breaths/min and EtCO2 is 44 mmHg.",
+    "The curare cleft is another named shape abnormality. It is a notch in an otherwise square plateau during mechanical ventilation, not a sloping upstroke."
+   ],
+   "concept": "airway obstruction capnogram shape",
+   "disc": "Respiratory",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p14, p15, p17",
+   "flags": [
+    "Obstruction waveform shape is read from the labeled image on p17."
+   ],
+   "topic": "Airway obstruction on the capnogram"
+  },
+  {
+   "id": "S2-W16-03",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "EtCO2 above 45 mmHg is hypercapnia, which the slides attribute to reduced alveolar ventilation or increased cellular metabolism.",
+    "A fixed ventilator tidal volume and rate exclude reduced ventilation, and normal waveforms with FiCO2 0 exclude rebreathing and obstruction, leaving increased CO2 production."
+   ],
+   "stem": "A 3-year-old dog is mechanically ventilated at a fixed tidal volume and a rate of 10 breaths/min during a long orthopedic surgery. Over 40 minutes, EtCO2 rises from 38 to 54 mmHg while the waveforms stay square, return to a zero baseline, and FiCO2 stays 0. Rectal temperature climbs from 38.5 to 41.2 degrees C. What best explains the rising EtCO2?",
+   "options": [
+    "Raised cellular metabolism",
+    "Reduced alveolar ventilation",
+    "CO2 rebreathing",
+    "Airway obstruction",
+    "Cardiovascular collapse"
+   ],
+   "why": "EtCO2 above 45 mmHg is hypercapnia, and the slides give two causes: reduced alveolar ventilation (reduced tidal volume or respiratory rate) or increased cellular metabolism. The ventilator holds tidal volume and rate constant, so ventilation has not fallen, leaving greater CO2 production as the explanation. CO2 is a byproduct of cellular metabolism, carried to the lungs and exhaled. Normal square waveforms with a zero baseline and FiCO2 0 exclude rebreathing and obstruction.",
+   "wrong": [
+    "This is the most common cause of hypercapnia under anesthesia, so it is the main neighbor. The ventilator delivers a fixed tidal volume and rate, so alveolar ventilation has not dropped.",
+    "Rebreathing raises CO2 values under anesthesia. It keeps the waveform from returning to baseline and makes FiCO2 greater than 0, and neither is seen.",
+    "Obstruction can occur during long procedures. Its capnogram has a sloping upstroke, while these waveforms remain square.",
+    "Cardiovascular collapse is a serious capnogram change. Less CO2 reaches the lungs, so EtCO2 falls rather than rises."
+   ],
+   "concept": "hypercapnia from increased cellular metabolism with fixed ventilation",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p10, p15, p17, p19",
+   "flags": [
+    "Rising body temperature as a sign of increased metabolism is an outside, non-deciding detail; the deciding fact is fixed ventilation excluding reduced ventilation."
+   ],
+   "topic": "Hypercapnia with constant ventilation"
+  },
+  {
+   "id": "S2-W16-04",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Sweating, excitement, and tachycardia after clenbuterol are beta2-agonist adverse effects, so another beta2-agonist is a poor replacement.",
+    "Muscarinic antagonists are the other receptor-based bronchodilators used in horses; ipratropium bromide is the one listed for inhalation in equine asthma, and theophylline carries sports restrictions."
+   ],
+   "stem": "A 12-year-old show-jumping mare with equine asthma is on inhaled fluticasone. Clenbuterol was added, but within 2 days she was sweating, excited, and had a heart rate of 70 beats/min, so it was stopped. The owner has an equine inhaler mask and wants to keep competing. Which bronchodilator is the best replacement?",
+   "options": [
+    "Ipratropium bromide",
+    "Albuterol",
+    "Atropine",
+    "Theophylline",
+    "N-butylscopolammonium"
+   ],
+   "why": "Sweating, excitement, and an increased heart rate after clenbuterol are listed beta2-agonist adverse effects (sweating specifically in horses), so another beta2-agonist is a poor replacement. Muscarinic antagonists also relax bronchial smooth muscle by receptor block and are used more in horses than in small animals. Of these, the slides list ipratropium bromide for inhalation in equine asthma, matching the owner's inhaler mask. Theophylline is excluded for a competing horse by the sports restrictions noted on the slides.",
+   "wrong": [
+    "Albuterol is an inhaled bronchodilator, so the route fits. It is a beta2-agonist, the same class that just caused sweating, excitement, and tachycardia.",
+    "Atropine is a muscarinic antagonist, the right class. It is not the inhaled agent listed for equine asthma, and muscarinic antagonists carry a risk of constipation and colic.",
+    "Theophylline relaxes bronchial smooth muscle and is given orally. The slides note sports restrictions in horses, a problem for a competing show jumper, and it is not given by inhalation.",
+    "This is a muscarinic antagonist used in horses, which makes it close. The slides list it for diagnosis of equine asthma, not as the inhaled bronchodilator."
+   ],
+   "concept": "replacing a beta2-agonist with an inhaled muscarinic antagonist in equine asthma",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p29, p31, p32, p33, p34, p35",
+   "flags": [
+    "Inhaler mask is an outside, non-deciding detail."
+   ],
+   "topic": "Switching bronchodilator class in a horse"
+  },
+  {
+   "id": "S2-W16-05",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Bronchoconstriction within minutes of allergen exposure is a type I hypersensitivity reaction; the cells that degranulate first are IgE-bearing mast cells.",
+    "Chemokines released from mast cell granules recruit eosinophils, whose granule proteins (cationic protein, peroxidase, major basic protein, neurotoxin) mediate tissue damage."
+   ],
+   "stem": "A 4-year-old indoor cat has recurrent coughing and expiratory effort when the windows are opened in grass pollen season. Within minutes of exposure it develops bronchoconstriction. Hours later, airway cytology shows a large influx of a cell type recruited by chemokines from the cells that degranulated first, and its granule contents damage the airway lining. Which cell is this?",
+   "options": [
+    "Eosinophils",
+    "Mast cells",
+    "TH2 lymphocytes",
+    "B lymphocytes",
+    "Alveolar macrophages"
+   ],
+   "why": "Recurrent coughing with expiratory effort after allergen exposure fits an obstructive airway disease from a type I hypersensitivity reaction. On re-exposure, the allergen cross-links IgE on mast cells, which degranulate and release histamine and leukotrienes (vascular permeability and smooth muscle contraction) plus chemokines. The slides state that these chemokines recruit eosinophils, whose cationic protein, peroxidase, major basic protein, and eosinophil-derived neurotoxin mediate tissue pathology. The later influx carrying these granule proteins is therefore eosinophils.",
+   "wrong": [
+    "Mast cells are central to asthma and degranulate within minutes, explaining the early bronchoconstriction. They are the cells that degranulated first and released the chemokines, not the cells recruited later.",
+    "TH2 cells drive the allergic response by secreting IL-4, IL-5, and IL-13. They act in sensitization and signaling, not by releasing major basic protein and peroxidase.",
+    "B lymphocytes take part because IL-4 makes them switch to producing allergen-specific IgE. They produce antibody, not the granule proteins described.",
+    "Alveolar macrophages make up 85% of cells in the alveolar lining fluid and phagocytize particles. They are not the cells recruited by mast cell chemokines to release major basic protein."
+   ],
+   "concept": "eosinophil recruitment and granule proteins in allergic asthma",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p9, p16, p17, p21",
+   "flags": [
+    "Grass pollen trigger is an outside, non-deciding detail; pollen is listed among biological agents (p6)."
+   ],
+   "topic": "Eosinophils in asthma pathogenesis"
+  },
+  {
+   "id": "S2-W16-06",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Short, shallow breaths with effort during inspiration and pleural fluid fit a restrictive lung disease.",
+    "The core change in restrictive disease is decreased lung compliance, so the lungs cannot fully expand."
+   ],
+   "stem": "A 9-year-old cat has short, shallow, rapid breaths with obvious effort while breathing in, while expiration is quick and passive. Thoracic radiographs show fluid filling the pleural space around the lungs. There is no cough and no wheeze. Which change best explains this breathing pattern?",
+   "options": [
+    "Decreased lung compliance",
+    "Increased residual volume",
+    "Dynamic airway compression",
+    "Smooth muscle bronchoconstriction",
+    "Air trapping"
+   ],
+   "why": "Effort during inspiration with short, shallow breaths fits a restrictive pattern, in which the lungs cannot fully expand (a small lung). The slides list pleural disease among the causes and identify decreased lung compliance as the core change, giving inspiratory difficulty and a reduced total lung capacity. Obstructive disease would instead produce expiratory difficulty with a longer expiration from narrowed airways. Fluid in the chest cavity is one of the conditions the slides list for dogs and cats.",
+   "wrong": [
+    "Increased residual volume is a lung volume change in chronic airway disease. It belongs to obstructive disease with air trapping and expiratory difficulty, not to this inspiratory pattern.",
+    "Dynamic compression narrows intrathoracic airways and makes breathing hard. It occurs during forced expiration in obstructive disease, while this cat's expiration is quick and passive.",
+    "Bronchoconstriction narrows airways and is a familiar cause of feline breathing difficulty. It causes obstructive, expiratory difficulty with coughing, which this cat lacks.",
+    "Air trapping increases the work of breathing in obstructive disease. It comes from airways that cannot empty during expiration, not from fluid limiting expansion."
+   ],
+   "concept": "decreased lung compliance in restrictive disease from pleural fluid",
+   "disc": "Physiology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p21, p22, p26; Respiratory drugs Lesson 96 In Class Presentation.pdf p6",
+   "flags": [
+    "Radiographic description of pleural fluid is an outside detail; slides list pleural disease and fluid in the chest cavity.",
+    "Restrictive disease also appears in ledger item F-W16-07 (interpretation, reduced total lung capacity); this item uses a different construct (mechanism, compliance)."
+   ],
+   "topic": "Restrictive lung disease mechanism"
+  },
+  {
+   "id": "S2-W16-07",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A tall, well-defined pleth rising almost straight up with each pulse means good perfusion at the probe, so the SpO2 is reliable.",
+    "On the sigmoid curve, an SpO2 of about 85 to 90% corresponds to a PaO2 of about 60 mmHg."
+   ],
+   "stem": "A 7-year-old dog is sedated in recovery after anesthesia and breathing room air. A pulse oximeter probe is on its unpigmented ear pinna. The pleth waveform is tall and well defined, each pulse rising almost straight up and then tapering. The dog is warm and normotensive. SpO2 reads 88%. Which arterial oxygen tension does this reading most likely reflect?",
+   "options": [
+    "PaO2 near 60 mmHg",
+    "PaO2 near 100 mmHg",
+    "PaO2 near 80 mmHg",
+    "PaO2 near 500 mmHg",
+    "PaO2 near 150 mmHg"
+   ],
+   "why": "A tall, well-defined pleth that goes nearly straight up with each systole indicates a strong pulse and good perfusion at the probe site, so the reading is reliable rather than an artifact. The slides place SaO2 at about 85 to 90% when PaO2 is 60 mmHg, where the steep part of the sigmoid curve ends, and their own worked example links a similar low SpO2 to a PaO2 of about 60 mmHg. That is abnormally low for a dog on room air, whose normal SpO2 is about 97% with a PaO2 near 100 mmHg. A PaO2 near 60 mmHg sits at the border of severe hypoxemia.",
+   "wrong": [
+    "100 mmHg is the expected PaO2 in a normal dog on room air. That corresponds to an SpO2 of about 97%, well above 88%.",
+    "80 mmHg is where the curve flattens, so it seems close to 88%. The slides pair a PaO2 of 80 mmHg with an SaO2 of about 93%, higher than 88%.",
+    "500 mmHg is the PaO2 reached when breathing 100% oxygen under anesthesia. This dog breathes room air, and such a value would keep SpO2 near its maximum.",
+    "Values above 100 mmHg sit on the flat top of the curve. They give SpO2 readings of about 97% or more, not 89%."
+   ],
+   "concept": "SpO2 to PaO2 correspondence on the dissociation curve with a reliable pleth",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p29, p31, p32, p40, p41, p43",
+   "flags": [],
+   "topic": "Reading SpO2 against the dissociation curve"
+  },
+  {
+   "id": "S2-W16-08",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Thick, tenacious mucus calls for a drug acting on airway secretions (mucolytic).",
+    "Only oral dosing is possible, which excludes nebulised acetylcysteine and leaves oral bromhexine for horses."
+   ],
+   "stem": "A 15-year-old Shire gelding with chronic airway disease has thick, tenacious tracheal mucus seen on endoscopy. The farm has no nebuliser, and the gelding resists any mask, so the owner can only give medication in feed. The clinician wants a drug to help clear the airway secretions. Which drug fits?",
+   "options": [
+    "Bromhexine",
+    "Acetylcysteine",
+    "Butorphanol",
+    "Clenbuterol",
+    "Fluticasone"
+   ],
+   "why": "Thick mucus that the horse cannot clear makes airway secretions the therapeutic target, alongside the other slide targets of cough, inflammation, and bronchoconstriction. The slides list two mucus-targeting drugs: acetylcysteine (horses, dogs, cats), given per inhalation by nebulisation, and bromhexine (horses), given orally, which increases the production of serous mucus. Because only in-feed medication is possible, bromhexine fits. The slides show the mucociliary escalator as the clearance route these drugs support.",
+   "wrong": [
+    "Acetylcysteine is the other mucolytic on the slides and is used in horses, hydrolysing disulphide bonds in mucin. It is given by nebulisation, which is not possible on this farm.",
+    "Butorphanol acts on the cough reflex as an opioid agonist. Suppressing cough would hinder clearance of thick secretions rather than help it.",
+    "Clenbuterol can be given orally to horses, so the route fits. It is a beta2-agonist bronchodilator and does not act on mucus.",
+    "Fluticasone manages airway inflammation in equine asthma. It is given by inhalation and is not a mucolytic."
+   ],
+   "concept": "oral mucolytic choice in horses by route",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p23, p29, p33, p39, p40",
+   "flags": [
+    "Codeine label beside the mucolytic list (p40) is unclear and is not used."
+   ],
+   "topic": "Choosing a mucolytic by route"
+  },
+  {
+   "id": "S2-W16-09",
+   "exam": "W",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Coughing that stops as soon as a bronchodilator relieves the wheezing, with no anti-inflammatory given, no recent infection, and little mucus, means bronchoconstriction itself was triggering the cough.",
+    "The slides state that irritant receptors in the bronchial epithelium are activated by surface deformation and that bronchoconstriction triggers cough, so the cough came from irritant receptor stimulation."
+   ],
+   "stem": "A 10-year-old Haflinger mare with equine asthma has a bout of wheezing and repeated coughing. Endoscopy last week showed little mucus, a tracheal wash grew no organisms, and no new horses have joined the barn. Within 20 minutes of intravenous clenbuterol, the wheezing stops and the coughing stops with it, before any anti-inflammatory drug is given. Which mechanism was driving the cough?",
+   "options": [
+    "Irritant receptor stimulation",
+    "Viral epithelial injury",
+    "Mucus hypersecretion",
+    "Eosinophil granule damage",
+    "Alveolar macrophage activation"
+   ],
+   "why": "The cough stopped as soon as the bronchodilator relieved the bronchoconstriction, so the narrowing itself was the trigger. The slides explain that cough removes material from the trachea and large bronchi and is started by irritant receptors in the bronchial epithelium, which are activated by surface deformation, have their sensitivity increased by inflammation, and respond to bronchoconstriction. Clenbuterol is one of the beta2-agonists listed for IV or oral use, and it relaxes bronchial smooth muscle by receptor stimulation. Nothing in this short time frame changed inflammation, infection, or mucus.",
+   "wrong": [
+    "Viral injury makes the airway epithelium hyper-responsive, so it is a real cause of persistent cough. No new horses have joined the barn, and a bronchodilator would not reverse epithelial injury within 20 minutes.",
+    "Mucus hypersecretion is a listed protective response that leads to coughing to clear secretions. Endoscopy found little mucus, and clenbuterol does not act on mucus.",
+    "Eosinophil granule proteins damage the airway lining in allergic airway disease. That tissue damage would not resolve within 20 minutes of a bronchodilator with no anti-inflammatory drug given.",
+    "Alveolar macrophages are the first line of defense in the alveoli and present antigen to lymphoid tissue. They act deep in the lung, not on the bronchial irritant receptors that start a cough."
+   ],
+   "concept": "bronchoconstriction triggering cough through bronchial irritant receptors",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p8, p11, p17, p23; Respiratory drugs Lesson 96 In Class Presentation.pdf p31, p32, p33",
+   "flags": [
+    "The 20-minute time frame and barn history are outside, non-deciding details."
+   ],
+   "topic": "Bronchoconstriction as a cough trigger"
+  },
+  {
+   "id": "S2-W16-10",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Excluding the opioid agonists and the sodium channel blocker leaves maropitant, whose cough reflex action is neurokinin-1 receptor antagonism."
+   ],
+   "stem": "A 10-year-old cat with mild allergic airway disease has frequent dry coughing fits that the clinician classifies as a nuisance cough. The clinician wants to suppress the cough reflex but avoid both opioids and sodium channel blockers. Which receptor action should the chosen drug have?",
+   "options": [
+    "Neurokinin-1 antagonism",
+    "Opioid agonism",
+    "Sodium channel blockade",
+    "Beta2 agonism",
+    "Muscarinic M3 antagonism"
+   ],
+   "why": "Nuisance cough, such as cough from mild allergic airway disease, is the type for which the slides indicate cough suppression. The cough reflex targets are opioid receptor agonists (hydrocodone, codeine, butorphanol), sodium channel blockers (lidocaine), and a neurokinin-1 receptor antagonist (maropitant). With the first two groups excluded, the remaining option is maropitant, which acts by neurokinin-1 receptor antagonism.",
+   "wrong": [
+    "Opioid agonism is the most familiar antitussive action. The clinician has ruled out opioids such as codeine, hydrocodone, and butorphanol.",
+    "Sodium channel blockade is a listed cough reflex target. It is the action of lidocaine, which the clinician has ruled out.",
+    "Beta2 agonism relaxes bronchial smooth muscle, so it helps breathing in airway disease. It is the action of bronchodilators such as terbutaline, not a cough reflex drug.",
+    "Muscarinic antagonism acts on bronchial smooth muscle receptors and causes relaxation. It is the action of atropine and ipratropium, not maropitant."
+   ],
+   "concept": "maropitant neurokinin-1 antagonism on the cough reflex",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p20, p23, p31",
+   "flags": [],
+   "topic": "How maropitant suppresses cough"
+  },
+  {
+   "id": "S2-W16-11",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Maropitant has already failed, and the cough reflex drug the slides pair with bronchoalveolar lavage is the sodium channel blocker lidocaine."
+   ],
+   "stem": "A 7-year-old dog is scheduled for bronchoalveolar lavage to investigate a chronic cough. During a previous airway sampling attempt, violent coughing made the procedure impossible, even though the dog was already receiving maropitant. The clinician wants to block the cough reflex locally for this procedure. Which drug fits?",
+   "options": [
+    "Lidocaine",
+    "Maropitant",
+    "Butorphanol",
+    "Hydrocodone",
+    "Acetylcysteine"
+   ],
+   "why": "The slides group cough reflex drugs into a neurokinin-1 receptor antagonist (maropitant), opioid receptor agonists (hydrocodone, codeine, butorphanol), and sodium channel blockers (lidocaine), and lidocaine is the one shown with bronchoalveolar lavage. Maropitant already failed in this dog. Blocking sodium channels on the cough reflex pathway is why lidocaine suits this procedure.",
+   "wrong": [
+    "Maropitant is a cough reflex drug acting on neurokinin-1 receptors, which makes it tempting. This dog was already receiving it when coughing stopped the last attempt.",
+    "Butorphanol is an opioid agonist cough suppressant for nuisance cough. The slides pair bronchoalveolar lavage with the sodium channel blocker, not with the opioids.",
+    "Hydrocodone is another opioid cough suppressant. It is not the drug the slides place alongside bronchoalveolar lavage.",
+    "Acetylcysteine is an airway drug that thins mucus. It is a mucolytic, not a cough reflex drug, and would not prevent coughing during the procedure."
+   ],
+   "concept": "lidocaine for cough control during bronchoalveolar lavage",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p23, p40",
+   "flags": [
+    "Concept area (cough reflex drugs) overlaps ledger item M3-W16-08 (butorphanol for nuisance cough); this item tests drug choice for a procedure."
+   ],
+   "topic": "Cough control for bronchoalveolar lavage"
+  },
+  {
+   "id": "S2-W16-12",
+   "exam": "W",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "steps": [
+    "Lungworms and nasal bots are parasitic causes, so the matching preventive measure from the slide list is parasite control."
+   ],
+   "stem": "A sheep flock has several coughing yearlings with weight loss each autumn. Fecal testing finds lungworm larvae, and nasal bots are seen in some ewes at shearing. The farmer wants to reduce the problem next year rather than treat each case. Which preventive measure targets these causes?",
+   "options": [
+    "Parasite control program",
+    "Respiratory vaccination program",
+    "Barn ventilation program",
+    "Cough suppressant program",
+    "Inhaled glucocorticoid program"
+   ],
+   "why": "Lungworms and nasal bots are the respiratory parasites the slides list for small ruminants. The slide prevention list for respiratory disease includes vaccinations, ventilation, stress reduction, parasite control, and avoiding smoke, dust, or crowded housing, and only parasite control addresses a parasitic cause. Matching prevention to the cause follows the slide take-home message that therapy is based on the pathophysiology of the disease.",
+   "wrong": [
+    "Vaccination is on the prevention list, so it is the closest neighbor. The causes here are parasites, which the slides pair with parasite control.",
+    "Ventilation is a listed preventive measure for respiratory disease. It improves housing air but does not remove parasites from the flock.",
+    "Cough suppression treats a nuisance cough. It neither prevents disease nor addresses lungworms or nasal bots.",
+    "Glucocorticoids manage airway inflammation in diseases such as asthma. They treat inflammation and do not prevent parasitic infection."
+   ],
+   "concept": "parasite control to prevent lungworm and nasal bot disease in small ruminants",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p6, p7, p41",
+   "flags": [
+    "Fecal detection of lungworm larvae and autumn timing are outside, non-deciding details."
+   ],
+   "topic": "Preventing parasitic respiratory disease in sheep"
+  },
+  {
+   "id": "S2-W16-13",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Telling metabolic from respiratory imbalance needs pH and HCO3-, which come only from blood gas analysis (pH measured, bicarbonate calculated)."
+   ],
+   "stem": "A 4-year-old dog with severe diarrhea is weak and breathing rapidly. The clinician wants to know whether the rapid breathing is compensating for a metabolic acid-base disturbance, and needs the blood pH and bicarbonate. Which diagnostic test provides these values?",
+   "options": [
+    "Blood gas analysis",
+    "End-tidal capnography",
+    "Pulse oximetry",
+    "Thoracic radiography",
+    "Plethysmography"
+   ],
+   "why": "The slides state that blood gas analysis measures pH, PO2, and PCO2, and calculates bicarbonate, base excess, and hemoglobin saturation from them. It evaluates oxygenation and ventilation and provides acid-base information from arterial or venous blood. The analyzer uses electrodes that generate electrical signals proportional to the gas concentrations and pH.",
+   "wrong": [
+    "End-tidal capnography reflects exhaled CO2 and estimates PaCO2, so it overlaps with part of the request. It cannot measure blood pH or calculate bicarbonate and base excess.",
+    "Pulse oximetry is non-invasive and gives hemoglobin saturation and pulse rate. It does not measure pH or CO2.",
+    "Chest radiographs are a listed diagnostic tool for respiratory disease. They image the thorax and give no blood values.",
+    "Plethysmography records volume changes from blood flow at the probe site. It indicates perfusion, not acid-base status."
+   ],
+   "concept": "blood gas analysis as the test for acid-base values",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p8, p40, p50, p52; Respiratory drugs Lesson 96 In Class Presentation.pdf p7",
+   "flags": [
+    "Diarrhea as a cause of acid-base disturbance is an outside, non-deciding detail."
+   ],
+   "topic": "Which test gives acid-base values"
+  },
+  {
+   "id": "S2-W16-14",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "A PaO2 of 52 mmHg on room air is below 60 mmHg, the slide cutoff for severe hypoxemia."
+   ],
+   "stem": "A 6-year-old dog is recovering from thoracic surgery and breathing room air. On day 1 an arterial sample showed PaO2 88 mmHg. On day 2 a repeat arterial sample shows PaO2 52 mmHg (reference 80 to 105) and PaCO2 39 mmHg (32 to 43). How is the day 2 oxygenation status classified?",
+   "options": [
+    "Severe hypoxemia",
+    "Normoxemia",
+    "Hypercapnia",
+    "Hypocapnia",
+    "Alveolar hypoventilation"
+   ],
+   "why": "The slides classify PaO2 below 90 mmHg as hypoxemia and below 60 mmHg as severe hypoxemia, with about 100 mmHg expected in dogs breathing room air. The day 2 value of 52 mmHg is below 60 mmHg, so it is severe hypoxemia. The day 1 value of 88 mmHg was already hypoxemic but not severe, showing a worsening trend. PaO2 reflects the lungs' ability to oxygenate blood, and the sample must be arterial.",
+   "wrong": [
+    "Normoxemia is a PaO2 around 100 mmHg on room air. A value of 52 mmHg is far below that and below the 60 mmHg severe cutoff.",
+    "Hypercapnia describes increased CO2, not oxygenation. A PaCO2 of 39 mmHg is within the dog reference range.",
+    "Hypocapnia describes low CO2, not oxygenation. The PaCO2 here is normal.",
+    "Alveolar hypoventilation raises PaCO2, because PaCO2 is inversely proportional to alveolar ventilation. A PaCO2 of 39 mmHg is normal, so ventilation is adequate and the problem is oxygenation."
+   ],
+   "concept": "PaO2 cutoffs for hypoxemia and severe hypoxemia",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p29, p51, p54",
+   "flags": [],
+   "topic": "Classifying hypoxemia"
+  },
+  {
+   "id": "S2-W16-15",
+   "exam": "W",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 1,
+   "steps": [],
+   "stem": "An alpaca is anesthetized in the field with a small handheld monitor that displays only an end-tidal CO2 number and respiratory rate, without any waveform. What is this type of monitoring called?",
+   "options": [
+    "Capnometry",
+    "Capnography",
+    "Pulse oximetry",
+    "Plethysmography",
+    "Blood gas analysis"
+   ],
+   "why": "The slides define capnometry as real-time information on respiratory rate, end-tidal CO2, and inspired CO2 shown only as a number. Capnography adds the graphical waveform of CO2 throughout the respiratory cycle (the capnogram). A device with numbers but no waveform is therefore performing capnometry.",
+   "wrong": [
+    "Capnography also measures end-tidal CO2, so it is the closest neighbor. It shows both the number and the waveform, and this device has no waveform.",
+    "Pulse oximetry is the other common anesthetic monitor. It measures hemoglobin saturation, not CO2.",
+    "Plethysmography produces a blood flow waveform at the pulse oximeter probe. It does not measure exhaled CO2.",
+    "Blood gas analysis measures PCO2 in a blood sample. It is not a continuous measurement of exhaled gas."
+   ],
+   "concept": "capnometry versus capnography",
+   "disc": "Respiratory",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p9, p50",
+   "flags": [
+    "Alpaca species and field setting are outside, non-deciding details."
+   ],
+   "topic": "Capnometry versus capnography"
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Capnometry",
+   "def": "Real-time display of respiratory rate, end-tidal CO2, and inspired CO2 as numbers only."
+  },
+  {
+   "term": "Capnography",
+   "def": "Continuous measurement of CO2 shown as both a number and a waveform (the capnogram)."
+  },
+  {
+   "term": "EtCO2 (end-tidal CO2)",
+   "def": "CO2 at the end of expiration; an estimate of PaCO2, normally 35 to 45 mmHg in dogs and 32 to 37 mmHg in cats."
+  },
+  {
+   "term": "FiCO2",
+   "def": "Inspired fraction of CO2; should be near 0, and a value above 0 means rebreathing of CO2."
+  },
+  {
+   "term": "Curare cleft",
+   "def": "A notch in the capnogram plateau from spontaneous breathing during mechanical ventilation."
+  },
+  {
+   "term": "SpO2",
+   "def": "Oxygen saturation of hemoglobin measured non-invasively by pulse oximetry using red and infrared light."
+  },
+  {
+   "term": "PaO2",
+   "def": "Partial pressure of oxygen dissolved in arterial plasma; reflects the lungs' ability to oxygenate blood (below 90 mmHg hypoxemia, below 60 mmHg severe)."
+  },
+  {
+   "term": "Oxyhemoglobin dissociation curve",
+   "def": "Sigmoid curve linking PaO2 to SaO2: steep up to 60 mmHg (85 to 90%), flat from about 80 mmHg (93%)."
+  },
+  {
+   "term": "Plethysmography (pleth)",
+   "def": "Waveform of pulsatile blood flow at the probe site; small and poorly defined in low perfusion states."
+  },
+  {
+   "term": "Methemoglobin",
+   "def": "Hemoglobin with ferric iron (Fe3+) that cannot carry oxygen, giving chocolate-brown blood."
+  },
+  {
+   "term": "Purposeful cough",
+   "def": "Beneficial cough that expels material (e.g., bacterial pneumonia); treat the underlying problem."
+  },
+  {
+   "term": "Nuisance cough",
+   "def": "Unnecessarily triggered cough (e.g., chronic bronchitis) for which cough suppression is indicated."
+  },
+  {
+   "term": "Mucociliary escalator",
+   "def": "Ciliated epithelium carrying mucus-trapped particles to the pharynx, where they are swallowed."
+  },
+  {
+   "term": "Inertial impaction",
+   "def": "Deposition of particles over 5 micrometers at the corners of the larger airways."
+  },
+  {
+   "term": "Obstructive lung disease",
+   "def": "Airway narrowing with expiratory difficulty, increased residual volume, and decreased vital capacity."
+  },
+  {
+   "term": "Restrictive lung disease",
+   "def": "Lungs cannot fully expand (decreased compliance), with inspiratory difficulty and decreased total lung capacity."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W16: Assessment of Respiratory Function",
+    "questions": [
+     {
+      "q": "Why can an anesthetized patient have a normal SpO2 while it is hypoventilating?",
+      "hint": "Separate oxygenation from ventilation: which monitor reports each one?",
+      "strong": "A strong answer includes that pulse oximetry measures only hemoglobin saturation (SpO2), not CO2, so it reports oxygenation, while ventilation is reflected by PaCO2 and EtCO2. On oxygen-enriched gas PaO2 can reach about 500 mmHg, so saturation stays high even while CO2 accumulates; in the slide scenario a dog with RR 5, EtCO2 60 and PaCO2 62 mmHg still had SpO2 98% (from the slides).",
+      "push": "If this patient were breathing room air instead of 100% oxygen, would SpO2 stay normal for as long, and why?"
+     },
+     {
+      "q": "Why does the SpO2 stay high on 100% oxygen until PaO2 falls below about 60 mmHg?",
+      "hint": "Picture the shape of the oxyhemoglobin dissociation curve above and below 60 mmHg.",
+      "strong": "A strong answer includes that the curve is sigmoid: steep up to a PaO2 of 60 mmHg (SaO2 about 85 to 90%) and flat from about 80 mmHg (SaO2 about 93%). On 100% oxygen PaO2 can reach about 500 mmHg, and at PaO2 above 100 mmHg large changes do not cause discernible changes in SpO2, so SpO2 stays high until PaO2 falls below 60 mmHg (from the slides).",
+      "push": "If PaO2 fell from 450 to 150 mmHg during surgery, which monitor would show it, and which would not?"
+     },
+     {
+      "q": "What would you do next if the pulse oximeter shows a small, poorly defined pleth waveform in a cold, hypotensive patient?",
+      "hint": "What does a small, poorly defined pleth tell you about the reading itself, not just the patient?",
+      "strong": "A strong answer includes that a small, poorly defined pleth signals low perfusion at the probe site (hypotension, shock, vasoconstriction such as dexmedetomidine, hypothermia), so the SpO2 is unreliable and should not be trusted. The slides list low perfusion among erroneous measurements and state that clearly defined waveforms make for more accurate readings; oxygenation is then confirmed with an arterial blood gas because PaO2 needs an arterial sample (from the slides).",
+      "push": "Which other listed causes of erroneous SpO2 readings could you check at the probe site before blaming the patient?"
+     },
+     {
+      "q": "How would you tell CO2 rebreathing from cardiovascular collapse by looking only at the capnogram and FiCO2?",
+      "hint": "Look at the baseline and at the waveform heights over successive breaths.",
+      "strong": "A strong answer includes that rebreathing shows waveforms that do not return to baseline with FiCO2 above 0, whereas cardiovascular collapse shows progressively shorter waveforms with a falling EtCO2 as less CO2 is eliminated, while the baseline stays at 0. In the slide examples, rebreathing showed ET 51 with FI 7, and collapse showed ET 6 with FI 0 (from the slides).",
+      "push": "How would you tell cardiovascular collapse from hyperventilation, since both lower EtCO2?"
+     }
+    ]
+   },
+   {
+    "lec": "W16: Lesson 96 Respiratory Drugs",
+    "questions": [
+     {
+      "q": "Why should a purposeful cough in bacterial pneumonia not be suppressed?",
+      "hint": "Recall the three cough types and what each is for.",
+      "strong": "A strong answer includes that a purposeful cough is beneficial: it expels material and air from the airways, such as purulent material in bacterial pneumonia or an inhaled foreign body, and helps eliminate the underlying problem. The slide treatment is to treat the underlying problem; suppression is reserved for a nuisance cough (from the slides).",
+      "push": "How does the treatment of a warning cough, such as one from pulmonary edema, differ from both of the other types?"
+     },
+     {
+      "q": "How would knowing whether one or several bacteria were isolated change your antibiotic choice?",
+      "hint": "Follow the bacterial treatment flowchart from its first question.",
+      "strong": "A strong answer includes that the flowchart first asks whether the cause is known: a single bacterial isolate leads to a small spectrum antibiotic, while multiple isolates or an unknown cause lead to a broad spectrum antibiotic. The next step asks where the infection is located, which decides whether a large or small volume of distribution is needed (from the slides).",
+      "push": "Bovine respiratory disease complex is caused by mixed bacterial infections; which branch of the flowchart does it follow?"
+     },
+     {
+      "q": "Why is treating asthma in horses and cats not a one-drug approach?",
+      "hint": "List the separate pathophysiological consequences of asthma, then match a drug group to each.",
+      "strong": "A strong answer includes that asthma involves several targets at once: inflammation (glucocorticoids such as prednisolone or dexamethasone orally, or fluticasone and beclomethasone by inhalation) and bronchoconstriction (beta2-agonists, muscarinic antagonists, theophylline), with mucus a further target. The slides' take-home message is that therapy is based on pathophysiology, and asthma treatment is not a one-drug wonder (from the slides).",
+      "push": "Which adverse effects would you monitor for with each bronchodilator group in a horse?"
+     },
+     {
+      "q": "How do acetylcysteine and bromhexine differ in the way they help clear airway secretions?",
+      "hint": "Compare what each drug does to mucus and how each is given.",
+      "strong": "A strong answer includes that acetylcysteine (horses, dogs, cats) hydrolyses disulphide bonds within mucin and is given per inhalation by nebulisation, while bromhexine (horses) increases the production of serous mucus and increases lysosomal activity, and is given orally (from the slides).",
+      "push": "How does a mucolytic support the mucociliary escalator, and why would suppressing cough work against it?"
+     }
+    ]
+   },
+   {
+    "lec": "W16: Non-Respiratory Functions of the Lung",
+    "questions": [
+     {
+      "q": "Why do large and very small particles deposit in different parts of the respiratory tract?",
+      "hint": "Match each size range to the deposition mechanism named on the slide.",
+      "strong": "A strong answer includes that particles over 5 micrometers deposit at the corners of the larger airways by inertial impaction, particles of 0.5 to 5 micrometers settle against the walls of smaller airways by gravitational settlement, and particles under 0.1 micrometers reach small airways and alveoli by diffusion or are exhaled again (from the slides; the slide text and figure differ for the 0.1 to 0.5 micrometer range).",
+      "push": "Why are soot and cigarette smoke particles moved into the interstitium, and what does chronic exposure do to the escalator?"
+     },
+     {
+      "q": "Why does ammonia at low concentration irritate the nose while nitrogen dioxide reaches the alveoli?",
+      "hint": "Think about solubility and concentration together.",
+      "strong": "A strong answer includes that highly soluble gases in low concentration (sulfur dioxide, chloride, ammonia) dissolve in the upper airways (nose, pharynx) causing irritation, while less soluble gases such as nitrogen dioxide, or soluble gases in high concentration, penetrate deeper and may reach the alveoli (from the slides).",
+      "push": "Which protective mechanisms do these irritants stimulate, and which would you expect from upper versus lower airway exposure?"
+     },
+     {
+      "q": "Why is the lung well placed to clear or convert substances in the blood?",
+      "hint": "Where does all the blood returning from the systemic circulation go first?",
+      "strong": "A strong answer includes that all blood returning from the systemic circulation flows through the lung, and its large capillary bed is ideal for cleansing blood of agents released by other tissues. Serotonin is cleared almost totally, norepinephrine partially, acetylcholine, epinephrine and histamine are not removed, bradykinin is inactivated by angiotensin-converting enzyme, angiotensin I is converted to angiotensin II, and most prostaglandins are degraded (from the slides).",
+      "push": "Besides vasoactive substances, which exogenous toxic substances do the slides say the lung can remove from blood?"
+     },
+     {
+      "q": "Why does respiratory effort occur mainly during expiration in obstructive lung disease?",
+      "hint": "Think about what happens to airway diameter and pleural pressure when the animal forces air out.",
+      "strong": "A strong answer includes that narrowed, inflamed airways raise resistance; during forced expiration intrapleural pressure becomes positive and can exceed airway pressure, compressing or collapsing the airways (dynamic airway compression). Mucus and obstruction cause air trapping and hyperinflation, more effort is needed from expiratory muscles, and elastic recoil is less effective (from the slides).",
+      "push": "Why is intrapleural pressure protective at the start of passive expiration but harmful during forced expiration?"
+     },
+     {
+      "q": "How do the clinical signs of a restrictive lung disease differ from those of an obstructive one?",
+      "hint": "Ask which phase of breathing is difficult, and why the lung cannot fill.",
+      "strong": "A strong answer includes that restrictive disease is a small lung that cannot fully expand because compliance is decreased (or the chest wall is stiff, or muscles or nerves are damaged), giving inspiratory difficulty and a decreased total lung capacity. Obstructive disease gives expiratory difficulty, longer expiration, exercise intolerance, increased residual volume and decreased vital capacity (from the slides).",
+      "push": "Which of the listed restrictive causes would you expect in a cow with bloat, and why does it affect breathing?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "Stage 1: A 12-year-old pony stabled in a dusty barn has developed a chronic cough. Dust sampling in the barn shows particles of many sizes and a strong smell of ammonia near the bedding. Decide which exposures most likely reach the upper airways and which reach the deep lung, and explain your reasoning.",
+     "hint": "Sort by particle size and by gas solubility and concentration.",
+     "strong": "A strong answer includes that large particles (over 5 micrometers) are trapped in the upper and larger airways by inertial impaction, smaller particles settle in smaller airways, and the smallest can reach small airways and alveoli. Ammonia is highly soluble, so at low concentration it dissolves in the nose and pharynx, but at high concentration it can penetrate deeper. Protective responses include bronchospasm, mucus hypersecretion, cough, and sneeze (from the slides).",
+     "push": "Which environmental and housing changes from the prevention list would reduce both exposures?",
+     "guide": "Facilitator guide: The group should decide that the larger dust particles land in the upper and larger airways (inertial impaction over 5 micrometers), finer dust settles deeper (gravitational settlement 0.5 to 5 micrometers, diffusion under 0.1 micrometers), and ammonia depends on concentration: a highly soluble gas at low concentration dissolves in the nose and pharynx, while a strong ammonia smell may mean a high concentration that reaches deeper airways. They should name the protective mechanisms stimulated (bronchospasm, mucus hypersecretion, cough, sneeze). Steer away from the 0.1 to 0.5 micrometer range, which the slides do not define consistently."
+    },
+    {
+     "prompt": "Stage 2: The pony has prolonged, forceful expiration. Decide whether this pattern fits an obstructive or a restrictive disease, and predict the change in residual volume.",
+     "hint": "Which phase of breathing carries the effort, and what happens to the air left in the lung?",
+     "strong": "A strong answer includes that effort during expiration fits an obstructive disease caused by airway narrowing (asthma, bronchitis), with a longer expiratory time, exercise intolerance, increased residual volume, and decreased vital capacity because of air trapping (from the slides).",
+     "push": "What would the breathing pattern look like if this were a restrictive disease instead?",
+     "guide": "Facilitator guide: The group should decide the pattern is obstructive, because restrictive disease gives inspiratory difficulty while obstructive disease gives expiratory difficulty with prolonged expiration. They should predict an increased residual volume (with decreased vital capacity) from air trapping and hyperinflation. For the follow-up, they should explain that in forced expiration intrapleural pressure becomes positive and can exceed airway pressure, compressing the narrowed intrathoracic airways (dynamic airway compression)."
+    },
+    {
+     "prompt": "Stage 3: The clinician wants to reduce airway inflammation. Decide which drug group and route you would choose, and explain the mechanism.",
+     "hint": "Which drug group manages airway inflammation in horses, and which routes are listed?",
+     "strong": "A strong answer includes glucocorticoids for equine asthma: prednisolone or dexamethasone orally, or fluticasone and beclomethasone per inhalation. Steroids act at the top of the arachidonic acid cascade by inhibiting phospholipase A2, reducing both prostaglandin and leukotriene production (from the slides).",
+     "push": "If the pony will not tolerate an inhalation mask, which glucocorticoids remain options, and by which route?",
+     "guide": "Facilitator guide: The group should choose a glucocorticoid, the slide drug group for inflammation associated with inflammatory pulmonary disease in horses. Acceptable routes are oral prednisolone or dexamethasone, or inhaled fluticasone or beclomethasone; the decision should be justified by practicality for this pony. The mechanism from the inflammation slide is inhibition of phospholipase A2, upstream of both the cyclooxygenase (prostaglandin) and lipoxygenase (leukotriene) pathways. Remind the group that environmental change still matters, since asthma treatment is not one drug."
+    },
+    {
+     "prompt": "Stage 4: A bronchodilator is added, and two days later the pony is sweating, excited, and has a high heart rate. Decide which bronchodilator class most likely caused this and what you would do.",
+     "hint": "Check the adverse effect lists for each bronchodilator class against these signs.",
+     "strong": "A strong answer includes that excitement, increased heart rate, and sweating in horses are listed adverse effects of beta2-agonists (terbutaline, albuterol, clenbuterol), along with blood pressure drop, receptor down-regulation, and tocolytic effects. Muscarinic antagonists instead cause constipation and colic, tachycardia or arrhythmia, and pupil dilation; theophylline causes vomiting, cardiac stimulation, diuresis, and CNS excitation (from the slides).",
+     "push": "If you switched classes, which muscarinic antagonist is listed for inhalation in equine asthma, and what would you monitor for?",
+     "guide": "Facilitator guide: The group should identify a beta2-agonist (for example clenbuterol) as the likely cause, because sweating is listed specifically for horses and excitement with a raised heart rate are listed beta2 adverse effects. A reasonable decision is to stop or reduce the beta2-agonist and consider another bronchodilator class, such as inhaled ipratropium bromide (a muscarinic antagonist), while watching for colic and constipation. Theophylline is less suitable if the pony competes because of sports restrictions in horses. The slides do not give doses, so keep the discussion at the level of drug class."
+    },
+    {
+     "prompt": "Stage 5: Months later the pony is anesthetized for a dental procedure while breathing 100% oxygen. EtCO2 climbs steadily while FiCO2 stays at 0 and SpO2 remains high. Decide what is happening and what you would do.",
+     "hint": "Which value tells you about inspired CO2, and what does a high SpO2 actually measure?",
+     "strong": "A strong answer includes that rising EtCO2 with FiCO2 at 0 rules out rebreathing and points to hypoventilation (reduced tidal volume or rate) or increased metabolism; PaCO2 is inversely proportional to alveolar ventilation. SpO2 measures hemoglobin saturation, not ventilation, and stays high on 100% oxygen. Management is manual or mechanical ventilation, and PaCO2 above 60 mmHg is an indication for mechanical ventilation (from the slides).",
+     "push": "Which blood gas value would confirm your conclusion, and at what level would mechanical ventilation be indicated?",
+     "guide": "Facilitator guide: The group should decide the pony is hypoventilating: EtCO2 above 45 mmHg is hypercapnia, and an FiCO2 of 0 excludes rebreathing, so the most likely cause under anesthesia is reduced alveolar ventilation (increased metabolism is the other listed cause to consider). The action is manual or mechanical ventilation, ideally confirmed with an arterial blood gas showing raised PaCO2 (above 60 mmHg indicates mechanical ventilation). They should explain that a high SpO2 does not reassure about ventilation because pulse oximetry measures oxygen saturation only, and on oxygen-enriched gas PaO2 and SpO2 stay high even while CO2 rises."
+    }
+   ]
+  }
+ }
+}

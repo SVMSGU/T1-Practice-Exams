@@ -1,0 +1,932 @@
+{
+ "week": 10,
+ "lectures": [
+  {
+   "lec": "W10: Sensitivity and Specificity",
+   "file": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity.pdf",
+   "outcomes": [
+    "Distinguish between screening and diagnostic tests",
+    "Calculate the sensitivity, specificity, True Positive, True Negative, False Positive, False Negative of diagnostic tests",
+    "Explain relevance of sensitivity and specificity of diagnostic tests to clinical medicine and disease surveillance in populations",
+    "Given a scenario, determine what kind of test is best; a highly sensitive test or a highly specific test",
+    "Analyze the sensitivity and specificity of tests in different clinical scenarios"
+   ]
+  },
+  {
+   "lec": "W10: Immunodiagnostics I",
+   "file": "Immunodiagnostics I STUDENT copy.pdf",
+   "outcomes": [
+    "Recognize immunological principles of immunodiagnostic tests",
+    "Identify the uses, samples, reagents and examples of labels of some reagents of immunodiagnostic tests",
+    "Determine appropriate samples needed for a given immunodiagnostic test and appropriate positive and negative controls",
+    "Determine whether a given immunodiagnostic test is designed to detect antibody or antigen and interpret the results of immunodiagnostic tests",
+    "Recognize ELISA and lateral flow immunodiagnostic tests and interpret the results of these tests",
+    "Apply the immunologic principles of immunodiagnostic tests in disease case scenarios",
+    "Critically evaluate the results of immunodiagnostic tests in disease case scenarios"
+   ]
+  },
+  {
+   "lec": "W10: Immunodiagnostics II",
+   "file": "Immunodiagnostics II STUDENT copy.pdf",
+   "outcomes": [
+    "Recognize the principles of the immunoassay types commonly used in veterinary medicine: immunofluorescence, immunohistochemistry, Western blot, precipitation/immunodiffusion, agglutination, neutralization",
+    "Apply the immunologic principles of immunodiagnostic tests, the uses, samples needed, controls, key reagents, and whether the test detects antibodies or antigens in disease case scenarios",
+    "Critically evaluate the results of immunodiagnostic tests in disease case scenarios"
+   ]
+  },
+  {
+   "lec": "W10: Immunologic Disease Processes",
+   "file": "Immunologic disease in-class student copy.pdf",
+   "outcomes": [
+    "Explain the terms immune-mediated, inflammation, hypersensitivity, autoimmunity, immune deficiency",
+    "Describe how normal immune responses can cause disease",
+    "Discriminate among the immune mechanisms of the 4 types of hypersensitivities",
+    "Describe the immunological basis for autoimmunity",
+    "Distinguish between primary and secondary immunodeficiencies and autoimmunities"
+   ]
+  },
+  {
+   "lec": "W10: Vaccines Part 1",
+   "file": "Vaccines Student Copy Inclass.pdf",
+   "outcomes": [
+    "Distinguish among the properties of vaccine types, including expected immune responses generated and pros/cons of each",
+    "Explain DIVA vaccines, vaccine duration of immunity"
+   ]
+  },
+  {
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "file": "Student version Lesson 72 Viral Vaccines part 2.pdf",
+   "outcomes": [
+    "Review the concept of vaccination",
+    "Name the factors involved when designing a vaccination program and schedule to attain individual protection and herd immunity",
+    "Explain vaccines, boosters and why multiagent vaccines are useful",
+    "Establish who chooses the vaccine type (live attenuated, killed or recombinant) and what is considered to do so (patient, pathogen, risk assessment)",
+    "Determine who selects what vaccine (core/non-core), the application schedule and route for a specific vaccine",
+    "Explain the difference between vaccine efficacy and vaccine safety and the factors that affect them (adverse reaction vs side effect)"
+   ]
+  }
+ ],
+ "module": [
+  {
+   "id": "M2-W10-01",
+   "exam": "M",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Antibody ELISA testing of a whole herd of cows without clinical signs is screening, which prioritizes high sensitivity, so some positives may be false positives",
+    "Removing valuable cows is a culling decision that needs a highly specific confirmatory test; for Johne's disease the slides name fecal culture or PCR to confirm ELISA positives"
+   ],
+   "stem": "A 400-cow dairy herd joins a control program for Mycobacterium avium subspecies paratuberculosis. All adult cows, none with clinical signs, are tested with a serum antibody ELISA, and 18 cows test positive. The owner wants to send all 18 to slaughter this week to protect the herd, but several are high-producing cows. Which next step is most appropriate?",
+   "options": [
+    "Fecal culture",
+    "Immediate culling",
+    "Second screening round",
+    "Retesting of negative cows",
+    "Bulk milk screening"
+   ],
+   "why": "Herd ELISA testing of apparently healthy cows is screening, which prioritizes sensitivity and accepts some false positives, so a positive needs confirmation before an irreversible decision. The slides state that cattle screened for Johne's disease with ELISA have test positives confirmed by fecal culture or PCR, and that a highly specific test is used before culling to avoid loss of valuable animals.",
+   "wrong": [
+    "Culling now is tempting because the owner wants to protect the herd, but screening positives may be false positives and the slides call for a highly specific test before culling decisions.",
+    "A second round of the same sensitive screening test feels like a check, but it does not add the high specificity needed to rule in infection; confirmation uses a different, highly specific test.",
+    "Worrying about missed cases is reasonable, but negatives from a highly sensitive test can be trusted (SnNout), so the effort belongs on confirming the positives.",
+    "Bulk milk testing appears on the slides as a herd screening method (for brucellosis), so it screens the herd rather than confirming infection in individual cows."
+   ],
+   "concept": "confirming screening positives with a highly specific test before culling",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 11, 33, 34 to 36; Immunodiagnostics II STUDENT copy p. 5",
+   "flags": [
+    "Herd size and number of positives are invented, non-deciding details"
+   ]
+  },
+  {
+   "id": "M2-W10-02",
+   "exam": "M",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Specificity = TN / (TN + FP): 120 / (120 + 30) = 80%"
+   ],
+   "stem": "A diagnostic lab evaluates a new pen-side antigen test for influenza A virus in nasal swabs from pigs, using PCR as the reference standard. Of 50 PCR-positive pigs, 45 test positive. Of 150 PCR-negative pigs, 120 test negative. What is the specificity of the new test?",
+   "options": [
+    "80%",
+    "90%",
+    "60%",
+    "96%",
+    "82.5%"
+   ],
+   "why": "Specificity is the proportion of non-diseased animals (by the reference standard) that test negative, TN / (TN + FP). Here 120 of the 150 PCR-negative pigs tested negative and 30 were false positives, so specificity is 120 / 150 = 80%, matching the slide formula with the non-diseased animals (TN + FP) as the denominator.",
+   "wrong": [
+    "90% is tempting because it is a real property of this test, but it is the sensitivity (45 of 50 PCR-positive pigs), which uses diseased animals (TP + FN) as the denominator.",
+    "60% divides the 45 true positives by all 75 test-positive pigs, but specificity uses the PCR-negative animals (TN + FP) as its denominator.",
+    "96% divides the 120 true negatives by all 125 test-negative pigs, but the specificity denominator is every reference-negative pig (TN + FP), which includes the 30 false positives.",
+    "82.5% counts all correct results among the 200 pigs, mixing both groups instead of using only the non-diseased animals as specificity requires."
+   ],
+   "concept": "calculating specificity from a reference-standard comparison",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 15, 16, 24",
+   "flags": [
+    "Pig influenza antigen test is a hypothetical example; all counts are supplied in the stem"
+   ]
+  },
+  {
+   "id": "M2-W10-03",
+   "exam": "M",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Known viral antigen plus enzyme-labeled anti-horse IgG is an indirect ELISA, so color change means the mare's serum contains antibody to equine infectious anemia virus",
+    "Antibody usually indicates exposure only, but equine infectious anemia virus persists for life, so antibody-positive means current infection despite a normal exam",
+    "Infected carriers pose a transmission risk to other horses, so antibody-positive horses must be euthanized or permanently quarantined"
+   ],
+   "stem": "A 9-year-old Quarter Horse mare has a prepurchase exam with no history of illness and normal physical findings. Her serum is added to wells coated with known equine infectious anemia virus antigen, followed by enzyme-labeled anti-horse IgG and substrate; the wells change color, and controls react as expected. A sample 3 weeks later gives the same result. She shares pasture with 12 horses. Which action is most appropriate for this mare?",
+   "options": [
+    "Permanent quarantine",
+    "Return to pasture without restriction",
+    "Release after a falling convalescent titer",
+    "Retesting in 6 months",
+    "Temporary isolation for 30 days"
+   ],
+   "why": "Known antigen captured the mare's antibody and the enzyme-labeled anti-IgG produced color, an indirect ELISA positive for antibody to equine infectious anemia virus. For most pathogens antibody shows only past exposure, but the slides list this virus among pathogens where antibody indicates current, lifelong infection; because carriers pose a transmission risk, antibody-positive horses must be euthanized or permanently quarantined.",
+   "wrong": [
+    "Her normal exam suggests she is healthy, but EIAV carriers often never show disease and still pose a transmission risk to the 12 pasture mates.",
+    "Waiting for a falling titer treats this like a cleared infection, but EIAV is not cleared, so antibody persists with ongoing infection.",
+    "Retesting seems cautious, but two positive results with valid controls already establish infection, and the slides require quarantine or euthanasia of antibody-positive horses.",
+    "Short isolation fits a transient infection, but EIAV infection is lifelong, so a time-limited separation does not remove the transmission risk."
+   ],
+   "concept": "antibody detection indicating current infection for a persistent virus",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Immunodiagnostics I STUDENT copy pp. 10, 21, 23, 48, 49; Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity p. 52 (ELISA Coggins exists)",
+   "flags": [
+    "Pasture group size is an invented, non-deciding detail"
+   ]
+  },
+  {
+   "id": "M2-W10-04",
+   "exam": "M",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "The reagent is a labeled antibody applied directly to tissue; fluorescence that remains after washing means the reagent bound its antigen in the tissue"
+   ],
+   "stem": "A diagnostic lab receives brain tissue from a steer that died after neurologic signs. A section is covered with fluorochrome-labeled anti-rabies virus antibody, washed, and viewed under a fluorescent microscope. It glows bright green; a known negative control section shows no fluorescence. What does this result indicate?",
+   "options": [
+    "Viral antigen",
+    "Host antiviral antibody",
+    "Viral nucleic acid",
+    "Past exposure with clearance",
+    "Residual unbound reagent"
+   ],
+   "why": "In a direct fluorescent antibody test the known reagent is a labeled antibody to the antigen of interest, so retained fluorescence means the reagent bound antigen present in the section. The slides show that a positive rabies section fluoresces because the reagent antibody bound rabies virus in the brain tissue and was not washed away.",
+   "wrong": [
+    "Detecting host antibody is tempting because the reagent is an antibody, but finding antibody requires a known antigen as reagent, as in indirect tests.",
+    "Nucleic acid is detected by molecular tests such as PCR with primers, whereas immunodiagnostic tests detect proteins through antigen-antibody binding.",
+    "Past exposure is the interpretation of antibody detection; antigen detection shows the pathogen itself is present.",
+    "A wash failure could leave stray fluorescence, but the negative control section shows none, so the washing and reagent are working."
+   ],
+   "concept": "direct fluorescent antibody test detects antigen in tissue",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immunodiagnostics I STUDENT copy pp. 6, 32; Immunodiagnostics II STUDENT copy pp. 3, 5, 9",
+   "flags": [
+    "Cattle as a rabies host and the neurologic history are outside, non-deciding details"
+   ]
+  },
+  {
+   "id": "M2-W10-05",
+   "exam": "M",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Destruction of transfused RBCs within hours is a Type II (antibody-mediated cytotoxic) transfusion reaction",
+    "This is a first transfusion with no prior sensitization, so the antibodies must be natural anti-RBC antibodies, which pigs have"
+   ],
+   "stem": "A 2-year-old pet pot-bellied pig with severe blood loss from a hoof laceration receives its first whole blood transfusion from an unrelated pig without blood type matching. It has never received blood before. About 6 hours later the pig has pale mucous membranes, weakness, and a falling packed cell volume, with no further bleeding. Which mechanism best explains this reaction?",
+   "options": [
+    "Natural anti-RBC antibodies",
+    "Prior sensitization",
+    "IgE-armed mast cells",
+    "Circulating immune complexes",
+    "Antigen-specific Th1 cells"
+   ],
+   "why": "Recipient antibodies binding donor RBC antigens and destroying the transfused cells is a Type II reaction, with an effector phase of about 5 to 8 hours. The slides state that some species, including pigs, have natural anti-RBC antibodies and can react to a first mismatched transfusion, which fits a pig that was never transfused.",
+   "wrong": [
+    "Sensitization explains reactions in species without natural antibodies, but those animals react only to a later transfusion after antibodies form in about 7 to 10 days, and this pig was never transfused.",
+    "IgE on mast cells drives Type I reactions within about 30 minutes through histamine release, not destruction of transfused red cells.",
+    "Immune complexes cause Type III vasculitis with rash, proteinuria, or joint pain, not antibody binding directly to donor RBCs.",
+    "Th1 cells mediate Type IV reactions with a delayed onset of 24 to 72 hours and do not target transfused RBCs."
+   ],
+   "concept": "natural anti-RBC antibodies in first mismatched transfusion",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immunologic disease in-class student copy pp. 13, 26, 28",
+   "flags": [
+    "Hoof laceration and transfusion details are invented, non-deciding"
+   ]
+  },
+  {
+   "id": "M2-W10-06",
+   "exam": "M",
+   "lec": "W10: Vaccines Part 1",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "steps": [
+    "The field strain is intracellular, so protection needs cell-mediated immunity, which modified live vaccines elicit well and killed vaccines did not provide",
+    "To differentiate infected from vaccinated animals, the vaccine strain must lack the LPS antigens the surveillance test detects (DIVA, as with RB51)"
+   ],
+   "stem": "A beef herd in a Brucella abortus eradication area needs a vaccine for non-pregnant replacement heifers. The field strain is an intracellular bacterium, and the state surveillance test detects antibody to LPS antigens of the field strain. The producer wants strong protection and wants surveillance results to stay meaningful after vaccination. Which vaccine best fits these goals?",
+   "options": [
+    "Live strain lacking LPS O-side chains",
+    "Live strain with intact LPS O-side chains",
+    "Killed strain lacking LPS O-side chains",
+    "Killed strain with intact LPS O-side chains",
+    "Purified LPS antigen with adjuvant"
+   ],
+   "why": "An intracellular bacterium requires good cell-mediated immunity, so a modified live vaccine is the better choice, and the slides note a killed B. abortus vaccine did not work. RB51 is a DIVA vaccine because it lacks LPS O-side chains, so vaccinated cattle do not make antibodies to the antigens the surveillance test detects.",
+   "wrong": [
+    "A live strain with intact LPS would give good cell-mediated immunity, but vaccinated heifers would make antibody to the LPS antigens and test positive in surveillance.",
+    "Removing the LPS O-side chains solves the DIVA problem, but a killed vaccine stimulates weaker responses and a killed B. abortus vaccine did not work against this intracellular bacterium.",
+    "A killed strain fails on both goals: killed B. abortus vaccine did not work, and intact LPS would make vaccinated heifers test positive in surveillance.",
+    "A purified LPS vaccine would raise antibody to exactly the LPS antigens the surveillance test detects, and it lacks the whole live organism that gives good cell-mediated immunity."
+   ],
+   "concept": "choosing a DIVA modified live vaccine for an intracellular pathogen",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Vaccines Student Copy Inclass pp. 8, 19, 22, 26, 30, 31",
+   "flags": []
+  },
+  {
+   "id": "M2-W10-07",
+   "exam": "M",
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 1,
+   "steps": [],
+   "stem": "A clinic is writing a wellness protocol for adult indoor dogs that never board, travel, or visit parks. Which vaccine is recommended for every dog in this group regardless of lifestyle?",
+   "options": [
+    "Canine parvovirus",
+    "Bordetella",
+    "Lyme disease",
+    "Canine influenza",
+    "Rattlesnake toxoid"
+   ],
+   "why": "Core vaccines are recommended for all animals of a species regardless of lifestyle unless there is a medical reason not to vaccinate. The canine guideline slide lists parvovirus with distemper, adenovirus, and rabies as core vaccines for all dogs.",
+   "wrong": [
+    "Bordetella is listed as a lifestyle vaccine, and these dogs do not board or visit groomers or daycare.",
+    "Lyme disease vaccination is a non-core, lifestyle-based choice tied to tick exposure, which these dogs lack.",
+    "Canine influenza vaccine is listed among lifestyle vaccines, not core vaccines for every dog.",
+    "Rattlesnake toxoid is listed among lifestyle vaccines based on risk, not as a core vaccine."
+   ],
+   "concept": "core versus non-core vaccines in dogs",
+   "disc": "Virology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Student version Lesson 72 Viral Vaccines part 2 pp. 12, 14",
+   "flags": []
+  }
+ ],
+ "final": [
+  {
+   "id": "F-W10-01",
+   "exam": "F",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Shedding peaks early, so after more than 5 days of illness PCR or other pathogen detection is of little value",
+    "Antibody is not present early, so serology needs paired samples 2 to 3 weeks apart to show the response"
+   ],
+   "stem": "A 4-year-old Labrador retriever began coughing 2 days after a weekend dog show. Nine days after the cough began it is still coughing and eating normally. Several dogs from the same show have similar signs, and canine influenza virus is suspected. The owner wants the cause confirmed. Which sampling plan is most appropriate now?",
+   "options": [
+    "Paired sera 2 to 3 weeks apart",
+    "Nasal swab PCR today",
+    "Single serum antibody test today",
+    "Repeat nasal swab PCR in 2 weeks",
+    "Antigen test on a nasal swab today"
+   ],
+   "why": "With canine influenza, viral shedding peaks early in disease, so PCR is of little value once illness has lasted more than 5 days. Antibody is not present early, so serology may require paired samples 2 to 3 weeks apart, comparing acute and convalescent titers.",
+   "wrong": [
+    "PCR is preferred in the acute stage, but at 9 days of illness the dog is likely no longer shedding, so a negative would not rule out infection.",
+    "A single titer shows only exposure and cannot compare acute with convalescent values to show a recent response.",
+    "Waiting 2 more weeks moves PCR even further past the shedding period, when it is of little value.",
+    "Antigen detection shows the pathogen itself, which faces the same problem as PCR once shedding has ended."
+   ],
+   "concept": "timing of PCR versus paired serology in the course of infection",
+   "disc": "Virology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity p. 44; Immunodiagnostics I STUDENT copy pp. 22, 24",
+   "flags": [
+    "Dog show exposure is an invented, non-deciding detail; case kept distinct from the kennel cough after boarding slide scenario"
+   ]
+  },
+  {
+   "id": "F-W10-02",
+   "exam": "F",
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "An orphan that never nursed received no colostral maternal antibody, so there is no vaccine interference and vaccination can start earlier"
+   ],
+   "stem": "A shelter takes in a 3-week-old orphaned kitten that has never nursed from a queen. Other kittens in foster care that nursed normally will start their vaccine series on the standard schedule. How should this orphan's vaccination plan differ?",
+   "options": [
+    "Earlier start of the vaccine series",
+    "Later start of the vaccine series",
+    "Same schedule as nursing kittens",
+    "Single dose at adoption",
+    "Boosters omitted after the first dose"
+   ],
+   "why": "Maternal antibodies acquired through colostrum provide passive immunity but also interfere with vaccination, which shapes the standard kitten schedule. A kitten that never nursed lacks this interference, and the slides state that vaccination of orphan puppies and kittens starts earlier.",
+   "wrong": [
+    "A later start would suit a kitten with high maternal antibody, but this orphan has none, so delay only prolongs susceptibility.",
+    "The standard schedule is built around maternal antibody interference from colostrum, which this kitten never received.",
+    "A single dose only primes the immune system; a second dose or booster expands memory cells to keep protection above the protective threshold.",
+    "Boosters reactivate and expand memory cells for continued protection, so dropping them leaves the kitten underprotected."
+   ],
+   "concept": "maternal antibody interference and orphan vaccination timing",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Student version Lesson 72 Viral Vaccines part 2 pp. 10, 11",
+   "flags": [
+    "Kitten age is an invented, non-deciding detail"
+   ]
+  },
+  {
+   "id": "F-W10-03",
+   "exam": "F",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Measuring a vaccine response means detecting antibody, which requires a known antigen as the reagent, as in an indirect (antibody) ELISA"
+   ],
+   "stem": "A practitioner wants to confirm that a horse mounted an antibody response 4 weeks after West Nile virus vaccination. The lab prefers serology because isolating live West Nile virus requires a Biosafety Level 3 facility. Which test format fits this goal?",
+   "options": [
+    "Indirect ELISA with known viral antigen",
+    "Sandwich ELISA with anti-viral capture antibody",
+    "Direct ELISA with enzyme-labeled anti-viral antibody",
+    "PCR for viral nucleic acid",
+    "Direct fluorescent antibody test on tissue"
+   ],
+   "why": "Determining an immune response to vaccination is a use of antibody detection, and serology uses a known antigen as the reagent to capture antibody in the patient's serum. The indirect ELISA adds serum to known antigen, then an enzyme-tagged antibody against the patient's antibody, so color change means antibody is present.",
+   "wrong": [
+    "A sandwich (antigen capture) ELISA uses capture antibody to detect antigen, not the horse's antibody response.",
+    "A direct ELISA uses an enzyme-labeled antibody to detect antigen in the sample, so it cannot measure the vaccine response.",
+    "PCR detects nucleic acid of the pathogen, not the humoral immune response to the vaccine.",
+    "A direct fluorescent antibody test identifies antigen in tissue, so it does not measure serum antibody."
+   ],
+   "concept": "choosing an antibody-detecting ELISA to assess vaccine response",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Immunodiagnostics I STUDENT copy pp. 20, 27, 46, 48",
+   "flags": [
+    "Timing of 4 weeks after vaccination is an invented, non-deciding detail"
+   ]
+  },
+  {
+   "id": "F-W10-04",
+   "exam": "F",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Visible clumping when serum is mixed with known Brucella antigen means the serum contains antibody to Brucella (agglutination, Rose Bengal)",
+    "RB51 lacks the LPS O-side chains used in surveillance tests and does not induce antibody to them, so the positive reflects field-strain exposure, not vaccination"
+   ],
+   "stem": "A 4-year-old beef cow in a brucellosis eradication area aborts in late gestation. She was vaccinated with RB51 as a non-pregnant heifer. Her serum is mixed on a card with stained Brucella antigen; within minutes the mixture forms visible clumps, while the negative control stays smooth and evenly colored. What is the best interpretation of this result?",
+   "options": [
+    "Exposure to field-strain Brucella",
+    "Antibody response to RB51 vaccination",
+    "Circulating Brucella antigen in serum",
+    "Invalid run from reagent failure",
+    "Abortion caused by the vaccine strain"
+   ],
+   "why": "Clumping of a known antigen by serum is an agglutination reaction showing antibody to Brucella, as in the Rose Bengal test. Because RB51 lacks LPS O-side chains, vaccinated cattle do not make antibody to the antigens used in surveillance tests, so this result indicates exposure to the field strain.",
+   "wrong": [
+    "Antibody after vaccination is a common reason for a positive serologic test, but RB51 is a DIVA vaccine that does not induce antibody to the test antigens.",
+    "The test uses known antigen as the reagent, so clumping shows antibody in the serum rather than antigen.",
+    "Reagent failure would also affect the controls, but the negative control behaved as expected.",
+    "Vaccine strains can cause abortion, but she was vaccinated as a non-pregnant heifer, and the vaccine strain would not explain antibody to the field-strain test antigens."
+   ],
+   "concept": "interpreting Brucella agglutination in a DIVA-vaccinated cow",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immunodiagnostics II STUDENT copy pp. 34, 36; Vaccines Student Copy Inclass pp. 26, 30, 31; Immunodiagnostics I STUDENT copy p. 21",
+   "flags": [
+    "Card appearance (stained antigen, smooth negative control) adds outside detail; the meaning of agglutination is slide-stated"
+   ]
+  },
+  {
+   "id": "F-W10-05",
+   "exam": "F",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A skin reaction appearing about 48 hours after re-exposure to a topical drug, with none in the first hours, is a delayed Type IV hypersensitivity",
+    "Type IV is T cell-mediated: antigen-activated Th1 cells release IFN-gamma, which activates macrophages and causes inflammation"
+   ],
+   "stem": "A 3-year-old Nubian doe was treated with a topical antibiotic ointment for a wound 2 months ago without problems. The same ointment is now applied to a new leg wound. No skin change appears in the first hours, but 48 hours later the skin under the ointment is red, swollen, and thickened. Lesions resolve after the ointment is stopped. Which immune effector best explains these lesions?",
+   "options": [
+    "IFN-gamma-activated macrophages",
+    "IgE-armed mast cells",
+    "IgG bound to host skin cells",
+    "Immune complexes in vessel walls",
+    "Desmoglein-targeting autoantibodies"
+   ],
+   "why": "Onset 24 to 72 hours after re-exposure, triggered by a topical medication, fits Type IV delayed-type hypersensitivity, the mechanism of topical penicillin contact dermatitis on the slides. In Type IV, antigen-activated Th1 cells release IFN-gamma that activates macrophages, and lesions resolve after the drug is removed.",
+   "wrong": [
+    "Mast cells armed with IgE cause Type I reactions within about 30 minutes, but no change appeared in the first hours.",
+    "IgG binding host cells is Type II, with an effector phase of about 5 to 8 hours rather than 48 hours.",
+    "Immune complexes cause Type III vasculitis about 2 to 8 hours after exposure and are not the mechanism of contact dermatitis.",
+    "Autoantibodies to desmoglein cause pemphigus foliaceus, an autoimmune disease against self-antigen, whereas these lesions followed an external drug and resolved when it was stopped."
+   ],
+   "concept": "Type IV delayed hypersensitivity to a topical drug",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immunologic disease in-class student copy pp. 13, 14, 31, 34",
+   "flags": [
+    "Goat contact dermatitis case is invented; the timing and mechanism come from the slides"
+   ]
+  },
+  {
+   "id": "F-W10-06",
+   "exam": "F",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "An Arabian foal normal at birth (protected by maternal antibody) with fever, diarrhea, and recurrent severe infections from weeks 2 to 8, after adequate passive transfer and with normal neutrophil migration, points to SCID, a primary adaptive immunodeficiency",
+    "SCID results from a genetic defect in DNA rearrangement that prevents formation of functional antigen receptors, so no functional B or T cells form"
+   ],
+   "stem": "A 6-week-old Arabian foal was normal at birth, and serum IgG at 2 days of age was adequate. Since 3 weeks of age it has had fever, diarrhea, and recurrent respiratory infections that respond poorly to treatment. Neutrophils migrate into tissues normally, and testing for viral infections is negative. Which defect best explains this foal's condition?",
+   "options": [
+    "Faulty DNA rearrangement",
+    "Failure of passive transfer",
+    "Defective neutrophil adhesion",
+    "Viral loss of CD4+ T cells",
+    "Loss of immune self-regulation"
+   ],
+   "why": "Severe combined immunodeficiency in Arabian foals is a primary, genetic defect in DNA rearrangement that prevents functional antigen receptors, so foals have no functional B or T cells. Foals are normal at birth because maternal antibodies protect them, then develop fever, respiratory infections, and diarrhea at 2 to 8 weeks.",
+   "wrong": [
+    "Poor colostral protection could cause early infections, but serum IgG at 2 days was adequate, and it would not explain absent B and T cells.",
+    "Defective neutrophil adhesion is a primary innate deficiency (as in canine leukocyte adhesion deficiency), but this foal's neutrophils migrate normally.",
+    "Viral destruction of CD4+ T cells, as with FIV, is an acquired secondary deficiency, and viral testing in this foal is negative.",
+    "Loss of immune regulation is listed as a cause of autoimmunity, a response against self, not an absence of lymphocytes."
+   ],
+   "concept": "SCID in Arabian foals as a primary adaptive immunodeficiency",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immunologic disease in-class student copy pp. 33, 35 to 37; Immunodiagnostics II STUDENT copy p. 28",
+   "flags": [
+    "Serum IgG at 2 days links to failure of passive transfer testing (RID) in Immunodiagnostics II; used only as an exclusion clue",
+    "Negative viral testing is an outside, non-deciding exclusion detail"
+   ]
+  },
+  {
+   "id": "F-W10-07",
+   "exam": "F",
+   "lec": "W10: Vaccines Part 1",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 1,
+   "steps": [],
+   "stem": "A horse owner asks what the annual tetanus vaccine contains. The product is made from tetanus toxin that has been inactivated. Which vaccine type is this?",
+   "options": [
+    "Toxoid",
+    "Modified live",
+    "Killed whole organism",
+    "Protein subunit",
+    "Recombinant vectored"
+   ],
+   "why": "An inactivated toxin used as a vaccine is a toxoid. The slides use Clostridium tetani as the example: the tetanus toxin is inactivated and the host responds to the toxoid protein as foreign.",
+   "wrong": [
+    "Modified live vaccines contain an attenuated, replicating organism, not an inactivated toxin.",
+    "Killed vaccines contain the whole inactivated organism, whereas this product contains only the inactivated toxin.",
+    "Protein subunit vaccines use immunogenic proteins of the microbe, such as pili or OspA, rather than an inactivated toxin.",
+    "Recombinant vectored vaccines use a harmless living virus or bacterium to deliver pathogen genes, which this product does not contain."
+   ],
+   "concept": "toxoid vaccine identification",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Vaccines Student Copy Inclass pp. 9, 10; Student version Lesson 72 Viral Vaccines part 2 p. 16",
+   "flags": []
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W10: Sensitivity and Specificity",
+    "outcomes": [
+     "Distinguish between screening and diagnostic tests",
+     "Calculate the sensitivity, specificity, True Positive, True Negative, False Positive, False Negative of diagnostic tests",
+     "Explain relevance of sensitivity and specificity of diagnostic tests to clinical medicine and disease surveillance in populations",
+     "Given a scenario, determine what kind of test is best; a highly sensitive test or a highly specific test",
+     "Analyze the sensitivity and specificity of tests in different clinical scenarios"
+    ],
+    "questions": [
+     {
+      "q": "Why does a screening test in apparently healthy animals prioritize sensitivity, while a test used to confirm disease in a sick animal prioritizes specificity?",
+      "followup": "What is the main concern each type of test is trying to avoid?"
+     },
+     {
+      "q": "Why do false positives not enter the calculation of sensitivity?",
+      "followup": "Which group of animals forms the denominator for sensitivity, and which forms it for specificity?"
+     },
+     {
+      "q": "If a test is highly sensitive, why can you trust its negative results but not necessarily its positive results?",
+      "followup": "How would you explain SnNout and SpPin to a client in plain words?"
+     },
+     {
+      "q": "A herd screening test for a serious disease is positive in several cattle. What would you do next before culling any of them, and why?",
+      "followup": "What examples on the slides show a screening test followed by a confirmatory test?"
+     },
+     {
+      "q": "Why might PCR be the better test on day 2 of a viral respiratory illness but serology the better choice on day 10?",
+      "followup": "Why does serology often need two samples taken 2 to 3 weeks apart?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Immunodiagnostics I",
+    "outcomes": [
+     "Recognize immunological principles of immunodiagnostic tests",
+     "Identify the uses, samples, reagents and examples of labels of some reagents of immunodiagnostic tests",
+     "Determine appropriate samples needed for a given immunodiagnostic test and appropriate positive and negative controls",
+     "Determine whether a given immunodiagnostic test is designed to detect antibody or antigen and interpret the results of immunodiagnostic tests",
+     "Recognize ELISA and lateral flow immunodiagnostic tests and interpret the results of these tests",
+     "Apply the immunologic principles of immunodiagnostic tests in disease case scenarios",
+     "Critically evaluate the results of immunodiagnostic tests in disease case scenarios"
+    ],
+    "questions": [
+     {
+      "q": "Why does a positive antibody test usually tell you about exposure rather than current infection?",
+      "followup": "For which pathogens does antibody detection indicate current infection, and why?"
+     },
+     {
+      "q": "In any immunodiagnostic test, one component is known and one is unknown. How would you decide which is which for a given test?",
+      "followup": "In an indirect ELISA, what is the known reagent and what is the analyte?"
+     },
+     {
+      "q": "Why do reagent antibodies need a label, and what would happen if the label were missing?",
+      "followup": "What are the two main types of labels used, and how is each one read?"
+     },
+     {
+      "q": "Why is serology generally safer for laboratory staff than isolating the pathogen?",
+      "followup": "Which example on the slides requires a Biosafety Level 3 laboratory?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Immunodiagnostics II",
+    "outcomes": [
+     "Recognize the principles of the immunoassay types commonly used in veterinary medicine: immunofluorescence, immunohistochemistry, Western blot, precipitation/immunodiffusion, agglutination, neutralization",
+     "Apply the immunologic principles of immunodiagnostic tests, the uses, samples needed, controls, key reagents, and whether the test detects antibodies or antigens in disease case scenarios",
+     "Critically evaluate the results of immunodiagnostic tests in disease case scenarios"
+    ],
+    "questions": [
+     {
+      "q": "Why is the indirect immunofluorescence test brighter than the direct test?",
+      "followup": "What extra information can the indirect test give by using class-specific secondary antibodies?"
+     },
+     {
+      "q": "You need to show where a viral antigen sits within a fixed tissue section using a light microscope. Which test would you choose and why?",
+      "followup": "What does a grey-black DAB precipitate tell you in that test?"
+     },
+     {
+      "q": "Why does a precipitation reaction become visible only when antigen and antibody are in balanced proportions?",
+      "followup": "How do radial immunodiffusion and double immunodiffusion differ in what they report?"
+     },
+     {
+      "q": "A foal is 2 days old and you are concerned it did not get enough colostrum. Which immunodiffusion test would you request and why?",
+      "followup": "Is that test quantitative or qualitative?"
+     },
+     {
+      "q": "Why is the virus neutralization test considered a gold standard for measuring protective antibody?",
+      "followup": "How could it be used to assess a canine distemper vaccine?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Immunologic Disease Processes",
+    "outcomes": [
+     "Explain the terms immune-mediated, inflammation, hypersensitivity, autoimmunity, immune deficiency",
+     "Describe how normal immune responses can cause disease",
+     "Discriminate among the immune mechanisms of the 4 types of hypersensitivities",
+     "Describe the immunological basis for autoimmunity",
+     "Distinguish between primary and secondary immunodeficiencies and autoimmunities"
+    ],
+    "questions": [
+     {
+      "q": "How can a normal, protective immune response end up causing disease? Use the wet form of FIP as your example.",
+      "followup": "Which hypersensitivity type explains the effusions, and what happens in the vessel wall?"
+     },
+     {
+      "q": "Why does a Type I reaction appear within minutes after re-exposure but not after the first exposure?",
+      "followup": "What is bound to the mast cell before the allergen returns?"
+     },
+     {
+      "q": "Why can a cat or pig react to its first mismatched transfusion, while some other species react only to a later one?",
+      "followup": "How long does it take a sensitized animal to develop anti-RBC antibodies?"
+     },
+     {
+      "q": "How would the timing of a skin reaction help you separate Type I from Type IV hypersensitivity?",
+      "followup": "Which cells and cytokine drive the Type IV reaction?"
+     },
+     {
+      "q": "Why is SCID in Arabian foals classed as a primary immunodeficiency, while FIV causes a secondary one?",
+      "followup": "Why do SCID foals look normal for the first few weeks of life?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Vaccines Part 1",
+    "outcomes": [
+     "Distinguish among the properties of vaccine types, including expected immune responses generated and pros/cons of each",
+     "Explain DIVA vaccines, vaccine duration of immunity"
+    ],
+    "questions": [
+     {
+      "q": "Why does a modified live vaccine usually give stronger cell-mediated immunity than a killed vaccine?",
+      "followup": "Why does that matter for a pathogen that lives inside host cells?"
+     },
+     {
+      "q": "Why do killed and purified protein vaccines often need adjuvants?",
+      "followup": "How do depot, particulate, and immunostimulatory adjuvants each help?"
+     },
+     {
+      "q": "What would you check before giving a modified live vaccine to a pregnant or immunocompromised animal, and why?",
+      "followup": "Which risks of modified live vaccines are listed on the slides?"
+     },
+     {
+      "q": "How does a DIVA vaccine let a control program tell vaccinated cattle from exposed cattle?",
+      "followup": "What antigen does RB51 lack, and how does the surveillance test use that difference?"
+     },
+     {
+      "q": "Why can a canarypox-vectored rabies vaccine not cause rabies in a cat?",
+      "followup": "What part of the rabies virus does the vector carry, and what does the host cell do with it?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Lesson 72 Vaccines Part 2",
+    "outcomes": [
+     "Review the concept of vaccination",
+     "Name the factors involved when designing a vaccination program and schedule to attain individual protection and herd immunity",
+     "Explain vaccines, boosters and why multiagent vaccines are useful",
+     "Establish who chooses the vaccine type (live attenuated, killed or recombinant) and what is considered to do so (patient, pathogen, risk assessment)",
+     "Determine who selects what vaccine (core/non-core), the application schedule and route for a specific vaccine",
+     "Explain the difference between vaccine efficacy and vaccine safety and the factors that affect them (adverse reaction vs side effect)"
+    ],
+    "questions": [
+     {
+      "q": "Why are puppies and kittens vaccinated on a different schedule than adults?",
+      "followup": "How do maternal antibodies from colostrum interfere with vaccination, and what changes for an orphan?"
+     },
+     {
+      "q": "A vaccine has been chosen for a herd. Who decides its route and frequency, and why can you not simply switch the route?",
+      "followup": "What does the veterinarian consider when choosing the vaccine in the first place?"
+     },
+     {
+      "q": "How would you decide whether a problem after vaccination affects vaccine safety or vaccine efficacy?",
+      "followup": "Is a vaccine stored in a hot vehicle a safety problem or an efficacy problem?"
+     },
+     {
+      "q": "A vaccinated dog develops a cough after boarding. What would you tell the owner?",
+      "followup": "Why is protection from a multiagent kennel cough vaccine only partial?"
+     },
+     {
+      "q": "Why does vaccinating most of a population also protect unvaccinated animals?",
+      "followup": "How does R0 relate to the proportion of animals that must be vaccinated?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "The New Heifers",
+   "intro": "A beef producer in a region with a Brucella abortus eradication program plans to buy 40 replacement heifers from another farm and add them to her 200-cow herd. She asks your team to help her protect the herd while keeping the operation in good standing with the state program.",
+   "stages": [
+    {
+     "prompt": "Before the heifers arrive, she wants every one checked for exposure to Brucella. Would you choose a highly sensitive or a highly specific test for this first round, and why?",
+     "followup": "Which result from that test can you trust most, positive or negative?"
+    },
+    {
+     "prompt": "The screening test detects antibody. Two heifers test positive and the rest are negative. What does an antibody-positive result tell you, and what would you do next with these two heifers?",
+     "followup": "Why might a single negative antibody test not be enough to declare a heifer free of exposure?"
+    },
+    {
+     "prompt": "The lab runs a card agglutination test on the two heifers' serum along with positive and negative controls. Describe what a positive and a negative well would look like, and what each control proves about the run.",
+     "followup": "What is the known reagent in this test, and what is the unknown?"
+    },
+    {
+     "prompt": "The herd is cleared, and the producer now wants to vaccinate the remaining non-pregnant heifers against brucellosis. Which type of vaccine would you choose, and how will it affect future surveillance testing?",
+     "followup": "Why would a killed vaccine be a poor choice for this pathogen?"
+    },
+    {
+     "prompt": "During vaccination a farm worker accidentally injects a small amount of the modified live vaccine into his hand. What risks do you explain to him, and what does this case teach about handling modified live vaccines?",
+     "followup": "Why are modified live vaccines generally not given to pregnant animals?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Screening tests are used in apparently healthy animals or populations and prioritize high sensitivity; diagnostic tests are used in animals suspected of disease and prioritize high specificity (W10: Sensitivity and Specificity, p. 11)",
+  "Sensitivity = TP / (TP + FN), with diseased animals by the reference standard as the denominator; specificity = TN / (TN + FP), with non-diseased animals as the denominator (W10: Sensitivity and Specificity, p. 16)",
+  "Sensitivity and specificity are determined by comparing test results to a reference (gold) standard, for example tuberculin skin test versus postmortem lesions and culture of Mycobacterium bovis (W10: Sensitivity and Specificity, pp. 13 to 14)",
+  "Choice of cut-off for continuous analytes (glucose, total protein) affects false positives and false negatives (W10: Sensitivity and Specificity, p. 12)",
+  "High sensitivity: trust the negatives, rule out (SnNout); high specificity: trust the positives, rule in (SpPin) (W10: Sensitivity and Specificity, pp. 34 to 36)",
+  "Highly sensitive tests are used for blood donor screening (FeLV, FIV, Mycoplasma), pre-export testing, herd screening for TB and Johne's disease (caudal fold tuberculin test), avian influenza surveillance, BSE surveillance, and shelter intake screening (W10: Sensitivity and Specificity, pp. 28 to 29)",
+  "Highly specific tests confirm screening positives: FeLV ELISA positives confirmed by IFA or PCR; Johne's ELISA positives confirmed by fecal culture or PCR; used before culling for bovine TB or imposing quarantine (W10: Sensitivity and Specificity, p. 33)",
+  "Canine influenza: shedding occurs before clinical signs and peaks early; PCR preferred in the acute stage but of little value after 5 days of illness; serology may need paired samples 2 to 3 weeks apart (W10: Sensitivity and Specificity, p. 44)",
+  "Brucella abortus causes late-term abortion in cattle and bison and a systemic flu-like disease (undulant fever) and abortion in humans; reportable in the US (W10: Sensitivity and Specificity, p. 41; W10: Vaccines Part 1, p. 27)",
+  "FeLV p27 antigen capture ELISA: sensitivity 82%, specificity 95% (W10: Sensitivity and Specificity, p. 46)",
+  "Antibody detection indicates exposure (past or ongoing); antigen detection indicates presence of the pathogen (current infection); molecular tests detect nucleic acids (W10: Immunodiagnostics I, pp. 19, 25)",
+  "Antibody detection indicates current infection for persistent pathogens: EIAV, BLV, FIV, FeLV; EIAV antibody-positive horses must be euthanized or permanently quarantined (W10: Immunodiagnostics I, p. 23)",
+  "Healthy animals may test antibody-positive due to prior exposure or vaccination, for example routine screening of cattle for Brucella abortus (W10: Immunodiagnostics I, p. 21)",
+  "Antibody uses: acute versus convalescent titers, antibody class to distinguish primary versus memory responses, vaccine response, population exposure over time, autoimmune conditions (W10: Immunodiagnostics I, pp. 22, 27)",
+  "Isolating West Nile virus requires a BSL-3 laboratory; serology is generally safer because it detects the immune response (W10: Immunodiagnostics I, p. 20)",
+  "Samples for antibody detection: serum, CSF, joint fluid, body cavity fluids; for antigen: serum, whole blood, swabs, blood cells, tissue biopsies or postmortem samples (W10: Immunodiagnostics I, p. 29)",
+  "Diagnostic labs should run a known positive and a known negative control each time a test is done (W10: Immunodiagnostics I, p. 40)",
+  "Direct (sandwich or antigen capture) ELISA detects antigen; indirect ELISA detects antibody using known antigen and an enzyme-tagged secondary antibody (W10: Immunodiagnostics I, pp. 46, 48, 50)",
+  "Heartworm antigen capture ELISA: capture antibody, antigen in serum, wash, HRP-labeled detection antibody, substrate (W10: Immunodiagnostics I, p. 51)",
+  "Direct FA detects antigen in tissue (Mycobacterium avium subsp. paratuberculosis in feces, Dichelobacter nodosus, Listeria, clostridia); indirect FA measures serum antibody (Leishmania, Ehrlichia, Babesia, autoantigens) (W10: Immunodiagnostics II, pp. 5, 7)",
+  "Indirect immunofluorescence is brighter (several labeled secondary antibodies per primary) and can determine antibody class; FITC emits green light (W10: Immunodiagnostics II, pp. 3, 8)",
+  "IHC uses primary antibody, HRP-conjugated secondary antibody, and DAB substrate forming a grey-black precipitate; used for tumor typing (KIT/CD117 in canine mast cell tumors) and pathogens (coronavirus, Listeria, canine distemper virus) (W10: Immunodiagnostics II, pp. 10, 12)",
+  "Western blot: separation by gel electrophoresis, transfer to nitrocellulose, visualization; used to confirm glanders in horses and detect FIV proteins (W10: Immunodiagnostics II, pp. 13 to 14)",
+  "Radial immunodiffusion is the gold standard for measuring IgG in calves and foals to detect failure of passive transfer (W10: Immunodiagnostics II, p. 28)",
+  "Coggins (AGID, double immunodiffusion) is the official gold standard test for equine infectious anemia and detects EIA about 2 weeks after infection (W10: Immunodiagnostics II, p. 30)",
+  "Ascoli ring precipitation test detects heat-stable Bacillus anthracis antigens in skin or muscle (W10: Immunodiagnostics II, p. 26)",
+  "Rose Bengal agglutination test detects antibodies to Brucella spp.; agglutination is used for brucellosis, salmonellosis, leptospirosis, and blood typing (W10: Immunodiagnostics II, p. 34)",
+  "Virus neutralization is the gold standard for serological virus identification (BVDV, IBR, equine influenza) and assesses vaccine efficacy (canine distemper) (W10: Immunodiagnostics II, p. 39)",
+  "Wet FIP: strong Th2 response, immune complexes deposit on vascular endothelium, complement activation, vasculitis, effusions (Type III) (W10: Immunologic Disease Processes, pp. 10, 30)",
+  "Hypersensitivity effector timing: Type I ~30 min (IgE, mast cells), Type II ~5 to 8 h (IgG on host cells), Type III ~2 to 8 h (immune complexes), Type IV 24 to 72 h (Th1, CTLs, macrophages) (W10: Immunologic Disease Processes, p. 13)",
+  "Anaphylaxis: generalized mast cell degranulation, vasodilation, hypotension, increased vascular permeability, hypovolemia, bronchoconstriction (W10: Immunologic Disease Processes, p. 19)",
+  "Cats, pigs, and humans have natural anti-RBC antibodies and can react to a first mismatched transfusion; other species are sensitized and react to later transfusions after ~7 to 10 days (W10: Immunologic Disease Processes, p. 28)",
+  "Type III deposition sites: skin (rash), kidneys (proteinuria, glomerulonephritis), joints (arthritis) (W10: Immunologic Disease Processes, p. 29)",
+  "Pemphigus foliaceus in dogs: primary autoimmunity, autoantibodies against desmoglein; molecular mimicry causes secondary autoimmunity (W10: Immunologic Disease Processes, p. 34)",
+  "Canine leukocyte adhesion deficiency is a primary innate deficiency; FIV destroys CD4+ T cells, causing secondary immunodeficiency (W10: Immunologic Disease Processes, p. 35)",
+  "SCID in Arabian foals: DNA rearrangement defect, no functional B or T cells, normal at birth, signs at 2 to 8 weeks (W10: Immunologic Disease Processes, pp. 36 to 37)",
+  "Modified live vaccines give strong CMI and humoral responses, need no adjuvant, but may have residual virulence and are generally not given to pregnant animals; killed vaccines often need adjuvants and boosters (W10: Vaccines Part 1, pp. 19, 22, 26)",
+  "RB51 is a DIVA modified live vaccine lacking LPS O-side chains; surveillance tests detect antibody to field-strain LPS (W10: Vaccines Part 1, pp. 30 to 31)",
+  "Subunit examples: OspA protein for canine Lyme disease; DNA vaccine for West Nile virus in horses and H5N1 in poultry; canarypox-vectored rabies vaccine for cats; vaccinia-vectored oral rabies vaccine for raccoons (W10: Vaccines Part 1, pp. 33, 38)",
+  "Core dog vaccines: distemper, adenovirus, parvovirus, rabies (+/- parainfluenza); cattle respiratory core MLV 5-way (IBR, PI3, BRSV, BVD I and II); food animals have a vaccine withdrawal time (W10: Lesson 72 Vaccines Part 2, pp. 14, 17)"
+ ],
+ "offlimits": [
+  "Lateral flow test result strips and the meaning of the C (control) line: feedback slides are blank (Immunodiagnostics I STUDENT copy pp. 63 to 67)",
+  "Poll answers with no feedback shown: parvovirus antigen capture ELISA reagent and interpretation (Immunodiagnostics I pp. 53 to 56), EIAV negative control MCQ (p. 41 to 42), Hawaii rabies titer case (pp. 43 to 44)",
+  "Sensitivity and Specificity practice MCQs on cross-reactivity, FIV screening follow-up, and ELISA versus AGID Coggins have blank explanations; also blank feedback for gold standard definition, Brucella export testing (including interval between tests), COVID rapid test, and FeLV ELISA-positive/PCR-negative case (Fall2026 L62 pp. 3 to 4, 40, 43, 46, 48 to 53)",
+  "Salmonella ELISA and Leptospira ELISA calculation solutions are left blank on slides (Fall2026 L62 pp. 17 to 21, 37 to 38); not tested as copied cases",
+  "Immunodiagnostics II activity tables (dFA rabies, IHC for malignant catarrhal fever, Western blot for Lyme, AGID Coggins, Rose Bengal, virus neutralization for distemper) have answer slides with images only and no text (pp. 19 to 24, 31 to 33, 36 to 42)",
+  "Direct versus indirect immunofluorescence table says direct is lower sensitivity, while p. 5 says direct FA can identify small numbers of bacteria (Immunodiagnostics II pp. 5, 9); sensitivity comparison avoided",
+  "Hypersensitivity matching activity: only one answer shown (glomerulonephritis = Type III); penicillin anaphylaxis versus skin reaction assignments not shown (Immunologic disease p. 32)",
+  "Dalmatian pruritus case: Type I indications question has no answer; cephalexin described as a 'class of penicillin' (Immunologic disease pp. 22 to 24)",
+  "Vaccines Part 1: 'Inactivated pathogen = killed: Uses the whole, live organism' contradicts killed vaccine definition (p. 9); vaccine-type matching, ideal vaccine, MLV CMI poll, adjuvant think-pair-share, rinderpest vectored vaccine statements, and OspA Lyme mechanism have no answers shown (pp. 12, 23 to 24, 28 to 29, 35 to 36, 41, 52 to 53); 'mRNA ... (virus-like particles)' mislabel (p. 32); RB51 spelled 'RD51' (p. 27)",
+  "Vaccines Part 2: FeLV listed among core cat vaccines while slide also says core is for cats with unknown history (p. 15); leptospirosis shown as both core and lifestyle in dog slide (p. 14); 'Recombinant (LMV)' table header and vaccine comparison activity marked FYI not tested (pp. 2, 26); measles/rabies math slide numbers garbled (p. 5); route questions (mucosal vs systemic) unanswered (p. 21); re-vaccination after side effect or adverse reaction unanswered (p. 23)",
+  "EIA diagnosis table (PCR versus AGID/ELISA/Western blot by purpose) is image-only with no teaching narrative (Immunodiagnostics II p. 47); not used as a deciding fact"
+ ]
+}

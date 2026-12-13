@@ -1,0 +1,1728 @@
+{
+ "exam": [
+  {
+   "id": "EX-W02-01",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 5 Body Regions, Planes, and Directional Terms",
+   "construct": "identification",
+   "level": 1,
+   "topic": "Ventral versus dorsal",
+   "steps": [
+    "No reasoning step: the slides define ventral as toward the belly (venter)."
+   ],
+   "stem": "A 6-year-old Warmblood gelding has a band of soft swelling along the underside of the trunk, on the surface toward the belly. Which directional term describes this location?",
+   "options": [
+    "Ventral",
+    "Dorsal",
+    "Proximal",
+    "Distal",
+    "Palmar"
+   ],
+   "why": "The swelling lies on the surface of the trunk toward the belly. The slides define ventral as toward the belly (venter) and dorsal as toward the back (dorsum).",
+   "wrong": [
+    "Dorsal means toward the back (dorsum), the opposite surface of the trunk from this swelling.",
+    "Proximal means toward the trunk and is used along the limbs, not for a surface of the trunk.",
+    "Distal means away from the trunk and is used along the limbs, not on the trunk itself.",
+    "Palmar names the palm side of the forelimb, not a surface of the trunk."
+   ],
+   "concept": "ventral directional term on the trunk",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 5 In-class Anatomical planes and directional pp. 21 to 22",
+   "flags": [
+    "Replaced an item that repeated the ledger's palmar versus plantar identification (F-W02-07)."
+   ]
+  },
+  {
+   "id": "EX-W02-02",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 5 Body Regions, Planes, and Directional Terms",
+   "construct": "identification",
+   "level": 2,
+   "topic": "Proximal and distal on a long bone",
+   "steps": [
+    "Recognize that the elbow end of the radius is the end nearer the trunk, which is proximal."
+   ],
+   "stem": "A 2-year-old Boer goat is lame after being stepped on by a cow. Radiographs show a fracture of the radius located near the elbow joint rather than near the carpus. Which directional term describes the fracture's position along the bone?",
+   "options": [
+    "Proximal",
+    "Distal",
+    "Cranial",
+    "Craniolateral",
+    "Medial"
+   ],
+   "why": "The fracture lies at the end of the radius nearer the trunk, the elbow end. The slides define proximal as toward the trunk (proximus, near) and distal as away from the trunk, so a fracture near the elbow is proximal.",
+   "wrong": [
+    "Distal means away from the trunk, which would place the fracture near the carpus, the opposite end of the radius.",
+    "Cranial means toward the skull and describes a surface, not which end of a long bone lies nearer the trunk.",
+    "Craniolateral combines toward the skull and away from the median plane, which names a surface or view rather than the end of the bone nearer the trunk.",
+    "Medial means toward the median plane, which describes side-to-side position rather than the end nearer the trunk."
+   ],
+   "concept": "proximal versus distal along a limb bone",
+   "disc": "Anatomy",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 5 In-class Anatomical planes and directional p. 24",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-03",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 5 Body Regions, Planes, and Directional Terms",
+   "construct": "identification",
+   "level": 2,
+   "topic": "Limb name synonyms",
+   "steps": [
+    "The antebrachium is a region of the forelimb, and the slides give thoracic limb (pectoral limb) as the forelimb synonym."
+   ],
+   "stem": "A 4-month-old pig is referred for lameness. The referral note describes swelling of the antebrachium, and the hospital's record system lists each limb only under its anatomical synonym. Which record entry matches the affected limb?",
+   "options": [
+    "Thoracic limb",
+    "Pelvic limb",
+    "Hind limb",
+    "Posterior limb",
+    "Caudal limb"
+   ],
+   "why": "The slides place the antebrachium on the forelimb, and the directional terms slide gives pectoral limb and thoracic limb as synonyms for the forelimb. The record entry for this pig is therefore thoracic limb.",
+   "wrong": [
+    "Pelvic limb is the synonym the slides give for the hindlimb, and the antebrachium is a forelimb region.",
+    "Hind limb is the pelvic limb, the opposite pair from the forelimb that carries the antebrachium.",
+    "Posterior limb borrows biped (human) language, and the slides stress that quadruped posture changes the terms used in veterinary anatomy.",
+    "Caudal means toward the tail, so a caudal limb would point to the hindlimb rather than the forelimb."
+   ],
+   "concept": "forelimb synonyms pectoral and thoracic limb",
+   "disc": "Anatomy",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 5 In-class Anatomical planes and directional pp. 5, 25",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-04",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 5 Body Regions, Planes, and Directional Terms",
+   "construct": "identification",
+   "level": 1,
+   "topic": "Medial and lateral",
+   "steps": [
+    "No reasoning step: the surface facing the median plane is medial."
+   ],
+   "stem": "A Holstein cow has a hematoma on the inner surface of the right thigh, the side facing the opposite hindlimb. Which directional term describes the hematoma's location?",
+   "options": [
+    "Medial",
+    "Lateral",
+    "Axial",
+    "Proximal",
+    "Dorsal"
+   ],
+   "why": "The inner thigh surface faces toward the median plane of the body. The slides define medial as toward the median plane and lateral as away from it.",
+   "wrong": [
+    "Lateral means away from the median plane, which is the outer thigh surface, not the inner one.",
+    "Axial refers to the main axis of a limb and is used mainly for digits, not for the inner thigh surface.",
+    "Proximal means toward the trunk and describes position along the limb, not the side facing the other limb.",
+    "Dorsal means toward the back (dorsum), which does not describe the inner thigh surface."
+   ],
+   "concept": "medial versus lateral",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 5 In-class Anatomical planes and directional p. 23",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-05",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "identification",
+   "level": 3,
+   "topic": "Sensors of exercise demand",
+   "steps": [
+    "The stimulus is rising oxygen demand in working muscle, not a change in arterial pressure or temperature.",
+    "Exercise demands are detected by chemoreceptors and mechanoreceptors in muscles and large arteries; the brain is the integrating center and the heart is an effector."
+   ],
+   "stem": "During a 60 km endurance ride, a fit 9-year-old Arabian gelding's working muscles rapidly increase their oxygen use. Within seconds, signals reach the brain, which then sends impulses that raise cardiac output. Arterial pressure has not fallen, and body temperature is still normal. Which structures most likely detected the increased demand first?",
+   "options": [
+    "Muscle chemoreceptors",
+    "Arterial baroreceptors",
+    "Integrating brain centers",
+    "Cardiac muscle effectors",
+    "Sweat gland effectors"
+   ],
+   "why": "The stimulus is rising metabolic demand in working muscle, and the slides state that major exercise demands are detected by chemoreceptors and mechanoreceptors in muscles and large arteries, which signal the brain. The brain then acts as the integrating center and sends impulses to effectors such as the heart to raise cardiac output.",
+   "wrong": [
+    "Baroreceptors are stretch receptors that detect changes in arterial pressure, and this horse's pressure has not fallen.",
+    "The brain receives and compares the incoming signals, so it is the integrating center rather than the sensor that first detects the change.",
+    "The heart is the effector that raises cardiac output after the brain's signal, not the structure that senses the demand.",
+    "Sweating is one of the effector adjustments horses make during exercise, not the step that senses muscle demand."
+   ],
+   "concept": "sensors detecting exercise demand",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 10, 11, 13",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-06",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Cardiac output equals heart rate times stroke volume",
+   "steps": [
+    "Cardiac output is heart rate x stroke volume: 120 x 20 = 2,400 mL/min before and 60 x 30 = 1,800 mL/min after.",
+    "The 50% rise in stroke volume only partly offsets the halved heart rate, so output falls by 600 of 2,400 mL/min, a 25% decrease."
+   ],
+   "stem": "A 6-year-old Labrador retriever under general anesthesia has a heart rate of 120 bpm and a stroke volume of 20 mL on echocardiography. Twenty minutes later, after the anesthetic depth is adjusted, heart rate is 60 bpm and stroke volume has risen to 30 mL. Which change in cardiac output has occurred?",
+   "options": [
+    "Decreased by 25%",
+    "Decreased by 50%",
+    "Unchanged",
+    "Increased by 50%",
+    "Increased by 25%"
+   ],
+   "why": "The slides define cardiac output as the blood ejected per minute, set by heart rate and the volume ejected per beat. Output falls from 2,400 mL/min (120 x 20) to 1,800 mL/min (60 x 30), a 25% decrease, because the larger stroke volume only partly offsets the halved heart rate.",
+   "wrong": [
+    "A 50% decrease would follow if stroke volume had stayed at 20 mL, but it rose to 30 mL.",
+    "Output would stay the same only if stroke volume had doubled to 40 mL to offset the halved rate.",
+    "A 50% increase reflects the rise in stroke volume alone and ignores the halved heart rate.",
+    "Output would need to reach 3,000 mL/min to rise by 25%, and the product of the new values is only 1,800 mL/min."
+   ],
+   "concept": "effect of heart rate change on cardiac output by formula",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 12, 26",
+   "flags": [
+    "Anesthesia setting is an added, non-deciding clinical detail; heart rate and stroke volume values are supplied."
+   ]
+  },
+  {
+   "id": "EX-W02-07",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "cause",
+   "level": 2,
+   "topic": "Cause of feline hyperthyroidism",
+   "steps": [
+    "Tachycardia and a high T4 indicate hyperthyroidism, which the slides say is normally due to a thyroid adenoma."
+   ],
+   "stem": "A 14-year-old Siamese cat has weight loss and a heart rate of 240 bpm, and serum T4 is well above the reference interval. The owner asks what usually makes the glands overproduce this hormone. Which lesion is most likely responsible?",
+   "options": [
+    "Adenoma",
+    "Glandular atrophy",
+    "Glandular hypoplasia",
+    "Hypothalamic lesion",
+    "Pituitary lesion"
+   ],
+   "why": "The slides describe hyperthyroidism as one of the most common endocrinopathies in cats, with excessive T4 production by the thyroid glands normally due to an adenoma. The adenoma is the source of the excess hormone that drives the tachycardia.",
+   "wrong": [
+    "Atrophy shrinks glandular tissue, which would lower T4 output rather than produce the excess seen here.",
+    "Hypoplasia means underdeveloped tissue, which would also reduce rather than raise T4 production.",
+    "The hypothalamus controls much of the endocrine system through the pituitary, but the slides attribute feline hyperthyroidism to a lesion of the thyroid glands themselves.",
+    "Pituitary control is a plausible upstream site, but the slides state the excess T4 normally comes from a thyroid adenoma."
+   ],
+   "concept": "thyroid adenoma as the cause of feline hyperthyroidism",
+   "disc": "Physiology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 16, 17",
+   "flags": [
+    "Weight loss is an added, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W02-08",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "test",
+   "level": 3,
+   "topic": "Confirming hyperthyroidism",
+   "steps": [
+    "Persistent tachycardia with high blood pressure in an older cat, without pain or blood loss, points to excess thyroid hormone, which raises heart rate, cardiac output and blood pressure.",
+    "Hyperthyroidism is characterized by excessive T4 production, so measuring serum thyroxine confirms it."
+   ],
+   "stem": "An 11-year-old Maine Coon cat is presented for restlessness and weight loss. Heart rate is 260 bpm, and arterial blood pressure is above the reference interval. The heart rate stays high during a quiet hour in the cage, and no source of pain or blood loss is found. Which measurement would best confirm the suspected cause of this cat's tachycardia?",
+   "options": [
+    "Serum thyroxine",
+    "Blood pH",
+    "Plasma osmolality",
+    "Blood glucose",
+    "Serum calcium"
+   ],
+   "why": "Persistent tachycardia and high blood pressure in an older cat with no pain or hemorrhage fit hyperthyroidism, where excess T4 acts on the heart and raises heart rate, cardiac output and blood pressure. The slides define the disease by excessive thyroxine production, so a serum thyroxine concentration confirms it.",
+   "wrong": [
+    "Blood pH is a critical homeostatic variable, but the slides do not link it to this pattern of thyroid-driven tachycardia and hypertension.",
+    "Plasma osmolality is a regulated variable, yet it is not the variable the slides tie to excess heart rate in cats.",
+    "Glucose is a critical variable kept near its set point, but it does not identify the endocrine cause the slides describe.",
+    "Calcium enhances heart contraction, which makes it tempting, but the slides present raised myocardial calcium as an effect of excess T4, not as the diagnostic marker."
+   ],
+   "concept": "serum T4 confirms hyperthyroidism causing tachycardia",
+   "disc": "Physiology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 5, 16 to 18",
+   "flags": [
+    "Weight loss and restlessness are added, non-deciding details; use of serum T4 as the confirming test extends the slide definition (excessive T4 production)."
+   ]
+  },
+  {
+   "id": "EX-W02-09",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Small blood loss is well tolerated",
+   "steps": [
+    "Apply the stated fact that losing a small percentage of blood volume causes no major change in arterial pressure."
+   ],
+   "stem": "A healthy 5-year-old Greyhound donates blood, losing a small percentage of its total blood volume over 15 minutes. Arterial pressure is monitored throughout the donation and for 30 minutes afterward. Which pressure trend is expected?",
+   "options": [
+    "Little change",
+    "Moderate sustained fall",
+    "Progressive fall to shock",
+    "Steady rise",
+    "Marked early fall"
+   ],
+   "why": "The slides state that losing a small percentage of total blood volume is well tolerated with no major change in blood pressure. Only a significant hemorrhage lowers cardiac output enough to drop arterial pressure toward circulatory shock.",
+   "wrong": [
+    "A sustained fall would need a larger loss than the small percentage removed in this donation.",
+    "Circulatory shock follows a significant hemorrhage that drops cardiac output, not a small, well tolerated loss.",
+    "Blood loss does not raise arterial pressure; the compensating reflexes only return it toward normal.",
+    "A marked fall immediately after bleeding is described for major hemorrhage, not for a small percentage loss."
+   ],
+   "concept": "small blood volume loss causes little pressure change",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 23, 24",
+   "flags": [
+    "Blood donation setting is an added, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W02-10",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Baroreceptor reflex compensation after hemorrhage",
+   "steps": [
+    "Low arterial pressure after major bleeding is sensed by aortic and carotid baroreceptors.",
+    "The reflex increases sympathetic activity, raising heart rate and contractility and causing vasoconstriction, so a rising heart rate shows compensation under way."
+   ],
+   "stem": "A 2-year-old Angus steer bleeds heavily from a horn artery after dehorning. Ten minutes later, before any treatment, arterial pressure is below its reference interval and the mucous membranes are pale. The veterinarian wants one bedside trend showing that the steer's own reflex compensation is under way. Which change best indicates this compensation?",
+   "options": [
+    "Rising heart rate",
+    "Slowing heart rate",
+    "Peripheral vasodilation",
+    "Falling contractility",
+    "Stable heart rate"
+   ],
+   "why": "The drop in arterial pressure is sensed by baroreceptors in the aorta and carotid arteries, and the slides state that baroreceptor activity then stimulates sympathetic signals that increase heart rate and contractility. A rising heart rate is therefore the bedside sign that this negative feedback is working to restore pressure.",
+   "wrong": [
+    "A slowing heart rate would lower cardiac output further, the opposite of the sympathetic response the slides describe.",
+    "The reflex causes vasoconstriction to normalize pressure, so widening of peripheral vessels would work against compensation.",
+    "Sympathetic signals raise contractility during this reflex, so falling contractility would mean failure, not compensation.",
+    "An unchanged heart rate would show no reflex response, even though the reflex acts within seconds when pressure falls."
+   ],
+   "concept": "heart rate as the monitored sign of baroreflex compensation",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 21, 23, 25",
+   "flags": [
+    "Dehorning hemorrhage and pale mucous membranes are added clinical details; the deciding facts are on pp. 21 and 25."
+   ]
+  },
+  {
+   "id": "EX-W02-11",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Homeostasis",
+   "construct": "identification",
+   "level": 1,
+   "topic": "Internal environment",
+   "steps": [
+    "No reasoning step: the internal environment is equivalent to the extracellular fluid."
+   ],
+   "stem": "A student assessing a dehydrated calf learns that cells function only when the internal environment surrounding them stays stable. Which compartment is equivalent to this internal environment?",
+   "options": [
+    "Extracellular fluid",
+    "Intracellular fluid",
+    "Cerebrospinal fluid",
+    "Synovial fluid",
+    "Urinary filtrate"
+   ],
+   "why": "The slides state that the internal environment is equivalent to the extracellular fluid that surrounds the cells. The plasma membrane separates this extracellular fluid from the intracellular fluid inside the cells.",
+   "wrong": [
+    "Intracellular fluid is inside the cells, separated from the internal environment by the plasma membrane.",
+    "Cerebrospinal fluid bathes only the brain and spinal cord, not all body cells.",
+    "Synovial fluid is a local joint fluid, not the general environment surrounding body cells.",
+    "Filtrate is fluid already removed from blood into the kidney tubules, not the fluid surrounding body cells."
+   ],
+   "concept": "internal environment equals extracellular fluid",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Homeostasis In-Class pp. 4, 5",
+   "flags": [
+    "Dehydrated calf is a non-deciding frame."
+   ]
+  },
+  {
+   "id": "EX-W02-12",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Blood and Cardiovascular-Respiratory Systems",
+   "construct": "identification",
+   "level": 3,
+   "topic": "Small lymphocyte morphology",
+   "steps": [
+    "The absence of visible granules and a round nucleus place the cell among the mononuclear cells (lymphocyte or monocyte).",
+    "A small, mature cell with smooth dense chromatin and a thin rim of light blue cytoplasm is a lymphocyte; monocytes are usually larger and variable."
+   ],
+   "stem": "A Romanowsky-stained blood smear from a healthy 8-year-old Quarter Horse is reviewed in the clinical pathology lab. Many cells are small and mature-looking, each with a round nucleus of smooth, dense chromatin and only a thin rim of light blue cytoplasm. No cytoplasmic granules are visible, and the cells are smaller than nearby neutrophils. Which leukocyte is this?",
+   "options": [
+    "Lymphocyte",
+    "Monocyte",
+    "Neutrophil",
+    "Basophil",
+    "Eosinophil"
+   ],
+   "why": "The cells lack granules and have round nuclei, so they are mononuclear cells. The slides describe most circulating lymphocytes in healthy horses as small mature cells with round nuclei, smooth dense chromatin and a small rim of light blue cytoplasm.",
+   "wrong": [
+    "Monocytes are also mononuclear, but the slides describe them as variable and often larger than neutrophils, unlike these small cells.",
+    "Neutrophils are granulocytes with small pink granules, which these cells lack.",
+    "Basophils carry deep purple granules, and no granules are seen here.",
+    "Eosinophils have intensely orange granules from eosin binding, which are absent in these cells."
+   ],
+   "concept": "lymphocyte morphology on a blood smear",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Blood and Cardiovascular Respiratory In-Class pp. 8 to 12",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-13",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Blood and Cardiovascular-Respiratory Systems",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Source of antibodies",
+   "steps": [
+    "Liver failure lowers the plasma proteins the liver makes: albumin, fibrinogen and some globulins.",
+    "Antibodies are not liver-derived; B lymphocytes become plasma cells that produce them."
+   ],
+   "stem": "A 9-year-old Cocker Spaniel has advanced liver failure confirmed by biopsy last month. Serum albumin and fibrinogen are both well below their reference intervals. Despite this, the dog mounts a normal antibody response after a routine vaccination, and its antibody concentrations remain adequate. Which cells most likely account for the preserved antibody production?",
+   "options": [
+    "B lymphocytes",
+    "T lymphocytes",
+    "Hepatocytes",
+    "Monocytes",
+    "Neutrophils"
+   ],
+   "why": "The slides state that albumin, some globulins and fibrinogen come from the liver, which explains the low albumin and fibrinogen. Antibodies come from B lymphocytes, which become plasma cells in lymphatic tissue, so antibody production does not depend on the failing liver.",
+   "wrong": [
+    "T lymphocytes provide specific defense through a cytotoxic response rather than antibody production.",
+    "Liver cells make albumin, fibrinogen and some globulins, but the liver is failing here and the slides do not list it as the source of antibodies.",
+    "Monocytes become macrophages that phagocytose foreign material and debris; they do not secrete antibodies.",
+    "Neutrophils are phagocytes with lysozyme-containing granules, not antibody producers."
+   ],
+   "concept": "B lymphocytes (plasma cells), not the liver, produce antibodies",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Blood and Cardiovascular Respiratory In-Class pp. 6, 11",
+   "flags": [
+    "Vaccination response is an added, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W02-14",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Blood and Cardiovascular-Respiratory Systems",
+   "construct": "test",
+   "level": 3,
+   "topic": "Hypoalbuminemia and edema",
+   "steps": [
+    "Soft, pitting, non-inflammatory swelling is fluid accumulating in the interstitial space (edema), and normal heart sounds and no heat or pain argue against cardiac or inflammatory causes.",
+    "Plasma proteins maintain the colloid osmotic pressure that holds water in the vessels, and the slides give hypoalbuminemia as the example cause of edema, so low serum albumin is expected."
+   ],
+   "stem": "A 7-year-old llama has developed soft, cool, pitting swelling of the lower limbs and the ventral chest over 2 weeks. Heart sounds are normal, the swelling is not hot or painful, and the llama is still eating. Which blood test result would best confirm the cause of the swelling?",
+   "options": [
+    "Low serum albumin",
+    "High fibrinogen",
+    "Low platelet count",
+    "High neutrophil count",
+    "Low erythrocyte count"
+   ],
+   "why": "Fluid collecting in the interstitial space is edema, and the slides state that plasma proteins maintain the colloid osmotic pressure that keeps water in balance between compartments. Hypoalbuminemia is the slide example of edema, so a low serum albumin confirms the cause.",
+   "wrong": [
+    "Fibrinogen is a liver-derived plasma protein involved in clotting, and a rise would not reduce the colloid osmotic pressure that holds fluid in vessels.",
+    "Platelets work in hemostasis to stop bleeding, which is not the mechanism of fluid shifting into tissues.",
+    "Neutrophils are phagocytic defense cells, and this swelling is not hot or painful.",
+    "Erythrocytes carry oxygen and regulate pH, but they are cells, not the plasma proteins that maintain colloid osmotic pressure."
+   ],
+   "concept": "hypoalbuminemia causes edema (test construct)",
+   "disc": "Clinical pathology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Blood and Cardiovascular Respiratory In-Class pp. 6, 7, 12",
+   "flags": [
+    "Normal heart sounds and absence of heat or pain are added, non-deciding exclusion details."
+   ]
+  },
+  {
+   "id": "EX-W02-15",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Blood and Cardiovascular-Respiratory Systems",
+   "construct": "test",
+   "level": 3,
+   "topic": "Pulmonary circuit blood",
+   "steps": [
+    "A vessel carrying blood away from the heart is an artery, and the aorta carries oxygenated blood, so the vessel must belong to the pulmonary circuit.",
+    "In the pulmonary circuit, deoxygenated blood flows in the pulmonary artery."
+   ],
+   "stem": "During a cardiac catheterization study in a 6-month-old Holstein calf, the team needs a sample from the vessel that carries deoxygenated blood away from the heart. The catheter is passed from the jugular vein toward the heart and onward, and its position is checked by fluoroscopy before each draw. Which vessel should be sampled?",
+   "options": [
+    "Pulmonary artery",
+    "Pulmonary vein",
+    "Aorta",
+    "Caudal vena cava",
+    "Azygous vein"
+   ],
+   "why": "Arteries carry blood away from the heart, and the systemic artery (aorta) carries oxygenated blood, so deoxygenated blood leaving the heart must be in the pulmonary circuit. The slides state that deoxygenated blood flows in the pulmonary artery, so that is the vessel to sample.",
+   "wrong": [
+    "A pulmonary vein belongs to the pulmonary circuit, but veins carry blood back to the heart, not away from it.",
+    "The aorta belongs to the systemic circuit and carries oxygenated blood, as the slides state.",
+    "The caudal vena cava carries deoxygenated blood, but toward the heart, not from the heart to the lungs.",
+    "The azygous vein drains blood back toward the heart and is not part of the flow sent to the lungs."
+   ],
+   "concept": "pulmonary artery carries deoxygenated blood to the lungs",
+   "disc": "Cardiovascular",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Blood and Cardiovascular Respiratory In-Class p. 16",
+   "flags": [
+    "Catheterization study is an added, non-deciding frame."
+   ]
+  },
+  {
+   "id": "EX-W02-16",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Blood and Cardiovascular-Respiratory Systems",
+   "construct": "diagnosis",
+   "level": 2,
+   "topic": "Pneumothorax as restrictive lung disease",
+   "steps": [
+    "Apply the slide classification that places pneumothorax among restrictive lung diseases, not airway obstructions."
+   ],
+   "stem": "A 3-year-old cat is hit by a car. Over the next hour its breathing becomes faster and more labored, and radiographs confirm a pneumothorax. Breath sounds are quiet, with no wheezes or harsh noise. Into which category does this cat's breathing disorder fit?",
+   "options": [
+    "Restrictive disease",
+    "Lower airway obstruction",
+    "Upper airway obstruction",
+    "Pulmonary congestion",
+    "Circulatory shock"
+   ],
+   "why": "The slides list pneumothorax under restrictive lung diseases, separate from obstruction of the lower airways such as asthma. The absence of wheezes or harsh noise also argues against an obstructive airway problem.",
+   "wrong": [
+    "Lower airway obstruction is the category the slides give for asthma, not for pneumothorax.",
+    "Upper airway obstructions such as brachycephalic syndrome and roaring in horses create noise, and this cat has none.",
+    "Pulmonary congestion is the end point of long-standing systemic hypertension on the slides, not a consequence of air in the thorax after trauma.",
+    "Circulatory shock is the failure to perfuse tissues after major hemorrhage, whereas this cat's problem is air in the thorax restricting breathing."
+   ],
+   "concept": "pneumothorax classified as restrictive lung disease",
+   "disc": "Respiratory",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Blood and Cardiovascular Respiratory In-Class pp. 26, 27",
+   "flags": [
+    "Trauma history is an added, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W02-17",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Blood and Cardiovascular-Respiratory Systems",
+   "construct": "identification",
+   "level": 2,
+   "topic": "Basophil morphology",
+   "steps": [
+    "Recognize that deep purple granules reflecting strong azure affinity identify a basophil."
+   ],
+   "stem": "A Romanowsky-stained blood smear from a healthy 4-year-old Boxer is reviewed during a wellness exam. One granulocyte stands out because its cytoplasmic granules are deep purple, reflecting a strong affinity for the azure (blue) dye complexes. Which leukocyte is this?",
+   "options": [
+    "Basophil",
+    "Eosinophil",
+    "Neutrophil",
+    "Monocyte",
+    "Lymphocyte"
+   ],
+   "why": "Deep purple granules from strong azure affinity are the slide description of basophil granules in the prototype species. Basophil granules contain histamine and bradykinin, and these cells resemble mast cells in tissues.",
+   "wrong": [
+    "Eosinophils are intensely orange because their granules bind eosin strongly, not deep purple.",
+    "Neutrophil granules are small and pink with only a weak affinity for azure complexes.",
+    "Monocytes are mononuclear cells, not granulocytes with prominent purple granules.",
+    "Lymphocytes are mononuclear cells with a thin rim of light blue cytoplasm and no prominent granules."
+   ],
+   "concept": "basophil identification by granule staining",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Blood and Cardiovascular Respiratory In-Class pp. 8 to 10",
+   "flags": [
+    "Slides describe granule color in the human prototype species; species color variation is shown only as images."
+   ]
+  },
+  {
+   "id": "EX-W02-18",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Hormones, GI and Renal Systems",
+   "construct": "test",
+   "level": 3,
+   "topic": "Gastrin regulates gastric acid",
+   "steps": [
+    "Very acidic gastric fluid with ulcers and no foreign body points to excess hydrochloric acid secretion.",
+    "Gastrin travels in the bloodstream and regulates gastric HCl secretion, so serum gastrin should be measured."
+   ],
+   "stem": "A 7-year-old German Shepherd has recurrent vomiting, and endoscopy shows several gastric ulcers but no foreign body. Gastric fluid sampled between meals is far more acidic than expected. The clinician wants one blood test to look for a hormonal cause. Which blood test is most appropriate?",
+   "options": [
+    "Serum gastrin",
+    "Serum cholecystokinin",
+    "Serum vitamin D",
+    "Serum thyroxine",
+    "Serum cortisol"
+   ],
+   "why": "Highly acidic gastric fluid points to excess hydrochloric acid secretion. The slides give gastrin as the example of a hormone that travels in the bloodstream and regulates the secretion of gastric HCl, so serum gastrin is the logical test.",
+   "wrong": [
+    "Cholecystokinin is a GI hormone, but the slides link it to gallbladder motility, not acid secretion.",
+    "Vitamin D is the slide example of hormonal regulation of calcium absorption, not gastric acid secretion.",
+    "Thyroxine acts on many tissues including the heart, but the slides do not tie it to gastric HCl secretion.",
+    "Cortisol is named as a hormone, but the slides give it no role in regulating gastric acid secretion."
+   ],
+   "concept": "gastrin regulates gastric HCl secretion",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Hormones and GI Renal In-Class p. 10",
+   "flags": [
+    "Clinical use of a serum gastrin assay and the ulcer scenario are added framing; the deciding fact (gastrin regulates HCl) is on p. 10."
+   ]
+  },
+  {
+   "id": "EX-W02-19",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Hormones, GI and Renal Systems",
+   "construct": "prevention",
+   "level": 3,
+   "topic": "First step of periodontal disease",
+   "steps": [
+    "Red, inflamed gums after a prior cleaning indicate recurring periodontal disease (gingivitis).",
+    "Periodontal disease starts with a saliva-derived glycoprotein pellicle on the tooth, followed by bacterial adherence and biofilm (plaque), so the earliest step to disrupt is pellicle formation."
+   ],
+   "stem": "A 3-year-old Yorkshire Terrier has red, inflamed gums along several teeth at a dental check. The teeth were professionally cleaned 6 months ago, and the gums were healthy then. The owner asks how daily home care could stop the disease process at its very first step. Which event should home care aim to disrupt first?",
+   "options": [
+    "Pellicle formation",
+    "Bacterial adherence",
+    "Biofilm maturation",
+    "Gingival inflammation",
+    "Periodontitis progression"
+   ],
+   "why": "Inflamed gums returning after a cleaning fit periodontal disease, one of the most common inflammatory diseases of dogs. The slides state that it begins with a pellicle, a saliva-derived layer of glycoproteins coating the tooth, so disrupting pellicle formation targets the first step.",
+   "wrong": [
+    "Bacterial adherence is the second step, occurring only after the pellicle has coated the tooth.",
+    "Biofilm (dental plaque) forms after bacteria adhere to the pellicle, so it is later in the sequence.",
+    "Gingivitis is the result of the process, not its initiating step.",
+    "Periodontitis is a later, more severe stage that follows gingivitis rather than starting the disease."
+   ],
+   "concept": "pellicle formation initiates periodontal disease",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Hormones and GI Renal In-Class p. 12",
+   "flags": [
+    "Home dental care is an added, non-deciding management frame; the sequence pellicle, adherence, biofilm is on p. 12."
+   ]
+  },
+  {
+   "id": "EX-W02-20",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Hormones, GI and Renal Systems",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Brush border digestion",
+   "steps": [
+    "A normal stomach and pancreas mean gastric and pancreatic juices still supply luminal digestion.",
+    "The damaged lining cells are enterocytes, which release the brush border hydrolytic enzymes, so brush border digestion is impaired."
+   ],
+   "stem": "Three days after weaning, several 4-week-old piglets on a commercial farm develop watery diarrhea. Intestinal biopsies from one piglet show damage to the cells lining the small intestinal mucosa, while the stomach and pancreas appear normal. Which digestive step is most directly impaired in these piglets?",
+   "options": [
+    "Brush border digestion",
+    "Luminal digestion",
+    "Gastric phase secretion",
+    "Mechanical digestion",
+    "Pancreatic enzyme release"
+   ],
+   "why": "Gastric and pancreatic juices supply luminal digestion, which is intact here. The slides state that enterocytes of the small intestine release additional hydrolytic enzymes that cleave macronutrients into absorbable micronutrients, so damaged enterocytes impair brush border digestion.",
+   "wrong": [
+    "Luminal digestion relies on gastric and pancreatic juices, and the stomach and pancreas are normal.",
+    "The gastric phase depends on the stomach, which is normal in these piglets.",
+    "Mechanical breakdown occurs through chewing and gut contractions, not through the enterocyte enzymes that are lost here.",
+    "The pancreas is normal, so release of its enzymes is not the impaired step."
+   ],
+   "concept": "brush border enzymes from enterocytes",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Hormones and GI Renal In-Class pp. 8, 9",
+   "flags": [
+    "Post-weaning diarrhea scenario is an added, non-deciding frame."
+   ]
+  },
+  {
+   "id": "EX-W02-21",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Hormones, GI and Renal Systems",
+   "construct": "cause",
+   "level": 3,
+   "topic": "Pre-renal acute kidney injury",
+   "steps": [
+    "Low arterial pressure in heart failure reduces kidney perfusion; renal and post-renal causes are excluded by the stem.",
+    "The slides list hypotension and heart failure as the pre-renal cause of AKI."
+   ],
+   "stem": "A 10-year-old Doberman Pinscher with known heart failure collapses at home. On arrival, systolic arterial pressure is 70 mmHg (reference interval 110 to 160 mmHg). Two days later serum creatinine has risen above its reference interval. Urine flows freely, imaging of the bladder and urethra is normal, the urine is not discolored, and the dog has received no anti-inflammatory drugs. Which factor most likely caused this kidney injury?",
+   "options": [
+    "Hypotension",
+    "NSAID toxicity",
+    "Myoglobinuria",
+    "Urethral obstruction",
+    "Ureteral obstruction"
+   ],
+   "why": "Severe hypotension in a dog with heart failure is the pre-renal cause of acute kidney injury listed on the slides. The stem excludes the renal causes (no NSAIDs, no discolored urine) and post-renal lower urinary tract obstruction (free urine flow, normal imaging).",
+   "wrong": [
+    "NSAID toxicity is a renal cause of AKI on the slides, but this dog received no anti-inflammatory drugs.",
+    "Myoglobinuria is a renal cause of AKI, but the urine is not discolored and there is no muscle injury history.",
+    "Lower urinary tract obstruction is the post-renal cause, but urine flows freely and the urethra images normally.",
+    "An obstruction of the caudal ureter would also be post-renal, yet urine flow and lower tract imaging are normal."
+   ],
+   "concept": "hypotension as pre-renal cause of acute kidney injury",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Hormones and GI Renal In-Class p. 24",
+   "flags": [
+    "Discolored urine as a sign of myoglobinuria is an added, non-deciding exclusion clue."
+   ]
+  },
+  {
+   "id": "EX-W02-22",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Hormones, GI and Renal Systems",
+   "construct": "identification",
+   "level": 2,
+   "topic": "Digestive strategy of the horse",
+   "steps": [
+    "The cecum and colon lie after the stomach, so microbial fermentation there makes the horse a post-gastric (hindgut) fermenter."
+   ],
+   "stem": "A nutrition consultant is planning rations for a 5-year-old Thoroughbred. She notes that the horse's plant-based diet is broken down by microbes in its cecum and colon rather than in forestomachs. Which digestive category describes this horse?",
+   "options": [
+    "Hindgut fermenter",
+    "Pregastric fermenter",
+    "Obligate carnivore",
+    "Facultative carnivore",
+    "Omnivore"
+   ],
+   "why": "The horse is a herbivore whose microbial breakdown of plant material occurs after the stomach. The slides divide herbivores into pre-gastric fermenters (ruminants) and post-gastric or hindgut fermenters, so the horse is a hindgut fermenter.",
+   "wrong": [
+    "Pregastric fermenters are ruminants that ferment in forestomachs, which this horse lacks.",
+    "Obligate carnivores such as domestic cats eat other animals, not a plant-based diet.",
+    "Dogs are the slide example of facultative carnivores, which does not fit a plant-eating horse.",
+    "Omnivores such as pigs and chickens eat plants, animals and fungi, while this horse's diet is plant-based."
+   ],
+   "concept": "horse as a hindgut fermenter",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Hormones and GI Renal In-Class p. 11",
+   "flags": [
+    "Placement of the cecum and colon after the stomach is basic anatomy; the deciding classification is on p. 11."
+   ]
+  },
+  {
+   "id": "EX-W02-23",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Hormones, GI and Renal Systems",
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Receptor location for water-soluble hormones",
+   "steps": [
+    "A hydrophilic hormone cannot cross the phospholipid bilayer, so its receptor must be at the plasma membrane."
+   ],
+   "stem": "A research laboratory isolates a new animal hormone that dissolves readily in water but not in lipids. The team must decide where in the target cells to look for its receptor. Where is this hormone's receptor most likely located?",
+   "options": [
+    "Plasma membrane",
+    "Cytosol",
+    "Nucleus",
+    "Mitochondrial matrix",
+    "Golgi apparatus"
+   ],
+   "why": "The slides state that receptors for water-soluble (hydrophilic) hormones are located at the plasma membrane because these hormones cannot cross the phospholipid bilayer. Lipid-soluble hormones, by contrast, cross the membrane and bind receptors in the cytosol or nucleus.",
+   "wrong": [
+    "Cytosolic receptors serve lipid-soluble hormones that can cross the bilayer, which this hormone cannot.",
+    "Nuclear receptors are also used by lipid-soluble hormones such as steroids, not by a hormone that stays outside the cell.",
+    "The mitochondrial matrix is inside the cell and is not a hormone receptor site named on the slides.",
+    "The Golgi apparatus lies inside the cell, which a water-soluble hormone cannot reach."
+   ],
+   "concept": "membrane receptors for water-soluble hormones",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Hormones and GI Renal In-Class pp. 4, 5",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-24",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Reproductive and Musculoskeletal Systems",
+   "construct": "management",
+   "level": 3,
+   "topic": "GnRH stimulates FSH and LH",
+   "steps": [
+    "Low FSH and LH with ovaries that respond normally places the problem upstream of the gonads.",
+    "Hypothalamic GnRH stimulates pituitary production of both FSH and LH, so GnRH prompts the animals' own pituitary."
+   ],
+   "stem": "A group of 15-month-old beef heifers in a research herd have small, inactive ovaries on ultrasound. Blood testing shows low concentrations of both pituitary gonadotropins, yet the ovaries respond normally when those gonadotropins are supplied directly. The team wants one hormone that will prompt the heifers' own pituitary to release both. Which hormone should be given?",
+   "options": [
+    "GnRH",
+    "FSH",
+    "LH",
+    "Estrogen",
+    "Progesterone"
+   ],
+   "why": "The ovaries respond when gonadotropins are supplied, so the deficit lies above them. The slides state that the hypothalamus produces gonadotropin releasing hormone (GnRH), which stimulates pituitary production of both FSH and LH, so GnRH prompts the heifers' own pituitary to release both.",
+   "wrong": [
+    "FSH is a pituitary gonadotropin itself, so giving it supplies the hormone directly rather than prompting the pituitary.",
+    "LH is also a pituitary product, and giving it would bypass, not stimulate, the heifers' own pituitary.",
+    "Estrogen is a follicular product that induces heat and ovulation; it is not the hypothalamic signal that drives both gonadotropins.",
+    "Progesterone comes from the corpus luteum and prepares the uterus, and it does not stimulate gonadotropin release."
+   ],
+   "concept": "GnRH drives pituitary FSH and LH release",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Reproduction and Musculoskeletal Systems In-Class pp. 11, 14, 15",
+   "flags": [
+    "Therapeutic use of GnRH is an added framing; the deciding fact (GnRH stimulates FSH and LH) is on p. 11."
+   ]
+  },
+  {
+   "id": "EX-W02-25",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Reproductive and Musculoskeletal Systems",
+   "construct": "identification",
+   "level": 3,
+   "topic": "Leydig cells produce testosterone",
+   "steps": [
+    "Low libido and poor muscling point to a testosterone deficit, since testosterone drives male behavior and has a powerful anabolic effect.",
+    "With the tubular compartment and pituitary normal, the deficit lies in the interstitial compartment, where Leydig cells produce testosterone."
+   ],
+   "stem": "A 4-year-old Thoroughbred stallion entering his first breeding season shows little interest in mares and has poor muscle development for his age. Semen evaluation shows normal sperm numbers, testicular biopsy shows active seminiferous tubules, and pituitary gonadotropin concentrations are normal. Which testicular cells are most likely failing?",
+   "options": [
+    "Leydig cells",
+    "Sertoli cells",
+    "Granulosa cells",
+    "Theca cells",
+    "Luteal cells"
+   ],
+   "why": "Low libido and poor muscling reflect low testosterone, which drives male behavior and has a powerful anabolic effect. Spermatogenesis in the tubular compartment is normal, and the slides place testosterone production in the interstitial compartment, made by Leydig cells under LH stimulation.",
+   "wrong": [
+    "Sertoli cells support spermatogenesis in the tubular compartment, which is working normally in this stallion.",
+    "Granulosa cells are ovarian follicle cells that convert testosterone to estrogen, not testicular cells.",
+    "Theca cells make testosterone, but they are found in ovarian follicles, not in the testis.",
+    "Luteal cells form the corpus luteum and produce progesterone in females."
+   ],
+   "concept": "Leydig cell testosterone failure with normal spermatogenesis",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Reproduction and Musculoskeletal Systems In-Class pp. 6, 13, 14, 17",
+   "flags": [
+    "Testicular biopsy is an added, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W02-26",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Reproductive and Musculoskeletal Systems",
+   "construct": "test",
+   "level": 3,
+   "topic": "Scrotal thermoregulation",
+   "steps": [
+    "Normal libido and testosterone show the interstitial compartment is working, and the decline after extreme heat points to the testes overheating.",
+    "The scrotum is the temperature sensor and cooling system for the testes."
+   ],
+   "stem": "A 3-year-old Hereford bull had normal semen quality at a breeding soundness exam in spring. After several weeks of extreme summer heat, a recheck shows poor semen quality, although libido, blood testosterone, and the penis are normal. Failure of which structure most likely allowed this change?",
+   "options": [
+    "Scrotum",
+    "Epididymis",
+    "Accessory sex glands",
+    "Ductus deferens",
+    "Seminiferous tubules"
+   ],
+   "why": "Normal libido and testosterone show the interstitial compartment is working, and the timing after extreme heat points to a cooling problem. The slides describe the scrotum as a two-lobed sac that protects and supports the testes and serves as a temperature sensor and cooling system for them.",
+   "wrong": [
+    "The epididymis is where spermatozoa mature, but it does not regulate testicular temperature.",
+    "Accessory sex glands produce the fluid of seminal plasma, not the cooling of the testes.",
+    "The ductus deferens is a transport duct, not a temperature-regulating structure.",
+    "Seminiferous tubules are the site of spermatogenesis that heat harms, but they do not cool the testes themselves."
+   ],
+   "concept": "scrotum as testicular temperature regulator",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Reproduction and Musculoskeletal Systems In-Class p. 9",
+   "flags": [
+    "Heat effect on semen quality is an added, non-deciding clinical detail; the deciding fact (scrotal cooling) is on p. 9."
+   ]
+  },
+  {
+   "id": "EX-W02-27",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Reproductive and Musculoskeletal Systems",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Progesterone effects on the reproductive tract",
+   "steps": [
+    "A corpus luteum 9 days after ovulation is producing progesterone.",
+    "Progesterone decreases uterine tone, increases cervix tone, and maintains endometrial gland secretion."
+   ],
+   "stem": "A 7-year-old Quarter Horse mare is examined for a breeding record 9 days after a documented ovulation. Transrectal ultrasound shows a corpus luteum on the left ovary and no large follicle on either ovary, and she shows no heat behavior when teased by a stallion. On palpation of the reproductive tract, which finding is expected at this stage?",
+   "options": [
+    "Increased cervical tone",
+    "Increased uterine tone",
+    "Relaxed cervix",
+    "Inactive endometrial glands",
+    "Imminent ovulation"
+   ],
+   "why": "After ovulation the follicle forms a corpus luteum whose lutein cells produce progesterone. The slides state that progesterone decreases uterine tone and increases cervix tone, so a tight cervix is expected.",
+   "wrong": [
+    "Progesterone decreases, rather than increases, uterine tone.",
+    "A relaxed cervix runs opposite to the increased cervix tone progesterone produces.",
+    "Progesterone maintains the secretory activity of the endometrial glands, so they should be active.",
+    "Ovulation follows a fast rise in estrogen from a growing follicle, and this mare has a corpus luteum and no large follicle."
+   ],
+   "concept": "progesterone increases cervical tone",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Reproduction and Musculoskeletal Systems In-Class pp. 14, 15, 17",
+   "flags": [
+    "Teasing for heat behavior is an added, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W02-28",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Reproductive and Musculoskeletal Systems",
+   "construct": "management",
+   "level": 2,
+   "topic": "Ligament function",
+   "steps": [
+    "Apply the stated fact that a structure connecting bone to bone to reinforce a joint is a ligament."
+   ],
+   "stem": "A 6-year-old Labrador retriever has an unstable stifle after a twisting injury. Surgery confirms that a tough band connecting the femur directly to the tibia is torn, while the muscles and their bone attachments are intact. Which type of structure must the repair replace?",
+   "options": [
+    "Ligament",
+    "Tendon",
+    "Cartilage",
+    "Skeletal muscle",
+    "Bone"
+   ],
+   "why": "The torn band joins one bone directly to another and normally reinforces the joint. The slides define ligaments as structures that connect one bone to another to reinforce the joint.",
+   "wrong": [
+    "Tendons connect muscle to bone and transmit force across the joint, and the muscle attachments are intact here.",
+    "Cartilage lines joints so bones slide with little friction; it does not connect one bone to another.",
+    "The muscles are intact and generate force rather than linking bones.",
+    "The femur and tibia are the bones being linked; the torn structure lies between them."
+   ],
+   "concept": "ligament connects bone to bone",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Reproduction and Musculoskeletal Systems In-Class p. 25",
+   "flags": [
+    "Stifle surgical repair is an added, non-deciding frame."
+   ]
+  },
+  {
+   "id": "EX-W02-29",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Reproductive and Musculoskeletal Systems",
+   "construct": "identification",
+   "level": 3,
+   "topic": "Cardiac muscle histology",
+   "steps": [
+    "Cross-striations from ordered thick and thin filaments narrow the choice to skeletal or cardiac muscle.",
+    "Short, branched fibers in an involuntary organ identify cardiac muscle; skeletal fibers are long and cylindrical and voluntary."
+   ],
+   "stem": "At a poultry diagnostic laboratory, a tissue sample from a 30-week-old laying hen is examined microscopically. The fibers show clear cross-striations from an ordered arrangement of thick and thin filaments, but they are short and branched rather than long and cylindrical. The sample came from an organ the hen cannot contract voluntarily. Which tissue type is this?",
+   "options": [
+    "Cardiac muscle",
+    "Skeletal muscle",
+    "Smooth muscle",
+    "Tendon tissue",
+    "Nerve tissue"
+   ],
+   "why": "Cross-striation narrows the tissue to skeletal or cardiac muscle, both of which have an ordered arrangement of thick and thin filaments. The slides describe cardiac muscle as short, branched, striated and not under voluntary control, whereas skeletal fibers are long, cylindrical and voluntary.",
+   "wrong": [
+    "Skeletal muscle is striated, but its fibers are long and cylindrical and under voluntary control.",
+    "Smooth muscle lacks striation and has short, spindle-shaped fibers.",
+    "Tendons connect muscle to bone; they are not contractile fibers with sarcomeres.",
+    "Nerve tissue conducts impulses and does not have the thick and thin filament striation described."
+   ],
+   "concept": "cardiac muscle identification by fiber shape and striation",
+   "disc": "Histology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Reproduction and Musculoskeletal Systems In-Class pp. 26, 29",
+   "flags": [
+    "Slides compare muscle types generally (mammalian sources); applying the comparison to a hen is an added frame."
+   ]
+  },
+  {
+   "id": "EX-W02-30",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 10 Nervous System",
+   "construct": "diagnosis",
+   "level": 3,
+   "topic": "Forebrain localization",
+   "steps": [
+    "Seizures and altered behavior are forebrain signs.",
+    "Normal gait excludes cerebellum, absent cranial nerve deficits and no stupor exclude brainstem, and preserved limb function excludes spinal cord."
+   ],
+   "stem": "A 5-year-old Beagle has had two generalized seizures in the past week. Since then the owner reports that the dog no longer recognizes family members and sometimes stares at walls. Today it walks with a normal, coordinated gait, has no cranial nerve deficits, and responds readily when called, though its behavior is abnormal. Which part of the nervous system is most likely affected?",
+   "options": [
+    "Forebrain",
+    "Brainstem",
+    "Cerebellum",
+    "Spinal cord",
+    "Peripheral nerves"
+   ],
+   "why": "Seizures with altered behavior and mental status are the forebrain signs listed on the slides. The coordinated gait argues against the cerebellum, and the absence of stupor and cranial nerve deficits argues against the brainstem.",
+   "wrong": [
+    "Brainstem lesions cause stupor or coma and cranial nerve deficits, and this dog has neither.",
+    "Cerebellar disease causes severe ataxia, but this dog's gait is coordinated.",
+    "Spinal cord compression first affects proprioception and motor control, not behavior or seizures.",
+    "Peripheral nerves carry impulses between the CNS and the body and do not produce seizures or behavior change."
+   ],
+   "concept": "forebrain localization from seizures and behavior change",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Veterinary Foundation-Nervous System In class Fall 2026 p. 32",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-31",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 10 Nervous System",
+   "construct": "test",
+   "level": 2,
+   "topic": "Cervical intumescence and the brachial plexus",
+   "steps": [
+    "Apply the stated fact that the brachial plexus arises at the cervical intumescence (C6 to T2)."
+   ],
+   "stem": "A 7-year-old Rottweiler has weakness and reduced reflexes in both thoracic limbs, while the pelvic limbs are normal. The neurologist suspects a lesion of the cord region that gives rise to the brachial plexus. Which region should be imaged?",
+   "options": [
+    "Cervical intumescence",
+    "Lumbar intumescence",
+    "Conus medullaris",
+    "Cauda equina",
+    "Atlanto-occipital junction"
+   ],
+   "why": "The slides identify the cervical intumescence (C6 to T2) as the enlargement associated with the brachial plexus. Imaging that region targets the suspected source of the thoracic limb signs.",
+   "wrong": [
+    "The lumbar intumescence (L4 to S3) gives rise to the lumbosacral plexus, and the pelvic limbs are normal.",
+    "The conus medullaris is the caudal tapering end of the cord, far from the brachial plexus.",
+    "The cauda equina is the bundle of spinal nerves extending beyond the cord, not the origin of the brachial plexus.",
+    "The atlanto-occipital joint is the site for a cisternal CSF tap, cranial to the C6 to T2 enlargement."
+   ],
+   "concept": "cervical intumescence gives rise to the brachial plexus",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Veterinary Foundation-Nervous System In class Fall 2026 pp. 22, 34",
+   "flags": [
+    "Thoracic limb supply by the brachial plexus is implied rather than stated; the stem names the plexus to keep the deciding fact on p. 22."
+   ]
+  },
+  {
+   "id": "EX-W02-32",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 10 Nervous System",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "First function lost in spinal cord compression",
+   "steps": [
+    "Lost voluntary movement with preserved superficial pain places the colt at the second stage of the compression sequence.",
+    "In the slide order (proprioception, voluntary motor control, superficial pain, deep pain), the function lost before voluntary motor control is proprioception."
+   ],
+   "stem": "A 2-year-old Warmblood colt has a slowly enlarging mass in the cervical vertebral canal, confirmed on imaging. His signs have progressed over several weeks, and today he cannot move his limbs voluntarily but still reacts to a light pinch of the skin on all four limbs. Which function was most likely the first to be impaired?",
+   "options": [
+    "Proprioception",
+    "Voluntary motor control",
+    "Superficial pain",
+    "Deep pain",
+    "Spinal reflexes"
+   ],
+   "why": "The slides state that white matter tracts are more vulnerable and that increasing compression progressively affects the more superficial tracts with larger, more myelinated fibers, in the order proprioception, voluntary motor control, superficial pain, deep pain. This colt has lost voluntary movement but keeps superficial pain, so proprioception was impaired first.",
+   "wrong": [
+    "Voluntary motor control is lost now, but it is second in the order of loss, after proprioception.",
+    "Superficial pain is still present, and it is lost third, only after voluntary motor control.",
+    "Deep pain is the last function lost and is preserved in this colt.",
+    "Reflex circuits are a spinal cord function, but the slides do not place them in the order of loss from compression."
+   ],
+   "concept": "order of function loss in spinal cord compression (interpretation construct)",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Veterinary Foundation-Nervous System In class Fall 2026 p. 32",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-33",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 10 Nervous System",
+   "construct": "identification",
+   "level": 3,
+   "topic": "Hypothalamus functions",
+   "steps": [
+    "Increased thirst and hunger with autonomic and pituitary-linked endocrine changes match the hypothalamus.",
+    "Intact sensory relay to the cortex and normal coordination exclude thalamus and cerebellum."
+   ],
+   "stem": "A 6-year-old cat recovering from head trauma over 2 weeks now drinks and eats far more than before. Endocrine testing shows abnormal concentrations of several hormones that depend on the pituitary gland. Visual and hearing pathways to the cortex appear intact, and its gait is coordinated. Which brain structure is most likely damaged?",
+   "options": [
+    "Hypothalamus",
+    "Thalamus",
+    "Cerebellum",
+    "Basal nuclei",
+    "Medulla oblongata"
+   ],
+   "why": "The slides describe the hypothalamus as the command center for the autonomic nervous system and for much of the endocrine system through pituitary control. It is also a source of basic drives such as hunger and thirst, which explains the increased eating and drinking.",
+   "wrong": [
+    "The thalamus relays somatic, visual and auditory pathways to the cortex, and those pathways appear intact.",
+    "The cerebellum coordinates movement, and this cat's gait is coordinated.",
+    "Basal nuclei are involved in motor planning and initiation, not hunger, thirst or pituitary control.",
+    "The medulla controls cardiovascular and respiratory function, not motivational drives or pituitary regulation."
+   ],
+   "concept": "hypothalamic control of drives, ANS and pituitary",
+   "disc": "Anatomy",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Veterinary Foundation-Nervous System In class Fall 2026 pp. 10, 34",
+   "flags": [
+    "Head trauma is an added, non-deciding context."
+   ]
+  },
+  {
+   "id": "EX-W02-34",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 10 Nervous System",
+   "construct": "management",
+   "level": 3,
+   "topic": "Vagus nerve supplies thoracic and abdominal viscera",
+   "steps": [
+    "The heart, lungs and forestomachs are visceral organs of the thorax and abdomen supplied by a cranial nerve.",
+    "All cranial nerves except the vagus serve only the head and neck, so the vagus must be protected."
+   ],
+   "stem": "A 5-year-old Holstein dairy cow needs surgery on the ventral neck to remove a slowly growing mass lying beside the trachea. The surgeon is concerned about preserving the innervation that one cranial pair carries through this region to the heart, lungs, and forestomachs. Which structure must be identified and protected during the dissection?",
+   "options": [
+    "Vagus nerve",
+    "Optic nerve",
+    "Femoral nerve",
+    "Brachial plexus",
+    "Sympathetic trunk"
+   ],
+   "why": "The heart, lungs and forestomachs are visceral structures of the thorax and abdomen. The slides state that, except for the vagus nerve, all cranial nerves serve the head and neck region, while the vagus serves visceral structures in the thorax and abdomen.",
+   "wrong": [
+    "The optic nerve (CN II) is considered part of the CNS and serves vision, not thoracic or abdominal viscera.",
+    "The femoral nerve is a spinal nerve of the pelvic limb used in the patellar reflex, not a cranial nerve.",
+    "The brachial plexus arises from the cervical intumescence and supplies the thoracic limb, not the viscera.",
+    "Sympathetic autonomic nerves do reach viscera, but they are not one of the cranial pairs named in the surgeon's concern."
+   ],
+   "concept": "vagus nerve as the cranial nerve to thoracic and abdominal viscera",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Veterinary Foundation-Nervous System In class Fall 2026 pp. 3, 17, 22",
+   "flags": [
+    "Neck surgery scenario is an added, non-deciding frame."
+   ]
+  },
+  {
+   "id": "EX-W02-35",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: Lesson 10 Nervous System",
+   "construct": "identification",
+   "level": 1,
+   "topic": "CSF formation",
+   "steps": [
+    "No reasoning step: CSF is formed principally by the choroid plexuses."
+   ],
+   "stem": "A 1-year-old Chihuahua has an enlarged dome-shaped head, and imaging shows fluid-filled, distended brain ventricles. Which structures principally produce the fluid filling these ventricles?",
+   "options": [
+    "Choroid plexuses",
+    "Pia mater",
+    "Dura mater",
+    "Denticulate ligaments",
+    "Basal nuclei"
+   ],
+   "why": "The slides state that cerebrospinal fluid is formed principally by the choroid plexuses, capillary networks surrounded by cuboidal epithelium of ependymal origin. Large plexuses lie on the floors of the lateral ventricles, with smaller ones in the third and fourth ventricles.",
+   "wrong": [
+    "The pia mater is intimately attached to the brain surface and does not produce CSF.",
+    "The dura mater is the thick, fibrous outer meningeal layer, not a CSF-forming structure.",
+    "Denticulate ligaments support the spinal cord along its length and do not form CSF.",
+    "Basal nuclei are deep gray matter involved in motor planning, not CSF production."
+   ],
+   "concept": "choroid plexus forms CSF",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Veterinary Foundation-Nervous System In class Fall 2026 pp. 25, 26, 29",
+   "flags": [
+    "Hydrocephalus scenario is an added, non-deciding frame."
+   ]
+  },
+  {
+   "id": "EX-W02-36",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: X-Ray Physics and Safety",
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Radiation dose monitoring",
+   "steps": [
+    "Apply the stated fact that a dosimetry badge is the monitoring tool for staff radiation exposure."
+   ],
+   "stem": "A newly hired veterinary technician at a mixed-animal practice will take radiographs daily. The practice manager must keep a record of each staff member's cumulative occupational radiation exposure over time. Which item should the technician wear to provide this record?",
+   "options": [
+    "Dosimetry badge",
+    "Lead apron",
+    "Lead gloves",
+    "Thyroid collar",
+    "Collimator light"
+   ],
+   "why": "The radiation safety slides list monitoring with a dosimetry badge as the way to track staff exposure over time. Lead protective equipment reduces scatter exposure but does not record the dose received.",
+   "wrong": [
+    "A lead apron absorbs 90 to 95% of scatter but does not measure or record dose.",
+    "Lead gloves protect only from scatter and keep no record of exposure.",
+    "A lead collar is shielding against scatter, not a dose measuring device.",
+    "The collimator limits the size and shape of the x-ray field and is not worn by staff."
+   ],
+   "concept": "dosimetry badge monitors occupational exposure",
+   "disc": "Imaging",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 2 - X-Ray Physics & Safety In-Class pp. 66, 68, 73",
+   "flags": [
+    "Thyroid collar is shown only within the PPE images (not named in text); used as a non-deciding distractor."
+   ]
+  },
+  {
+   "id": "EX-W02-37",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: X-Ray Physics and Safety",
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Time principle of radiation safety",
+   "steps": [
+    "Shielding (0.5 mm lead apron) and distance are already maximized, leaving time as the remaining principle of TDS.",
+    "Time is reduced by minimizing time in the radiographic room by rotating positions among staff."
+   ],
+   "stem": "At a busy equine referral clinic, one technician has restrained the limb for every radiograph for 4 months, about 40 exposures a day. She always wears a 0.5 mm lead-equivalent apron and stands as far from the tube as restraint allows, yet her monthly badge readings keep rising. Which change best applies the remaining safety principle?",
+   "options": [
+    "Rotating staff positions",
+    "Additional lead shielding",
+    "Greater standing distance",
+    "Wider collimation",
+    "Longer exposure times"
+   ],
+   "why": "The slides summarize radiation protection as time, distance and shielding, and this technician already uses shielding and as much distance as possible. The time principle is applied by minimizing time spent in the radiographic room, which the slides say is done by rotating positions.",
+   "wrong": [
+    "Shielding is already in place with a 0.5 mm lead-equivalent apron, the PPE standard on the slides.",
+    "She already stands as far away as restraint allows, so distance has been used.",
+    "Collimation limits the field to reduce scatter, so widening it would increase rather than reduce exposure.",
+    "Longer exposures increase time in the beam, the opposite of the time principle."
+   ],
+   "concept": "rotating staff applies the time principle",
+   "disc": "Imaging",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 2 - X-Ray Physics & Safety In-Class pp. 63, 64, 66, 73",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-38",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: X-Ray Physics and Safety",
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Heat dissipation in the x-ray tube",
+   "steps": [
+    "Less than 1% of electron energy becomes x-rays; the rest becomes heat at the anode target.",
+    "Rotating the anode during exposure dissipates that heat, protecting the target."
+   ],
+   "stem": "A large-animal hospital radiographs a bull's stifle with a series of high-output exposures. The service engineer explains that most of the energy of the electrons striking the tungsten target is converted to something other than x-rays, and that one tube design feature keeps the target from being damaged during exposures. Which feature serves this purpose?",
+   "options": [
+    "Rotating anode",
+    "Focusing cup",
+    "Tungsten filament",
+    "Lead-lined housing",
+    "Collimator"
+   ],
+   "why": "The slides state that x-ray generation is inefficient, with less than 1% of energy converted to x-rays and the remainder converted to heat. Rotating the anode during exposure dissipates this heat so the target is not damaged.",
+   "wrong": [
+    "The focusing cup on the cathode directs the electron stream; it does not dissipate heat at the target.",
+    "The tungsten filament is the cathode electron source through thermionic emission, not a heat-dissipating feature of the target.",
+    "The lead-lined, oil-filled housing contains the tube, but the slides credit heat dissipation during exposure to anode rotation.",
+    "The collimator limits the size and shape of the x-ray field outside the tube, not heat at the anode."
+   ],
+   "concept": "rotating anode dissipates heat",
+   "disc": "Imaging",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 2 - X-Ray Physics & Safety In-Class pp. 6, 7, 14",
+   "flags": []
+  },
+  {
+   "id": "EX-W02-39",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: X-Ray Physics and Safety",
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Stochastic radiation effects",
+   "steps": [
+    "Radiation-induced cancer is a stochastic effect, whereas cataracts are deterministic.",
+    "Stochastic effects are random and have no dose threshold."
+   ],
+   "stem": "Two technicians at a small animal clinic review their radiation records. The first, who held animals without eye protection for decades, has developed cataracts. The second has received only small doses, always below occupational limits, and asks whether radiation-induced cancer could still occur. Which characteristic applies to the second technician's cancer risk?",
+   "options": [
+    "No dose threshold",
+    "Threshold dose required",
+    "Severity rises with dose",
+    "Early radiation response",
+    "Scatter-only hazard"
+   ],
+   "why": "The slides classify radiation-induced cancer as a stochastic effect: a random effect with no dose threshold. Cataracts, like those of the first technician, are a deterministic effect with an early response, a usual threshold and severity that increases with dose.",
+   "wrong": [
+    "A threshold applies to deterministic effects such as cataracts, not to cancer.",
+    "Severity rising with dose describes deterministic effects, not the random cancer risk.",
+    "An early radiation response is the slide description of deterministic effects.",
+    "Both primary beam and scatter cause ionization damage, so cancer risk is not limited to scatter."
+   ],
+   "concept": "stochastic effects have no dose threshold",
+   "disc": "Imaging",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 2 - X-Ray Physics & Safety In-Class pp. 58 to 60",
+   "flags": [
+    "Occupational limits are referenced without values; slide dose limits are flagged as ambiguous."
+   ]
+  },
+  {
+   "id": "EX-W02-40",
+   "exam": "EX",
+   "weeks": [
+    2
+   ],
+   "mods": [
+    1
+   ],
+   "lec": "W2: X-Ray Physics and Safety",
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Bremsstrahlung radiation",
+   "steps": [
+    "Recognize that an electron slowing and changing direction near a nucleus is the braking interaction."
+   ],
+   "stem": "In an x-ray tube, a high-speed electron from the cathode passes close to the nucleus of a tungsten atom in the target. It slows down and changes direction, and the lost energy leaves as an x-ray photon. Which type of interaction is this?",
+   "options": [
+    "Bremsstrahlung",
+    "Inner-shell ejection",
+    "Photon scatter",
+    "Thermionic emission",
+    "Heat conversion"
+   ],
+   "why": "The slides describe Bremsstrahlung (braking) radiation as an electron approaching a nucleus, slowing down or changing direction, and releasing the energy difference as an x-ray. It is one of the two primary electron interactions that produce x-rays.",
+   "wrong": [
+    "Inner-shell ejection produces characteristic radiation, in which an outer-shell electron drops in, not an electron slowing near a nucleus.",
+    "Scatter is a photon interaction with tissue, not the electron interaction in the target that creates x-rays.",
+    "Thermionic emission releases electrons from the heated cathode filament; it does not create x-rays.",
+    "Most electron energy does become heat, but this interaction released the energy as an x-ray photon."
+   ],
+   "concept": "Bremsstrahlung electron interaction",
+   "disc": "Imaging",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 2 - X-Ray Physics & Safety In-Class pp. 10, 11, 12, 43",
+   "flags": [
+    "Slide spells the term 'Brehmstrahlung'; standard spelling used."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1700 @@
+{
+ "exam": [
+  {
+   "id": "EX-W09-01",
+   "exam": "EX",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Antibody on serum protein electrophoresis",
+   "steps": [
+    "The slides state that most antibody is found in the gamma globulin fraction of serum protein electrophoresis."
+   ],
+   "stem": "A clinical pathology lab runs serum protein electrophoresis on a 6-year-old Holstein cow to estimate her overall antibody level. Which electrophoresis fraction should the lab examine because it contains most of the antibody proteins?",
+   "options": [
+    "Gamma globulin fraction",
+    "Albumin fraction",
+    "Alpha globulin fraction",
+    "Beta globulin fraction",
+    "Fibrinogen fraction"
+   ],
+   "why": "The slides state that most antibody is found in the gamma globulin fraction, so gammaglobulins are read as antibody on electrophoresis. This fraction also contains some acute phase proteins, but immunoglobulins are its main content.",
+   "wrong": [
+    "Albumin is the largest single fraction on a normal tracing, but it is not antibody, which runs in the gamma region.",
+    "The alpha fraction holds other plasma proteins, not most of the immunoglobulin, which the slides place in the gamma fraction.",
+    "The beta fraction lies next to gamma and is tempting, but the slides place most antibody in the gamma fraction.",
+    "Serum is blood with cells and clotting factors removed, so a fibrinogen fraction would not be present to hold antibody."
+   ],
+   "concept": "serum protein electrophoresis fraction containing antibody",
+   "disc": "Clinical pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "B-cells and antibodies p32 to p35",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-02",
+   "exam": "EX",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Anti-species antibody naming",
+   "steps": [
+    "Goat anti-pig IgG means a goat made antibody against pig IgG, and the class name IgG refers to the pig antibody's Fc region, so the reagent binds that Fc."
+   ],
+   "stem": "A swine diagnostic kit insert lists its detection reagent as goat anti-pig IgG. A new technician asks what this reagent recognizes on the pig antibody that has bound the test antigen in each well. Which part of the pig antibody does the goat reagent bind?",
+   "options": [
+    "Fc region of pig IgG",
+    "Fab region of pig IgG",
+    "Fc region of goat IgG",
+    "Fab region of goat IgG",
+    "Light chains of pig IgM"
+   ],
+   "why": "The name means pig IgG was injected into a goat, and the goat made antibody against it as a foreign protein. The class name IgG refers to the Fc region, so, as the slides show for goat anti-dog IgG, the Fab of the goat antibody binds the Fc part of the target IgG.",
+   "wrong": [
+    "The pig Fab is the antigen-binding arm already attached to the test antigen, while the reagent is defined by the class (Fc) of pig antibody it recognizes.",
+    "This reverses the naming, because the goat made the reagent and its own Fc is not the target.",
+    "The goat Fab does the binding, but it is part of the reagent itself rather than the site recognized on the pig antibody.",
+    "The reagent is anti-IgG, so it does not target IgM, and class is defined by the heavy-chain Fc rather than light chains."
+   ],
+   "concept": "anti-species reagent binds the Fc of the named class",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "B-cells and antibodies p40, p51 to p53, p59 to p60",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-03",
+   "exam": "EX",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "IgE Fab and Fc roles in allergy",
+   "steps": [
+    "Because the IgE Fc is already bound to the mast cell Fc receptor, the allergen must be recognized by the antigen-binding Fab region."
+   ],
+   "stem": "A 9-year-old Quarter Horse mare develops hives within minutes of insect bites each summer. She is sensitized, with insect-specific IgE bound to her mast cells through their Fc receptors for IgE. Which part of that IgE binds the insect allergen when she is bitten again?",
+   "options": [
+    "Fab region",
+    "Fc region",
+    "Heavy-chain constant region",
+    "Complement binding site",
+    "Secretory component"
+   ],
+   "why": "The Fc region of IgE is already occupied, anchoring the antibody to the mast cell through its Fc receptor for IgE. The Fab region is the antigen-binding part, so allergen binding the Fab of mast-cell-bound IgE on re-exposure triggers degranulation, as the slides describe.",
+   "wrong": [
+    "The Fc region anchors IgE to the mast cell receptor, so it is not the part that recognizes the allergen.",
+    "The heavy-chain constant region forms the Fc and sets class and biological activity, not antigen specificity.",
+    "Complement binding sites lie on the Fc of some classes and have nothing to do with recognizing the allergen.",
+    "A secretory component protects dimeric IgA from gut proteases and is not part of IgE."
+   ],
+   "concept": "IgE Fab binds allergen while Fc anchors to mast cell",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "B-cells and antibodies p38 to p41, p47 to p48",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-04",
+   "exam": "EX",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Affinity maturation",
+   "steps": [
+    "Same class (IgG), same concentration, and same epitopes but tighter attachment to the toxin means higher affinity, the strength of binding, rather than more antibody or a different class.",
+    "A progressive increase in affinity to protein epitopes over the response is affinity maturation, which requires T-helper cytokine help."
+   ],
+   "stem": "A beef herd receives a two-dose protein toxoid vaccine. A researcher purifies IgG from the same steers 2 weeks after the first dose and again 3 months after the booster, and adjusts both preparations to the same antibody concentration. Both recognize the same toxin epitopes, but antibody from the later sample stays attached to the toxin under washing conditions that strip off most antibody from the earlier sample. Which process best explains the difference?",
+   "options": [
+    "Affinity maturation",
+    "Class switching",
+    "Clonal expansion",
+    "Polyclonal activation",
+    "T-independent activation"
+   ],
+   "why": "At equal concentration, same class, and same epitopes, the later antibody holds on to the toxin more tightly, which is higher affinity (strength of binding to antigen). The slides describe the progressive increase in affinity as affinity maturation, a key feature of the response to protein antigens that requires T-helper cytokine help, and the memory response shows higher average affinity.",
+   "wrong": [
+    "Both preparations are IgG, and class switching changes the Fc region while the Fab and its antigen binding stay the same.",
+    "Clonal expansion increases the number of responding B cells and the amount of antibody, but the samples were compared at the same concentration.",
+    "A polyclonal response describes many clones recognizing many epitopes, which is breadth rather than increasing strength of binding.",
+    "T-independent responses to non-protein antigens give IgM only with no memory and lack the T-helper help that affinity maturation requires."
+   ],
+   "concept": "affinity maturation over time after a protein vaccine",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "B-cells and antibodies p17, p25 to p26; Serology p4",
+   "flags": [
+    "The washing-stringency assay is an illustrative laboratory detail, not on the slides; the deciding fact (affinity = strength of binding; affinity maturation) is on B-cells and antibodies p25."
+   ]
+  },
+  {
+   "id": "EX-W09-05",
+   "exam": "EX",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Antibody-dependent cell-mediated cytotoxicity",
+   "steps": [
+    "Killing that needs antibody but not CTLs, complement, or phagocytes must be done by an innate killer lymphocyte, the NK cell, acting on antibody-coated infected cells.",
+    "Antibody helping NK cells target and kill host infected cells is antibody-dependent cell-mediated cytotoxicity (ADCC), a function listed for IgG."
+   ],
+   "stem": "A 4-year-old Holstein cow is recovering from a viral infection. In a laboratory assay, her virus-infected cells are mixed with her blood lymphocytes, and the infected cells are destroyed only when her virus-specific IgG is added. Removing her CD8 T cells does not reduce the killing, and no complement or phagocytes are present. Which antibody function does this killing illustrate?",
+   "options": [
+    "Antibody-dependent cytotoxicity",
+    "Opsonization for phagocytosis",
+    "Neutralization of attachment",
+    "Agglutination of infected cells",
+    "Classical complement pathway lysis"
+   ],
+   "why": "The killing depends on IgG yet continues without CD8 CTLs, complement, or phagocytes, which leaves NK cells among her lymphocytes acting on IgG-coated infected cells. The slides list antibody-dependent cell-mediated cytotoxicity (ADCC) as antibody helping NK cells target and kill host infected or tumor cells, and IgG is a class that mediates ADCC.",
+   "wrong": [
+    "Opsonization also coats a target, but it promotes ingestion by phagocytes with Fc receptors rather than killing by NK cells.",
+    "Neutralizing antibody binds free virus or toxin to block attachment to host cells, while here the targets are cells already infected.",
+    "Agglutination crosslinks particles into clumps and does not explain NK cells destroying individual coated cells.",
+    "Antibody can trigger the classical pathway and MAC lysis, but no complement is present in this assay."
+   ],
+   "concept": "ADCC by NK cells on IgG-coated infected cells",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "B-cells and antibodies p9, p43",
+   "flags": [
+    "The in vitro killing assay with CD8 depletion is an illustrative laboratory detail, not on the slides; the deciding fact (ADCC: antibody helps NK cells kill infected cells) is on B-cells and antibodies p9 and p43."
+   ]
+  },
+  {
+   "id": "EX-W09-06",
+   "exam": "EX",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Reading the caudal fold TB test",
+   "steps": [
+    "Peak swelling of the caudal fold DTH reaction is at about 72 hours after injection, which from 9 a.m. Monday is Thursday morning."
+   ],
+   "stem": "A herd veterinarian injects tuberculin (PPD) intradermally into the caudal fold of 60 dairy heifers at 9 a.m. on a Monday for a required whole-herd TB test. She can return only once to palpate and read every injection site at peak swelling. When should the return visit be scheduled?",
+   "options": [
+    "Thursday morning",
+    "Monday afternoon",
+    "Tuesday morning",
+    "Monday of next week",
+    "Two months later"
+   ],
+   "why": "The caudal fold test detects a delayed-type hypersensitivity response: memory Th-1 cells respond to the injected PPD, secrete IFN-gamma, and call in macrophages, which takes time. The slides state that peak swelling occurs at about 72 hours post-injection, and 72 hours after 9 a.m. Monday is Thursday morning.",
+   "wrong": [
+    "A few hours fits immediate reactions driven by preformed mediators, but the DTH response is delayed and would not yet be visible.",
+    "About 24 hours is the turnaround of the IFN-gamma release assay, not the peak of the skin reaction, which comes at about 72 hours.",
+    "A week after injection is well past the stated 72-hour peak, so the reaction would be read after its maximum.",
+    "Sixty-day intervals appear in cattle movement testing rules, not as the time to read the skin reaction."
+   ],
+   "concept": "caudal fold test read time at peak DTH swelling",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 51 p43, p46, p48, p53",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-07",
+   "exam": "EX",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Meaning of a positive caudal fold test",
+   "steps": [
+    "Swelling at the PPD site at 72 hours is a positive DTH reaction from memory Th-1 cells, which reflects exposure, not current infection or disease.",
+    "PPD antigens are common to all Mycobacterium species, so a caudal fold positive is not specific for M. bovis and marks the cow only as a suspect."
+   ],
+   "stem": "A 5-year-old Angus cow in a herd tested before sale is bright, in good body condition, and has normal temperature, pulse, and respiration. When the veterinarian returns 72 hours after intradermal PPD in the caudal fold, the cow's site is thickened and swollen, while most herdmates show no change. Which interpretation of her result is best?",
+   "options": [
+    "Exposure to mycobacteria",
+    "Active bovine tuberculosis",
+    "Current M. bovis infection",
+    "Confirmed M. bovis exposure",
+    "No meaningful reaction"
+   ],
+   "why": "A positive caudal fold test means memory Th-1 cells to mycobacterial antigens responded to the injected PPD, so it reflects exposure to Mycobacterium. The slides stress that it does not mean current infection or disease, and because PPD antigens are common to all mycobacteria, the cow is only a suspect for M. bovis exposure.",
+   "wrong": [
+    "A clinically normal cow with a skin reaction has not been shown to have disease, and the slides state a positive test does not mean disease.",
+    "Memory Th-1 cells persist after an infection is cleared, so a positive test does not show that the cow is currently infected.",
+    "PPD contains antigens common to all mycobacteria, so confirming M. bovis exposure requires the comparative cervical test.",
+    "Localized swelling at about 72 hours is the positive DTH result, which most herdmates did not show."
+   ],
+   "concept": "positive caudal fold test reflects mycobacterial exposure only",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 51 p32, p38, p43 to p45",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-08",
+   "exam": "EX",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 2,
+   "topic": "Spleen in gastric dilatation and torsion",
+   "steps": [
+    "The slides state that in the dog the spleen and stomach have shared vasculature, so gastric torsion also impacts the spleen."
+   ],
+   "stem": "A 7-year-old Great Dane is presented with a distended abdomen and unproductive retching, and radiographs confirm gastric dilatation and torsion. At surgery, the spleen is also congested and displaced. Which anatomic feature best explains why the spleen is affected?",
+   "options": [
+    "Shared gastric and splenic vessels",
+    "Spleen in the right abdomen",
+    "Splenic drainage into gastric lymph",
+    "Spleen attached to the pylorus",
+    "Splenic white pulp filtering blood"
+   ],
+   "why": "The slides note that in the dog the spleen and stomach share vasculature, which becomes important in gastric dilatation and torsion because the spleen will be impacted. The spleen lies in the cranial left quadrant of the abdomen beside the stomach.",
+   "wrong": [
+    "The slides place the spleen in the cranial left quadrant of the abdomen, not the right.",
+    "Lymph drainage is not the link the slides give; the shared blood supply ties splenic injury to gastric torsion.",
+    "No attachment to the pylorus is described; the slides explain the involvement through shared vasculature.",
+    "White pulp is the B- and T-cell rich immune zone, and its function does not explain congestion and displacement in torsion."
+   ],
+   "concept": "shared gastric and splenic vasculature in canine GDV",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 51 p15 to p16",
+   "flags": [
+    "Outside detail: GDV presentation (distension, unproductive retching, radiographic confirmation) is non-deciding clinical context."
+   ]
+  },
+  {
+   "id": "EX-W09-09",
+   "exam": "EX",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Lymph node T-cell zone",
+   "steps": [
+    "The slides describe the lymph node cortex as B-lymphocyte aggregates surrounded by paracortical T-cell zones, so T cells concentrate in the paracortex."
+   ],
+   "stem": "A pathologist describes a lymph node from a 3-year-old ewe: an outer cortex of dense, rounded aggregates of B lymphocytes, a deeper band surrounding those aggregates, and a central medulla whose sinuses contain mainly macrophages and plasma cells. In which region are T lymphocytes concentrated?",
+   "options": [
+    "Paracortex",
+    "Cortical follicles",
+    "Medullary sinuses",
+    "Afferent lymphatics",
+    "Germinal centers"
+   ],
+   "why": "The slides describe the lymph node cortex as aggregates of B lymphocytes surrounded by paracortical T-cell zones, with the medulla containing mainly macrophages and plasma cells. The band around the follicles is therefore the paracortex, where APCs present antigen to T lymphocytes.",
+   "wrong": [
+    "The rounded cortical aggregates are the B-lymphocyte follicles, not the T-cell zones.",
+    "The medulla contains mainly macrophages and plasma cells according to the slides.",
+    "Afferent lymphatic vessels bring lymph into the node and are not a resident T-cell zone.",
+    "Germinal centers form inside secondary B-cell follicles after antigenic stimulation, not in the T-cell paracortex."
+   ],
+   "concept": "lymph node zones: T cells in the paracortex",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 51 p18 to p19",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-10",
+   "exam": "EX",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "False-negative TB skin test with CD4 T-cell loss",
+   "steps": [
+    "A positive skin test requires antigen-specific memory Th-1 cells to respond to the injected tuberculin, secrete IFN-gamma, and recruit macrophages at the site.",
+    "HIV destroys CD4 T-lymphocytes, which include Th-1 cells, so an infected patient can fail to react even though he is infected."
+   ],
+   "stem": "A 40-year-old man with untreated HIV infection has had a cough for 4 months, and sputum culture grows Mycobacterium tuberculosis. His CD4 T-lymphocyte count is very low. A tuberculin skin test placed on his forearm is read 72 hours after injection and shows no swelling at the site. What best explains the negative skin test?",
+   "options": [
+    "Loss of memory Th-1 cells",
+    "Lack of antibody to PPD",
+    "Reading before peak swelling",
+    "Infection too recent",
+    "Prior TB vaccination"
+   ],
+   "why": "A positive tuberculin skin test is caused by TB-antigen-specific memory Th-1 cells that are activated by the injected tuberculin, secrete IFN-gamma, and call in and activate macrophages, with peak swelling at about 72 hours. HIV infects and destroys CD4 T-lymphocytes, and Th-1 cells express CD4, so this patient lacks the cells that produce the reaction despite culture-proven infection.",
+   "wrong": [
+    "The skin test detects a cell-mediated DTH response, not antibody, so antibody status does not decide the result.",
+    "The test was read at 72 hours, the stated time of peak swelling.",
+    "A very recent first exposure can give a negative test, but he has been ill for months, far longer than the 7 to 10 days a primary response needs.",
+    "Vaccination with attenuated M. bovis generates memory Th-1 cells and can make a person test positive, so it would not explain a negative result."
+   ],
+   "concept": "CD4 T-cell loss causing a false-negative tuberculin skin test",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 51 B & T in-class Student.pdf p24, p37, p38, p42, p43; B-cells and antibodies p24",
+   "flags": [
+    "The conclusion (false-negative skin test) is built from stated facts: memory Th-1 cells produce the positive reaction (Lesson 51 p43) and HIV destroys CD4 T cells (p37); the p37 'Why?' prompt is not answered on the slides.",
+    "Forearm placement of the human skin test is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W09-11",
+   "exam": "EX",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Granulomatous inflammation in M. bovis",
+   "steps": [
+    "Macrophages, multinucleated giant cells, a lymphocyte cuff, and fibrosis are the slide-listed components of granulomatous (chronic) inflammation caused by M. bovis."
+   ],
+   "stem": "Histopathology of an enlarged retropharyngeal lymph node from a 4-year-old bull with confirmed Mycobacterium bovis infection shows macrophages, multinucleated giant cells, a cuff of lymphocytes, and fibrosis. Which type of inflammation does this pattern represent?",
+   "options": [
+    "Granulomatous inflammation",
+    "Acute suppurative inflammation",
+    "Eosinophilic inflammation",
+    "Fibrinous inflammation",
+    "Hemorrhagic inflammation"
+   ],
+   "why": "The slides show the M. bovis lesion as granulomatous (chronic) inflammation made up of macrophages, lymphocytes, multinucleated giant cells, and fibrosis. These granulomas (tubercles) form when the cow's cell-mediated response fails to control the organism inside macrophages.",
+   "wrong": [
+    "Suppurative inflammation is dominated by neutrophils, while this lesion has macrophages, giant cells, and fibrosis instead.",
+    "Eosinophilic inflammation fits helminth infections, and no eosinophils are described in this lesion.",
+    "The fibrosis here is scarring within a chronic lesion, which differs from a fibrin exudate.",
+    "No hemorrhage is described, and the mix of macrophages and giant cells defines a granuloma."
+   ],
+   "concept": "granulomatous lesion histology in M. bovis infection",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 51 p26, p30 to p31, p35",
+   "flags": [
+    "Retropharyngeal node location is a non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W09-12",
+   "exam": "EX",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Antibody class in ruminant colostrum and milk",
+   "steps": [
+    "The slides state that IgG dominates ruminant colostrum and milk, unlike most species, where IgA dominates milk."
+   ],
+   "stem": "A dairy producer asks which antibody class dominates both the colostrum and the later milk of her Holstein cows, which she feeds to replacement calves. Which antibody class dominates both secretions in cattle?",
+   "options": [
+    "IgG",
+    "IgA",
+    "IgM",
+    "IgE",
+    "IgD"
+   ],
+   "why": "The slides state that IgG makes up 65 to 90 percent of the immunoglobulin in colostrum of most domestic species and that IgG dominates in ruminant colostrum and milk. In most other species IgA is the dominant antibody in milk.",
+   "wrong": [
+    "IgA is the dominant antibody in milk of most species, but ruminants are the stated exception, with IgG dominating.",
+    "IgM is the first class made in a primary immune response and is not the dominant class in bovine colostrum or milk.",
+    "IgE mediates allergy and responses to parasitic worms and is not a major antibody of colostrum or milk.",
+    "IgD is listed as a membrane B-cell receptor class, not as a dominant antibody in mammary secretions."
+   ],
+   "concept": "IgG dominates ruminant colostrum and milk",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Mucosal Neonatal p19; B-cells and antibodies p17",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-13",
+   "exam": "EX",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Adequate passive transfer in a foal",
+   "steps": [
+    "An IgG above 800 mg/dL meets the stated foal requirement for passive transfer, so no antibody supplementation is needed."
+   ],
+   "stem": "A 16-hour-old Thoroughbred foal that suckled within an hour of birth is bright and nursing well. A stall-side foal IgG test reads above the 800 mg/dL standard; the practice treats IgG below 400 mg/dL as failure of passive transfer. What is the best next step regarding passive transfer?",
+   "options": [
+    "No passive transfer treatment",
+    "Oral colostrum by tube",
+    "Oral plasma from the mare",
+    "Repeat IgG test in 24 hours",
+    "Commercial oral antibody product"
+   ],
+   "why": "The slides give 800 mg/dL or greater as the IgG passive transfer requirement for a foal, with less than 400 mg/dL considered FPT. This foal exceeds the 800 mg/dL standard on the stall-side IgG test, so passive transfer is adequate and no antibody product is needed.",
+   "wrong": [
+    "Oral colostrum treats FPT identified before gut closure, and this foal already has adequate IgG.",
+    "Oral plasma from the dam is an FPT treatment before gut closure, which this foal does not need.",
+    "By 24 hours gut closure has occurred, and retesting adds nothing when IgG already exceeds 800 mg/dL.",
+    "Commercial antibody is another FPT treatment, unnecessary when IgG exceeds the 800 mg/dL requirement."
+   ],
+   "concept": "interpreting an adequate foal IgG result",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Mucosal Neonatal p24, p34, p38 to p39",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-14",
+   "exam": "EX",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Ingestion failure of passive transfer",
+   "steps": [
+    "The dam began lactating at delivery and has plenty of good colostrum, so production failure, including premature lactation, does not fit; an udder that stays full means the cria is not removing the colostrum.",
+    "A jaw defect causes poor suckling drive, which the slides classify as ingestion failure, so the cria did not take in enough colostrum before gut closure."
+   ],
+   "stem": "A 2-day-old alpaca cria is weak and depressed, and its serum IgG is markedly low. The cria has a markedly shortened lower jaw. Its dam is healthy, began lactating only at delivery, and her udder has stayed full and tight since the birth, with colostrum of good quality on inspection. Which category of passive transfer failure best explains this cria's problem?",
+   "options": [
+    "Ingestion failure",
+    "Production failure",
+    "Absorption failure after gut closure",
+    "Premature lactation",
+    "Maternal antibody interference"
+   ],
+   "why": "The slides divide FPT into production failure, a dam problem such as insufficient or poor quality colostrum or premature lactation, and ingestion failure, such as inadequate intake or poor suckling drive from jaw defects or damaged teats. This dam started lactating at delivery and her udder stays full of good colostrum, so the cria's jaw defect kept it from ingesting enough before gut closure, which is ingestion failure.",
+   "wrong": [
+    "Production failure is a dam problem with insufficient or poor quality colostrum, but this dam has a full udder of good colostrum.",
+    "The full udder shows the cria never took in enough colostrum, so the problem began before any question of absorption or gut closure.",
+    "Premature lactation is a dam production problem, but this dam began lactating only at delivery.",
+    "Maternal antibody interference affects responses to vaccination and does not cause low serum IgG in a newborn."
+   ],
+   "concept": "ingestion failure from a neonatal jaw defect",
+   "disc": "Immunology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Mucosal Neonatal p17, p24, p35",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-15",
+   "exam": "EX",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Maternal milk IgA protects the neonatal gut",
+   "steps": [
+    "After gut closure at 24 hours, ingested maternal antibody is no longer absorbed and stays in the gut lumen.",
+    "Maternal IgA in sow milk remains in the piglet gut and blocks enteric pathogens from entering the intestine, so continued nursing gives ongoing gut protection."
+   ],
+   "stem": "A swine farm has repeated outbreaks of enteritis caused by an enteric bacterium in piglets aged 3 to 10 days. The sows are healthy and immune to the organism, and all piglets nurse colostrum on day 1. The manager is considering weaning piglets early onto milk replacer. Which measure best protects the piglets' intestines during this period?",
+   "options": [
+    "Continued sow milk intake",
+    "Early weaning to milk replacer",
+    "Extra colostrum on day 5",
+    "Piglet vaccination at day 3",
+    "Serum IgG check on day 2"
+   ],
+   "why": "The slides state that IgA in milk is not absorbed into circulation and remains in the neonatal gut, where it binds pathogens and blocks their entry into the intestine. After gut closure all ingested maternal antibody remains in the gut, so continued nursing from an immune sow supplies ongoing protection against enteric pathogens.",
+   "wrong": [
+    "Early weaning removes the maternal milk IgA that protects the gut lumen against this enteric pathogen.",
+    "By day 5 gut closure has occurred, so colostral IgG would not be absorbed, and milk already supplies gut IgA.",
+    "A neonate's naive immune system must first be stimulated by antigen, and maternal antibody can interfere with vaccine responses.",
+    "Serum IgG reflects systemic passive transfer, but protection of the gut depends on antibody in the lumen."
+   ],
+   "concept": "maternal milk IgA protects the neonatal gut after gut closure",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Mucosal Neonatal p11, p16 to p17, p19, p23, p27 to p28",
+   "flags": [
+    "Similar to the puppy enteric pathogen poll (p31 to p32), whose answer is not shown; deciding facts taken from the text on p27 to p28.",
+    "Outside detail: milk replacer lacks sow antibody (non-deciding)."
+   ]
+  },
+  {
+   "id": "EX-W09-16",
+   "exam": "EX",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Maternal antibody interference with vaccination",
+   "steps": [
+    "A well-vaccinated dam and normal nursing mean the puppy absorbed substantial maternal antibody within its first 24 hours.",
+    "At 6 weeks enough maternal antibody can remain to neutralize vaccine antigen and block the puppy's active response, the basis for repeating doses through 14 to 16 weeks."
+   ],
+   "stem": "A Labrador puppy from a well-vaccinated dam nursed normally after birth and receives its first core vaccine at 6 weeks of age. At 9 weeks its serum antibody titers to the vaccine viruses have fallen rather than risen compared with a sample taken at 6 weeks, and it is clinically healthy. Which explanation best accounts for the lack of response to the vaccine?",
+   "options": [
+    "Interference from maternal antibody",
+    "Immune system too immature to respond",
+    "Gut closure blocking vaccine uptake",
+    "Insufficient colostrum ingestion",
+    "Too few vaccine epitopes"
+   ],
+   "why": "Maternally derived antibody absorbed from colostrum gives immediate passive protection but can neutralize vaccine antigen and interfere with the neonate's active response during its early weeks and months. The falling titers are waning maternal antibody, which is why the slides recommend a series of doses so at least one stimulates a response once maternal antibody has waned.",
+   "wrong": [
+    "Most domestic mammals have a fully developed but naive immune system at birth, so immaturity does not explain the failed response.",
+    "Gut closure limits absorption of ingested antibody and has no role in the response to an injected vaccine.",
+    "Poor colostrum intake would leave less maternal antibody to interfere, and this puppy nursed normally from a well-vaccinated dam.",
+    "Vaccine protein antigens carry multiple epitopes, and nothing in the stem suggests a defective product."
+   ],
+   "concept": "maternal antibody neutralizing vaccine antigen in a young puppy",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Mucosal Neonatal p16, p45 to p47",
+   "flags": [
+    "DA2PPV client poll (p49 to p50) answer not shown; deciding facts taken from p45 to p47 text."
+   ]
+  },
+  {
+   "id": "EX-W09-17",
+   "exam": "EX",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "topic": "Timing of colostrum feeding",
+   "steps": [
+    "Gut permeability to IgG is highest right after birth and declines after about 8 to 12 hours, so colostrum must be given within the first 12 hours for optimal absorption."
+   ],
+   "stem": "A Holstein heifer calves unassisted at 2 a.m., and the calf is found standing beside her at 6 a.m. The farm stores frozen colostrum from the herd. To maximize absorption of maternal IgG into the calf's circulation, by when should the calf receive colostrum?",
+   "options": [
+    "Within the first 12 hours",
+    "Between 24 and 48 hours",
+    "At about 72 hours",
+    "Once the calf is 1 week old",
+    "Only after a serum IgG test"
+   ],
+   "why": "Gut permeability to maternal IgG is highest immediately after birth and starts to decline after about 8 to 12 hours, and by 24 hours gut closure leaves little or no absorption. The slides state that the optimal time for absorption is within the first 12 hours after birth.",
+   "wrong": [
+    "By 24 hours gut closure has occurred, so little or no IgG would reach circulation.",
+    "By 72 hours the enterocytes bearing FcRn have been replaced, so colostral IgG would stay in the gut.",
+    "A week-old calf is long past gut closure, so colostrum could only act within the gut lumen.",
+    "Waiting for a test delays feeding past the window of highest permeability, and a newborn calf has no maternal antibody to measure."
+   ],
+   "concept": "optimal timing of colostrum feeding before gut closure",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Mucosal Neonatal p17, p22 to p23",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-18",
+   "exam": "EX",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "MHC-I presentation to CTLs",
+   "steps": [
+    "T lymphocytes that kill infected host cells are cytotoxic T lymphocytes, which express CD8 and recognize antigen presented on MHC-I.",
+    "Epithelial cells are nucleated host cells that are not pro or semi-pro APCs (no MHC-II), and all nucleated host cells can express MHC-I to present internal viral peptides."
+   ],
+   "stem": "A 2-year-old goat has a viral infection of its respiratory epithelial cells. Virus-specific T lymphocytes recognize and kill the infected epithelial cells, which are not professional or semi-professional antigen-presenting cells. Which molecule on the infected epithelial cells allows these T lymphocytes to recognize viral peptides?",
+   "options": [
+    "MHC class I",
+    "MHC class II",
+    "CD4 co-receptor",
+    "B-cell receptor",
+    "Fc receptor for IgG"
+   ],
+   "why": "CTLs express CD8, which binds MHC-I molecules that can be expressed by all host cells with nuclei, ensuring that CTLs are activated by host infected cells. Infected epithelial cells present peptides from viral proteins made inside them on MHC-I, so the CTLs can kill them.",
+   "wrong": [
+    "MHC-II is expressed on pro and semi-pro APCs and is recognized by CD4 T-helper cells, not by CD8 CTLs.",
+    "CD4 is the T-helper molecule that binds MHC-II, so it is not what infected epithelium uses to present to CD8 cells.",
+    "The B-cell receptor is found on B lymphocytes and binds free antigen, not on infected epithelial cells.",
+    "Fc receptors bind antibody on phagocytes and are not how CTLs recognize infected cells."
+   ],
+   "concept": "infected nucleated cells present to CD8 CTLs on MHC-I",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes p18 to p20, p22",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-19",
+   "exam": "EX",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Antibody against rabies virus before cell entry",
+   "steps": [
+    "Rabies virus remains outside host cells for at least a few days before infecting nerve cells, so in the first hours after a bite it is extracellular, where antibody can reach it but CTLs and NK cells, which act on infected cells, cannot.",
+    "Antibody bound to free virus prevents it from infecting cells (neutralization), so antibody given early blocks infection of nerve cells."
+   ],
+   "stem": "A 25-year-old unvaccinated veterinary technician is bitten on the hand by a stray dog that later tests positive for rabies. She has no clinical signs, and 2 hours after the bite her physician gives human anti-rabies antibody. Which action of the injected antibody makes it effective at this early stage?",
+   "options": [
+    "Neutralizing virus outside cells",
+    "Killing infected nerve cells",
+    "Recruiting NK cells to infected cells",
+    "Opsonizing virus for neutrophils",
+    "Stimulating her own memory B cells"
+   ],
+   "why": "The slides explain that antibody can bind rabies virus while it is outside cells and prevent it from infecting cells (neutralizing antibody), and that this extracellular window is the basis for giving unvaccinated exposed people anti-rabies antibody as soon as possible. NK cells and CTLs target infected cells, so they cannot act before the virus enters nerve cells.",
+   "wrong": [
+    "Killing infected cells is the role of CTLs and NK cells, and the antibody given now acts before nerve cells are infected.",
+    "Antibody can help NK cells kill infected cells, but at this stage there are no infected cells for them to target.",
+    "Opsonization aids phagocytosis, but the slides identify antibody that blocks the virus from infecting cells as by far the most effective mechanism here.",
+    "Passively transferred antibody takes effect immediately and is short-lived, and it does not create her own memory response."
+   ],
+   "concept": "antibody neutralization of rabies virus during its extracellular phase",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes p48 to p49; Mucosal Neonatal p12",
+   "flags": [
+    "Rabies vaccination given alongside antibody in human post-exposure protocols is outside the slides and was not used."
+   ]
+  },
+  {
+   "id": "EX-W09-20",
+   "exam": "EX",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Dominant response to an extracellular pathogen",
+   "steps": [
+    "A bacterium that survives only outside host cells is an extracellular pathogen whose proteins are taken up by APCs and presented on MHC-II to T-helper cells.",
+    "With extracellular infections the humoral response dominates, with T-helper cytokines helping B cells make antibody that targets the microbe outside cells."
+   ],
+   "stem": "A 3-year-old Holstein cow has mastitis caused by a bacterium that lives and replicates only in milk and tissue spaces, never inside host cells. Neutrophils and complement are already active in the affected gland. Which adaptive immune response is expected to dominate as she mounts a specific response to this organism?",
+   "options": [
+    "Humoral antibody response",
+    "CTL killing of infected cells",
+    "Th-1 driven DTH response",
+    "NK cell killing of infected cells",
+    "Eosinophil and IgE response"
+   ],
+   "why": "The slides state that a humoral (antibody) response dominates when the host is infected with an extracellular pathogen, because pro and semi-pro APCs present engulfed microbial proteins on MHC-II to T-helper cells whose cytokines help B cells make antibody. Some cell-mediated immunity also develops, but antibody is the main adaptive response.",
+   "wrong": [
+    "CTLs dominate with intracellular infections, where host infected cells present on MHC-I, which this organism avoids.",
+    "The Th-1 driven DTH response targets some intracellular microbes, such as Mycobacterium, that live inside macrophages.",
+    "NK cells belong to innate immunity and target host infected cells, which this pathogen does not create.",
+    "IgE and eosinophilia characterize responses to helminths, not an extracellular bacterial mastitis."
+   ],
+   "concept": "humoral dominance with extracellular bacterial infection",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes p17 to p18, p22, p39 to p41",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-21",
+   "exam": "EX",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Cell-mediated immunity against cell-associated virus",
+   "steps": [
+    "A virus that moves directly from cell to cell and is rarely outside cells escapes antibody, which acts on microbes outside cells.",
+    "Infected nucleated cells present viral peptides on MHC-I to CTLs, so cell-mediated killing of the infected cells is required."
+   ],
+   "stem": "A 7-year-old cat is persistently infected with a virus that spreads directly from one host cell to the next by membrane fusion and is rarely free outside cells. Despite high serum antibody titers to the virus, the number of infected cells keeps increasing. Which adaptive mechanism is most needed to eliminate the cells harboring this virus?",
+   "options": [
+    "CTL killing of infected cells",
+    "Neutralizing serum antibody",
+    "Secretory IgA at mucosae",
+    "Complement-mediated opsonization",
+    "Th-2 driven antibody production"
+   ],
+   "why": "The slides describe some intracellular bacteria and highly cell-associated viruses as pathogens that quickly go from one host cell to another, so antibody is not helpful and cell-mediated immunity is needed to target infected cells. CTLs recognize viral peptides on MHC-I and kill the host infected cells.",
+   "wrong": [
+    "Neutralizing antibody blocks virus outside cells, and the slides note antibody is not very effective against highly cell-associated viruses.",
+    "IgA protects mucosal surfaces by immune exclusion and cannot reach virus passing between cells.",
+    "Opsonization targets particles outside cells for phagocytosis and misses virus moving directly between cells.",
+    "Th-2 cytokines promote humoral immunity, which this cat already has without clearing the infection."
+   ],
+   "concept": "CTLs needed for a highly cell-associated virus",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes p15, p19, p49, p59",
+   "flags": [
+    "p15 table text is partly scrambled; the deciding statement is the legible 'catch me if you can' note on p15 and the p49 feedback that antibody is not very effective against highly cell-associated viruses."
+   ]
+  },
+  {
+   "id": "EX-W09-22",
+   "exam": "EX",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 2,
+   "topic": "Antigenic variation",
+   "steps": [
+    "New surface proteins that existing antibody no longer recognizes describe antigen modification, listed on the slides as antigenic variation."
+   ],
+   "stem": "A group of cattle has a blood protozoan infection that persists for months. Each wave of parasites in the blood is controlled by new antibody, but the next wave carries surface proteins that the existing antibody no longer recognizes. Which immune evasion mechanism explains the persisting infection?",
+   "options": [
+    "Antigenic variation",
+    "Intracellular sequestration",
+    "Cyst wall formation",
+    "Larval migration",
+    "Complement inactivation"
+   ],
+   "why": "The slides list antigen modification, including antigenic variation, among parasite mechanisms for evading the B-cell (antibody) response. When surface antigens change, antibody made against earlier antigens no longer binds, so the infection persists.",
+   "wrong": [
+    "Hiding inside cells, as with Toxoplasma or Leishmania, protects parasites from antibody but does not change their surface proteins.",
+    "A cyst wall shields larvae such as Trichinella and is not a change in surface proteins on blood parasites.",
+    "Migration, as in larva migrans, moves parasites through tissues rather than changing their surface antigens.",
+    "Inhibiting complement blocks an innate effector but would not let parasites escape antibody by presenting new antigens."
+   ],
+   "concept": "parasite antigenic variation evading antibody",
+   "disc": "Parasitology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes p56 to p58",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-23",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "IgM-dominant titer pattern",
+   "steps": [
+    "High IgM relative to IgG is the pattern of a primary antibody response; a memory response (for example after earlier vaccination) gives more IgG than IgM.",
+    "A primary pattern means a recent, first-time exposure, so she had no earlier exposure or vaccine-primed memory to Virus K and was exposed after joining the herd."
+   ],
+   "stem": "A 14-month-old beef heifer of unknown vaccination history develops fever and lethargy 10 days after joining a new herd in which Virus K circulates. Serum collected now shows a high IgM titer and a low IgG titer to Virus K. Which interpretation of these serum results is best?",
+   "options": [
+    "Recent first exposure to Virus K",
+    "Memory response to Virus K",
+    "Chronic persistent Virus K infection",
+    "Protective immunity to Virus K",
+    "Maternal antibody to Virus K"
+   ],
+   "why": "The slides state that high IgM relative to IgG usually indicates a recent or first-time exposure and is typical of the primary immune response, while a memory response gives more IgG than IgM. IgM is also the first class produced and has a short half-life, so high levels suggest recent antigen exposure.",
+   "wrong": [
+    "A memory response, such as after earlier vaccination, shows IgG higher than IgM, the opposite of this pattern.",
+    "Persistent stimulation can keep both IgM and IgG detectable, but here IgG is low and exposure began only 10 days ago.",
+    "Seroconversion does not inherently confer protection, and high IgM marks the timing of exposure rather than protection.",
+    "A 14-month-old heifer is well past the few months that passive maternal antibody lasts."
+   ],
+   "concept": "high IgM to IgG ratio indicates primary exposure",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Serology p4 to p5, p22; B-cells and antibodies p44; Mucosal Neonatal p12",
+   "flags": [
+    "Similar pattern to the Disease A dog poll (Serology p9 to p10), whose feedback is blank; deciding facts from the p4 to p5 text."
+   ]
+  },
+  {
+   "id": "EX-W09-24",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Negative serology too early in infection",
+   "steps": [
+    "Exposure was at most about 6 days ago, while a primary antibody response takes about 7 to 10 days to become detectable.",
+    "A single negative sample this early cannot rule out infection, because it may simply be too soon for seroconversion."
+   ],
+   "stem": "A 2-year-old Boer doe develops fever and lameness 6 days after she was bought at an auction where Bacterium R is common; its incubation period is 4 to 6 days. Serum collected on the first day of clinical signs is negative for antibody to Bacterium R, and all test controls worked. What is the best interpretation of this negative result?",
+   "options": [
+    "Too early to rule out",
+    "Infection ruled out",
+    "Recent vaccination",
+    "Lifelong immunity",
+    "Cross-reacting antibody"
+   ],
+   "why": "A first exposure takes about 7 to 10 days before antibody is detectable, so a doe exposed about 6 days ago may not yet have seroconverted. The slides warn that lack of antibody may not mean the animal was not exposed or infected, because it could be too early for a primary response to be detected.",
+   "wrong": [
+    "Exclusion needs enough time for antibody to appear, such as an animal ill for over a week whose serum stays negative.",
+    "Vaccination would produce antibody, not a negative result.",
+    "Immunity from earlier exposure would give a positive titer rather than a negative one.",
+    "Cross-reacting antibody would cause a positive result, and this test was negative."
+   ],
+   "concept": "single early negative titer cannot rule out infection",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Serology p4, p21, p26, p30 to p31, p48",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-25",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Determining BLV herd status",
+   "steps": [
+    "Most BLV-infected cattle never develop disease but do seroconvert, so detecting antibody to BLV identifies infected animals and the herd's status."
+   ],
+   "stem": "A dairy buyer wants to know whether a 200-cow herd is infected with bovine leukemia virus before purchasing replacement heifers from it. All cows appear healthy, and none has tumors. Which test approach determines the herd's BLV status?",
+   "options": [
+    "Serum antibody testing",
+    "Necropsy of a cull cow",
+    "Tumor biopsy",
+    "Clinical examination",
+    "Caudal fold skin test"
+   ],
+   "why": "The slides state that BLV herd status is determined by detecting antibody to BLV, and a positive antibody result reflects infection with BLV, not disease. Cattle are infected for life but most never develop disease, so clinical findings cannot reveal infection.",
+   "wrong": [
+    "Most infected cows never develop BLV-induced disease, so necropsy of one cow would likely miss infection.",
+    "There are no tumors to sample, and most infected cattle never develop BLV-induced disease.",
+    "Infected cattle usually stay healthy, so examination cannot detect BLV infection.",
+    "The caudal fold test detects a DTH response to mycobacterial antigens, not BLV infection."
+   ],
+   "concept": "BLV herd status by serum antibody detection",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Serology p23",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-26",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Preparing a serum dilution",
+   "steps": [
+    "A 1:8 dilution means 1 part serum in 8 total parts, so 1 mL serum is added to 7 mL diluent."
+   ],
+   "stem": "A technician is setting up a twofold dilution series to titrate llama serum for antibody to a viral antigen. The series runs 1:2, 1:4, 1:8, and higher, and she must prepare the 1:8 dilution directly from undiluted serum. Which mixture produces a 1:8 dilution?",
+   "options": [
+    "1 mL serum plus 7 mL diluent",
+    "1 mL serum plus 8 mL diluent",
+    "1 mL serum plus 9 mL diluent",
+    "1 mL serum plus 3 mL diluent",
+    "2 mL serum plus 8 mL diluent"
+   ],
+   "why": "The slides show a 1:10 dilution as 1 mL serum plus 9 mL diluent and a 1:8 dilution as 1 mL serum plus 7 mL diluent, because the ratio counts the serum within the total volume. Accurate dilutions matter because the titer is the reciprocal of the highest dilution giving a positive result.",
+   "wrong": [
+    "One mL in 9 mL total gives 1:9, the common error of adding diluent equal to the denominator.",
+    "One mL serum plus 9 mL diluent is the slide example of a 1:10 dilution.",
+    "One mL in 4 mL total gives a 1:4 dilution, the step before 1:8 in the series.",
+    "Two mL in 10 mL total gives a 1:5 dilution, not 1:8."
+   ],
+   "concept": "preparing a serum dilution for titration",
+   "disc": "Immunology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Serology p35 to p38",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-27",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Serologic screening of introduced animals",
+   "steps": [
+    "A single negative sample could miss a boar exposed recently that has not yet seroconverted.",
+    "Testing twice, 2 to 4 weeks apart, while the boars are kept separate ensures early seroconversion is not missed before they join the herd."
+   ],
+   "stem": "A closed breeding pig herd is free of Virus T, which spreads readily between pigs. The owner plans to buy four boars from a herd of unknown status and asks how serology can help avoid introducing the virus. The boars will be housed apart from the herd on arrival. Which serology plan best supports the decision to admit them?",
+   "options": [
+    "Two negative tests 2 to 4 weeks apart",
+    "One negative test on the day of arrival",
+    "Single test after herd entry",
+    "Testing only boars with fever",
+    "Antibody testing of resident sows"
+   ],
+   "why": "The slides state that new animals are often screened by serology to prevent introducing pathogens into a herd, and that two negative serology tests 2 to 4 weeks apart help ensure no early seroconversion is missed. A single negative test may simply be too early for antibody to be detected.",
+   "wrong": [
+    "A single negative result may come before a primary antibody response is detectable, so a recently exposed boar could be missed.",
+    "Testing after the boars join the herd is too late to prevent exposure of the resident pigs.",
+    "Infection does not always cause disease, yet exposure should still produce seroconversion, so screening only febrile boars misses infections.",
+    "The resident herd is already free of the virus, so testing it says nothing about the incoming boars."
+   ],
+   "concept": "two negative serologies 2 to 4 weeks apart for introduced animals",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Serology p20, p26, p59",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-28",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Paired serology without delaying treatment",
+   "steps": [
+    "Paired serology needs a convalescent sample 2 to 3 weeks later, too slow to guide treatment of an acutely ill animal.",
+    "The slides state that one would not wait for convalescent results before treating, while paired serology still shows which pathogen is circulating in the area."
+   ],
+   "stem": "A 6-year-old horse is presented with acute fever, depression, and limb edema. Several infectious diseases are on the differential list, and samples to detect each agent directly are difficult to obtain. The owner asks whether treatment must wait until paired serology results are back. Which plan best fits this situation?",
+   "options": [
+    "Treat now and bank acute serum",
+    "Delay treatment until convalescence",
+    "Treat only after one titer",
+    "Skip serology entirely",
+    "Retest a single sample in 2 days"
+   ],
+   "why": "The slides note that with an acute illness and several infectious differentials, paired serology may not help the individual patient, so one would not wait for convalescent results before treating. Collecting the acute sample now and a convalescent sample 2 to 3 weeks later still shows which pathogens are being transmitted in the area, although treatment can affect the immune response.",
+   "wrong": [
+    "Waiting 2 to 3 weeks for a convalescent sample leaves an acutely ill patient untreated, which the slides advise against.",
+    "A single titer is ambiguous because it may reflect past exposure, cross-reacting antibody, or a sample taken too early.",
+    "Serology still has value here because it shows which agents are circulating when direct detection samples are hard to obtain.",
+    "Two days is too short to show seroconversion or a fourfold rise, which takes about 2 to 3 weeks."
+   ],
+   "concept": "paired serology without delaying treatment of an acutely ill patient",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Serology p47 to p48, p60",
+   "flags": [
+    "Outside detail: limb edema is non-deciding clinical context; the slide example used a dog, so a horse case was written."
+   ]
+  },
+  {
+   "id": "EX-W09-29",
+   "exam": "EX",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Documenting a rabies vaccine response",
+   "steps": [
+    "Showing that an animal responded to a vaccine means detecting the antigen-specific response it generated, which for rabies is antibody in serum.",
+    "The slides state that seroconversion is used to determine whether an animal responded to rabies vaccination, even though serum antibody is not used to diagnose clinical rabies."
+   ],
+   "stem": "A 4-month-old puppy was vaccinated against rabies at 3 months of age because the family is moving to a country that requires proof of a vaccine response. Four weeks later, the owner asks how the veterinarian can show the puppy actually responded to the vaccine rather than relying on the vaccination record. Which test best answers this question?",
+   "options": [
+    "Serum rabies antibody titer",
+    "Brain tissue examination",
+    "Rabies virus PCR on saliva",
+    "Caudal fold skin test",
+    "Serum protein electrophoresis"
+   ],
+   "why": "The slides list determining whether an animal's immune system responded to a vaccine as a reason to evaluate the humoral response, done by detecting the antibody of interest in serum. For rabies, seroconversion is used to determine whether an animal responded to vaccination, and neutralizing antibody is what is needed for protection.",
+   "wrong": [
+    "Brain examination after euthanasia confirms clinical rabies and has no role in checking a vaccine response in a healthy puppy.",
+    "The vaccine is a killed virus, so detecting virus does not show a response; the response is the puppy's own antibody.",
+    "The caudal fold test detects a DTH response to mycobacterial antigens and is not used for rabies.",
+    "Electrophoresis measures the total gamma globulin fraction, not antibody specific to rabies virus."
+   ],
+   "concept": "serology to document a rabies vaccine response",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Serology p8, p16, p22, p24; B-cells and antibodies p11 to p12",
+   "flags": [
+    "Outside detail: a travel requirement for proof of vaccine response is non-deciding context."
+   ]
+  },
+  {
+   "id": "EX-W09-30",
+   "exam": "EX",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "C5a as the potent neutrophil chemoattractant",
+   "steps": [
+    "Coating fragments are the opsonin C3b and pore-forming fragments are C5b-9 (MAC); leukocyte recruitment comes from the small soluble anaphylatoxins C3a and C5a.",
+    "Of the two anaphylatoxins, C5a is the potent neutrophil chemoattractant and activator, considerably more potent than C3a."
+   ],
+   "stem": "A 5-year-old Hereford bull has a septic hock joint, and the joint fluid is packed with neutrophils. Complement activation in the joint has produced several fragments: some coat the bacteria, some assemble into pores in bacterial membranes, and some are small soluble fragments released into the fluid. Which fragment is chiefly responsible for drawing in and activating the neutrophils?",
+   "options": [
+    "C5a",
+    "C3a",
+    "C3b",
+    "C5b-9",
+    "C1q"
+   ],
+   "why": "C3a and C5a are both anaphylatoxins that promote mast-cell degranulation, but the slides describe C5a as a potent chemoattractant and activator of neutrophils that promotes adhesion, degranulation, and ROS generation. C5a is considerably more potent as a chemoattractant than C3a.",
+   "wrong": [
+    "C3a is also an anaphylatoxin that triggers mast-cell degranulation, but the slides call it a weaker leukocyte chemoattractant than C5a.",
+    "C3b is the opsonin that coats microbes for phagocytosis through CR1 and CR3, not a soluble chemoattractant.",
+    "C5b-9 forms the membrane attack complex that lyses susceptible cells rather than recruiting neutrophils.",
+    "C1q binds IgG or IgM in immune complexes to start the classical pathway and is not an anaphylatoxin."
+   ],
+   "concept": "C5a as the potent neutrophil chemoattractant anaphylatoxin",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 56 p15 to p18, p37",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-31",
+   "exam": "EX",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Lipoxins and active resolution",
+   "steps": [
+    "The described phase, with neutrophil influx stopping and macrophages clearing apoptotic neutrophils, is active resolution of inflammation.",
+    "The arachidonic acid derived pro-resolving mediators are lipoxins; resolvins are pro-resolving but come from omega-3 fatty acids."
+   ],
+   "stem": "A 3-year-old gelding's hoof abscess is drained and the source of infection removed. Over the following days, neutrophil influx into the site stops, and macrophages clear the apoptotic neutrophils without further tissue injury as the lesion heals. Which arachidonic acid derived lipid mediator actively drives this phase of the response?",
+   "options": [
+    "Lipoxins",
+    "Resolvins",
+    "Leukotriene B4",
+    "Prostaglandin E2",
+    "Thromboxane A2"
+   ],
+   "why": "The slides describe resolution as an active, programmed process in which pro-resolving mediators stop neutrophil influx and promote macrophage efferocytosis of apoptotic neutrophils. Lipoxins are arachidonic acid derived pro-resolving lipid mediators that inhibit neutrophil recruitment and activation and promote clearance of apoptotic neutrophils.",
+   "wrong": [
+    "Resolvins are also pro-resolving, but the slides derive them from omega-3 fatty acids (EPA and DHA), not arachidonic acid.",
+    "Leukotriene B4 comes from arachidonic acid but is a potent neutrophil chemoattractant that drives influx rather than stopping it.",
+    "PGE2 mediates pain, fever, vasodilation, and permeability, not the shutdown of neutrophil recruitment.",
+    "Thromboxane A2 causes vasoconstriction and platelet aggregation and does not clear apoptotic neutrophils."
+   ],
+   "concept": "lipoxins drive active resolution of inflammation",
+   "disc": "General pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 56 p19, p22, p34 to p35",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-32",
+   "exam": "EX",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Inducible nitric oxide synthase in sepsis",
+   "steps": [
+    "A gaseous mediator made from L-arginine is nitric oxide, and excessive NO in sepsis causes hypotension and tissue injury.",
+    "Large amounts of NO made by stimulated macrophages come from inducible NOS, not the constitutive endothelial enzyme that makes low levels."
+   ],
+   "stem": "A 2-day-old foal with Gram-negative septicemia becomes progressively hypotensive despite fluid therapy. Its macrophages, stimulated by LPS for many hours, are producing large amounts of a gaseous mediator generated from L-arginine, which is contributing to the vasodilation. Which enzyme is responsible for this excessive production?",
+   "options": [
+    "Inducible nitric oxide synthase",
+    "Endothelial nitric oxide synthase",
+    "NADPH oxidase",
+    "Myeloperoxidase",
+    "Cyclooxygenase-2"
+   ],
+   "why": "Nitric oxide is generated from L-arginine by nitric oxide synthases, and excessive NO, for example in sepsis, can cause tissue injury and hypotension. The slides distinguish constitutive endothelial NOS, which makes low levels for vascular homeostasis, from inducible NOS in inflammatory cells such as macrophages, which produces larger amounts.",
+   "wrong": [
+    "Endothelial NOS is constitutive and makes low levels of NO for vascular homeostasis, not the large amounts made by stimulated macrophages.",
+    "NADPH oxidase produces superoxide during the respiratory burst, not NO from L-arginine.",
+    "Myeloperoxidase converts H2O2 and chloride into hypochlorous acid in neutrophils and does not use L-arginine.",
+    "COX-2 converts arachidonic acid to prostanoids and does not generate a gas from L-arginine."
+   ],
+   "concept": "iNOS and excess nitric oxide causing hypotension in sepsis",
+   "disc": "General pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 56 p28, p40",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-33",
+   "exam": "EX",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Myeloperoxidase and hypochlorous acid",
+   "steps": [
+    "The slides state that in neutrophils myeloperoxidase uses H2O2 and chloride to generate hypochlorous acid, so failure of that step points to myeloperoxidase."
+   ],
+   "stem": "A research lab tests neutrophils isolated from a 2-year-old dog. The cells show normal NADPH oxidase activity and normal superoxide and hydrogen peroxide production, but they fail to convert hydrogen peroxide and chloride into hypochlorous acid. Which neutrophil enzyme is deficient?",
+   "options": [
+    "Myeloperoxidase",
+    "Superoxide dismutase",
+    "Catalase",
+    "Glutathione peroxidase",
+    "Phospholipase A2"
+   ],
+   "why": "During the respiratory burst NADPH oxidase produces superoxide, which gives rise to H2O2, and in neutrophils myeloperoxidase (MPO) uses H2O2 and chloride to generate hypochlorous acid, a potent microbicidal oxidant. Normal superoxide and H2O2 with no hypochlorous acid places the defect at MPO.",
+   "wrong": [
+    "Superoxide dismutase converts superoxide to H2O2, and H2O2 production here is normal.",
+    "Catalase is an antioxidant that breaks H2O2 down to water and oxygen rather than forming hypochlorous acid.",
+    "Glutathione peroxidase is an antioxidant that removes H2O2 and lipid peroxides, not an enzyme that forms hypochlorous acid.",
+    "Phospholipase A2 releases arachidonic acid from membranes and has no role in the respiratory burst."
+   ],
+   "concept": "myeloperoxidase generates hypochlorous acid in neutrophils",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 56 p30",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-34",
+   "exam": "EX",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 1,
+   "topic": "H1 receptor as the target for an acute welt",
+   "steps": [
+    "The slides list vasodilation, increased vascular permeability, and pruritus, with urticaria as an example, as H1 receptor effects."
+   ],
+   "stem": "Within seconds of an insect sting, a 4-year-old dog develops a raised, red, itchy welt caused by histamine-driven vasodilation and increased vascular permeability. Blocking which histamine receptor would best target these effects?",
+   "options": [
+    "H1 receptor",
+    "H2 receptor",
+    "H3 receptor",
+    "H4 receptor",
+    "EP4 receptor"
+   ],
+   "why": "The slides place H1 receptors on endothelium, smooth muscle, and leukocytes, where histamine causes vasodilation, increased vascular permeability, bronchial smooth muscle contraction, and pruritus, with urticaria and allergic reactions as examples. Histamine is released preformed from mast cells within seconds, so H1 blockade targets this immediate welt.",
+   "wrong": [
+    "H2 receptors on gastric parietal cells mainly increase gastric acid secretion, which is why H2 blockers are used for peptic ulcer disease.",
+    "H3 receptors are mainly presynaptic in the brain and regulate neurotransmitter release.",
+    "H4 receptors on hematopoietic cells mediate immune-cell chemotaxis and cytokine release rather than the vascular welt.",
+    "EP4 is the prostaglandin E2 receptor blocked by grapiprant, not a histamine receptor."
+   ],
+   "concept": "H1 receptor mediates the histamine welt and is the blockade target",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 56 p9 to p10; Lesson 69 p20",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-35",
+   "exam": "EX",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "COX-1 inhibition and NSAID toxicity",
+   "steps": [
+    "Phenylbutazone is a non-specific COX inhibitor, so it blocks prostaglandin synthesis by COX-1 as well as COX-2.",
+    "COX-1 is constitutively expressed for mucosal cytoprotection and renal perfusion and function, so its inhibition explains both the gastric ulcers and the kidney damage."
+   ],
+   "stem": "A 15-year-old Quarter Horse gelding with chronic forelimb lameness has received phenylbutazone daily for 6 weeks, and his lameness has improved. He now eats poorly, gastroscopy reveals gastric ulcers, and his serum creatinine has risen since treatment began. Which drug effect most directly explains both new problems?",
+   "options": [
+    "Loss of COX-1 prostaglandins",
+    "Excess thromboxane production",
+    "Inhibition of COX-2 at the joint",
+    "Phospholipase A2 inhibition",
+    "Increased leukotriene synthesis"
+   ],
+   "why": "The slides list phenylbutazone among non-specific COX inhibitors and describe COX-1 as constitutively expressed, with roles in cytoprotection of mucosal cells and in renal perfusion and function. Blocking COX-1 prostaglandins therefore produces the listed NSAID adverse effects of stomach ulceration and kidney damage, while COX-2 inhibition at inflamed sites explains the improved lameness.",
+   "wrong": [
+    "NSAIDs reduce thromboxane along with other prostanoids, which is why they inhibit platelet aggregation rather than increase it.",
+    "COX-2 inhibition at inflamed sites explains the improved lameness, but COX-2 is the inducible enzyme, not the protector of stomach and kidney.",
+    "Phospholipase A2 is the target of glucocorticoids, not of phenylbutazone.",
+    "Leukotrienes come from the lipoxygenase pathway and do not explain loss of gastric and renal protection."
+   ],
+   "concept": "COX-1 inhibition causes gastric and renal NSAID toxicity",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 69 p7, p12 to p13, p15, p19",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-36",
+   "exam": "EX",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "NSAID contraindicated with corticosteroids",
+   "steps": [
+    "Prednisolone is a glucocorticoid, and the dog is still receiving it.",
+    "The slides list patients receiving corticosteroids as a contraindication for NSAIDs, so carprofen should not be added while prednisolone continues."
+   ],
+   "stem": "A 9-year-old Labrador with atopic dermatitis has been receiving oral prednisolone for 10 days and is still on it. The owner now reports stiffness after exercise, and radiographs show osteoarthritis of both elbows. The owner asks to add carprofen to the current treatment today. Which finding makes adding the NSAID now inappropriate?",
+   "options": [
+    "Ongoing prednisolone treatment",
+    "Bilateral elbow osteoarthritis",
+    "Chronic atopic dermatitis",
+    "Age over 8 years",
+    "Large-breed body size"
+   ],
+   "why": "The slides list patients receiving corticosteroids among the contraindications for NSAIDs, along with gastrointestinal ulcerative disease, renal insufficiency, and reduced cardiac output. Both drug classes carry gastrointestinal adverse effects, NSAID stomach ulceration and increased gastric acid secretion with glucocorticoids, so the combination is avoided.",
+   "wrong": [
+    "Osteoarthritis is an indication for an NSAID, not a reason to avoid one.",
+    "Atopic dermatitis explains the prednisolone but is not itself listed as an NSAID contraindication.",
+    "Age alone is not among the NSAID contraindications listed on the slides.",
+    "Body size does not appear among the listed contraindications for NSAIDs."
+   ],
+   "concept": "NSAID contraindicated with concurrent corticosteroids",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 69 p19, p22, p29",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-37",
+   "exam": "EX",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Glucocorticoid ester solubility and duration",
+   "steps": [
+    "Acetonide esters are poorly soluble and released for weeks, whereas succinate esters are very soluble and released for minutes."
+   ],
+   "stem": "A 12-year-old show-jumping mare received one intra-articular injection of triamcinolone acetonide for hock inflammation. At a recheck 3 weeks later the joint is still quiet, and the owner asks why, since prednisolone sodium succinate acts only briefly. Which property best explains the difference?",
+   "options": [
+    "Poor solubility of the ester",
+    "High mineralocorticoid potency",
+    "Enterohepatic recirculation",
+    "Conversion to prednisolone",
+    "Renal elimination of metabolites"
+   ],
+   "why": "The slides explain that the ester sets how long a glucocorticoid is released: succinate or phosphate esters are very soluble and released for minutes, while acetonide esters such as triamcinolone acetonide are poorly soluble and released for weeks. The poorly soluble depot in the joint keeps releasing drug long after a soluble ester would be gone.",
+   "wrong": [
+    "Mineralocorticoid potency describes salt-retaining activity, and the potency table lists none for triamcinolone, so it does not explain duration.",
+    "Enterohepatic recirculation is listed for NSAIDs, not as the reason a joint depot of glucocorticoid lasts weeks.",
+    "Conversion to prednisolone applies to prednisone, which needs hepatic activation, not to triamcinolone.",
+    "Inactive glucocorticoid metabolites are eliminated by the kidney, which ends rather than prolongs drug action."
+   ],
+   "concept": "ester solubility determines glucocorticoid release duration",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 69 p18, p25 to p28",
+   "flags": []
+  },
+  {
+   "id": "EX-W09-38",
+   "exam": "EX",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Equine glucocorticoid adverse effects",
+   "steps": [
+    "Neutrophilia, lymphopenia, eosinopenia, and slow wound healing appeared after dexamethasone was started in an afebrile horse whose skin disease is improving.",
+    "The slides list exactly these findings as glucocorticoid adverse effects in horses, so the drug, not a new disease, explains them."
+   ],
+   "stem": "A 10-year-old Warmblood gelding with severe allergic skin disease is started on systemic dexamethasone. One week later his pruritus has improved, but a routine CBC shows a neutrophilia, lymphopenia, and eosinopenia, and a small skin wound on his leg is healing slowly. He is afebrile and eating well. Which explanation best accounts for these new findings?",
+   "options": [
+    "Glucocorticoid treatment effect",
+    "Secondary bacterial infection",
+    "Worsening allergic inflammation",
+    "Acute viral respiratory infection",
+    "Iatrogenic Addison's disease"
+   ],
+   "why": "The slides list neutrophilia, lymphopenia, and eosinopenia, increased susceptibility to infections, impaired wound healing, laminitis, steroid hepatopathy, and adrenal suppression as glucocorticoid adverse effects seen in horses. These findings appeared after dexamethasone was started in an afebrile horse whose skin disease is improving, so they reflect the drug.",
+   "wrong": [
+    "Glucocorticoids do raise infection risk, but this afebrile, eating horse shows the exact leukogram pattern the slides list as a drug effect.",
+    "His pruritus is improving, so worsening disease does not explain new laboratory changes that match listed drug effects.",
+    "No respiratory or febrile signs are reported, and the leukogram changes match listed glucocorticoid effects in horses.",
+    "Iatrogenic Addison's disease follows abrupt withdrawal of glucocorticoids, while this horse is still receiving dexamethasone."
+   ],
+   "concept": "equine glucocorticoid adverse effects on the leukogram and wound healing",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 69 p29, p31, p34",
+   "flags": [
+    "Slide p31 lists these effects for the Zorro slide case (equine asthma); a new case (allergic skin disease) was written."
+   ]
+  },
+  {
+   "id": "EX-W09-39",
+   "exam": "EX",
+   "lec": "W9: Abortions at Happy Heel Farm CBL",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Rapid placental test for Chlamydia abortus",
+   "steps": [
+    "Placentitis in a flock with late-gestation abortions and a Gram-negative intracellular bacterium as the lead differential points to Chlamydia abortus.",
+    "Of the placental tests listed for Chlamydia abortus, only stained smear examination has a 1-day turnaround (not definitive); culture, PCR, and histopathology take about 2 weeks."
+   ],
+   "stem": "A 260-ewe Texel flock has had several late-gestation abortions this week. A fresh placenta shows thickened, edematous tissue with exudate between the cotyledons and red cotyledons, and the veterinarian's top differential is the Gram-negative intracellular bacterium that causes enzootic abortion. The owner needs a result on this placenta by tomorrow. Which test best fits?",
+   "options": [
+    "Stained smear",
+    "Bacterial culture",
+    "PCR testing",
+    "Histopathology",
+    "Paired serology"
+   ],
+   "why": "The lesions and the lead differential point to Chlamydia abortus, the cause of enzootic abortion of ewes. The diagnostic table lists examination of stained placental smears as a 1-day test that is not definitive, while histopathology, culture, and PCR on placenta are definitive but take about 2 weeks, so only the smear meets the owner's deadline.",
+   "wrong": [
+    "Culture of placenta is definitive but has a turnaround of about 2 weeks, too slow for a next-day answer.",
+    "PCR on placenta confirms the diagnosis but takes about 2 weeks according to the diagnostic table.",
+    "Histopathology of placenta is definitive but also takes about 2 weeks.",
+    "Paired serology uses ewe serum 2 to 3 weeks apart, measures exposure rather than the agent, and is not run on placenta."
+   ],
+   "concept": "rapid placental smear for Chlamydia abortus",
+   "disc": "Bacteriology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Sheep abortion CBL p18, p32, p35",
+   "flags": [
+    "CBL case details not copied; a new flock scenario was written."
+   ]
+  },
+  {
+   "id": "EX-W09-40",
+   "exam": "EX",
+   "lec": "W9: Abortions at Happy Heel Farm CBL",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Protecting a pregnant woman from Chlamydia abortus",
+   "steps": [
+    "Chlamydia abortus is zoonotic and is transmitted by exposure to aborted materials, vaginal discharge, or environmental contamination.",
+    "The slides advise that a pregnant woman should not help ewes lamb, should avoid newborn lambs and birthing materials, and should avoid handling or washing potentially contaminated clothing."
+   ],
+   "stem": "Enzootic abortion caused by Chlamydia abortus has just been confirmed in a 300-ewe flock that is mid-lambing. The farm manager's partner, who is 5 months pregnant, normally helps with lambing and washes the family's work clothes, and staff will wear protective equipment in the lambing shed. Which advice best protects her?",
+   "options": [
+    "Avoid lambing and soiled clothing",
+    "Gloves and gown when assisting births",
+    "Alcohol hand gel after each birth",
+    "Lambing help with healthy ewes only",
+    "Washing work clothes on a hot cycle"
+   ],
+   "why": "Chlamydia abortus is zoonotic and spreads through exposure to aborted materials, vaginal discharge, or environmental contamination. The slides advise that a pregnant woman should not help ewes to lamb, should avoid aborted or newborn lambs, birthing fluids, and materials, and should avoid handling or washing contaminated clothing and boots.",
+   "wrong": [
+    "Protective equipment is advised for people who attend lambing, but a pregnant woman should not help ewes to lamb at all.",
+    "The slides state that hand gels are not appropriate and advise scrubbing with soap and water after attending lambing.",
+    "The organism causes persistent, latent infection, so apparently healthy ewes can still carry it, and the advice is to avoid lambing contact altogether.",
+    "She should avoid handling or washing potentially contaminated clothing at all, however it is washed."
+   ],
+   "concept": "protecting a pregnant woman from Chlamydia abortus",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Sheep abortion CBL p36, p54, p57",
+   "flags": [
+    "Pregnant partner (p54) and clothing decontamination (p56) polls have no answer shown; deciding facts taken from the advice list on p57."
+   ]
+  }
+ ]
+}

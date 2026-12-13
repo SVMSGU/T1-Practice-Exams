@@ -1,0 +1,1707 @@
+{
+ "exam": [
+  {
+   "id": "EX-W06-01",
+   "exam": "EX",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Aminoglycoside nephrotoxicity monitoring",
+   "steps": [
+    "An injectable bactericidal drug that binds the 30S subunit, causes misreading of mRNA, targets aerobic Gram-negative bacteria, and is ineffective orally is an aminoglycoside.",
+    "Aminoglycosides are nephrotoxic and ototoxic, so the slides direct clinicians to monitor the kidneys closely in companion animals."
+   ],
+   "stem": "A 6-year-old Labrador retriever develops fever and lethargy after abdominal surgery. Blood culture grows an aerobic Gram-negative rod resistant to several first-line drugs. The dog is hospitalized on an injectable bactericidal drug that binds the 30S ribosomal subunit and causes misreading of mRNA; it is not given by mouth because it is poorly absorbed. Which parameter should be monitored most closely during treatment?",
+   "options": [
+    "Kidney function",
+    "Liver enzyme activity",
+    "Platelet count",
+    "Tear production",
+    "Retinal appearance"
+   ],
+   "why": "The 30S binding, mRNA misreading, Gram-negative spectrum, and poor oral absorption identify an aminoglycoside such as gentamicin. The slides list nephrotoxicity and ototoxicity as the key adverse effects of aminoglycosides and state that, in companion animals, these drugs are for severe Gram-negative infections with kidneys monitored closely.",
+   "wrong": [
+    "Liver enzyme activity is the concern for nitroimidazoles and nitrofurans in the adverse effect table, not for a 30S-binding aminoglycoside.",
+    "Platelet count fits bone marrow effects of chloramphenicol or the thrombocytopenia of sulphonamides, neither of which matches this drug's description.",
+    "Tear production is monitored for the keratoconjunctivitis sicca linked to sulphonamides, which act on folic acid synthesis rather than the 30S subunit.",
+    "Retinal appearance matters for fluoroquinolones in cats at high doses, but fluoroquinolones inhibit DNA gyrase and this patient is a dog on a ribosomal drug."
+   ],
+   "concept": "aminoglycoside nephrotoxicity monitoring",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 29, 30, 51, 52",
+   "flags": [
+    "Postoperative abdominal surgery setting is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W06-02",
+   "exam": "EX",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Fluoroquinolone retinal toxicity in cats",
+   "steps": [
+    "A bactericidal drug that inhibits DNA gyrase and topoisomerase IV and covers Pseudomonas is a fluoroquinolone such as enrofloxacin.",
+    "Fluoroquinolones can cause irreversible blindness in cats at high doses, so sudden blindness with normal gait and hearing after an overdose points to retinal toxicity."
+   ],
+   "stem": "A 9-year-old cat with a Pseudomonas urinary tract infection is sent home on an oral bactericidal drug that inhibits DNA gyrase and topoisomerase IV. The owner misreads the label and gives a higher dose than prescribed. On day 6 the cat bumps into furniture and has widely dilated pupils, while its gait, hearing, and appetite are normal. Which adverse effect best explains these new clinical signs?",
+   "options": [
+    "Retinal toxicity",
+    "Neurotoxicity",
+    "Ototoxicity",
+    "Cartilage damage",
+    "Anaphylaxis"
+   ],
+   "why": "DNA gyrase and topoisomerase IV inhibition with Pseudomonas coverage identifies a fluoroquinolone, and the cat received a high dose. The slides warn that fluoroquinolones such as enrofloxacin can cause irreversible blindness in cats at high doses, which fits a cat that suddenly cannot see while gait and hearing stay normal.",
+   "wrong": [
+    "Neurotoxicity is listed for nitroimidazoles and polymyxins, and this cat's normal gait argues against a general neurologic effect.",
+    "Ototoxicity is the aminoglycoside concern, and the cat's hearing is normal.",
+    "Cartilage damage is a quinolone risk in young, fast-growing animals, not a cause of blindness in a 9-year-old cat.",
+    "Anaphylaxis is the classic penicillin and cephalosporin reaction, an acute hypersensitivity event rather than vision loss after days of overdosing."
+   ],
+   "concept": "fluoroquinolone retinal toxicity in cats",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 29, 30, 60",
+   "flags": [
+    "Dilated pupils as a sign of blindness is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W06-03",
+   "exam": "EX",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Carbapenem reserved for multidrug resistance",
+   "steps": [
+    "Azotemia from existing kidney disease rules out gentamicin, because aminoglycosides are nephrotoxic.",
+    "Anemia in a cat rules out chloramphenicol, which causes bone marrow depression and disturbed red cell maturation in cats.",
+    "With amoxicillin and enrofloxacin resistance, a serious multidrug-resistant infection in a companion animal is the indication for a carbapenem such as meropenem."
+   ],
+   "stem": "A 7-year-old cat has a severe kidney infection. Urine culture grows a multidrug-resistant Escherichia coli that is resistant to amoxicillin and enrofloxacin but susceptible to gentamicin, chloramphenicol, and meropenem. Bloodwork shows azotemia from long-standing kidney disease and a nonregenerative anemia. The cat is hospitalized for injectable therapy. Which drug is the most appropriate choice for this cat?",
+   "options": [
+    "Meropenem",
+    "Gentamicin",
+    "Chloramphenicol",
+    "Enrofloxacin",
+    "Amoxicillin"
+   ],
+   "why": "Gentamicin would add nephrotoxicity to existing kidney disease, and chloramphenicol causes bone marrow depression and disturbed red blood cell maturation in cats, which this anemic cat cannot afford. The slides reserve carbapenems such as meropenem for serious, multidrug-resistant infections in companion animals, guided by culture and susceptibility testing, which is exactly this situation.",
+   "wrong": [
+    "Gentamicin is susceptible in vitro, but aminoglycosides are nephrotoxic and this cat already has azotemia.",
+    "Chloramphenicol is described as effective for resistant infections in companion animals, but in cats it disturbs red blood cell maturation and depresses bone marrow, a poor fit for an anemic cat.",
+    "Enrofloxacin is a broad-spectrum fluoroquinolone, but the isolate is resistant to it.",
+    "Amoxicillin is a common first-line penicillin, but the isolate is resistant to it."
+   ],
+   "concept": "carbapenem use for multidrug-resistant infection in a companion animal",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 30, 51, 52, 61, 62, 74, 75",
+   "flags": [
+    "Kidney infection and nonregenerative anemia labels are non-deciding outside framing."
+   ]
+  },
+  {
+   "id": "EX-W06-04",
+   "exam": "EX",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Empirical versus targeted therapy",
+   "steps": [
+    "Therapy chosen from identified pathogen and susceptibility results, after starting before results were known, is targeted therapy."
+   ],
+   "stem": "A 3-year-old breeding boar with a hindlimb abscess is started on a broad-spectrum antibiotic while samples are submitted. Three days later, laboratory results identify the pathogen and show it is susceptible to a narrow-spectrum penicillin, so the veterinarian switches to that drug. Which term describes the therapy after the switch?",
+   "options": [
+    "Targeted therapy",
+    "Empirical therapy",
+    "Metaphylactic use",
+    "Prophylactic use",
+    "Broad-spectrum therapy"
+   ],
+   "why": "The slides define targeted therapy as treatment selected or modified based on the identified pathogen and antimicrobial susceptibility testing. The boar's first drug was empirical, but the switch was made because results named the organism and its susceptibility, and rational use prefers a narrow-spectrum drug once that is known.",
+   "wrong": [
+    "Empirical therapy describes the first drug, started before the organism and susceptibility were known, not the drug chosen from the results.",
+    "Metaphylactic use treats a group in which some animals are affected and others are at high risk, while this is a single boar.",
+    "Prophylactic use prevents infection in a high-risk animal, but this boar already has an abscess.",
+    "Broad-spectrum therapy describes the initial drug, whereas the switch moved to a narrow-spectrum penicillin."
+   ],
+   "concept": "empirical versus targeted antimicrobial therapy",
+   "disc": "Pharmacology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 11, 13, 21 to 23, 32",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-05",
+   "exam": "EX",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 1,
+   "topic": "Withdrawal periods and maximum residue limit",
+   "steps": [
+    "Withdrawal periods ensure drug residues fall below the maximum residue limit before products are used."
+   ],
+   "stem": "Laying hens are treated with an antibiotic, and the farmer must wait a set time after the last dose before selling eggs. This waiting time ensures egg residues fall below which value?",
+   "options": [
+    "Maximum residue limit",
+    "Minimum effective dose",
+    "Toxic threshold dose",
+    "Therapeutic drug level",
+    "Laboratory detection limit"
+   ],
+   "why": "The slides define the withdrawal period as the time after the last dose before animal products can be safely used, and state that it ensures drug residues fall below the Maximum Residue Limit (MRL). This protects consumers, prevents drug allergies, and limits low-dose exposure that drives resistance.",
+   "wrong": [
+    "The minimum effective dose concerns treating the hen, not the residue allowed in eggs.",
+    "A toxic threshold dose describes harm to the treated animal, not food safety residues.",
+    "A therapeutic drug level is the exposure needed to treat infection, the opposite of what withdrawal aims for.",
+    "A laboratory detection limit is not the standard the slides link to withdrawal periods; the MRL is."
+   ],
+   "concept": "withdrawal period and maximum residue limit",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Antibiotic Decision Making p. 27",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-06",
+   "exam": "EX",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Antimicrobial versus antibiotic resistance",
+   "steps": [
+    "A fungus growing despite an antifungal is resistance to a non-antibiotic antimicrobial, which falls under antimicrobial resistance but not antibiotic resistance."
+   ],
+   "stem": "A dog with chronic otitis has a Malassezia isolate that keeps growing when exposed to an azole antifungal that normally inhibits it. The hospital's stewardship team logs every resistant isolate by category. Under which term should this isolate be recorded?",
+   "options": [
+    "Antimicrobial resistance",
+    "Antibiotic resistance",
+    "Antiviral resistance",
+    "Fungistatic drug effect",
+    "Cytochrome P450 interaction"
+   ],
+   "why": "The slides define antibiotic resistance as bacteria surviving an antibiotic, while antimicrobial resistance is the broader term that also covers antivirals, antifungals, and antiparasitic drugs. A yeast surviving an azole is therefore antimicrobial resistance; as the slides put it, all antibiotic resistance is antimicrobial resistance, but not the reverse.",
+   "wrong": [
+    "Antibiotic resistance refers specifically to bacteria, and Malassezia is a fungus.",
+    "Antiviral resistance applies to viruses, not to a yeast exposed to an azole.",
+    "A fungistatic effect means the drug inhibits growth, which is the opposite of this isolate growing despite exposure.",
+    "Azoles do inhibit cytochrome P450, but that is a drug interaction issue, not an organism surviving the drug."
+   ],
+   "concept": "antimicrobial resistance versus antibiotic resistance definitions",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Antibiotic Decision Making p. 46; Antifungal Therapy pp. 6, 29",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-07",
+   "exam": "EX",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "BSL-2 laboratory agents",
+   "steps": [
+    "Restricted access with biohazard signs, an autoclave, a Class II cabinet, and trained staff in PPE without a specially designed facility describes BSL-2.",
+    "BSL-2 is for moderate-risk agents such as Salmonella Typhimurium, whereas Bacillus anthracis and Mycobacterium tuberculosis need BSL-3 and Ebola virus and Hantavirus need BSL-4."
+   ],
+   "stem": "A regional veterinary laboratory has restricted access with biohazard signs on the door, an autoclave in the suite, and a Class II biosafety cabinet. Staff wear standard PPE and are trained in handling and disposal of agents. The building is not a specially designed containment facility and has no positive-pressure suits or sealed double-door autoclave. Which agent is this laboratory's level designed to handle?",
+   "options": [
+    "Salmonella Typhimurium",
+    "Bacillus anthracis",
+    "Mycobacterium tuberculosis",
+    "Ebola virus",
+    "Hantavirus"
+   ],
+   "why": "Restricted access with biohazard signs, an autoclave, a Class II biosafety cabinet, and PPE with training describe a BSL-2 laboratory for agents of moderate risk to human health. The slides list Salmonella Typhimurium, Anaplasma phagocytophilum, and Ehrlichia canis as BSL-2 examples.",
+   "wrong": [
+    "Bacillus anthracis is a BSL-3 agent that requires a specially designed facility, which this laboratory lacks.",
+    "Mycobacterium tuberculosis is also a BSL-3 example, needing a specially designed facility even though a Class II cabinet may be used.",
+    "Ebola virus is a BSL-4 agent requiring a sealed facility, Class III cabinet, and positive-pressure suits.",
+    "Hantavirus is listed with Ebola at BSL-4, far beyond a laboratory without sealed containment."
+   ],
+   "concept": "matching an agent to BSL-2 laboratory features",
+   "disc": "One Health and public health",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Biosecurity pp. 19 to 22",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-08",
+   "exam": "EX",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Organic matter and disinfection failure",
+   "steps": [
+    "Contact time, fresh solution, label strength, and warm temperature were all correct, so those factors did not cause failure.",
+    "Manure left on the floor is organic matter, which inactivates many chemical disinfectants, so cleaning must come before disinfecting."
+   ],
+   "stem": "A grower pig unit has an outbreak of Salmonella diarrhea. After the pigs leave, staff spray every pen with a freshly prepared disinfectant at label strength and leave it in contact for 45 minutes in the heated barn, but they skip scraping the manure caked on the floors. Pigs restocked into the pens develop the same diarrhea within 2 weeks. Which factor most likely explains the disinfection failure?",
+   "options": [
+    "Residual organic matter",
+    "Short contact time",
+    "Incorrect concentration",
+    "Deteriorated solution",
+    "Low temperature"
+   ],
+   "why": "The slides give the general rule to clean then disinfect, because organic matter inactivates many chemicals, and list presence of organic matter among the key factors affecting pathogen inactivation. Every other factor was handled correctly, leaving the caked manure as the reason the disinfectant failed.",
+   "wrong": [
+    "The 45-minute contact exceeds the minimum 30 minutes of contact the slides require.",
+    "The solution was used at label strength, which the slides recommend over guessing or using it undiluted.",
+    "The solution was freshly prepared, so deterioration after prolonged storage does not apply.",
+    "Temperature affects effectiveness, but the barn was heated, so temperature is not the weak point here."
+   ],
+   "concept": "organic matter inactivating disinfectants",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Biosecurity pp. 27, 34, 36",
+   "flags": [
+    "Salmonella diarrhea in pigs is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W06-09",
+   "exam": "EX",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Gamma irradiation for plastics",
+   "steps": [
+    "Plastic catheters and Petri dishes needing spore inactivation are sterilized with ionizing (gamma) radiation according to the slides."
+   ],
+   "stem": "A diagnostic laboratory must sterilize a batch of plastic Petri dishes and plastic catheters before use, and the method must inactivate bacterial spores. Which sterilization method do the guidelines recommend for these items?",
+   "options": [
+    "Gamma irradiation",
+    "Dry heat oven",
+    "Membrane filtration",
+    "Ultraviolet light",
+    "Boiling water"
+   ],
+   "why": "The slides list ionizing radiation or gamma rays for catheters and plastic Petri dishes and note that this inactivates spores. Each other method is assigned a different use or fails against spores.",
+   "wrong": [
+    "Dry heat is the method the slides assign to glassware, not plastics.",
+    "Filtration is used for serum and injectable solutions, not solid items, and Mycoplasma can pass through.",
+    "Ultraviolet light is used for operating theaters and inoculating hoods, not for sterilizing catheters.",
+    "Boiling does not sterilize because spores survive it."
+   ],
+   "concept": "gamma irradiation for plastic items",
+   "disc": "One Health and public health",
+   "species": "Multiple",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Biosecurity p. 29",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-10",
+   "exam": "EX",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Biocontainment during an outbreak",
+   "steps": [
+    "With disease already present, the goal is biocontainment, and movement restrictions limit spread within and beyond the affected population."
+   ],
+   "stem": "Foot-and-mouth disease is confirmed on a cattle farm, and neighboring farms are still free of disease. Officials want to limit spread from the infected farm to the rest of the district. Which measure best fits this goal?",
+   "options": [
+    "Movement restrictions",
+    "Disposable visitor coveralls",
+    "Metaphylactic antibiotics",
+    "Introducing new stock",
+    "Wildlife exclusion fencing"
+   ],
+   "why": "The slides define biocontainment as measures that limit the spread of infectious agents within and beyond an affected population during an outbreak, starting with movement restrictions on animals, personnel, and equipment. Quarantine and suspension of markets and shows are listed alongside it.",
+   "wrong": [
+    "Disposable coveralls are a bio-exclusion measure for keeping agents out of a farm, while this farm is already infected.",
+    "Antibiotics are not effective against viruses, so metaphylaxis does not control foot-and-mouth disease.",
+    "Bringing in new animals adds susceptible stock and is a point of entry, the opposite of containment.",
+    "Fencing out wildlife is another bio-exclusion step aimed at introduction, not at stopping spread from an infected farm."
+   ],
+   "concept": "biocontainment measures during an outbreak",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Biosecurity pp. 11, 12, 13; Antibiotic Decision Making p. 3",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-11",
+   "exam": "EX",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Facial eczema from Pithomyces chartarum",
+   "steps": [
+    "Pasture-fed sheep with photosensitization and extensive skin sloughing, no spread between flocks, and no fungal elements in skin point to a mycotoxicosis (non-contagious, no fungal invasion).",
+    "The mycotoxicosis of sheep on pasture with skin sloughing and photosensitization is facial eczema, caused by Pithomyces chartarum and its toxin sporidesmin."
+   ],
+   "stem": "In late summer, several ewes grazing a lush, rank pasture develop reddened, swollen skin on the face and ears that progresses to extensive sloughing, worst on lightly pigmented areas exposed to sunlight. The flock receives no grain or stored feed. A neighboring flock in a separate paddock is unaffected, and skin scrapings show no fungal elements. Which fungus most likely produced the responsible toxin?",
+   "options": [
+    "Pithomyces chartarum",
+    "Claviceps purpurea",
+    "Fusarium spp.",
+    "Aspergillus flavus",
+    "Trichophyton mentagrophytes"
+   ],
+   "why": "Skin lesions without fungal elements, no spread between flocks, and a feed source fit a mycotoxicosis, which the slides describe as non-contagious and occurring without fungal invasion. The slides pair photosensitization and extensive skin sloughing in sheep with facial eczema from Pithomyces chartarum, whose toxin sporidesmin comes from pasture and litter.",
+   "wrong": [
+    "Claviceps purpurea grows on seed heads of grasses and grains and causes ergotism, but the slides show photosensitization and skin sloughing with facial eczema, not ergot.",
+    "Fusarium produces zearalenone on maize, wheat, barley, and sorghum, causing estrogenic syndrome, and this flock eats no grain.",
+    "Aspergillus flavus produces aflatoxins on groundnuts, maize, and nut crops in cattle, pigs, poultry, and dogs, not on pasture in sheep.",
+    "Trichophyton mentagrophytes is a dermatophyte that invades keratinized tissue, so fungal elements would be expected in skin scrapings."
+   ],
+   "concept": "facial eczema mycotoxicosis source identification",
+   "disc": "Mycology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Introduction to Mycology pp. 7, 46, 47, 50",
+   "flags": [
+    "Late summer, rank pasture, and lightly pigmented sun-exposed skin are non-deciding outside details."
+   ]
+  },
+  {
+   "id": "EX-W06-12",
+   "exam": "EX",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Intestinal candidiasis after prolonged antibiotics",
+   "steps": [
+    "Oval budding yeast with elongated chains of attached buds (pseudohyphae) on a Gram stain identifies Candida.",
+    "Intestinal candidiasis is common after prolonged antibacterial therapy, which disrupts normal gut flora; dehorning wounds, dusty bedding, hay, and ringworm contact match other fungal routes."
+   ],
+   "stem": "A 7-week-old dairy calf has received antibiotics for recurrent pneumonia for most of the past 4 weeks. It was dehorned 10 days ago, is bedded on dusty straw, started a new batch of hay last week, and shares a pen with calves that have ringworm. It now has persistent diarrhea and weight loss. A Gram-stained fecal smear shows purple, oval budding yeast cells with elongated chains of attached buds. Which factor most likely predisposed this calf to its condition?",
+   "options": [
+    "Prolonged antibacterial therapy",
+    "Recent dehorning wounds",
+    "Dusty straw bedding",
+    "New batch of hay",
+    "Direct contact with ringworm-affected calves"
+   ],
+   "why": "Purple oval budding yeast forming pseudohyphae identifies Candida, and the slides state that intestinal candidiasis is common after prolonged antibacterial (antibiotic) therapy, which disrupts normal gut flora. Prolonged antibacterial therapy is also listed among the major predisposing factors for fungal disease.",
+   "wrong": [
+    "Surgery and wounds predispose to subcutaneous fungal infection at the wound, not to yeast overgrowth in the gut.",
+    "Dusty bedding suggests inhalation of spores, the route for Aspergillus and dimorphic fungi, not intestinal Candida.",
+    "A new feed batch raises concern for ingested mycotoxins, which cause poisoning without fungal invasion, not budding yeast in feces.",
+    "Direct contact spreads dermatophytes that infect skin and hair, not intestinal yeast."
+   ],
+   "concept": "predisposing factor for intestinal candidiasis",
+   "disc": "Mycology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Introduction to Mycology pp. 10, 12, 15, 55; Mycology Lab p. 7",
+   "flags": [
+    "Dehorning and dusty straw are non-deciding outside details."
+   ]
+  },
+  {
+   "id": "EX-W06-13",
+   "exam": "EX",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Brooder pneumonia source control",
+   "steps": [
+    "Caseous yellowish-green and white nodules on lungs and air sacs of young chicks, with a mold forming bluish-green colonies and septate hyphae, identify Aspergillus fumigatus brooder pneumonia.",
+    "Brooder pneumonia comes from inhaling spores in contaminated litter or hatcheries; shared feed is not the source because the house on fresh litter is unaffected."
+   ],
+   "stem": "Ten-day-old chicks in one brooder house have labored breathing and high mortality. Necropsy shows yellowish-green and white caseous nodules on the lungs and air sacs, and the lesions grow a mold with bluish-green colonies and septate hyphae. Chicks in a second house on fresh litter are healthy, and both houses receive the same feed. Which control measure best targets the source of this outbreak?",
+   "options": [
+    "Replace the litter",
+    "Add a mycotoxin binder",
+    "Dry stored grain thoroughly",
+    "Antibacterial feed additive",
+    "Improve wound hygiene"
+   ],
+   "why": "Caseous nodules on the lungs and air sacs of chicks with a bluish-green, septate mold fit brooder pneumonia from Aspergillus fumigatus. The slides state that brooder pneumonia follows inhalation of fungal spores in contaminated litter or hatcheries, and the unaffected house on fresh litter while sharing feed points to the litter.",
+   "wrong": [
+    "Mycotoxin binders mitigate toxins ingested in feed, but this is an inhaled infection and both houses share the same feed.",
+    "Drying grain prevents mycotoxin formation in stored feed, which is not the source of a respiratory infection limited to one house.",
+    "Prolonged antibacterial therapy is a predisposing factor for fungal disease, so adding antibacterials would not remove the spore source.",
+    "Wounds are the entry route for subcutaneous mycoses, not for spores inhaled into lungs and air sacs."
+   ],
+   "concept": "brooder pneumonia prevention by litter management",
+   "disc": "Mycology",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Introduction to Mycology pp. 16, 17, 48, 49, 55",
+   "flags": [
+    "Labored breathing is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W06-14",
+   "exam": "EX",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Cryptococcal antigen agglutination",
+   "steps": [
+    "Round yeast cells with a thick clear halo are encapsulated yeasts, and non-painful, non-itchy skin nodules match the cutaneous form of feline cryptococcosis.",
+    "Cryptococcus diagnosis on the slides includes an agglutination test, and the serology row lists latex agglutination (CrAg) for antigen detection."
+   ],
+   "stem": "A 6-year-old cat has three firm skin nodules on the head that are not painful or itchy. The cat is otherwise bright, with no nasal discharge or neurologic signs. A fine-needle aspirate of a nodule shows round yeast cells, each surrounded by a thick clear halo, with no hyphae and no budding chains. The clinician wants a serologic test to support the diagnosis. Which test is most appropriate?",
+   "options": [
+    "Latex agglutination test",
+    "Urine antigen EIA",
+    "Antibody immunodiffusion",
+    "Lactophenol cotton blue mount",
+    "Tape impression cytology"
+   ],
+   "why": "Non-painful, non-itchy skin nodules are the cutaneous form of feline cryptococcosis, and a thick clear halo around round yeast cells is the antiphagocytic capsule of Cryptococcus. The slides list an agglutination test among Cryptococcus diagnostics, and the diagnostic table names CrAg latex agglutination as a serologic test for antigen detection.",
+   "wrong": [
+    "The urine antigen EIA is the fast test for Blastomyces and Histoplasma, which cross-react with each other, not the test linked to Cryptococcus.",
+    "Immunodiffusion antibody serology is listed for Histoplasma and Coccidioides, not for encapsulated Cryptococcus.",
+    "Lactophenol cotton blue is a stain for morphologic identification from culture, not a serologic test.",
+    "Tape impression is the sampling method for Malassezia on skin, not serology for a nasal yeast."
+   ],
+   "concept": "cryptococcosis serologic test choice (cutaneous form)",
+   "disc": "Mycology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Introduction to Mycology pp. 36 to 38, 40, 42, 44, 56",
+   "flags": [
+    "Case rewritten to the cutaneous form so it does not repeat the ledger nasal cryptococcosis case (M2-W06-04)."
+   ]
+  },
+  {
+   "id": "EX-W06-15",
+   "exam": "EX",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Sexual reproduction of vector-borne hemoprotozoa",
+   "steps": [
+    "Fever and anemia with protozoa inside red blood cells and no fecal stages point to a hemoprotozoan, which the slides describe as transmitted by blood-sucking arthropods such as ticks and flies.",
+    "In vector-borne protozoa, asexual multiplication occurs in both vertebrate and arthropod hosts, but sexual reproduction occurs only in the arthropod vector, the tick."
+   ],
+   "stem": "Several beef cows grazing rough rangeland in late summer have fever and anemia, and blood smears show protozoa inside the red blood cells. No organisms are found in feces. A research team wants a control strategy that blocks the parasite's sexual reproduction, while treatment of the cows targets the multiplying blood stages. In which host does the sexual phase of this parasite occur?",
+   "options": [
+    "Arthropod vector",
+    "Infected cow",
+    "Unborn calf in utero",
+    "Snail intermediate host",
+    "Farm cat"
+   ],
+   "why": "Protozoa inside red blood cells with no fecal stages fit a hemoprotozoan, which the slides describe as protozoa that develop in host blood and are transmitted by blood-sucking arthropods such as flies and ticks. In the vector-borne life cycle, asexual multiplication occurs in both vertebrate and arthropod hosts, but sexual reproduction occurs in the arthropod vector. Babesia is the slides' example of this cycle, so a strategy aimed at the sexual phase targets the arthropod.",
+   "wrong": [
+    "The infected cow is tempting because the parasites are multiplying in its blood. That multiplication is asexual; the slides place the sexual phase in the arthropod vector.",
+    "Vertical transmission from mother to fetus is a listed route for some protozoa, but the fetus is not where the sexual phase of a vector-borne hemoprotozoan occurs.",
+    "Snails are the first intermediate host of trematodes, where asexual multiplication of flukes occurs, not a host for blood protozoa.",
+    "Cats are associated with fecal-oral spread of Toxoplasma, a sporozoan shed in feces, and no fecal stages were found in these cows."
+   ],
+   "concept": "site of sexual reproduction in vector-borne hemoprotozoa",
+   "disc": "Parasitology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Introduction to Protozoa pp. 23, 41, 42, 44, 46",
+   "flags": [
+    "Beef cattle setting and anemia are outside, non-deciding framing; the parasite is not named because the slides give Babesia only as a general example."
+   ]
+  },
+  {
+   "id": "EX-W06-16",
+   "exam": "EX",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Classifying mycoses by depth",
+   "steps": [
+    "Malassezia dermatitis is the slides' example of a superficial mycosis."
+   ],
+   "stem": "A dog has greasy, scaly skin from Malassezia overgrowth confined to the outermost keratinized layers of the skin. By depth of tissue invasion, how is this fungal infection classified?",
+   "options": [
+    "Superficial mycosis",
+    "Cutaneous mycosis",
+    "Subcutaneous mycosis",
+    "Systemic mycosis",
+    "Mycotoxicosis"
+   ],
+   "why": "The slides classify mycoses by depth of tissue invasion, and superficial mycoses are restricted to the outermost layers of skin and hair. Malassezia dermatitis is the example given for this group.",
+   "wrong": [
+    "Cutaneous mycoses are dermatophyte infections of skin, hair, claws, feathers, horns, and hooves, not Malassezia overgrowth.",
+    "Subcutaneous mycoses involve deeper skin and tissue beneath, usually after wounds, such as sporotrichosis.",
+    "Systemic mycoses involve internal organs, especially the lungs.",
+    "Mycotoxicosis is poisoning from ingested toxins without fungal invasion."
+   ],
+   "concept": "classification of mycoses by depth",
+   "disc": "Mycology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Mycology pp. 7, 8, 54",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-17",
+   "exam": "EX",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Zoonotic Microsporum canis from a kitten",
+   "steps": [
+    "Hair loss in a kitten and a ringworm lesion in a household child after adoption indicate a zoophilic dermatophyte with zoonotic potential.",
+    "Microsporum canis is common in cats and dogs and carries zoonotic implications, while T. mentagrophytes is linked to rodents and rabbits and M. gypseum to soil."
+   ],
+   "stem": "Two weeks after a family adopts a kitten from a crowded cattery, the kitten has circular patches of hair loss with scaling on the face and ears. A child in the home then develops a scaly, ring-shaped scalp lesion. The family has no rodents or rabbits, the kitten is kept indoors, and nobody gardens. Fungal culture from the kitten and the child grows the same dermatophyte. Which organism is most likely?",
+   "options": [
+    "Microsporum canis",
+    "Microsporum gypseum",
+    "Trichophyton mentagrophytes",
+    "Trichophyton rubrum",
+    "Malassezia pachydermatis"
+   ],
+   "why": "A dermatophyte shared by a kitten and a child is a zoophilic species with zoonotic potential. The slides list Microsporum canis as common in cats and dogs, classify it as zoophilic, and flag its zoonotic implications in ringworm outbreaks.",
+   "wrong": [
+    "Microsporum gypseum is geophilic and lives in soil, but this indoor kitten and family have no soil exposure.",
+    "Trichophyton mentagrophytes is a zoophilic dermatophyte of rodents, rabbits, and dogs, and the household has no rodents or rabbits.",
+    "Trichophyton rubrum is anthropophilic, infecting only humans, so it would not explain the kitten's lesions.",
+    "Malassezia pachydermatis is a yeast that causes superficial dermatitis and otitis, not a dermatophyte grown from ringworm lesions."
+   ],
+   "concept": "Microsporum canis zoonotic ringworm",
+   "disc": "Mycology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Mycology pp. 7, 23; Antifungal Therapy p. 7",
+   "flags": [
+    "Human scalp lesion (tinea capitis) appears only in the garbled zoonotic table; item relies on 'zoonotic implications (Microsporum canis)' instead."
+   ]
+  },
+  {
+   "id": "EX-W06-18",
+   "exam": "EX",
+   "lec": "W6: Mycology Lab",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Culture after negative Wood's lamp and KOH",
+   "steps": [
+    "Circular hair loss with scaling still suggests dermatophytosis even though both screening tests were negative.",
+    "Absence of fungal elements on Wood's lamp and KOH does not rule out infection; final confirmation is by culture on Sabouraud medium."
+   ],
+   "stem": "A 2-year-old Thoroughbred filly has several circular patches of hair loss with gray scaling on the neck and shoulder. No lesion fluoresces under a Wood's lamp, and a 10% KOH mount of hairs from a lesion edge shows no arthrospores or hyphae. The owner wants to stop testing because both results were negative. What is the most appropriate next step?",
+   "options": [
+    "Sabouraud agar culture",
+    "Repeat Wood's lamp",
+    "3% KOH string test",
+    "Gram stain of hairs",
+    "Blood smear examination"
+   ],
+   "why": "The mycology lab slides state that absence of fungal elements on both Wood's lamp and KOH does not rule out infection and that final confirmation is achieved by culture. Dermatophytes are cultured on Sabouraud dextrose agar for 14 to 21 days and identified by colony appearance and LCB stain.",
+   "wrong": [
+    "Repeating the Wood's lamp only adds another screening test that, by itself, cannot rule out infection.",
+    "The 3% KOH string test separates Gram-negative from Gram-positive bacteria and is not the 10% KOH hair mount used for fungi.",
+    "Gram staining is used to identify yeasts such as Candida and Malassezia, not to confirm dermatophytes in hair.",
+    "A blood smear does not detect a fungus confined to keratinized skin and hair."
+   ],
+   "concept": "culture confirmation after negative dermatophyte screening",
+   "disc": "Mycology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Mycology Lab pp. 3, 9, 10, 13, 21",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-19",
+   "exam": "EX",
+   "lec": "W6: Mycology Lab",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Dermatophyte hair sampling",
+   "steps": [
+    "Dermatophyte samples should come from the active edge of the lesion, plucked rather than cut."
+   ],
+   "stem": "A 1-year-old cat has a scaly, circular patch of hair loss on the forelimb, and dermatophytosis is suspected. The clinician is collecting hair for fungal culture. Which sample gives the best chance of isolating the fungus?",
+   "options": [
+    "Plucked hairs at lesion edge",
+    "Clipped hairs at lesion center",
+    "Clipped hairs at lesion edge",
+    "Plucked hairs beyond lesion",
+    "Plucked hairs at lesion center"
+   ],
+   "why": "The slides direct sampling from the active edge of lesions, where fungal activity is highest, and the lab protocol says to plug hair samples around the edge of the lesion rather than cut them. Plucked hairs from the margin therefore give the best yield.",
+   "wrong": [
+    "Clipping removes the hair shaft above the skin and misses the root, and the center is not the active edge.",
+    "The edge is the right site, but the lab protocol says not to cut the hairs.",
+    "Hairs from normal skin beyond the lesion are unlikely to carry the fungus, since the active edge has the highest fungal activity.",
+    "The lesion center is a poorer site than the active edge, where fungal activity is highest."
+   ],
+   "concept": "dermatophyte sample collection site and technique",
+   "disc": "Mycology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Introduction to Mycology p. 25; Mycology Lab p. 9",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-20",
+   "exam": "EX",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Griseofulvin toxicity in cats",
+   "steps": [
+    "An oral antifungal given with food, concentrating in skin, hair, and nails, and active only against dermatophytes is griseofulvin.",
+    "The most serious griseofulvin adverse effects occur in cats: leukopenia, anemia, increased liver enzymes, and neurotoxicosis."
+   ],
+   "stem": "A 2-year-old cat with dermatophytosis is started on an oral antifungal that is given with food to improve absorption, distributes mainly to skin, hair, and nails, and is active only against dermatophytes. Three weeks later the cat is lethargic and inappetent, and bloodwork shows leukopenia, anemia, and increased liver enzyme activity. Which drug was most likely prescribed?",
+   "options": [
+    "Griseofulvin",
+    "Terbinafine",
+    "Itraconazole",
+    "Ketoconazole",
+    "Nystatin"
+   ],
+   "why": "Enhanced oral absorption with food, distribution to skin, hair, and nails, and activity only against dermatophytes describe griseofulvin. The slides state its most serious adverse effects occur in cats and include leukopenia, anemia, increased hepatic enzyme activity, and neurotoxicosis.",
+   "wrong": [
+    "Terbinafine also concentrates in skin and hair, but it treats Malassezia as well and causes only mild liver effects, with facial dermatitis and pruritus reported in cats.",
+    "Itraconazole is a broad-spectrum triazole used for dermatophytosis and systemic mycoses, with hepatotoxicity and vasculitis rather than leukopenia and anemia.",
+    "Ketoconazole is a broad-spectrum imidazole with hepatotoxicity and endocrine effects, not a dermatophyte-only drug.",
+    "Nystatin is a narrow-spectrum polyene for Candida and Malassezia that is poorly absorbed and has limited adverse effects."
+   ],
+   "concept": "griseofulvin adverse effects in cats",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antifungal Therapy pp. 15, 26, 27, 28, 30",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-21",
+   "exam": "EX",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Allylamine mechanism",
+   "steps": [
+    "An oral antifungal for dermatophytosis and Malassezia dermatitis with high concentrations in stratum corneum, hair follicles, and nails and mild liver effects is terbinafine, an allylamine. Allylamines inhibit squalene epoxidase, blocking ergosterol production."
+   ],
+   "stem": "A 3-year-old dog with culture-confirmed dermatophytosis on the paws starts an oral antifungal that is listed for dermatophytosis and Malassezia dermatitis, reaches high concentrations in the stratum corneum, hair follicles, and nails, and has only mild liver effects. By which mechanism does this drug act on the fungus?",
+   "options": [
+    "Squalene epoxidase inhibition",
+    "Ergosterol binding with pores",
+    "Beta-glucan synthesis inhibition",
+    "14-alpha-demethylase inhibition",
+    "Fungal tubulin disruption"
+   ],
+   "why": "The slides classify terbinafine as an allylamine that inhibits squalene epoxidase, depleting ergosterol in the fungal cell membrane. Its large volume of distribution and high concentrations in stratum corneum, hair follicles, and nails suit it to dermatophytosis.",
+   "wrong": [
+    "Binding ergosterol to form pores is the polyene mechanism of amphotericin B and nystatin.",
+    "Inhibiting beta-1,3-glucan synthesis in the cell wall is the echinocandin mechanism.",
+    "Inhibiting 14-alpha-demethylase to block ergosterol synthesis is the azole mechanism, a different enzyme from the allylamine target.",
+    "Disruption of tubulin is the benzimidazole mechanism in parasites, not the antifungal action of terbinafine."
+   ],
+   "concept": "allylamine mechanism of action",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Antifungal Therapy pp. 13, 14, 25, 26; Antiprotozoal Therapy p. 7",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-22",
+   "exam": "EX",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Shelter ringworm and environmental control",
+   "steps": [
+    "Treated cats recover, yet newly admitted cats housed in the same rooms keep becoming infected, so the reservoir is the rooms, not the treated cats.",
+    "Antifungal stewardship includes environmental control for dermatophytes in shelters, and Microsporum canis has zoonotic implications for staff."
+   ],
+   "stem": "An animal shelter treats every cat with ringworm lesions using an appropriate systemic antifungal, and the treated cats' lesions resolve. Over the next 2 months, newly admitted cats placed in the same rooms keep developing ringworm, and two staff members develop skin lesions. Culture confirms Microsporum canis each time, and the new cats came from different sources. Which measure is most needed to stop the outbreak?",
+   "options": [
+    "Environmental decontamination",
+    "Longer antifungal courses",
+    "Antifungal prophylaxis at intake",
+    "Switch to a fungicidal drug",
+    "Antibacterial skin therapy"
+   ],
+   "why": "Treated cats recover while new cats from different sources become infected only after entering the same rooms, so the rooms are acting as the reservoir. The slides list environmental decontamination for ringworm outbreaks and environmental control of dermatophytes in shelters as part of antifungal decision making and stewardship, and they flag the zoonotic implications of Microsporum canis.",
+   "wrong": [
+    "Longer courses would matter if treated cats relapsed, but their lesions resolved and the new cases are newly admitted cats.",
+    "Antifungal stewardship tells clinicians to avoid unnecessary prophylaxis, and dosing every new cat leaves the contaminated rooms untouched.",
+    "Fungicidal therapy is the choice for immunocompromised patients, but these cats responded and the problem is reinfection from the rooms.",
+    "Antibacterial drugs do not work against fungi, so they cannot control a dermatophyte outbreak."
+   ],
+   "concept": "environmental decontamination for shelter dermatophytosis",
+   "disc": "Mycology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Antifungal Therapy pp. 3, 6, 7, 37",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-23",
+   "exam": "EX",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Continue antifungals beyond clinical cure",
+   "steps": [
+    "Antifungal therapy is long term and should be continued beyond clinical cure."
+   ],
+   "stem": "A 4-year-old cat with nodular skin lesions from sporotrichosis has received a systemic antifungal for 2 months. The nodules have now flattened and the skin looks normal. The owner, worried about cost and liver monitoring, asks whether the drug can be stopped today. What is the best recommendation?",
+   "options": [
+    "Continue past clinical cure",
+    "Stop at clinical cure",
+    "Halve the dose now",
+    "Switch to topical miconazole",
+    "Add an antibacterial drug"
+   ],
+   "why": "The slides on antifungal clinical decision making list a long treatment duration, monitoring of liver and kidney function, and continuing therapy beyond clinical cure. Antifungal therapy is described as prolonged over weeks to months because many drugs are fungistatic, so stopping when lesions look normal risks relapse.",
+   "wrong": [
+    "Stopping when the skin looks normal ignores the slides' rule to continue beyond clinical cure.",
+    "Antifungal stewardship calls for an appropriate dose and duration, so cutting the dose early undermines treatment.",
+    "Miconazole is a topical-only azole, while sporotrichosis is a subcutaneous mycosis spreading along lymphatics.",
+    "Antibacterial drugs do not work against fungi and add nothing to this treatment."
+   ],
+   "concept": "duration of antifungal therapy beyond clinical cure",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Antifungal Therapy pp. 4, 5, 9, 23, 37; Introduction to Mycology p. 31",
+   "flags": [
+    "Systemic antifungal drug for sporotrichosis is deliberately not named because the slides give no drug for it."
+   ]
+  },
+  {
+   "id": "EX-W06-24",
+   "exam": "EX",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Asexual multiplication of flukes in snails",
+   "steps": [
+    "Flat, leaf-shaped worms with two suckers in the bile ducts, with snails on the pasture, are trematodes (liver flukes).",
+    "Inside the snail intermediate host, trematodes reproduce asexually so that one miracidium becomes a large number of cercariae, amplifying a few eggs into many infective stages."
+   ],
+   "stem": "Fecal egg counts on a beef farm detect only a few eggs from flat, leaf-shaped worms with two suckers that live in the cattle's bile ducts. The eggs reach a wet pasture corner where snails are abundant. Within months, that corner harbors very large numbers of infective forms, and young stock grazing it suffer a heavy outbreak. Which life cycle feature best explains how so few eggs produced so many infective stages?",
+   "options": [
+    "Asexual multiplication in snails",
+    "Sexual reproduction in snails",
+    "Self-fertilization of adults in cattle",
+    "Larval molting on pasture",
+    "Multiple fission in cattle"
+   ],
+   "why": "Flat worms with two suckers in the bile ducts and a snail intermediate host identify a trematode such as Fasciola hepatica. The slides state that once in the snail tissues, the parasite reproduces asexually so that one miracidium becomes a large number of cercariae, via sporocysts and rediae.",
+   "wrong": [
+    "Snails host only the asexual phase; sexual reproduction happens in the adult fluke in the definitive host.",
+    "Adult flukes are hermaphrodites that can self-fertilize in cattle, but that produces the few eggs counted, not the amplification on pasture.",
+    "Molting through L1 to L3 larval stages is the nematode pattern, not the trematode miracidium, sporocyst, redia, and cercaria sequence.",
+    "Multiple fission (schizogony) is a protozoan form of asexual reproduction, not a feature of flukes in cattle."
+   ],
+   "concept": "trematode asexual multiplication in the snail",
+   "disc": "Parasitology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Helminths pp. 30 to 36",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-25",
+   "exam": "EX",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Intermediate host in a cestode cycle",
+   "steps": [
+    "The pig ingests the egg and the larva develops into a metacestode in muscle, and that development is required before the definitive host is infected, so the pig is the intermediate host."
+   ],
+   "stem": "Eggs of a cyclophyllidean tapeworm are eaten by a pig, and the larva migrates to the pig's muscle, where it develops into a cysticercus. When a carnivore eats the infected meat, the larva becomes an adult in its small intestine. What role does the pig play in this life cycle?",
+   "options": [
+    "Intermediate host",
+    "Definitive host",
+    "Transport host",
+    "Accidental host",
+    "Mechanical vector"
+   ],
+   "why": "The slides define the intermediate host as the host where immature stages develop in a parasite with an indirect life cycle, and it is essential for the cycle. In the cyclophyllidean cycle, the intermediate host ingests the oncosphere, which migrates to its predilection site such as muscle and develops into a metacestode.",
+   "wrong": [
+    "The definitive host is where the parasite matures and reproduces, which is the carnivore's small intestine, not the pig's muscle.",
+    "A transport host takes up an immature form with no development and is not essential, whereas the larva develops in the pig.",
+    "An accidental host retains immature stages without development and is not needed for the cycle, unlike the pig.",
+    "A vector transmits a parasite between hosts, usually an arthropod, while the pig is where the larva develops."
+   ],
+   "concept": "intermediate host definition in a cestode cycle",
+   "disc": "Parasitology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Helminths pp. 12, 52",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-26",
+   "exam": "EX",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Pre-patent period and treatment interval",
+   "steps": [
+    "The pre-patent period, the time from infection to reproducing adults, determines the treatment interval in programs designed to suppress fecal egg output."
+   ],
+   "stem": "An alpaca farm wants a deworming program for gastrointestinal nematodes whose goal is to keep fecal egg output suppressed throughout the grazing season. The farm manager asks which biological interval should set the spacing between treatments. Which interval is most appropriate?",
+   "options": [
+    "Pre-patent period",
+    "Withdrawal period",
+    "Snail breeding season",
+    "Hypobiosis duration",
+    "Egg survival time"
+   ],
+   "why": "The slides define the pre-patent period as the time taken in the definitive host from infection to the presence of reproducing adults. They state that it determines the treatment interval in programs designed to suppress fecal egg output.",
+   "wrong": [
+    "The withdrawal period is the time before food products can be used after a drug, not a parasite interval for spacing treatments.",
+    "Snail seasons matter for trematodes, which need a mollusk as first host, not for gastrointestinal nematodes.",
+    "Hypobiosis describes arrested larvae such as Ostertagia overwintering, which is a special case rather than the interval that sets routine treatment spacing.",
+    "Egg survival in the environment affects pasture contamination, but the slides tie the treatment interval to the pre-patent period."
+   ],
+   "concept": "pre-patent period and treatment intervals",
+   "disc": "Parasitology",
+   "species": "Camelid",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Introduction to Helminths pp. 25, 26, 29; Antibiotic Decision Making p. 27",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-27",
+   "exam": "EX",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Metacercariae as the infective fluke stage",
+   "steps": [
+    "Removing snails from troughs did not stop infections, which fits the fact that hosts cannot be infected by ingesting an infected snail.",
+    "Infection occurs only by ingestion of metacercariae, which encyst on vegetation in the wet grazing area."
+   ],
+   "stem": "A farmer whose ewes have flat, leaf-shaped worms with two suckers in their bile ducts believes the sheep catch them by eating snails, so he hand-picks every snail from the feed troughs. New infections continue in lambs grazing the marshy edge of the pasture, where snails are common. Which stage are the lambs most likely ingesting to become infected?",
+   "options": [
+    "Metacercariae on herbage",
+    "Infected snails",
+    "Free-swimming miracidia in water",
+    "Embryonated eggs",
+    "Rediae in snail tissue"
+   ],
+   "why": "Flat worms with two suckers in the bile ducts are trematodes, and the slides state that infection occurs only by ingestion of metacercariae from the environment or an intermediate host. Cercariae leave the snail, shed their tails, and encyst as metacercariae, so lambs grazing the marshy edge swallow them with the herbage.",
+   "wrong": [
+    "The slides state that a host cannot become infected by ingesting an infected snail, which is why removing snails from troughs failed.",
+    "Miracidia hatch from eggs and penetrate snails, and the slides state that stages other than metacercariae are not infective to the host.",
+    "Eggs passed in feces develop into miracidia that infect snails, not sheep.",
+    "Rediae are an intermediate stage inside the snail that give rise to cercariae and are not infective to the definitive host."
+   ],
+   "concept": "metacercaria as the only infective trematode stage",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Helminths pp. 31, 34 to 37, 40",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-28",
+   "exam": "EX",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Nematocide choice in early pregnancy",
+   "steps": [
+    "A heavy GI nematode burden with no fluke eggs or tapeworm segments needs a nematocide active against immature and mature stages in ruminants.",
+    "Albendazole is teratogenic and not indicated in early pregnancy, with sheep more sensitive; morantel covers immature and mature GI nematodes in ruminants with no adverse effects even at higher doses."
+   ],
+   "stem": "A flock of ewes in early pregnancy has diarrhea and weight loss. Fecal egg counts show a heavy gastrointestinal nematode burden, and no fluke eggs or tapeworm segments are found. The farmer wants a drug that kills both immature and mature gastrointestinal nematode stages and is safe for the developing lambs. Which drug is most appropriate?",
+   "options": [
+    "Morantel",
+    "Albendazole",
+    "Praziquantel",
+    "Clorsulon",
+    "Emodepside"
+   ],
+   "why": "The slides list pyrantel and morantel for immature and mature stages of GI nematodes in ruminants, with no adverse effects observed even at higher doses and morantel safer than pyrantel. Albendazole, by contrast, is teratogenic at higher doses, sheep are more sensitive, and it is not indicated in early pregnancy.",
+   "wrong": [
+    "Albendazole treats GI nematodes, but it is teratogenic, sheep are especially sensitive, and it is not indicated in early pregnancy.",
+    "Praziquantel targets tapeworms, and no tapeworm segments were found.",
+    "Clorsulon is a flukicide for flukes older than 8 weeks, and no fluke eggs were found.",
+    "Emodepside is used orally in dogs and topically in cats, not in ruminant flocks."
+   ],
+   "concept": "safe nematocide selection in early pregnancy",
+   "disc": "Pharmacology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Anthelmintic Therapy pp. 17, 19, 21, 23, 28",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-29",
+   "exam": "EX",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Nitroxynil overdose toxicity",
+   "steps": [
+    "A subcutaneous flukicide that is highly plasma protein bound and taken up by the fluke in blood is nitroxynil (closantel is also protein bound but given orally or parenterally).",
+    "Nitroxynil causes hyperthermia and hyperpnoea at higher doses, while closantel causes decreased vision and weakness, which these steers do not show."
+   ],
+   "stem": "Beef steers with adult liver flukes are given a subcutaneous flukicide that is highly bound to plasma proteins and taken up by the flukes as they feed on blood. Because body weights were overestimated, the steers receive more drug than intended. Within hours, several have high rectal temperatures and rapid, labored breathing, while their vision and strength remain normal. Which drug was most likely given?",
+   "options": [
+    "Nitroxynil",
+    "Closantel",
+    "Clorsulon",
+    "Triclabendazole",
+    "Albendazole"
+   ],
+   "why": "Subcutaneous dosing and uptake through blood-bound plasma proteins fit nitroxynil, which the slides describe as rapidly absorbed after SC administration and highly plasma protein bound. Its listed adverse effects are hyperthermia and hyperpnoea at higher doses, which can lead to death.",
+   "wrong": [
+    "Closantel is also extensively protein bound, but its adverse effects are anorexia, labored breathing, weakness, and decreased vision, and these steers see normally and are strong.",
+    "Clorsulon is given orally, disrupts glycolysis, and is a safe drug with a high therapeutic index.",
+    "Triclabendazole is an oral benzimidazole with a high therapeutic index, so overdosing would not be expected to cause this reaction.",
+    "Albendazole is an oral benzimidazole that is well tolerated apart from teratogenicity at higher doses."
+   ],
+   "concept": "nitroxynil adverse effects at high doses",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Anthelmintic Therapy pp. 17, 24, 26 to 29",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-30",
+   "exam": "EX",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Topical emodepside-praziquantel in cats",
+   "steps": [
+    "Roundworm eggs plus tapeworm segments mean the cat needs coverage of both nematodes and cestodes.",
+    "A cat that cannot be pilled needs a topical product, and emodepside is used topically in cats in combination with praziquantel for nematodes and cestodes."
+   ],
+   "stem": "A 3-year-old cat that hunts around a farm has roundworm eggs on fecal flotation, and the owner also finds flat tapeworm segments near its tail. The cat bites and scratches whenever anyone tries to give it a tablet, so the owner wants a single product that covers both parasites without oral dosing. Which product is most appropriate?",
+   "options": [
+    "Emodepside-praziquantel spot-on",
+    "Selamectin spot-on",
+    "Moxidectin spot-on",
+    "Praziquantel tablet",
+    "Emodepside-toltrazuril oral suspension"
+   ],
+   "why": "The slides state emodepside is used orally in dogs and topically in cats, and that in dogs and cats it is combined with praziquantel to cover nematodes and cestodes. Good absorption through the skin in cats with slow elimination makes the spot-on suitable for a cat that cannot be pilled.",
+   "wrong": [
+    "Selamectin is an avermectin that can be applied topically, which suits the cat's handling problem. The slides list macrocyclic lactones as broad spectrum against nematodes and ectoparasites, not tapeworms.",
+    "Moxidectin is a milbemycin with broad activity against nematodes, and different routes are available. Like other macrocyclic lactones, its listed spectrum does not include tapeworms.",
+    "Praziquantel treats the tapeworm but not the roundworms, and a tablet requires the oral dosing this cat resists.",
+    "The emodepside and toltrazuril combination is for dogs and covers nematodes and coccidia, not tapeworms, and it is given by mouth."
+   ],
+   "concept": "combination anthelmintic for mixed nematode and cestode infection in a cat",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Anthelmintic Therapy pp. 17, 19, 21, 23",
+   "flags": [
+    "Hunting around a farm is a non-deciding outside detail. Dosage-form wording (tablet, oral suspension) is generic."
+   ]
+  },
+  {
+   "id": "EX-W06-31",
+   "exam": "EX",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Iatrogenic transmission of a blood protozoan",
+   "steps": [
+    "Intraerythrocytic piroplasms in dogs with no ticks under strict tick control make vector-borne spread unlikely.",
+    "Injections given one after another with a single set of supplies, starting with a carrier, mean shared contaminated syringes and needles, which is iatrogenic transmission."
+   ],
+   "stem": "Over 2 weeks, three adult dogs at a boarding kennel develop fever and lethargy, and blood smears from each show intraerythrocytic piroplasms. Strict tick control is in place, no ticks are found, and none received a transfusion. Records show one staff member gave all three dogs vitamin injections one after another with a single set of supplies, starting with a dog later found to be a carrier. Which mode of transmission best explains this cluster?",
+   "options": [
+    "Iatrogenic transmission",
+    "Vector-borne transmission",
+    "Vertical transmission",
+    "Fecal-oral transmission",
+    "Transfusion transmission"
+   ],
+   "why": "Piroplasms such as Babesia are normally vector-borne hemoprotozoa, but strict tick control with no ticks found argues against a vector. The slides define iatrogenic transmission as spread of an infective stage through organ transplant, blood products, or contaminated medical equipment such as syringes and needles, which matches the shared needle that started with a carrier.",
+   "wrong": [
+    "Babesia is normally transmitted by ticks, but these dogs are under strict tick control and none has ticks.",
+    "Vertical transmission passes the parasite from mother to fetus, which cannot explain infection in unrelated adult dogs.",
+    "Fecal-oral spread fits intestinal protozoa such as Giardia and Cryptosporidium, not organisms living in red blood cells.",
+    "Blood transfusion can carry infective stages in blood products, but none of these dogs received a transfusion."
+   ],
+   "concept": "iatrogenic transmission of hemoprotozoa",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Protozoa pp. 22 to 24, 41, 42, 44, 47",
+   "flags": [
+    "Vitamin injections and fever with lethargy are non-deciding outside details."
+   ]
+  },
+  {
+   "id": "EX-W06-32",
+   "exam": "EX",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Concentration flotation for resistant stages",
+   "steps": [
+    "Coccidia are sporozoans with no free-living motile stage, so a wet mount, which shows motile stages and has low sensitivity, can miss them.",
+    "Centrifugation concentration detects the resistant stage and is more sensitive than direct microscopy, at the cost of time and labor."
+   ],
+   "stem": "Several 2-week-old piglets have pasty diarrhea, and a coccidian such as Cystoisospora is suspected. A direct saline wet mount of fresh feces examined right away showed no parasites. The farm is willing to wait for a more labor-intensive test if it is more sensitive than direct microscopy. Which test is most appropriate next?",
+   "options": [
+    "Centrifugal fecal flotation",
+    "Repeat direct saline wet mount",
+    "Blood smear examination",
+    "Tape impression cytology",
+    "Urine antigen EIA"
+   ],
+   "why": "Coccidia are sporozoans with no free-living motile stage, and they are shed as environmentally resistant oocysts, so a wet mount aimed at motile stages with low sensitivity can easily miss them. The slides list centrifugation concentration tests as more sensitive than direct microscopy for resistant stages, though time consuming and labor intensive.",
+   "wrong": [
+    "Repeating the wet mount keeps the same low sensitivity, and it is best for motile stages that coccidia lack.",
+    "Blood smears detect hemoprotozoa, not intestinal coccidia shed in feces.",
+    "Tape impression is a sampling method for Malassezia on skin, not for fecal parasites.",
+    "The urine antigen EIA is a test for Blastomyces and Histoplasma, not for intestinal protozoa."
+   ],
+   "concept": "concentration flotation for non-motile protozoal stages",
+   "disc": "Parasitology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Introduction to Protozoa pp. 19, 37, 51, 53, 54",
+   "flags": [
+    "Pasty diarrhea in young piglets is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W06-33",
+   "exam": "EX",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Giardia cyst stage",
+   "steps": [
+    "Giardia alternates between the motile trophozoite and the non-motile, resistant, infective cyst."
+   ],
+   "stem": "A puppy sheds Giardia, a flagellate with a direct extracellular life cycle. Which non-motile, environmentally resistant stage passes in the feces and infects the next host?",
+   "options": [
+    "Cyst",
+    "Trophozoite",
+    "Oocyst",
+    "Merozoite",
+    "Metacercaria"
+   ],
+   "why": "The slides state that protozoa with a direct extracellular life cycle, such as Giardia and Tritrichomonas, alternate between a motile, feeding, reproducing trophozoite and a non-motile, resistant, resting, infective cyst. The cyst is the stage that survives outside and infects the next host.",
+   "wrong": [
+    "The trophozoite is the motile, feeding stage, not the resistant infective form.",
+    "Oocysts are the resistant stage of sporozoans such as Eimeria, not of flagellates like Giardia.",
+    "Merozoites are produced by multiple fission in sporozoans, not passed as resistant stages by Giardia.",
+    "Metacercariae are the infective stage of trematodes, not protozoa."
+   ],
+   "concept": "Giardia trophozoite and cyst stages",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Protozoa pp. 17, 35",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-34",
+   "exam": "EX",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Schizogony in coccidia",
+   "steps": [
+    "Oocysts that sporulate in litter and no motile stages identify a sporozoan (Eimeria) with a direct life cycle.",
+    "Sporozoan asexual reproduction is multiple fission (schizogony), in which the nucleus divides repeatedly before the cytoplasm, producing many small uninucleate merozoites."
+   ],
+   "stem": "Three-week-old broiler chicks have diarrhea and poor growth. Fecal flotation shows oocysts that sporulate only after several days in the litter, and a fresh wet mount shows no motile stages. Intestinal sections show host cells packed with many small, single-nucleus forms that go on to invade neighboring cells. Which reproductive process produced these intracellular forms?",
+   "options": [
+    "Schizogony",
+    "Binary fission",
+    "Budding",
+    "Conjugation",
+    "Syngamy"
+   ],
+   "why": "Unsporulated oocysts that sporulate in the environment with no motile stage identify a sporozoan such as Eimeria. The slides state that sporozoan asexual reproduction involves multi-nuclear division (schizogony), in which the nucleus divides repeatedly before the cytoplasm divides, forming smaller uninucleate merozoites.",
+   "wrong": [
+    "Binary fission produces two complete organisms and is the method of rhizopods, flagellates, and ciliates.",
+    "Budding releases a single small outgrowth from a parent cell, not many uninucleate forms at once.",
+    "Conjugation is a temporary exchange of genetic material between ciliates that forms no new organism.",
+    "Syngamy is the sexual fusion of gametes that forms the oocyst, not the asexual forms filling host cells."
+   ],
+   "concept": "schizogony and merozoite formation in sporozoans",
+   "disc": "Parasitology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Protozoa pp. 19, 25, 29, 33, 37",
+   "flags": [
+    "Diarrhea and poor growth in broilers are non-deciding outside details."
+   ]
+  },
+  {
+   "id": "EX-W06-35",
+   "exam": "EX",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Amprolium mechanism",
+   "steps": [
+    "An anticoccidial that dissolves well in water, has a small volume of distribution, and has a wide safety margin is the thiamine analogue amprolium (quinolones such as decoquinate are lipophilic and poorly absorbed); thiamine analogues inhibit thiamine transport."
+   ],
+   "stem": "Several 4-week-old dairy calves in one pen have diarrhea, and fecal flotation confirms coccidiosis. They are treated through the drinking water with an anticoccidial that dissolves well in water, has a small volume of distribution, and has a wide safety margin. By which mechanism does this drug act against the coccidia?",
+   "options": [
+    "Thiamine transport inhibition",
+    "Coccidial respiration inhibition",
+    "Apicoplast disruption",
+    "Dihydrofolic acid inhibition",
+    "Mitochondrial ATP disruption"
+   ],
+   "why": "The slides group amprolium with the thiamine analogues, whose mechanism is inhibition of thiamine transport. They also note that thiamine analogues dissolve well in water, have a small volume of distribution, and have a wide safety margin.",
+   "wrong": [
+    "Inhibition of coccidial respiration is the mechanism of the quinolones such as decoquinate, which also have a wide safety margin but are lipophilic and poorly absorbed rather than water soluble.",
+    "Action on the apicoplast is the mechanism of triazine derivatives such as toltrazuril.",
+    "Blocking dihydrofolic acid production is the sulphonamide mechanism.",
+    "Inhibiting mitochondrial function and ATP hydrolysis is the polyether ionophore mechanism."
+   ],
+   "concept": "thiamine analogue mechanism of action",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Antiprotozoal Therapy pp. 5, 9 to 12",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-36",
+   "exam": "EX",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Antiprotozoal choice for Toxoplasma",
+   "steps": [
+    "Lincosamides such as clindamycin cover protozoa including Toxoplasma."
+   ],
+   "stem": "A 3-year-old dog with muscle pain and fever is diagnosed with Toxoplasma gondii infection by PCR. The owner asks for an oral drug that reaches the parasite in tissues. Which drug is most appropriate?",
+   "options": [
+    "Clindamycin",
+    "Metronidazole",
+    "Diminazine diaceturate",
+    "Nitazoxanide",
+    "Paromomycin"
+   ],
+   "why": "The slides list protozoa, specifically Toxoplasma, in the spectrum of the lincosamides, and clindamycin appears among the antiprotozoal drugs with a large volume of distribution and wide distribution. That makes clindamycin the fit for a tissue protozoan like Toxoplasma.",
+   "wrong": [
+    "Metronidazole covers anaerobic bacteria and protozoa such as Giardia and Entamoeba, not Toxoplasma.",
+    "Diminazine diaceturate is a diamidine for piroplasms such as Babesia.",
+    "Nitazoxanide is listed for Sarcocystis neurona, not Toxoplasma.",
+    "Paromomycin is an aminoglycoside with a small volume of distribution used against amoebae and flagellates."
+   ],
+   "concept": "lincosamide for Toxoplasma",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antibiotic Decision Making p. 65; Antiprotozoal Therapy pp. 5, 7, 8, 12",
+   "flags": [
+    "Muscle pain and fever are non-deciding outside details."
+   ]
+  },
+  {
+   "id": "EX-W06-37",
+   "exam": "EX",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Metronidazole neurotoxicity",
+   "steps": [
+    "Giardia is a flagellate, so the drug is one listed for amoebae and flagellates (nitroimidazoles, paromomycin, benzimidazoles, tetracyclines, lincosamides).",
+    "Among these, neurotoxicity at high doses is listed for the nitroimidazoles, so metronidazole explains ataxia and tremors after the dose was doubled."
+   ],
+   "stem": "A 6-year-old cat with chronic diarrhea is diagnosed with Giardia and sent home on an oral antiprotozoal tablet. To speed recovery, the owner doubles the dose. Five days later the cat is ataxic with tremors and abnormal eye movements, although its diarrhea has improved. Which drug is most likely responsible?",
+   "options": [
+    "Metronidazole",
+    "Fenbendazole",
+    "Paromomycin",
+    "Clindamycin",
+    "Oxytetracycline"
+   ],
+   "why": "Giardia is a flagellate, and the slides list nitroimidazoles, paromomycin, benzimidazoles, tetracyclines, and lincosamides among drugs for amoebae and flagellates, with metronidazole common for GI infections in companion animals. Of these, the nitroimidazoles carry neurotoxicity as a listed adverse effect, specifically at high doses, which fits ataxia and tremors after the owner doubled the dose.",
+   "wrong": [
+    "Fenbendazole acts on tubulin and is described as much safer than albendazole, with no neurotoxicity listed.",
+    "Paromomycin disrupts protein synthesis, has a small volume of distribution, and causes GI signs when given orally.",
+    "Clindamycin disrupts protein synthesis and causes anorexia, vomiting, and diarrhea rather than neurologic signs.",
+    "Oxytetracycline disrupts protein synthesis and causes vomiting, enterocolitis, and cardiac toxicity in calves, not ataxia and tremors."
+   ],
+   "concept": "nitroimidazole neurotoxicity at high doses",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antiprotozoal Therapy pp. 5 to 8; Antibiotic Decision Making pp. 67, 68",
+   "flags": [
+    "Abnormal eye movements is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W06-38",
+   "exam": "EX",
+   "lec": "W6: Bacteriology Lab Techniques",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "Role of Gram's iodine",
+   "steps": [
+    "Gram's iodine is the mordant in the Gram stain."
+   ],
+   "stem": "During a Gram stain of a mastitis milk sample, a student floods the smear with Gram's iodine for 1 minute right after the crystal violet. What is the role of the iodine?",
+   "options": [
+    "Mordant",
+    "Primary stain",
+    "Decolorizer",
+    "Counterstain",
+    "Fixative"
+   ],
+   "why": "The lab manual lists crystal violet as the primary stain, Gram's iodine as the mordant, ethanol and acetone as the decolorizer, and safranin as the counterstain. The iodine is applied for 1 minute right after crystal violet.",
+   "wrong": [
+    "The primary stain is crystal violet, applied before the iodine.",
+    "The decolorizer is the 3:1 ethanol and acetone mixture, the most critical step.",
+    "The counterstain is safranin, applied after decolorizing.",
+    "Fixing is done by heat before staining, not by iodine."
+   ],
+   "concept": "Gram stain reagent roles",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lab Manual pp. 3, 4, 5; Bacteriology Lab p. 11",
+   "flags": []
+  },
+  {
+   "id": "EX-W06-39",
+   "exam": "EX",
+   "lec": "W6: Bacteriology Lab Techniques",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Acid-fast stain for mycobacteria",
+   "steps": [
+    "Tuberculosis is caused by Mycobacterium species, and the lab manual names the acid-fast stain as the differential stain for mycobacteria (the Gram stain is for most bacteria)."
+   ],
+   "stem": "At slaughter, a goat has firm, caseous nodules in the lungs, and the meat inspector suspects tuberculosis. Smears from the nodules are sent to the diagnostic laboratory, and the technician wants a differential stain aimed at the suspected organism. Which stain should be chosen?",
+   "options": [
+    "Acid-fast stain",
+    "Gram stain",
+    "Negative stain",
+    "Simple stain",
+    "Lactophenol cotton blue"
+   ],
+   "why": "Tuberculosis is caused by mycobacteria, such as Mycobacterium tuberculosis and Mycobacterium bovis named on the biosafety and disinfection slides. The lab manual names the Gram stain for most bacteria and the acid-fast stain for mycobacteria as the two most important differential stains in diagnostic microbiology.",
+   "wrong": [
+    "The Gram stain is the differential stain for most bacteria, but the manual pairs mycobacteria with the acid-fast stain.",
+    "A negative stain uses India ink to darken the background, outlining cells rather than differentiating them.",
+    "A simple stain applies a single dye to show morphology and does not differentiate bacteria.",
+    "Lactophenol cotton blue stains chitin in fungal cell walls and is used to identify fungi."
+   ],
+   "concept": "differential stain choice for mycobacteria",
+   "disc": "Bacteriology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lab Manual p. 2; Mycology Lab p. 14",
+   "flags": [
+    "Goat slaughter setting and caseous lung nodules are outside, non-deciding framing."
+   ]
+  },
+  {
+   "id": "EX-W06-40",
+   "exam": "EX",
+   "lec": "W6: Bacteriology Lab Techniques",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Pure culture before identification",
+   "steps": [
+    "Purple cocci and pink rods in the same sample mean a mixed culture.",
+    "Biochemical identification and susceptibility testing need a pure culture, and isolated colonies are best obtained on solid media by the four-quadrant method."
+   ],
+   "stem": "A diagnostic laboratory receives a swab from an infected wound on a cow's hock. The direct Gram stain shows both purple cocci and pink rods, and the swab has been incubated overnight in broth. The submitting veterinarian asks for biochemical identification and antimicrobial susceptibility testing as soon as possible. What should the technician do first with the broth?",
+   "options": [
+    "Four-quadrant streak plate",
+    "Biochemical panel on broth",
+    "KOH test on broth",
+    "Susceptibility test on broth",
+    "Repeat Gram stain of broth"
+   ],
+   "why": "Purple cocci and pink rods together mean the sample is mixed, and the lab manual states that identification by biochemical tests should never be attempted until the organism is in pure culture. The four-quadrant streak plate uses the entire agar surface to produce isolated colonies representative of each organism, which are then used for pure culture, staining, biochemistry, and susceptibility testing.",
+   "wrong": [
+    "Biochemical results from mixed broth are uninterpretable, and the manual forbids biochemical identification before a pure culture.",
+    "The 3% KOH test is performed on colonies grown on agar such as blood agar, and a mixed broth would contain both reactions.",
+    "Susceptibility results depend on a pure culture, so testing mixed broth would blend two organisms.",
+    "Another Gram stain of the broth would only confirm the mixture again without separating the organisms."
+   ],
+   "concept": "streak plate isolation before biochemical and susceptibility testing",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lab Manual pp. 5 to 8; Bacteriology Lab pp. 44, 55",
+   "flags": [
+    "Hock wound is a non-deciding outside detail."
+   ]
+  }
+ ]
+}

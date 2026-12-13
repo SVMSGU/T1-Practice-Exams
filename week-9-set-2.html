@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 9 Systems 1 I&amp;I: Set 2 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 9 Systems 1 I&amp;I: Set 2</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w9s2", "title": "Week 9 Systems 1 I&I: Set 2", "other": "week-9-set-1.html", "otherLabel": "Try Set 1 for Week 9"};
+var QS = [{"lec": "Lesson 69 Anti-inflammatory Drugs", "stem": "A 7-year-old Labrador retriever started carprofen for hip osteoarthritis 3 weeks ago. It now has anorexia, vomiting, and yellow mucous membranes. Liver enzyme activities are markedly elevated, urine concentrating ability is normal, there is no melena, and the dog receives no other drugs. Which adverse effect best explains these findings?", "options": ["Gastric ulceration", "Acute tubular injury", "Impaired platelet aggregation", "Iatrogenic hyperadrenocorticism", "Idiosyncratic hepatotoxicity"], "correct": 4, "why": "Yellow mucous membranes with markedly elevated liver enzyme activity point to the liver, and normal urine concentrating ability argues against kidney injury. Among NSAID adverse effects the lecture lists hepatotoxicity as an idiosyncratic reaction to phenylbutazone and carprofen. The timing, weeks after starting carprofen with no other drugs, fits a drug reaction. Gastric and renal adverse effects are also important with NSAIDs, but these findings do not support them.", "wrong": {"0": "Stomach ulceration is the most familiar NSAID concern, and vomiting fits. It does not explain icterus with markedly elevated liver enzymes, and there is no melena.", "1": "NSAIDs can cause acute tubular injury and papillary necrosis. Normal urine concentrating ability makes kidney damage unlikely, and kidney injury would not cause icterus.", "2": "NSAIDs inhibit platelet aggregation and prolong bleeding time. That causes bleeding tendencies, not yellow mucous membranes.", "3": "Iatrogenic Cushing's disease is a glucocorticoid adverse effect. Carprofen is an NSAID, and this dog receives no steroids."}}, {"lec": "B-Lymphocytes and Antibody Production", "stem": "A gilt's first antibody against a viral capsid epitope is IgM. Two weeks later, after cytokine signals from T-helper cells, her B cells produce IgG that binds the same epitope. Which part of the antibody molecule differs between her early and later antibody?", "options": ["Fab region", "Fc region", "Variable light chain", "Epitope specificity", "Secretory component"], "correct": 1, "why": "Class switching changes the Fc region, which defines the antibody class and its biological activity. The Fab region, the antigen-binding part made of light and heavy chains, stays the same, so the antibody still recognizes the same epitope. That is why the gilt's IgG binds the same capsid epitope as her earlier IgM. The switch depends on cytokine help from T-helper cells, which is available for protein antigens.", "wrong": {"0": "The Fab binds antigen and is identical to the BCR of the B cell that made it. It stays the same during class switching, which is why the epitope recognized is unchanged.", "2": "Light chains are part of the Fab region, which does not change in class switching. The Fc region consists of heavy chains only.", "3": "The stem shows IgG binding the same epitope, so specificity did not change. Class switching alters function, not what is recognized.", "4": "Secretory component protects dimeric IgA from proteases in the intestine. It is not part of IgM or IgG and plays no role in class switching."}}, {"lec": "Lesson 65 Adaptive Immune Responses to Pathogens", "stem": "A ewe that aborted last season from an intracellular Gram-negative bacterium still harbors the organism this year. Studies of her infected cells show that a protease secreted by the bacterium into the host cell cytoplasm degrades transcription factors the cell needs. Which immune evasion mechanism best explains the persistence?", "options": ["Antigenic drift", "Provirus integration", "Cyst wall sequestration", "Reduced MHC expression", "Complement inactivation"], "correct": 3, "why": "An intracellular, Gram-negative bacterium that causes ewe abortion and persists into the next season fits Chlamydia abortus. The immune evasion slide states that Chlamydia secretes CPAF into the host cell cytoplasm, a protease that degrades transcription factors required to express MHC-I and MHC-II molecules. With less MHC, infected cells present fewer peptides to CTLs and T-helper cells, weakening the cell-mediated response that intracellular pathogens require. Evasion of this kind is how pathogens establish chronic or latent infection.", "wrong": {"0": "Antigenic drift is a viral strategy on the slides that escapes humoral immunity by mutation. The stem describes a protease acting on host transcription factors, not changes in the organism's own antigens.", "1": "Integration of the viral genome as a provirus is how retroviruses persist. A bacterium degrading host transcription factors is a different mechanism.", "2": "A surrounding cyst wall hides Trichinella larvae, a parasite strategy. Nothing in the stem describes a cyst.", "4": "Inactivation of complement appears among parasite evasion strategies. The protease here targets transcription factors inside the host cell, which act on MHC expression, not on complement."}}, {"lec": "B-Lymphocytes and Antibody Production", "stem": "A diagnostic company needs an unlimited supply of a reagent antibody for a feline virus test. Every lot must bind only one epitope on the viral capsid so results are identical from lot to lot. Immunizing rabbits gave lots that varied and bound several epitopes. Which source of reagent antibody meets the requirement?", "options": ["Hyperimmune goat serum", "Cultured plasma cells alone", "Pooled convalescent cat serum", "Colostrum from immune queens", "Hybridoma cell line"], "correct": 4, "why": "A reagent that binds a single epitope with no lot-to-lot variation is a monoclonal antibody, derived from one B-cell clone. Immunized animals respond to the many epitopes on an antigen with many B-cell clones, so their serum is polyclonal, exactly what happened with the rabbits. The slides describe making monoclonal antibody by fusing a plasma cell that makes antibody to one epitope with a cancer B cell that lives forever. The fusion product, a hybridoma, lives indefinitely and keeps manufacturing the same antibody.", "wrong": {"0": "Hyperimmune serum is a common reagent source, as with goat anti-dog IgG. It is polyclonal, from many B-cell clones each targeting a different epitope, so it fails the single-epitope requirement.", "1": "A single plasma cell does make antibody to one epitope, which is half of the answer. Without fusion to a cancer B cell it does not live forever, so it cannot supply an unlimited reagent.", "2": "Recovered cats have antibody to the virus, but their response is polyclonal because each viral protein carries multiple epitopes. Pooled serum also varies between lots.", "3": "Colostrum is rich in maternal antibody that comes mostly from the dam's serum. That antibody is still polyclonal and limited in supply."}}, {"lec": "Lesson 56 Inflammatory Mediators and Immunomodulators", "stem": "A 3-year-old cat collapses within minutes of a drug injection, and anaphylaxis is recognized. The owner's dog reacted to the same drug last year with vomiting and diarrhea, and she asks whether the cat will react the same way. Which organ system is the expected main shock organ in this cat?", "options": ["Liver and GI tract", "Pulmonary vasculature", "Skin", "Respiratory tract", "Kidney"], "correct": 3, "why": "Anaphylaxis is not simply a histamine disease: the main shock organ varies by species. The species table lists the liver and GI tract for the dog, which fits the owner's dog, but the respiratory tract for the cat, with bronchoconstriction, acute dyspnea, wheezing, and often minimal GI signs. The clinician should therefore expect this cat's reaction to center on the airways rather than mirror the dog's.", "wrong": {"0": "The liver and GI tract are the shock organ in the dog, which explains the owner's dog's vomiting, diarrhea, and collapse. The cat's main shock organ is different.", "1": "Pulmonary vascular effects and pulmonary hypertension are the pattern listed for cattle and pigs. The cat's pattern is airway bronchoconstriction with wheezing.", "2": "Wheals and pruritus can occur with histamine release. The species table does not list skin as any species' shock organ.", "4": "No species in the anaphylaxis table has the kidney as its shock organ. Nothing in this cat points to the kidney."}}, {"lec": "Lesson 51 B- and T-Cell Development", "stem": "Broiler chicks in one flock recovered from a viral disease at 3 weeks of age that left the cloacal bursa small and scarred. At 6 weeks, after routine vaccination, they make very little vaccine-specific antibody, yet their T-cell-mediated responses remain normal. Which defect best explains this pattern?", "options": ["Impaired T-cell development", "Impaired B-cell development", "Absent maternal antibody", "Splenic red pulp loss", "Peyer's patch maturation failure"], "correct": 1, "why": "In birds the bursa is the primary site of B-cell development and maturation; immature B cells migrate there from the bone marrow for final development. Damage to the bursa early in life removes the source of mature, naive B cells that would respond to vaccine antigen by becoming plasma cells. T cells develop in the thymus, which explains why cell-mediated responses are intact. A deficit limited to antibody therefore points to the B-cell development site.", "wrong": {"0": "Failed T-cell development in the thymus would impair cell-mediated immunity, and these birds have normal T-cell responses. Congenitally athymic animals are the ones that lack functional Th cells and CTLs.", "2": "Maternal antibody gives short-lived passive protection to the young. Its absence would not stop a 6-week-old bird from making its own antibody after vaccination.", "3": "The red pulp filters and stores red blood cells. Adaptive responses occur in the white pulp, and nothing here points to the spleen.", "4": "Peyer's patches are the primary B-cell tissue in ruminants, which makes this a near neighbor. In birds that role belongs to the bursa, the organ damaged here."}}, {"lec": "Lesson 65 Adaptive Immune Responses to Pathogens", "stem": "A goat with a heavy intestinal worm burden mounts a strong T-helper 2 response. Which pair of cytokines characterizes this T-helper subset?", "options": ["IL-4 and IL-5", "IFN-gamma and IL-2", "IL-10 and TGF-beta", "IL-1 and IL-6", "CXCL8 and CCL11"], "correct": 0, "why": "T-helper cells are divided by the cytokines they make: Th-1 cells make IFN-gamma and IL-2, and Th-2 cells make IL-4 and IL-5. Th-2 cytokines promote humoral (antibody) immunity, and helminths drive a predominant Th2 response with IgE production.", "wrong": {"1": "IFN-gamma and IL-2 are the Th-1 cytokines. They promote cell-mediated immunity and macrophage activation, not the Th2 response to worms.", "2": "IL-10 and TGF-beta are anti-inflammatory and regulatory mediators. They are not the defining Th2 pair.", "3": "IL-1 and IL-6 are pro-inflammatory cytokines from activated macrophages. They drive fever and the acute-phase response.", "4": "These are chemokines that recruit neutrophils and eosinophils. They guide cell migration rather than define a T-helper subset."}}, {"lec": "Mucosal and Neonatal Immunity", "stem": "A Jersey heifer calf born during a storm is found at 30 hours of age, weak and not yet nursed. She is tube-fed high-quality first milking from her dam. The next day her serum IgG is barely higher than before the feeding. Why did the feeding fail to raise her serum IgG?", "options": ["IgA predominance in bovine colostrum", "Loss of FcRn-bearing enterocytes", "Two-layer placental barrier", "Naive neonatal immune system", "Maternal antibody interference"], "correct": 1, "why": "Maternal IgG reaches neonatal circulation by binding FcRn on intestinal epithelial cells and being taken up by pinocytosis. Gut permeability is highest right after birth, declines after about 8 to 12 hours, and by 24 hours there is little to no absorption. The slides explain why: by 24 hours the neonatal enterocytes have sloughed and the new enterocytes lack FcRn for IgG. At 30 hours the antibody stays in the gut, where it can still protect locally but cannot raise serum IgG.", "wrong": {"0": "IgA dominates most milk and is not absorbed, which makes this tempting. The slides state that IgG dominates ruminant colostrum and milk, so the feeding contained plenty of IgG.", "2": "The ruminant placenta (2 cell layers) explains why the calf was born without maternal antibody. It has no bearing on absorption from the gut after birth.", "3": "Neonates of long-gestation species have a functional but naive immune system. That affects their own active responses, not uptake of preformed maternal IgG.", "4": "Maternally derived antibody can neutralize vaccine antigen in young animals. It does not block intestinal absorption of colostral IgG."}}, {"lec": "Lesson 51 B- and T-Cell Development", "stem": "A dog has had a draining wound on its left forelimb for 1 week. The left superficial cervical lymph node is enlarged. A biopsy shows the cortex filled with large follicles containing germinal centers, an expanded paracortex, and many plasma cells in the medulla. What does this pattern indicate?", "options": ["Unstimulated resting node", "Primary lymphoid tissue function", "Antigenic stimulation", "Severe combined immunodeficiency", "Thymic involution"], "correct": 2, "why": "Lymph nodes filter lymph and are the major site where antigen stimulates the adaptive immune system. Without antigenic stimulation a node is small and contains primary follicles of naive lymphocytes. After infection or vaccination the node enlarges and secondary follicles with germinal centers develop in the B-cell cortex, the T-cell paracortex expands, and plasma cells accumulate in the medulla. Lymph draining from the infected wound explains the stimulation.", "wrong": {"0": "A resting node is small with primary follicles of naive lymphocytes. This node is enlarged and has germinal centers.", "1": "Lymph nodes are secondary lymphoid tissues, where mature naive cells meet antigen. B- and T-cell development takes place in primary tissues such as bone marrow and thymus.", "3": "SCID foals lack functional B and T cells, so their nodes could not form follicles or plasma cells. This node is full of activated lymphocytes.", "4": "The thymus involutes at puberty and is replaced mainly by adipose tissue. It is a separate organ and does not explain changes in a peripheral node."}}, {"lec": "Lesson 69 Anti-inflammatory Drugs", "stem": "A 5-year-old Boxer collapses with pale mucous membranes, weak pulses, and hypotension minutes after a wasp sting. Intravenous fluids are started, and the clinician adds a glucocorticoid for a short 1 to 2 day course. Which formulation best fits this situation?", "options": ["Prednisolone sodium succinate", "Prednisolone acetate", "Triamcinolone acetonide", "Dexamethasone phenylpropionate", "Fludrocortisone"], "correct": 0, "why": "Shock calls for a short course (1 to 2 days) given IV or IM, and the treatment-length table pairs shock with a water-soluble preparation. Succinate and phosphate esters are very soluble and released within minutes, so prednisolone sodium succinate acts quickly after IV injection. Acetate and phenylpropionate esters are moderately soluble and released over days to weeks, and acetonides are released over weeks, which suits sustained or local effects rather than an emergency.", "wrong": {"1": "This is the same steroid in a different ester. Acetate is only moderately soluble and is released over days or weeks, too slowly for shock.", "2": "Acetonides are poorly soluble and released over weeks, which suits long local effects. They are the wrong choice for an emergency.", "3": "Dexamethasone is highly potent, which tempts students who equate potency with speed. The phenylpropionate ester is released over days to weeks, so onset is not rapid.", "4": "Fludrocortisone has by far the highest mineralocorticoid potency on the potency table. Potency is not the property this emergency requires, and the slides give it no role in shock."}}, {"lec": "Lesson 65 Adaptive Immune Responses to Pathogens", "stem": "A pet parrot has a fungal lung infection, and airway samples show long, branching hyphae. Neutrophils and macrophages surround the fungal elements, but few are destroyed. Why do these phagocytes fail to clear the infection?", "options": ["Intracellular residence", "Antigenic variation", "Excessive organism size", "Cyst wall sequestration", "Rapid cell-to-cell spread"], "correct": 2, "why": "Fungi are difficult to control because of their large size. The slides use Aspergillus lung infection as the example: phagocytes can ingest fungal elements, but killing is often ineffective, and hyphae are too large for efficient phagocytosis. The innate response therefore commonly results in acute inflammation, and the most effective adaptive response is Th1 activation with IFN-gamma-enhanced macrophage killing.", "wrong": {"0": "Some fungi, such as Histoplasma, can live inside cells. These hyphae lie outside cells, surrounded by phagocytes.", "1": "Antigenic variation lets parasites and viruses escape antibody. It does not explain why phagocytes surrounding hyphae fail to kill them.", "3": "A cyst wall hides Trichinella larvae, a parasite strategy. No cyst is described here.", "4": "Rapid spread from one host cell to another is the 'catch me if you can' strategy of some intracellular bacteria and viruses. Hyphae grow outside cells."}}, {"lec": "Lesson 56 Inflammatory Mediators and Immunomodulators", "stem": "A cow is trapped under a gate for several hours and develops a large area of crushed, necrotic muscle. By the next day the area is hot and swollen, and a biopsy shows neutrophil infiltration. Aerobic and anaerobic cultures of the tissue are negative. Which molecule most likely started the inflammatory response?", "options": ["Lipopolysaccharide", "Flagellin", "Lipoteichoic acid", "HMGB1", "Unmethylated CpG DNA"], "correct": 3, "why": "A crush injury with negative cultures is sterile, so the trigger must come from damaged host cells rather than microbes. HMGB1 is normally a nuclear DNA-binding protein; it is passively released from necrotic cells and functions as an alarmin, a damage-associated molecular pattern (DAMP). It signals through RAGE and TLR2/TLR4 to activate NF-kB and the production of pro-inflammatory cytokines and chemokines. The slide's key concept is that HMGB1 is a DAMP, not a microbial PAMP.", "wrong": {"0": "LPS from Gram-negative bacteria is a potent trigger through TLR4, a receptor HMGB1 also uses. Negative cultures and a crush injury give no source of LPS.", "1": "Flagellin is a bacterial PAMP recognized by TLR5. No bacteria were found, so there is no flagellin to recognize.", "2": "Lipoteichoic acid is a PAMP from Gram-positive bacteria. The negative cultures and sterile mechanism of injury rule it out.", "4": "Unmethylated CpG DNA is a bacterial or viral nucleic acid detected by endosomal TLR9. Necrotic host cells release host molecules, not microbial DNA."}}, {"lec": "Serology", "stem": "In late summer a horse on a farm near wetlands develops fever and mild ataxia. A mosquito-borne virus is suspected, and the other horses share the same mosquito exposure. The owner wants to know today whether this horse could be a source of virus for biting mosquitoes. Which approach answers that question best?", "options": ["PCR on blood", "Single serum IgG titer", "Acute and convalescent titers", "Serum IgM titer", "Serum protein electrophoresis"], "correct": 0, "why": "The question is whether virus is circulating now, because a mosquito becomes infected by feeding on a viremic host. The serology slides show that with vector-borne viruses such as West Nile and Eastern Equine Encephalitis viruses, the infected animal can infect a new vector before it seroconverts and maybe before clinical signs. For the mosquito-borne virus timeline, viremia is detected with culture and PCR, and serology is often negative when the patient is first ill. Detecting the agent, not the antibody response, answers a transmission question.", "wrong": {"1": "A single IgG titer reflects past exposure and appears late in a primary response. It cannot show whether virus is in the blood today.", "2": "Paired titers can confirm recent infection, but the convalescent sample is taken 14 to 21 days later. That answer comes too late, and rising antibody does not show viremia.", "3": "IgM appears first and suggests a recent first exposure, which makes it tempting. In the slide timeline IgM appears around day 12, after viremia has begun, so a negative result would not exclude infectiousness.", "4": "Electrophoresis shows the gamma globulin fraction as a whole. It is not specific for any virus and says nothing about viremia."}}, {"lec": "Mucosal and Neonatal Immunity", "stem": "An unvaccinated 8-year-old horse has a deep puncture wound in the sole of its hoof. The owner wants protection against tetanus starting today, and the horse's vaccine series will also begin. What should be given now for immediate protection?", "options": ["Toxoid vaccine alone", "Second toxoid dose", "Oral equine colostrum", "Immune cell transfer", "Antitoxin antibody"], "correct": 4, "why": "Passive immunity is the transfer of antibodies made by one individual to another; it takes effect immediately but is short-lived because the antibodies are not replenished. The slides use tetanus antitoxin, antibodies against tetanus toxin made in one animal and injected into another, as an example of treating or preventing disease. A first vaccination starts a primary response that takes about 7 to 10 days before adaptive immunity is detectable. Antitoxin now covers that gap while the horse's own response develops.", "wrong": {"0": "Vaccination gives lasting active immunity, which is why the series is started too. A primary response takes 7 to 10 days, too slow for a wound that needs protection today.", "1": "A second dose boosts a memory response in a previously vaccinated horse. This horse is unvaccinated, so there are no memory cells to recall.", "2": "Colostrum delivers antibody to neonates before gut closure. An adult horse's gut does not absorb antibody into circulation.", "3": "The slides note passive transfer rarely involves immune cells. Preformed antibody is what protects immediately against the toxin."}}, {"lec": "Abortions at Happy Heel Farm CBL", "stem": "In a 220-ewe Dorset flock, 9 ewes aborted near term over 2 weeks. Aborted placentas have red cotyledons with thickened, exudate-covered tissue between them, and a placental smear shows organisms compatible with a Gram-negative intracellular bacterium. The aborted ewes are still penned with ewes yet to lamb. Which measure should start now to limit spread within the flock?", "options": ["Quarantining new purchases", "Sourcing accredited replacements", "Isolating aborted ewes", "Paired serology of all ewes", "Retaining aborters' ewe lambs"], "correct": 2, "why": "Near-term abortions, placentitis with red cotyledons and intercotyledonary exudate, and organisms compatible with a Gram-negative intracellular bacterium on a placental smear fit Chlamydia abortus. It spreads through exposure to aborted materials and vaginal discharge, so penning aborted ewes with ewes yet to lamb exposes the susceptible group. Because the agent has already entered the flock, this is a biocontainment problem. The first biocontainment measure on the slides is to separate sick and aborting ewes from the rest of the flock.", "wrong": {"0": "Quarantine is a bioexclusion measure that keeps new pathogens out. The agent is already in this flock, so quarantine does nothing for the ewes at risk now.", "1": "Buying from accredited sources prevents introduction and is good long-term advice. It is still bioexclusion and does not stop spread among the current ewes.", "3": "Paired serology 2 to 3 weeks apart can show seroconversion and define the problem. It is a diagnostic step, not a control measure, and results take about 3 weeks.", "4": "Keeping ewe lambs from aborted ewes as replacements is specifically listed as something not to do. It would carry infection into the next breeding group."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-03-12";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

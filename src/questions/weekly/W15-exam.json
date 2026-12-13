@@ -1,0 +1,1709 @@
+{
+ "exam": [
+  {
+   "id": "EX-W15-01",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Alveolar pressure and breathing phase",
+   "steps": [
+    "A positive alveolar (intrapulmonary) pressure means alveolar pressure is above atmospheric, so air is moving out and the goat is in expiration.",
+    "Alveolar pressure has not returned to zero and air is still moving, so the reading is mid-expiration rather than the end of expiration or rest."
+   ],
+   "stem": "In a physiology laboratory, a healthy adult goat breathes spontaneously while catheters record pressures relative to atmospheric pressure. At one instant, alveolar pressure is +2 cm H2O and intrapleural pressure is -5 cm H2O, and a flow sensor at the nostrils confirms that air is moving. Which point of the breathing cycle best matches these readings?",
+   "options": [
+    "Mid-expiration",
+    "Mid-inspiration",
+    "End of inspiration",
+    "End of expiration",
+    "Rest between breaths"
+   ],
+   "why": "The slides state that alveolar pressure is negative (below atmospheric) during inspiration and slightly positive during expiration, so +2 cm H2O means air is being pushed out. Because alveolar pressure has not yet returned to 0 and air is still moving, the goat is partway through expiration, while intrapleural pressure stays subatmospheric throughout the cycle.",
+   "wrong": [
+    "Mid-inspiration is tempting because intrapleural pressure is negative, but during inspiration alveolar pressure is below atmospheric, not +2 cm H2O.",
+    "End of inspiration has an alveolar pressure of 0 cm H2O (equilibrium with the atmosphere), so it cannot explain a positive reading with ongoing airflow.",
+    "End of expiration also returns alveolar pressure to 0 cm H2O, while this goat still has positive alveolar pressure and airflow.",
+    "Rest between breaths has alveolar pressure equal to atmospheric with no airflow, which contradicts both the +2 cm H2O reading and the moving air."
+   ],
+   "concept": "alveolar pressure sign identifies breathing phase",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p10, p11, p15",
+   "flags": [
+    "Pressure values (+2 and -5 cm H2O) are supplied and differ from the slide example values."
+   ]
+  },
+  {
+   "id": "EX-W15-02",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Active expiration: abdominal muscles",
+   "steps": [
+    "At rest expiration is passive (relaxation of the diaphragm), but forceful expiration during fast work means expiratory muscles are recruited.",
+    "The internal intercostals draw the ribs inward; the other expiratory group, the abdominal muscles, pushes the diaphragm cranially to raise intrathoracic pressure."
+   ],
+   "stem": "A 7-year-old Standardbred mare is evaluated on a treadmill. At rest, her flanks barely move during expiration. During fast work, each expiration becomes forceful: the ribs are drawn inward and the flanks tighten at the start of every exhalation. Besides the muscles drawing the ribs inward, which muscle group is recruited to raise intrathoracic pressure during these exhalations?",
+   "options": [
+    "Abdominal muscles",
+    "Internal intercostals",
+    "External intercostals",
+    "Diaphragmatic crura",
+    "Scalenus muscles"
+   ],
+   "why": "At rest expiration results passively from relaxation of the diaphragm, but when ventilation demand rises, expiratory muscles are recruited. The slides state that the internal intercostals pull the ribs inward and the abdominal muscles push the diaphragm forward (cranially), and both raise intrathoracic pressure to push air out; the tightening abdominal wall matches the abdominal muscles.",
+   "wrong": [
+    "Internal intercostals are active in forced expiration, but they are the muscles drawing the ribs inward, and the stem asks for the other group, which acts on the diaphragm.",
+    "External intercostals lift the ribs upward and outward during inspiration, which enlarges the thorax instead of raising intrathoracic pressure.",
+    "The diaphragmatic crura are part of the main inspiratory muscle, whose contraction flattens the diaphragm toward the abdomen rather than pushing it cranially.",
+    "Scalenus muscles are listed among the muscles of inspiration in the respiratory muscles lab, so they do not drive forced expiration."
+   ],
+   "concept": "abdominal muscles in active expiration",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p6, p7, p8, p9; Lesson 92 p5; Lab 18 lab list p1",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-03",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Pain reduces surfactant production",
+   "steps": [
+    "No free pleural air rules out pneumothorax, no alveolar fluid rules out dilution of surfactant by edema, and an adult dog was not born premature.",
+    "The slides list pain as a cause of decreased surfactant production; with less surfactant, surface tension stays high and small alveoli collapse (Laplace's law)."
+   ],
+   "stem": "A 5-year-old Border Collie is hit by a car and has several fractured ribs. Over the next 3 days it breathes shallowly and resists deep breaths because of chest pain. Thoracic radiographs show no free pleural air and no alveolar fluid, yet small areas of collapsed alveoli appear and gradually enlarge. Which mechanism best explains the alveolar collapse in this adult dog?",
+   "options": [
+    "Reduced surfactant production",
+    "Surfactant dilution by edema",
+    "Prematurity-related deficiency",
+    "Loss of pleural pressure seal",
+    "Excess surfactant secretion"
+   ],
+   "why": "The slides list pain and neuromuscular disease as causes of decreased surfactant production, and without enough surfactant the surface tension of small alveoli is not lowered, so by Laplace's law (pressure = 2T/r) the smaller alveoli collapse. The absence of pleural air and alveolar fluid excludes the other causes of collapse described in the lecture.",
+   "wrong": [
+    "Dilution by alveolar edema is a listed cause of surfactant failure, but these radiographs show no alveolar fluid.",
+    "Prematurity-related deficiency occurs because surfactant is produced late in gestation, which does not apply to a 5-year-old dog.",
+    "Loss of the pleural pressure seal (pneumothorax) drops transpulmonary pressure to zero, but no free pleural air is present.",
+    "Excess surfactant would lower surface tension further and stabilize alveoli, the opposite of collapse."
+   ],
+   "concept": "pain decreases surfactant production",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p14, p19, p20, p23",
+   "flags": [
+    "Rib fractures from vehicle trauma are an added clinical detail; the slides list pain as a cause of decreased surfactant production without a specific example."
+   ]
+  },
+  {
+   "id": "EX-W15-04",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Functional residual capacity",
+   "steps": [
+    "Residual volume is what remains after the vital capacity is expired from total lung capacity: 2.8 minus 2.1 = 0.7 L.",
+    "Functional residual capacity = expiratory reserve volume + residual volume = 0.5 + 0.7 = 1.2 L."
+   ],
+   "stem": "During a research spirometry study, a 25 kg dog's results are recorded: total lung capacity 2.8 L, vital capacity 2.1 L, tidal volume 0.25 L, and expiratory reserve volume 0.5 L. The investigator needs the volume of gas left in the lungs at rest after a normal, quiet exhalation. What is this dog's value?",
+   "options": [
+    "1.2 L",
+    "0.7 L",
+    "0.5 L",
+    "0.95 L",
+    "2.3 L"
+   ],
+   "why": "Functional residual capacity is the volume remaining in the lungs at rest after normal exhalation, and the slides define it as expiratory reserve volume plus residual volume. Residual volume is total lung capacity minus vital capacity (2.8 minus 2.1 = 0.7 L), so functional residual capacity is 0.5 + 0.7 = 1.2 L.",
+   "wrong": [
+    "0.7 L is the residual volume left after a maximum expiration, which omits the expiratory reserve volume still present after a quiet exhalation.",
+    "0.5 L is the expiratory reserve volume alone, which ignores the residual volume that can never be exhaled.",
+    "0.95 L adds tidal volume to residual volume, but the tidal volume has already left the lungs at the end of a quiet exhalation.",
+    "2.3 L subtracts the expiratory reserve volume from total lung capacity, which does not describe the lungs at rest after a normal exhalation."
+   ],
+   "concept": "functional residual capacity from spirogram volumes",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p27",
+   "flags": [
+    "Spirometry values are supplied; residual volume is derived from the slide definitions of total lung capacity and vital capacity."
+   ]
+  },
+  {
+   "id": "EX-W15-05",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Minute ventilation from body weight",
+   "steps": [
+    "Resting tidal volume is about 10 mL/kg, so tidal volume = 10 mL/kg x 60 kg = 600 mL (0.6 L).",
+    "Minute ventilation = tidal volume x respiratory rate = 0.6 L x 20 breaths/min = 12 L/min."
+   ],
+   "stem": "A 60 kg adult alpaca is resting quietly in a pen before a sedated procedure, and the team wants a baseline estimate of the air it moves each minute. It is breathing 20 breaths/min, and its tidal volume is assumed to follow the typical resting value of about 10 mL/kg of body weight. What is its estimated minute ventilation?",
+   "options": [
+    "12 L/min",
+    "1.2 L/min",
+    "6 L/min",
+    "120 L/min",
+    "0.6 L/min"
+   ],
+   "why": "The slides give resting tidal volume as about 10 mL/kg of body weight, so this alpaca's tidal volume is about 600 mL. Minute ventilation is tidal volume times respiratory frequency (VE = VT x f), so 0.6 L x 20 breaths/min gives 12 L/min, on the same scale as the slide example of a 30 kg dog at 6 L/min.",
+   "wrong": [
+    "1.2 L/min results from a decimal error that uses 60 mL instead of 600 mL as the tidal volume.",
+    "6 L/min would fit a 30 kg animal at the same rate, half this alpaca's body weight.",
+    "120 L/min multiplies a 6 L tidal volume by 20, a tidal volume closer to a resting horse's than a 60 kg alpaca's.",
+    "0.6 L/min is the volume of a single breath, reported per minute without multiplying by the respiratory rate."
+   ],
+   "concept": "minute ventilation from weight-based tidal volume",
+   "disc": "Physiology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p28, p29",
+   "flags": [
+    "The 10 mL/kg resting tidal volume is a cross-species slide value applied to an alpaca; body weight and rate are supplied."
+   ]
+  },
+  {
+   "id": "EX-W15-06",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "External intercostal action",
+   "steps": [
+    "Caudoventral fibers running from the caudal edge of one rib to the cranial edge of the rib behind identify the external intercostals, which lift the ribs upward and outward in inspiration."
+   ],
+   "stem": "During a dissection of a calf's thoracic wall, students find a superficial muscle layer between the ribs. Its fibers run caudoventrally, from the caudal edge of each rib to the cranial edge of the rib behind it. What does contraction of this layer do?",
+   "options": [
+    "Lifts ribs up and outward",
+    "Pulls ribs down and inward",
+    "Pushes diaphragm cranially",
+    "Pulls diaphragm caudally",
+    "Raises intrathoracic pressure"
+   ],
+   "why": "The slides describe the external intercostals as originating on the caudal edge of each rib and inserting on the cranial edge of the rib behind, with fibers oriented caudoventrally. Their contraction pulls the ribs upward and outward, enlarging the thorax and lowering intrapleural pressure so air flows in.",
+   "wrong": [
+    "Pulling the ribs down and inward is the action of the deeper internal intercostals, whose fibers run cranioventrally in the opposite direction.",
+    "Pushing the diaphragm cranially is done by the abdominal muscles in active expiration, not by a muscle between the ribs.",
+    "Pulling the diaphragm toward the abdomen describes contraction of the diaphragm itself, not of an intercostal layer.",
+    "Raising intrathoracic pressure is the effect of expiratory muscles, while this layer lowers intrapleural pressure during inspiration."
+   ],
+   "concept": "external intercostal action in inspiration",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p6, p7, p8, p9",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-07",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Synthetic surfactant in premature neonates",
+   "steps": [
+    "A lamb born 3 weeks early lacks surfactant, which is produced late in gestation and keeps small alveoli from collapsing; synthetic surfactants are available to replace it."
+   ],
+   "stem": "A lamb delivered 3 weeks before term breathes with rapid, labored effort from birth. Radiographs show no free pleural air, and nothing suggests infection. The clinician suspects the late-gestation lung product that keeps small alveoli open is lacking. Which treatment addresses this specific deficiency?",
+   "options": [
+    "Synthetic surfactant",
+    "Pleural air drainage",
+    "Saline lung filling",
+    "Antibiotic course",
+    "Cough suppressant"
+   ],
+   "why": "Surfactant is produced late in gestation, so premature newborns are deficient, and without it alveolar surface tension stays high and small alveoli collapse at low volume. The slides note that synthetic surfactants are available, which directly replaces the missing substance.",
+   "wrong": [
+    "Pleural air drainage would address a pneumothorax, in which transpulmonary pressure turns zero, but this lamb's radiographs show no free pleural air.",
+    "Filling a lung with saline removes the air and liquid surface only in the experimental model from lecture and is not a way to ventilate a living lamb.",
+    "An antibiotic course treats infection, and nothing in this history points to infection rather than lung immaturity.",
+    "A cough suppressant reduces coughing and does nothing to lower alveolar surface tension."
+   ],
+   "concept": "synthetic surfactant replacement in premature neonates",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 89 p20, p21, p23",
+   "flags": [
+    "The slides state only that synthetic surfactants are available; route and timing are not covered.",
+    "Anti-inflammatory steroid distractor removed: slides state cortisol stimulates surfactant production, making it arguably defensible."
+   ]
+  },
+  {
+   "id": "EX-W15-08",
+   "exam": "EX",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Alveolar dead space",
+   "steps": [
+    "Alveoli that are still ventilated but no longer perfused cannot exchange gas, and the slides define that volume as alveolar dead space."
+   ],
+   "stem": "In a teaching laboratory, the artery supplying one lung lobe of an anesthetized pig is temporarily clamped. The lobe continues to be ventilated with each breath, but no blood now flows through its alveolar capillaries. How is the air ventilating this lobe classified?",
+   "options": [
+    "Alveolar dead space",
+    "Anatomic dead space",
+    "Equipment dead space",
+    "Residual volume",
+    "Expiratory reserve volume"
+   ],
+   "why": "The slides define alveolar dead space as the volume of air ventilating unperfused alveoli, and gas exchange requires ventilation, perfusion, and diffusion together. Clamping the lobar artery removes perfusion while ventilation continues, so this air is wasted; added to the anatomic dead space, it forms the physiologic dead space.",
+   "wrong": [
+    "Anatomic dead space is air in the conducting airways, while this air reaches alveoli that have lost their blood flow.",
+    "Equipment dead space comes from the breathing apparatus, not from alveoli within the lung.",
+    "Residual volume is the gas left after a maximum expiration, a lung volume rather than ventilation wasted on unperfused alveoli.",
+    "Expiratory reserve volume is the extra air that can be exhaled after a normal expiration, not air ventilating unperfused alveoli."
+   ],
+   "concept": "alveolar dead space definition",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 p30, p31",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-09",
+   "exam": "EX",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Humidified inspired PO2 at altitude",
+   "steps": [
+    "By Dalton's law the total pressure is the sum of the partial pressures; once the air is humidified, water vapor takes 47 mmHg, leaving 480 minus 47 = 433 mmHg for the other gases.",
+    "Oxygen is 20.9% of that dry gas: 0.209 x 433 = about 90 mmHg."
+   ],
+   "stem": "Beef cattle are being moved to a high mountain pasture where barometric pressure is 480 mmHg, and the air there is still 20.9% oxygen. Air reaching the airways is fully humidified at body temperature, which adds a water vapor pressure of 47 mmHg. What is the approximate partial pressure of oxygen in this humidified inspired air?",
+   "options": [
+    "About 90 mmHg",
+    "About 100 mmHg",
+    "About 149 mmHg",
+    "About 159 mmHg",
+    "About 40 mmHg"
+   ],
+   "why": "Dalton's law states that each gas in a mixture exerts its own partial pressure and the total pressure is their sum, so humidification adds water vapor (about 47 mmHg at body temperature) and lowers the share left for oxygen. Applying 20.9% to the remaining 433 mmHg gives about 90 mmHg, the same calculation that yields the slide value of 149 mmHg at sea level.",
+   "wrong": [
+    "About 100 mmHg applies 20.9% to the full 480 mmHg and ignores the water vapor added by humidification.",
+    "About 149 mmHg is the humidified value at sea level barometric pressure, not at 480 mmHg.",
+    "About 159 mmHg corresponds to dry air at sea level, which is wrong on both altitude and humidification.",
+    "About 40 mmHg is the venous value toward which alveolar gas drifts in ventilation failure, not an inspired gas value."
+   ],
+   "concept": "Dalton's law with water vapor at altitude",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 90 p3, p4, p6, p10, p17",
+   "flags": [
+    "Barometric pressure of 480 mmHg is supplied; the 47 mmHg water vapor value comes from the poll rationale slide (p10)."
+   ]
+  },
+  {
+   "id": "EX-W15-10",
+   "exam": "EX",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Alveolar PCO2 during exercise",
+   "steps": [
+    "The respiratory center adjusts ventilation to keep alveolar PCO2 near 40 mmHg, so a rise in CO2 production must be matched by a rise in ventilation.",
+    "Because ventilation rose in proportion to CO2 production, alveolar PCO2 stays near 40 mmHg rather than rising or falling."
+   ],
+   "stem": "A 500 kg Arabian endurance horse is studied at rest and again during steady trotting. During the trot, its CO2 production rises to about four times the resting value, and its minute ventilation also rises about four-fold. Its respiratory centers and lungs are functioning normally. What alveolar PCO2 is expected during the steady trot?",
+   "options": [
+    "About 40 mmHg",
+    "About 45 mmHg",
+    "About 20 mmHg",
+    "About 0 mmHg",
+    "About 80 mmHg"
+   ],
+   "why": "The slides state that the respiratory center maintains alveolar PCO2 near 40 mmHg by adjusting the ventilatory rate, and that when metabolism rises, ventilation must increase to keep that value. In the slide example, CO2 production rising from 200 to 800 mL/min is matched by ventilation rising from about 4.2 to 18 L/min, so a proportional increase leaves alveolar PCO2 unchanged.",
+   "wrong": [
+    "About 45 mmHg is the venous value toward which alveolar gas drifts in ventilation failure, which this horse does not have.",
+    "About 20 mmHg would require ventilation to rise far more than CO2 production, not the matched four-fold increase described.",
+    "About 0 mmHg is the dead space value of perfusion failure, and the slides note this minimum can never be reached by increasing ventilation.",
+    "About 80 mmHg would follow only if ventilation failed to keep pace with CO2 production, but here it rose in proportion."
+   ],
+   "concept": "matched ventilation keeps alveolar PCO2 constant in exercise",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 90 p17, p18, p21",
+   "flags": [
+    "CO2 production and ventilation ratios are supplied by analogy to the slide's 75 kg example."
+   ]
+  },
+  {
+   "id": "EX-W15-11",
+   "exam": "EX",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Ventilation failure gas values",
+   "steps": [
+    "Fluid-filled alveoli that are still perfused represent ventilation failure, so their gas drifts toward venous blood values (PO2 about 40, PCO2 about 45 mmHg)."
+   ],
+   "stem": "A 10-year-old Cavalier King Charles Spaniel with congestive heart failure develops worsening tachypnea and crackles over 2 days. Radiographs show alveolar fluid filling several lung regions that still receive normal blood flow. Toward which values will alveolar gas in the flooded regions drift?",
+   "options": [
+    "PO2 40, PCO2 45 mmHg",
+    "PO2 149, PCO2 0 mmHg",
+    "PO2 104, PCO2 40 mmHg",
+    "PO2 95, PCO2 38 mmHg",
+    "PO2 60, PCO2 40 mmHg"
+   ],
+   "why": "The slides list pulmonary edema from congestive heart failure as a pathology affecting ventilation, because fluid accumulating in the alveoli impairs ventilation. With ventilation failure, alveolar partial pressures drift toward venous blood values, about PO2 40 mmHg and PCO2 45 mmHg.",
+   "wrong": [
+    "PO2 149 and PCO2 0 mmHg are the dead space values of perfusion failure, but these regions still have normal blood flow.",
+    "PO2 104 and PCO2 40 mmHg are normal alveolar values, which require normal ventilation of the region.",
+    "PO2 95 and PCO2 38 mmHg fall in the arterial reference ranges, not the values reached in flooded alveoli.",
+    "PO2 60 mmHg is the threshold sensed by peripheral chemoreceptors, not the venous value toward which unventilated alveolar gas drifts."
+   ],
+   "concept": "ventilation failure alveolar gas values",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 90 p21, p23",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-12",
+   "exam": "EX",
+   "level": 2,
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "lec": "W15: CBL The Coughing Dog",
+   "construct": "management",
+   "topic": "Reliable references for veterinarians",
+   "steps": [
+    "A veterinarian's own reference should meet the slide criteria for reliability (veterinary authorship, references, a textbook or veterinary organization source); the class used the Merck Veterinary Manual for kennel cough facts."
+   ],
+   "stem": "A new graduate veterinarian has diagnosed infectious tracheobronchitis in a 4-year-old Basset Hound and wants to check facts about the disease quickly between appointments before talking with the owner. A web search returns several sources, some without authors or references. Which source best suits her own professional reference?",
+   "options": [
+    "Merck Veterinary Manual",
+    "Pet supply store blog",
+    "Breeder kennel website",
+    "Dog owners' social media group",
+    "Pet influencer video"
+   ],
+   "why": "The case slides list the features of a reliable resource: authored by a veterinarian, veterinary technician, or researcher, adequately referenced, and coming from a textbook, veterinary organization, or veterinary clinic webpage. The class used the Merck Veterinary Manual website as its reference for facts about kennel cough, which fits those features for a veterinarian's own use.",
+   "wrong": [
+    "A pet supply store blog is easy to find but is not a textbook or veterinary organization source and usually lacks veterinary authorship and references.",
+    "A breeder kennel website may discuss coughing dogs but fails the slide criteria of veterinary authorship and adequate references.",
+    "Other owners' posts in a social media group share experiences but lack the authorship and references the slides use to judge reliability.",
+    "A pet influencer video is not authored by a veterinary professional and gives no references, so it fails the reliability features on the slides."
+   ],
+   "concept": "reliable reference for veterinarians",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CBL_Coughing Dog T1_In Class Session.pdf p2, p28, p36",
+   "flags": [
+    "The slides use the Merck Veterinary Manual as the class reference for kennel cough (p28) without labeling it 'reliable'; reliability follows from the p36 characteristics. Faculty to confirm.",
+    "Related to S2-W15-05 (client resource); this item covers the veterinarian side of learning outcome 5."
+   ]
+  },
+  {
+   "id": "EX-W15-13",
+   "exam": "EX",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Confirming anesthetic hypoventilation",
+   "steps": [
+    "Mean arterial pressure stays above 60 mmHg, so hypotension with perfusion failure is unlikely; the falling rate and shallow breaths point to hypoventilation.",
+    "Hypoventilation causes CO2 accumulation, so an arterial PCO2 above 45 mmHg confirms ventilation failure."
+   ],
+   "stem": "A 2-month-old Holstein calf is maintained on isoflurane for umbilical hernia repair. Over 30 minutes, its respiratory rate falls from 30 to 10 breaths/min and chest excursions become small, while mean arterial pressure holds at 80 mmHg and heart rhythm stays normal. The anesthetist wants the one measurement that confirms alveolar ventilation has failed. Which measurement should be requested?",
+   "options": [
+    "Arterial PCO2",
+    "Arterial PO2",
+    "Mean arterial pressure",
+    "Hemoglobin concentration",
+    "Packed cell volume"
+   ],
+   "why": "The slides describe anesthetic hypoventilation as a decreased respiratory rate or tidal volume that reduces alveolar ventilation and causes CO2 accumulation (hypercapnia), with an anesthetized patient showing PaCO2 above 45 mmHg as the example. Hypoxemia occurs with both ventilation and perfusion problems, so with MAP well above the 60 mmHg cited for hypotension, arterial PCO2 is the value that confirms ventilation failure.",
+   "wrong": [
+    "Arterial PO2 is tempting because hypoventilation does cause hypoxemia, but the slides also list hypoxemia with perfusion failure, so a low PaO2 does not identify the ventilation problem.",
+    "Mean arterial pressure detects hypotension that reduces pulmonary perfusion, and it is already normal here, so it cannot confirm a ventilation problem.",
+    "Hemoglobin concentration determines oxygen capacity, not whether alveolar ventilation is adequate.",
+    "Packed cell volume reflects red cell mass and does not change with how well the alveoli are ventilated."
+   ],
+   "concept": "PaCO2 confirms anesthetic hypoventilation",
+   "disc": "Respiratory",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 90 p21, p23, p24",
+   "flags": [
+    "Calf hernia repair frame is outside and non-deciding.",
+    "Choice of measurement is inferred from the slide definition of anesthetic hypoventilation (PaCO2 above 45 mmHg).",
+    "Related ledger M3-W15-04 (interpretation) and M3-X-08 (capnography, monitoring); this item tests the confirming blood value (test)."
+   ]
+  },
+  {
+   "id": "EX-W15-14",
+   "exam": "EX",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Dissolved oxygen depends on PO2",
+   "steps": [
+    "Halving hemoglobin halves oxygen capacity (bound oxygen), but cells can use only the oxygen physically dissolved in body fluids.",
+    "Dissolved oxygen is determined by partial pressure, not by capacity, so with a normal PaO2 it stays about normal."
+   ],
+   "stem": "A 6-year-old dog with chronic anemia has pale mucous membranes and exercise intolerance, and its hemoglobin concentration is about half of normal. Arterial PaO2 is 95 mmHg (reference 90 to 100). The owner asks whether the oxygen physically dissolved in its plasma, the form cells use directly, is also reduced. How does this dog's dissolved oxygen compare with normal?",
+   "options": [
+    "About normal",
+    "About half of normal",
+    "About double normal",
+    "Close to zero",
+    "About one quarter of normal"
+   ],
+   "why": "The slides state that oxygen bound to hemoglobin is not directly available to cells, which access only oxygen physically dissolved in body fluids, and that this dissolved oxygen depends on partial pressure, not on oxygen capacity. Anemia lowers oxygen capacity because capacity depends on hemoglobin concentration, but with a normal PaO2 the dissolved fraction (about 3 mL per liter at a PO2 near 100 mmHg) stays about normal.",
+   "wrong": [
+    "About half of normal describes the oxygen bound to hemoglobin (oxygen capacity), which falls with hemoglobin, not the dissolved fraction.",
+    "About double normal would require a much higher arterial PO2, which this dog does not have.",
+    "Close to zero would require a severe fall in partial pressure, while this dog's PaO2 is within the reference range.",
+    "About one quarter of normal has no basis here, because dissolved oxygen tracks PO2 and that value is normal."
+   ],
+   "concept": "dissolved oxygen set by PO2, not oxygen capacity",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 91 p3",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-15",
+   "exam": "EX",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Resting venous saturation as an oxygen reserve",
+   "steps": [
+    "Arterial saturation 95% and venous saturation 75% mean only about 20% of the bound oxygen was released to resting tissue.",
+    "The oxygen still bound is a reserve that can be unloaded on the steep part of the sigmoid curve when tissue PO2 falls during higher demand."
+   ],
+   "stem": "In a resting 4-year-old Greyhound, arterial blood has PO2 95 mmHg with 95% hemoglobin saturation, and venous blood returning from resting limb muscle has PO2 40 mmHg with 75% saturation. The dog's hemoglobin concentration and lung function are normal. What does this venous saturation indicate about oxygen supply to the resting tissues?",
+   "options": [
+    "Large unused oxygen reserve",
+    "Tissue hypoxia at rest",
+    "Left-shifted dissociation curve",
+    "Low oxygen capacity",
+    "Inadequate lung oxygen loading"
+   ],
+   "why": "The slides show that at rest blood enters tissues at PO2 95 mmHg and 95% saturation and returns at PO2 40 mmHg still 75% saturated, so only about 20% of the oxygen is released. The oxygen that remains is a reserve: during exercise a further small fall in PO2 on the steep part of the sigmoid curve releases much more oxygen.",
+   "wrong": [
+    "Tissue hypoxia at rest is not indicated, since the tissues took what resting consumption required and left 75% saturation in venous blood.",
+    "A left-shifted curve would mean higher affinity, but these values match the normal resting curve shown in lecture.",
+    "Low oxygen capacity would require reduced hemoglobin concentration, which is normal in this dog.",
+    "Inadequate loading in the lung is excluded by an arterial saturation of 95% at a PO2 of 95 mmHg."
+   ],
+   "concept": "resting venous saturation as an oxygen reserve",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 91 p5",
+   "flags": [
+    "Only the clearly stated resting values (95%/95 mmHg arterial, 75%/40 mmHg venous) are used; the garbled release percentages on p5 are not tested."
+   ]
+  },
+  {
+   "id": "EX-W15-16",
+   "exam": "EX",
+   "level": 3,
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "lec": "W15: CBL The Coughing Dog",
+   "construct": "prevention",
+   "topic": "Client biosecurity after a kennel cough diagnosis",
+   "steps": [
+    "A harsh, honking cough with a gag that began soon after starting daycare, in a bright, afebrile dog, points to kennel cough, which is very contagious.",
+    "Client biosecurity for kennel cough includes isolating the dog from other dogs until signs resolve and informing the daycare so it can check other dogs and its protocols."
+   ],
+   "stem": "A 6-year-old Vizsla was examined 3 days ago for a harsh, honking cough that ends in a gag, which began a few days after she started at a new daycare. She was bright and afebrile and went home on supportive care. Today the owner calls: the cough persists, but the dog is playful and eating, and the owner asks about the daycare. Which advice fits best?",
+   "options": [
+    "Inform the daycare of the cough",
+    "Return to daycare once playful",
+    "Return after a short antibiotic course",
+    "Return after 24 hours of rest",
+    "Switch to another daycare"
+   ],
+   "why": "The history and cough type point to kennel cough, which the slides describe as very contagious. The slides tell the clinician to educate the client to isolate the dog from other dogs until signs have resolved and to have the client inform the daycare of the cough, so the daycare can check vaccine requirements, isolation protocols, and whether other dogs show the same signs.",
+   "wrong": [
+    "Being playful does not end the risk, because the slides say the dog must stay isolated from other dogs until signs have resolved, and this dog is still coughing.",
+    "Antibiotics are not indicated without signs of fever or pneumonia, and a course of them would not make a still-coughing dog safe to mix with other dogs.",
+    "A day of rest does not resolve the cough, and the slides set isolation until signs resolve rather than a fixed short interval.",
+    "Moving the dog to another daycare spreads a very contagious disease to a new group of dogs instead of isolating it."
+   ],
+   "concept": "client biosecurity: informing the daycare",
+   "disc": "One Health and public health",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CBL_Coughing Dog T1_In Class Session.pdf p30, p31, p34",
+   "flags": [
+    "Related to S1-W15-14 (in-clinic biosafety, prevention) and ledger M3-W15-13 (isolation and supportive care, management); this item tests the client's duty to inform the daycare."
+   ]
+  },
+  {
+   "id": "EX-W15-17",
+   "exam": "EX",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Hemoglobin buffering of H+",
+   "steps": [
+    "CO2 entering erythrocytes is converted by carbonic anhydrase to H+ and bicarbonate, and that H+ would lower blood pH if it reached the plasma.",
+    "The slides state the H+ is buffered by binding to the carbamino groups of hemoglobin inside the erythrocyte."
+   ],
+   "stem": "In a research pig, blood passing through working muscle capillaries takes up a large load of CO2. Inside the erythrocytes, carbonic anhydrase rapidly converts this CO2 to H+ and bicarbonate, yet plasma pH changes only slightly as the blood leaves the muscle. What happens to most of the newly formed H+ before it can reach the plasma?",
+   "options": [
+    "Binding to hemoglobin",
+    "Exchange for chloride",
+    "Diffusion into plasma",
+    "Expiration as CO2",
+    "Recombination with bicarbonate"
+   ],
+   "why": "The slides state that the H+ formed in erythrocytes must be buffered before it reaches plasma and lowers blood pH, so it binds to the carbamino groups of hemoglobin. Meanwhile the bicarbonate formed with it leaves the cell through an antiport with chloride (the Hamburger shift).",
+   "wrong": [
+    "Exchange for chloride describes how bicarbonate, not H+, leaves the erythrocyte in the Hamburger shift.",
+    "Diffusion into plasma is exactly what the buffering prevents, since H+ reaching plasma would lower blood pH.",
+    "Expiration as CO2 happens only in the lung, where H+ and bicarbonate recombine, not in muscle capillaries.",
+    "Recombination with bicarbonate to form CO2 is the reverse reaction that occurs in the lung, not at the tissues."
+   ],
+   "concept": "hemoglobin buffering of H+ in erythrocytes",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 91 p11, p13, p14",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-18",
+   "exam": "EX",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Hamburger shift at the tissues",
+   "steps": [
+    "In tissue capillaries the rising intracellular bicarbonate leaves the erythrocyte through an antiport.",
+    "To maintain the membrane electrical potential, chloride moves into the erythrocyte in exchange (the Hamburger shift)."
+   ],
+   "stem": "A researcher tracks ion movements across goat erythrocyte membranes as blood passes through active skeletal muscle capillaries. CO2 enters the cells, carbonic anhydrase speeds its conversion, and the intracellular bicarbonate concentration rises steadily. Which accompanying ion movement keeps the membrane electrical potential stable as this bicarbonate is handled?",
+   "options": [
+    "Chloride entering the cell",
+    "Chloride leaving the cell",
+    "Bicarbonate entering the cell",
+    "H+ leaving the cell",
+    "Sodium entering the cell"
+   ],
+   "why": "In tissue capillaries CO2 diffuses into erythrocytes and is converted to H+ and bicarbonate, and as bicarbonate rises it diffuses out by an antiport coupled with chloride to maintain the membrane electrical potential. This exchange, with chloride moving into the cell, is the Hamburger shift.",
+   "wrong": [
+    "Chloride leaving the cell is the lung direction of the exchange, where bicarbonate re-enters the erythrocyte to form CO2.",
+    "Bicarbonate entering the cell also belongs to the lung, while in active muscle bicarbonate accumulates inside and leaves.",
+    "H+ leaving the cell is prevented by its binding to hemoglobin, since H+ reaching plasma would lower pH.",
+    "Sodium is not part of the exchange described, because the bicarbonate antiport is coupled with chloride."
+   ],
+   "concept": "Hamburger shift direction in tissue capillaries",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 91 p13, p14",
+   "flags": [
+    "Lesson 91 p15 poll on the tissue-side Hamburger shift has no answer shown; the item relies on the explicit p13 text."
+   ]
+  },
+  {
+   "id": "EX-W15-19",
+   "exam": "EX",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 1,
+   "topic": "Pulse oximetry principle",
+   "steps": [
+    "A sensor that tracks saturation from the color difference of oxygenated and deoxygenated hemoglobin is a pulse oximeter."
+   ],
+   "stem": "A horse is under general anesthesia, and the anesthetist wants a clip-on device that continuously tracks hemoglobin oxygen saturation by detecting the color difference between bright red oxygenated and bluish deoxygenated hemoglobin. Which monitor should be applied?",
+   "options": [
+    "Pulse oximeter",
+    "Capnograph",
+    "Spirometer",
+    "Blood pressure cuff",
+    "Electrocardiograph"
+   ],
+   "why": "The slides link the reaction between hemoglobin and oxygen to pulse oximetry: oxygenated hemoglobin is bright red and deoxygenated hemoglobin is bluish. A pulse oximeter uses this color difference to track saturation during anesthesia.",
+   "wrong": [
+    "A capnograph measures exhaled CO2, not the color of hemoglobin.",
+    "A spirometer records respired volumes over time, not hemoglobin saturation.",
+    "A blood pressure cuff measures arterial pressure, not hemoglobin oxygenation.",
+    "An electrocardiograph records the heart's electrical activity, not hemoglobin color."
+   ],
+   "concept": "pulse oximetry principle",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 91 p4",
+   "flags": [
+    "Capnograph and electrocardiograph distractors draw on general monitoring knowledge outside this week's slides."
+   ]
+  },
+  {
+   "id": "EX-W15-20",
+   "exam": "EX",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Inspiratory ramp signal strength",
+   "steps": [
+    "Depth of inspiration depends on how strongly the inspiratory muscles contract.",
+    "Contraction strength depends on signal strength, meaning the frequency of action potentials in the ramp signal from the dorsal respiratory group."
+   ],
+   "stem": "A 3-year-old Labrador Retriever is studied in an exercise physiology project. At rest its breaths are shallow; after 10 minutes of running, each inspiration is much deeper, although inspiratory duration is about the same. Recordings show the dorsal respiratory group neurons still send a ramp-shaped signal to the inspiratory muscles. Which change in that signal produces the deeper breaths?",
+   "options": [
+    "Higher firing frequency",
+    "Earlier pontine switch-off",
+    "Later pontine switch-off",
+    "Lower firing frequency",
+    "Hering-Breuer activation"
+   ],
+   "why": "The slides state that inspiration begins when dorsal respiratory group neurons send a ramp signal to the inspiratory muscles, and that the strength of contraction, and thus the depth of inspiration, depends on signal strength, that is, the frequency of action potentials. With inspiratory duration unchanged, the deeper breaths reflect a higher firing frequency rather than a change in the pontine switch-off.",
+   "wrong": [
+    "An earlier pontine switch-off would shorten inspiration, which limits rather than deepens each breath.",
+    "A later pontine switch-off would lengthen inspiration, but this dog's inspiratory duration is about the same.",
+    "A lower firing frequency would weaken inspiratory muscle contraction and make breaths shallower.",
+    "Hering-Breuer activation terminates inspiration when the lung is overstretched, limiting depth rather than increasing it."
+   ],
+   "concept": "action potential frequency sets inspiratory depth",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 92 p6, p7, p9",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-21",
+   "exam": "EX",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Astrocytic ATP in central chemoreception",
+   "steps": [
+    "With the carotid and aortic bodies denervated and PaO2 normal, the response must come from central chemoreceptors: CO2 crosses into the CSF and lowers its pH.",
+    "CSF acidosis makes astrocytic glia at the ventral brainstem surface release ATP, which excites retrotrapezoid nucleus neurons that drive the pre-Bötzinger complex."
+   ],
+   "stem": "In a respiratory physiology study, anesthetized calves whose carotid and aortic body nerves have been cut breathe gas with added CO2. Arterial PO2 stays normal, yet within minutes ventilation rises strongly through increased activity of the pre-Bötzinger complex. Which signal most directly excites the brainstem neurons that start this response?",
+   "options": [
+    "ATP from astrocytes",
+    "ATP from carotid body cells",
+    "GABA from medullary neurons",
+    "Bicarbonate crossing the barrier",
+    "Signals from airway stretch receptors"
+   ],
+   "why": "The slides explain that CO2 diffuses readily from blood into the cerebrospinal fluid, whose pH mirrors acute PCO2 changes, and that acidosis of the CSF causes astrocytic glia at the ventral brainstem surface to release ATP as a neurotransmitter. This ATP excites neighboring retrotrapezoid nucleus neurons, which stimulate the pre-Bötzinger complex that controls inspiratory breathing movements.",
+   "wrong": [
+    "Carotid body type I cells also release ATP, but their nerves are cut in these calves and they sense arterial blood rather than the acidified cerebrospinal fluid.",
+    "GABA activity is what propofol enhances to suppress the respiratory centers, the opposite of excitation.",
+    "Bicarbonate cannot cross the blood-brain barrier, which is why CO2, not bicarbonate, changes CSF pH.",
+    "Airway stretch receptors mediate the Hering-Breuer reflex that ends inspiration, not the chemical response to CO2."
+   ],
+   "concept": "astrocytic ATP signaling in central chemoreception",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 92 p12, p14, p20",
+   "flags": [
+    "Carotid and aortic body denervation is an outside experimental detail used only to exclude peripheral chemoreceptors."
+   ]
+  },
+  {
+   "id": "EX-W15-22",
+   "exam": "EX",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Carotid body type I cell signaling",
+   "steps": [
+    "A PaO2 below 60 mmHg with normal pH and PaCO2 is sensed only by type I cells of the carotid and aortic bodies (peripheral chemoreceptors).",
+    "In type I cells, low PO2 blocks K+ channels and depolarizes the cell; voltage-sensitive Ca++ channels then open and the neurotransmitter is released."
+   ],
+   "stem": "A 2-year-old goat is moved from a coastal farm to a high-altitude pasture. On day 2 its breathing is faster than at home, arterial PaO2 is 52 mmHg, and arterial pH and PaCO2 are normal. Which event directly triggers neurotransmitter release from the sensing cells responsible for this ventilatory response?",
+   "options": [
+    "Calcium channel opening",
+    "Potassium channel opening",
+    "Purinergic receptor blockade",
+    "Bicarbonate entry",
+    "Astrocytic ATP release"
+   ],
+   "why": "The slides state that low pH, low PO2, and high PCO2 block K+ channels in type I cells, depolarizing them, after which voltage-sensitive Ca++ channels open and the neurotransmitter is released. ATP is reported as the most important transmitter, acting on purinergic receptors, and these peripheral chemoreceptors are the only receptors that detect PaO2 below 60 mmHg.",
+   "wrong": [
+    "Potassium channel opening is the reverse of what happens, since hypoxia blocks K+ channels to depolarize the cell.",
+    "Purinergic receptor blockade would stop the ATP signal, not trigger its release.",
+    "Bicarbonate entry is not part of the type I cell signaling sequence described for oxygen sensing.",
+    "Astrocytic ATP release is the central pathway triggered by CSF acidosis from raised PCO2, and this goat's PaCO2 and pH are normal, so the response is peripheral."
+   ],
+   "concept": "type I cell signaling sequence",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 92 p11, p13, p14, p19",
+   "flags": [
+    "Lesson 92 p14 asks how K+ channel block causes depolarization without giving the answer; only the stated sequence is tested."
+   ]
+  },
+  {
+   "id": "EX-W15-23",
+   "exam": "EX",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "CO2 dominance over O2 in ventilatory drive",
+   "steps": [
+    "An alveolar PO2 of 70 mmHg is above half of 104 mmHg and keeps arterial PO2 above the 60 mmHg sensed by peripheral chemoreceptors, so ventilation changes little.",
+    "CO2 dominates the control of breathing: even a very small rise in PCO2 immediately increases respiration."
+   ],
+   "stem": "In a study of two healthy adult llamas, the first breathes a gas mixture that lowers alveolar PO2 from 104 to 70 mmHg with PCO2 unchanged. The second breathes a mixture that raises arterial PCO2 slightly, from 40 to 43 mmHg, with PO2 unchanged. Which ventilatory response is expected when the two llamas are compared?",
+   "options": [
+    "Hypercapnic llama rises more",
+    "Hypoxic llama rises more",
+    "Both rise equally",
+    "Neither changes",
+    "Ventilation falls in both llamas"
+   ],
+   "why": "The slides state that CO2 exerts the strongest effect on respiration and dominates O2 and H+, so any increase in PCO2, even a very small one, immediately increases respiration. In contrast, alveolar PO2 can fall below half its normal 104 mmHg without substantial change in respiration, and the peripheral chemoreceptors respond to PaO2 below 60 mmHg.",
+   "wrong": [
+    "The hypoxic llama's PO2 of 70 mmHg remains above the level sensed by peripheral chemoreceptors, so its ventilation changes little.",
+    "Equal responses ignore that CO2 dominates breathing control while a moderate fall in PO2 has very little influence.",
+    "No change in either ignores that even a very small rise in PCO2 immediately increases respiration.",
+    "A fall in ventilation would raise PCO2 further, the opposite of what the respiratory center does when PCO2 rises."
+   ],
+   "concept": "CO2 dominance over O2 in ventilatory drive",
+   "disc": "Physiology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 92 p13, p15",
+   "flags": [
+    "Gas values are supplied; the item assumes arterial PO2 stays above 60 mmHg when alveolar PO2 is 70 mmHg."
+   ]
+  },
+  {
+   "id": "EX-W15-24",
+   "exam": "EX",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Propofol toxicity clinical signs",
+   "steps": [
+    "Propofol suppresses the brainstem respiratory centers, reducing tidal volume and rate; the resulting hypoxemia shows as cyanosis."
+   ],
+   "stem": "A 5-year-old cat receives propofol for a brief diagnostic procedure without intubation. Over the next few minutes, the nurse watches for signs that the drug is suppressing the brainstem respiratory centers. Which finding is most consistent with this toxicity?",
+   "options": [
+    "Shallow breaths and cyanosis",
+    "Deep, rapid breathing",
+    "Tachycardia and hypertension",
+    "Bright red mucous membranes",
+    "Expiratory wheezing"
+   ],
+   "why": "The slides list shallow breathing or apnea and cyanosis due to hypoxemia as clinical signs of propofol toxicity, because suppression of the respiratory centers reduces tidal volume and respiratory rate. Bradycardia or hypotension, not tachycardia, may accompany severe respiratory depression.",
+   "wrong": [
+    "Deep, rapid breathing is the opposite of propofol's effect, which reduces tidal volume and respiratory rate.",
+    "Tachycardia and hypertension are not expected, because the slides list bradycardia or hypotension with severe respiratory depression.",
+    "Bright red mucous membranes reflect oxygenated hemoglobin, while hypoxemia produces a bluish color.",
+    "Expiratory wheezing points to narrowed bronchi and bronchioles, not depression of the respiratory centers."
+   ],
+   "concept": "propofol toxicity clinical signs",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 92 p20; Lesson 91 p4; CBL p4",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-25",
+   "exam": "EX",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "topic": "Airway protection during propofol sedation",
+   "steps": [
+    "Propofol can suppress protective airway reflexes, so aspiration risk is highest in non-intubated patients; an endotracheal tube protects the airway."
+   ],
+   "stem": "A 7-year-old Shih Tzu needs propofol sedation for a short procedure. The clinician recalls that excessive propofol suppresses the brainstem respiratory centers and the protective airway reflexes. Which step best reduces the risk of aspiration during this procedure?",
+   "options": [
+    "Endotracheal intubation",
+    "Larger propofol bolus",
+    "Cough suppressant beforehand",
+    "Antibiotics beforehand",
+    "Mask without intubation"
+   ],
+   "why": "The slides state that propofol can suppress protective airway reflexes, increasing the risk of aspiration, especially in non-intubated patients. Placing an endotracheal tube protects the airway while those reflexes are depressed.",
+   "wrong": [
+    "A larger propofol bolus deepens depression of the respiratory centers and protective reflexes, increasing the risk.",
+    "A cough suppressant further blunts airway protection, and the coughing dog case notes suppressants can impede the mucociliary escalator.",
+    "Antibiotics given beforehand do not protect the airway from aspiration.",
+    "A mask without intubation leaves the airway unprotected, the situation the slides identify as the highest aspiration risk."
+   ],
+   "concept": "intubation to prevent propofol aspiration",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 92 p20; CBL p32",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-26",
+   "exam": "EX",
+   "level": 3,
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "construct": "diagnosis/identification",
+   "topic": "When the esophagus becomes visible",
+   "steps": [
+    "The lucency is separate from the normally gas-filled trachea and follows the esophageal course: dorsal to the trachea in the neck, superimposed on it in the cranial thorax, and between the aorta and caudal vena cava caudally.",
+    "The esophagus is normally not visible but may be seen when it contains gas, so this is a gas-filled esophagus."
+   ],
+   "stem": "A 4-year-old cat with no clinical signs has screening thoracic radiographs before anesthesia for a dental procedure. On the lateral view, a tubular gas lucency runs dorsal to the trachea in the neck, overlies the trachea in the cranial thorax, and continues caudally between the aorta and the caudal vena cava. The trachea itself is gas filled with a consistent diameter. Which structure most likely produces this lucency?",
+   "options": [
+    "Esophagus with gas",
+    "Tracheal lumen",
+    "Cranial vena cava",
+    "Azygous vein",
+    "Mediastinal lymph node"
+   ],
+   "why": "The slides state that the esophagus is normally not visible but may be seen if it contains food or gas, and they give its position: dorsal to the trachea in the neck, possibly superimposed on the trachea in the cranial thorax, and between the aorta and caudal vena cava in the caudal thorax. A gas lucency following exactly that course, separate from the normal tracheal gas column, is the esophagus containing gas.",
+   "wrong": [
+    "The tracheal lumen is gas filled and is seen here with a consistent diameter, but it lies ventral to this separate lucency in the neck.",
+    "The cranial vena cava is listed among mediastinal structures not normally seen, and as a blood vessel it is soft tissue, not air, opacity.",
+    "The azygous vein is also not normally seen and has soft tissue opacity, so it cannot produce a gas lucency.",
+    "Mediastinal lymph nodes are not normally seen and are soft tissue structures, not tubular gas lucencies along the esophageal course."
+   ],
+   "concept": "gas makes the esophagus visible",
+   "disc": "Imaging",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 93 Thoracic Imaging Basics.pdf p26, p27, p41, p44",
+   "flags": [
+    "The slides give esophageal position and visibility without species distinction; applied to a cat.",
+    "Replaces a VD clock-face item that repeated the concept and construct of S2-W15-11."
+   ]
+  },
+  {
+   "id": "EX-W15-27",
+   "exam": "EX",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Barrel-chested cardiac silhouette",
+   "steps": [
+    "A vertebral heart score of 10.0 is within the normal canine range of 9.2 to 10.3, so the heart is not enlarged.",
+    "A short, round silhouette with long sternal contact is the shape expected in a wide, barrel-chested dog, so the finding reflects conformation."
+   ],
+   "stem": "A 2-year-old wide, barrel-chested dog has thoracic radiographs before elective anesthesia and has no cough or exercise intolerance. The films are made at peak inspiration with the diaphragm at T12 to T13. On the lateral view, the cardiac silhouette is short and round with a long area of contact with the sternum, and the vertebral heart score is 10.0. How should this silhouette be interpreted?",
+   "options": [
+    "Normal conformation variant",
+    "Generalized cardiac enlargement",
+    "Deep narrow-chested shape",
+    "Expiration-related artifact",
+    "Feline almond shape"
+   ],
+   "why": "The slides describe the heart of a wide, barrel-chested dog as a shorter, rounder cardiac silhouette with a long contact area with the sternum, and they give a normal canine vertebral heart score of 9.2 to 10.3. With a score of 10.0 and no clinical signs, this shape reflects chest conformation rather than enlargement.",
+   "wrong": [
+    "Generalized enlargement is tempting because the silhouette looks round, but the vertebral heart score of 10.0 is within the normal canine range.",
+    "A deep, narrow-chested dog has a long oval heart positioned almost perpendicular to the spine, not a short round one.",
+    "An expiratory artifact is excluded because the diaphragm sits at T12 to T13, the position expected at inspiration.",
+    "The ovoid, almond-shaped silhouette with a more cranial left atrium describes cats, not this dog."
+   ],
+   "concept": "barrel-chested cardiac silhouette shape",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 93 p24, p57, p60, p62, p66",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-28",
+   "exam": "EX",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Pulmonary vein size on the lateral view",
+   "steps": [
+    "On the lateral view the vein lies ventral to its bronchus (veins are ventral and central), so the wide ventral vessel is the cranial lobar vein.",
+    "Cranial lobar vessels on the lateral view should be no wider than the proximal third of the 4th rib, so this vein is enlarged."
+   ],
+   "stem": "A 12-year-old small-breed dog has a soft cough and reduced exercise tolerance. On the lateral thoracic radiograph, a cranial lobar vessel runs on each side of its bronchus. The vessel ventral to the bronchus is clearly wider than the proximal third of the 4th rib, while the dorsal vessel is narrower than that rib segment. Which interpretation best explains the wide ventral vessel?",
+   "options": [
+    "Enlarged cranial lobar vein",
+    "Enlarged cranial lobar artery",
+    "Normal cranial lobar vein",
+    "Normal cranial lobar artery",
+    "Thickened cranial lobar bronchus"
+   ],
+   "why": "The slides state that pulmonary veins are ventral on the lateral view and central on the VD view, that cranial vessels are evaluated on the lateral view, and that on the lateral view vessels should be no wider than the proximal third of the 4th rib. The ventral vessel is therefore the cranial lobar vein, and its width beyond that limit marks it as enlarged.",
+   "wrong": [
+    "The artery is the dorsal vessel on the lateral view, and the dorsal vessel here is within the size limit.",
+    "The ventral vessel is the vein, but it exceeds the proximal third of the 4th rib, so it is not normal in size.",
+    "The dorsal vessel (artery) is normal in size, but the question concerns the wide ventral vessel.",
+    "The bronchus lies between the artery and vein, while the abnormal structure here is the vessel ventral to it."
+   ],
+   "concept": "lateral view pulmonary vein identification and size",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 93 p71, p72, p73, p74",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-29",
+   "exam": "EX",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Cranial mediastinal width in cats",
+   "steps": [
+    "Normal cranial mediastinal width differs by species: no wider than twice the vertebral column in dogs, but about equal to it in cats.",
+    "At about twice the vertebral width the feline mediastinum is widened, and a 9-year-old cat is too old for a visible thymus to explain it."
+   ],
+   "stem": "A 9-year-old domestic shorthair cat has mild tachypnea. On the ventrodorsal thoracic radiograph, the cranial mediastinum measures about twice the width of the overlying vertebral column. The trachea is gas filled with a consistent diameter, and the esophagus is not seen. A colleague says this width would be acceptable in a dog. How should the cranial mediastinum in this cat be interpreted?",
+   "options": [
+    "Widened for a cat",
+    "Normal for a cat",
+    "Normal juvenile thymus",
+    "Gas-filled esophagus",
+    "Visible cranial vena cava"
+   ],
+   "why": "The slides give the normal cranial mediastinal width as no wider than twice the vertebral column in dogs but equal to the width of the vertebral column in cats. A width of about twice the vertebral column is acceptable in a dog yet widened in a cat, and the thymus is listed as normally visible only in young animals.",
+   "wrong": [
+    "Normal for a cat would require a width close to that of the vertebral column, about half of what is measured here.",
+    "The thymus is normally seen only in young animals, not in a 9-year-old cat.",
+    "The esophagus is visible only when it contains food or gas, and it is not seen in this study.",
+    "The cranial vena cava is listed among structures not normally seen, so it cannot make this width normal."
+   ],
+   "concept": "species-specific cranial mediastinal width",
+   "disc": "Imaging",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 93 p26, p40, p41, p42",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-30",
+   "exam": "EX",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Feline vertebral heart score",
+   "steps": [
+    "The normal feline vertebral heart score is 7.5 plus or minus 0.3 (below 8.0), so 8.8 indicates an enlarged cardiac silhouette."
+   ],
+   "stem": "A 7-year-old domestic shorthair cat with a recently detected murmur has well-positioned lateral thoracic radiographs made at peak inspiration. The vertebral heart score is measured from the tracheal bifurcation to the apex and across the widest short axis, counted from the cranial border of T4, and totals 8.8. How should this score be interpreted?",
+   "options": [
+    "Cardiomegaly",
+    "Normal heart size",
+    "Small heart size",
+    "Breed-related variation",
+    "Expiratory artifact"
+   ],
+   "why": "The slides give a normal feline vertebral heart score of 7.5 plus or minus 0.3, or less than 8.0, compared with 9.2 to 10.3 in dogs. A score of 8.8 exceeds the feline limit, so the cardiac silhouette is enlarged.",
+   "wrong": [
+    "Normal heart size ignores that 8.8 is above the feline upper limit of 8.0.",
+    "A small heart would follow only from wrongly applying the canine range of 9.2 to 10.3 to a cat.",
+    "Breed variation limits comparison between patients, but 8.8 is well above the feline upper limit.",
+    "An expiratory artifact is excluded because the radiographs were made at peak inspiration and well positioned."
+   ],
+   "concept": "feline VHS reference interpretation",
+   "disc": "Imaging",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 93 p66, p67",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-31",
+   "exam": "EX",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Orthogonal thoracic views",
+   "steps": [
+    "A radiographic study needs at least two views 90 degrees apart, so the right lateral must be paired with a VD (or DV) view."
+   ],
+   "stem": "A 6-year-old Boxer with a 2-week history of coughing has a right lateral thoracic radiograph made in right lateral recumbency. The clinician wants the minimum complete radiographic study of the thorax. Which additional view is required?",
+   "options": [
+    "Ventrodorsal view",
+    "Left lateral view",
+    "Repeat right lateral",
+    "Oblique lateral view",
+    "Cranial abdominal view"
+   ],
+   "why": "A radiograph is a 2D representation of 3D structures, so the slides state that a radiographic study must include at least two views 90 degrees from each other, such as a VD and a lateral. Adding a ventrodorsal view to the right lateral completes the minimum orthogonal pair.",
+   "wrong": [
+    "A left lateral view is useful, but it is parallel to the right lateral rather than 90 degrees from it.",
+    "Repeating the right lateral adds no second plane.",
+    "An oblique view is not 90 degrees from the lateral and is not one of the standard thoracic views taught.",
+    "A cranial abdominal view does not show the thorax in a second plane."
+   ],
+   "concept": "orthogonal views requirement",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 93 p11, p17, p18",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-32",
+   "exam": "EX",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Positional marker in the collimated area",
+   "steps": [
+    "The collimation slide requires the right or left positional marker within the collimated area."
+   ],
+   "stem": "A technician is setting up a lateral thoracic radiograph of a dog and has already set the collimation limits and central point. What must also be placed within the collimated area?",
+   "options": [
+    "Right or left marker",
+    "Lead apron",
+    "Contrast medium",
+    "Calibration grid",
+    "Second patient label"
+   ],
+   "why": "The beam collimation slide states that collimation should include the thoracic inlet, the whole diaphragm with part of the liver, the sternum ventrally, and the spine dorsally, with the central point over the heart. It also requires the right or left positional marker within the collimated area.",
+   "wrong": [
+    "A lead apron is protective equipment for people and would obscure anatomy if placed in the field.",
+    "Contrast medium is not part of the routine thoracic radiograph setup described.",
+    "A calibration grid is not among the collimation requirements listed for thoracic radiographs.",
+    "A second patient label is not what the slides require within the collimated area."
+   ],
+   "concept": "positional marker within collimation",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 93 p25",
+   "flags": [
+    "Distractors are general radiology items not covered in the lecture."
+   ]
+  },
+  {
+   "id": "EX-W15-33",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Anatomic localization of an expiratory wheeze",
+   "steps": [
+    "High-pitched whistling sounds during expiration are wheezes, which result from inflamed and narrowed bronchi and bronchioles.",
+    "On the anatomic differential list for coughing, the rule-out for the bronchi and bronchioli is tracheobronchitis or bronchitis."
+   ],
+   "stem": "A 6-year-old mixed-breed dog has coughed for 3 weeks. Today, auscultation reveals high-pitched, musical, whistling sounds heard mainly during expiration over both lung fields. There is no inspiratory noise over the larynx, no crackles are heard, and thoracic radiographs show no free pleural air. Using an anatomic approach, which rule-out best fits the location of disease?",
+   "options": [
+    "Bronchitis",
+    "Laryngeal paralysis",
+    "Tracheal collapse",
+    "Pneumonia",
+    "Pneumothorax"
+   ],
+   "why": "The case slides explain that wheezing is due to inflamed and narrowed bronchi and bronchioli, so an expiratory wheeze localizes disease to that level of the respiratory tract. On the anatomic differential diagnosis list for coughing, the rule-out given for the bronchi and bronchioli is tracheobronchitis or bronchitis.",
+   "wrong": [
+    "Laryngeal paralysis is the rule-out listed for the larynx, and this dog has no laryngeal noise.",
+    "Tracheal collapse is the rule-out listed for the trachea, while a wheeze localizes disease to the narrowed bronchi and bronchioles.",
+    "Pneumonia is the rule-out listed for the alveoli, and no crackles are heard.",
+    "Pneumothorax is the rule-out listed for the pleural space, and no free pleural air is seen."
+   ],
+   "concept": "anatomic localization of expiratory wheeze",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "CBL p4, p12, p13",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-34",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "When antibiotics become indicated in kennel cough",
+   "steps": [
+    "New lethargy and reduced appetite are signs of fever, and nasal discharge with a productive, worsening cough are signs of pneumonia.",
+    "Antibiotics are not indicated in kennel cough unless signs of fever or pneumonia appear, so they are now indicated."
+   ],
+   "stem": "An 8-year-old Pug developed a harsh, dry cough 2 days after a weekend at a dog show and was sent home with supportive care. Six days later the owner reports it is lethargic and eating little, and it now has nasal discharge and a productive, worsening cough. Which change to the treatment plan is now appropriate?",
+   "options": [
+    "Add antibiotic therapy",
+    "Add a cough suppressant",
+    "Continue supportive care only",
+    "Stop food to rest the airway",
+    "Add steroids alone"
+   ],
+   "why": "The case slides state that antibiotics are not indicated in kennel cough as long as the patient shows no signs of fever or pneumonia, listing lethargy and decreased appetite as signs of fever and nasal discharge with a productive, worsening cough as signs of pneumonia. This dog now shows both sets of signs, and brachycephalic breeds progress to pneumonia more commonly, so antibiotics are now warranted.",
+   "wrong": [
+    "A cough suppressant is usually not recommended because it impedes the mucociliary escalator, which matters even more with a productive cough.",
+    "Supportive care alone was appropriate while the dog was bright and eating, but signs of fever and pneumonia have now appeared.",
+    "Withholding food contradicts the slides, which call good nutrition and hydration vital for recovery.",
+    "Steroids are a supportive option to decrease the cough and do not address the new signs of pneumonia."
+   ],
+   "concept": "antibiotics indicated once fever or pneumonia signs appear",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CBL p29, p31, p32, p33, p42",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-35",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Diagnosing kennel cough in practice",
+   "steps": [
+    "A harsh, dry cough with a gag after boarding in a bright, afebrile dog makes kennel cough the most likely rule-out, and the slides state kennel cough is commonly diagnosed based on history and the sound of the cough."
+   ],
+   "stem": "A 3-year-old Golden Retriever has a harsh, dry cough ending in a gag that began 4 days after a stay at a boarding kennel. It is bright, eating, and afebrile, and the clinician considers the most likely rule-out. On what is this condition most commonly diagnosed in general practice?",
+   "options": [
+    "History and cough type",
+    "Thoracic radiograph series",
+    "Complete blood count",
+    "Rapid heartworm ELISA",
+    "Culture swab for PCR"
+   ],
+   "why": "The diagnostic plan in the coughing dog case states that kennel cough is commonly diagnosed based on history and the sound of the cough. A culture swab for PCR is used to identify the specific organisms, while radiographs, a CBC, and heartworm testing target other rule-outs.",
+   "wrong": [
+    "Thoracic radiographs are listed for pneumonia, heartworm disease, and collapsing trachea, not as the usual basis for diagnosing kennel cough.",
+    "A complete blood count is paired with radiographs for pneumonia, not used to diagnose kennel cough.",
+    "The rapid ELISA detects Dirofilaria immitis for heartworm disease, a different rule-out.",
+    "A PCR swab identifies the specific organisms involved, but the condition is commonly diagnosed without it."
+   ],
+   "concept": "kennel cough commonly diagnosed from history and cough",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CBL p18, p19",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-36",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "VITAMIN-D category for tracheal collapse",
+   "steps": [
+    "The VITAMIN-D table lists tracheal collapse under D, degenerative."
+   ],
+   "stem": "A clinician builds a VITAMIN-D differential list for a coughing 12-year-old Yorkshire Terrier and enters tracheal collapse as a rule-out. Under which category is tracheal collapse listed in this scheme?",
+   "options": [
+    "Degenerative",
+    "Developmental",
+    "Acquired",
+    "Anomalous",
+    "Idiopathic"
+   ],
+   "why": "In the VITAMIN-D scheme, D stands for developmental or degenerative, and the coughing dog table lists tracheal collapse under degenerative. Patent ductus arteriosus is the example given under developmental.",
+   "wrong": [
+    "Developmental shares the letter D, but the example listed there is patent ductus arteriosus.",
+    "Acquired is the category used for cardiogenic versus non-cardiogenic pulmonary edema.",
+    "Anomalous shares the letter A with acquired but has no coughing example in the table.",
+    "Idiopathic has no rule-out listed for coughing in the table."
+   ],
+   "concept": "VITAMIN-D category for tracheal collapse",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CBL p15, p17",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-37",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Ear workup in a stable coughing patient",
+   "steps": [
+    "Because the coughing dog is stable, the ear problem is worked up at this visit with otoscopy and cytology of the discharge."
+   ],
+   "stem": "A 2-year-old Cocker Spaniel diagnosed with kennel cough last week returns for a recheck. The cough is improving, and the dog is bright, afebrile, and eating well. The owner now reports head shaking, and the right ear has a waxy brown discharge. Which diagnostic should be performed for the ear today?",
+   "options": [
+    "Cytology of ear discharge",
+    "Culture swab for PCR",
+    "Thoracic radiographs",
+    "Defer until cough resolves",
+    "Rapid heartworm ELISA"
+   ],
+   "why": "The case slides state that when the coughing patient is stable, the abnormal ear findings should be addressed with otoscopic examination and cytology of the debris and discharge. Deferring the ear workup is reserved for an unstable patient, such as one sick with pneumonia.",
+   "wrong": [
+    "A PCR swab identifies the organisms causing the cough, not the cause of the ear discharge.",
+    "Thoracic radiographs evaluate the lungs and airways, not the ear.",
+    "Deferring the ear workup applies when a patient is unstable, and this dog is bright, afebrile, and eating.",
+    "The rapid ELISA tests for heartworm disease and gives no information about the ear."
+   ],
+   "concept": "ear workup tests in a stable coughing patient",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CBL p43",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-38",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Anti-inflammatory steroids for kennel cough",
+   "steps": [
+    "Cough suppressants are usually avoided so the mucociliary escalator is not impeded, while a short course of anti-inflammatory steroids may be used to decrease the cough."
+   ],
+   "stem": "A 4-year-old Border Terrier with kennel cough is rechecked on day 3. It is bright, afebrile, and eating, but the owner reports frequent coughing throughout the day. The clinician wants a supportive treatment to help decrease the cough without impeding airway clearance. Which option fits?",
+   "options": [
+    "Short steroid course",
+    "Daytime cough suppressant",
+    "Antibiotic course",
+    "Specific antiviral drug",
+    "Reduced water intake"
+   ],
+   "why": "The case slides state that a short course of anti-inflammatory steroids may be used to help decrease the cough, while cough suppressants are usually not recommended so that the mucociliary escalator is not impeded. These are supportive treatments that help clinical signs without treating the disease specifically.",
+   "wrong": [
+    "A cough suppressant is usually not recommended because it impedes the mucociliary escalator, and its use is reserved for severe coughing, mainly at night.",
+    "Antibiotics are not indicated while the dog has no signs of fever or pneumonia.",
+    "The slides state there is no specific treatment, so care is supportive, as with the common cold.",
+    "Restricting water conflicts with the slides, which call good nutrition and hydration vital for recovery."
+   ],
+   "concept": "anti-inflammatory steroids as supportive cough treatment",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CBL p31, p32, p33",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-39",
+   "exam": "EX",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Spectrum of care and shared decision-making",
+   "steps": [
+    "Several rule-outs could explain the cough, each with different diagnostics, costs, and invasiveness, and the owner has both a budget limit and a specific worry.",
+    "Spectrum of care (contextualized care) means discussing differentials, options, and costs with the owner and choosing the plan together based on cost, invasiveness, and client values."
+   ],
+   "stem": "A 7-year-old Shetland Sheepdog has a 4-day history of dry coughing after a visit to a grooming salon. The differential list includes kennel cough, pneumonia, heartworm disease, and collapsing trachea, each with different tests, costs, and invasiveness. The owner has a limited budget and is mainly worried about pneumonia. Which approach to building the diagnostic plan fits best?",
+   "options": [
+    "Plan chosen with the owner",
+    "Every test on the list",
+    "Lowest-cost test only",
+    "Clinician-chosen plan alone",
+    "Empirical antibiotics only"
+   ],
+   "why": "In the spectrum of care (contextualized care) approach, the veterinarian discusses the differentials, diagnostic options, and costs with the owner, and together they choose the plan that makes most sense based on cost, invasiveness, and client values. This owner's budget and worry about pneumonia are exactly the client values that a shared plan weighs.",
+   "wrong": [
+    "Running every listed test ignores cost and client values, which the slides weigh when the plan is built with the owner.",
+    "Choosing only the cheapest test considers cost but ignores the owner's main concern and the other factors the slides weigh together.",
+    "A plan the clinician chooses alone skips the shared decision-making step, in which the plan is chosen together with the owner.",
+    "Empirical antibiotics skip the diagnostic plan and are not indicated without signs of fever or pneumonia."
+   ],
+   "concept": "spectrum of care shared decision-making",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CBL p9, p19, p20",
+   "flags": []
+  },
+  {
+   "id": "EX-W15-40",
+   "exam": "EX",
+   "lec": "W15: Lab 18 Lower Respiratory Tract",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Lab classification of expiratory muscles",
+   "steps": [
+    "The lab list groups the internal intercostal and serratus dorsalis caudalis muscles as muscles of expiration."
+   ],
+   "stem": "A Thoroughbred exhales forcefully at the end of a hard gallop, recruiting its muscles of expiration. Besides the internal intercostals, which thoracic wall muscle belongs to this expiratory group?",
+   "options": [
+    "Serratus dorsalis caudalis",
+    "Serratus dorsalis cranialis",
+    "Scalenus",
+    "Serratus ventralis",
+    "Latissimus dorsi"
+   ],
+   "why": "The respiratory muscles lab groups the internal intercostal and serratus dorsalis caudalis muscles as muscles of expiration, and the scalenus, serratus dorsalis cranialis, and external intercostal muscles as muscles of inspiration. Forced expiration recruits the expiratory muscles to reduce thoracic volume.",
+   "wrong": [
+    "Serratus dorsalis cranialis has a similar name but is listed as a muscle of inspiration.",
+    "Scalenus is listed as a muscle of inspiration, not expiration.",
+    "Serratus ventralis is listed only as another related thoracic wall muscle, not a muscle of expiration.",
+    "Latissimus dorsi is listed only as another related thoracic wall muscle, not a muscle of expiration."
+   ],
+   "concept": "lab classification of expiratory muscles",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lab 18 lab list p1; Lesson 89 p9",
+   "flags": []
+  }
+ ]
+}

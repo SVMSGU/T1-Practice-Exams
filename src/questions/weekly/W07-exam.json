@@ -1,0 +1,1668 @@
+{
+ "exam": [
+  {
+   "id": "EX-W07-01",
+   "exam": "EX",
+   "lec": "W7: Lesson 40 Viruses and Their Classification",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "DNA virus host range exception",
+   "steps": [
+    "Recognize that a virus moving from pigs into dogs and cattle breaks the usual species specificity of DNA viruses",
+    "Select the herpesvirus of pigs that the slides give as the exception able to infect cows, dogs and cats"
+   ],
+   "stem": "On a mixed farm, growing pigs develop fever and sneezing over two weeks. Ten days later two farm dogs that live in the pig barn become intensely itchy, then paralyzed, and die; a cow in the adjacent pen develops similar neurologic signs. No dog or cow had any bite wound, and all affected animals had daily contact with the pigs and their secretions. Which agent best fits?",
+   "options": [
+    "Aujeszky's disease virus",
+    "Canine distemper virus",
+    "Bovine herpesvirus 1",
+    "Rabies virus",
+    "Porcine reproductive and respiratory syndrome virus"
+   ],
+   "why": "Most DNA viruses are quite species specific, and the slides give the pig herpesvirus (Aujeszky's virus) as the named exception that can infect cows, dogs and cats. Contact with ill pigs and their secretions, with no bite wound in any affected animal, fits this spillover from the pig reservoir rather than a dog or cattle virus of its own.",
+   "wrong": [
+    "Canine distemper virus is pantropic in dogs but would not explain simultaneous neurologic disease in a cow housed next to ill pigs.",
+    "Bovine herpesvirus 1 is a cattle herpesvirus and, like most DNA viruses, would not pass from pigs to dogs.",
+    "Rabies virus is transmitted by bite in the slide examples, and no affected animal here had a bite wound.",
+    "Porcine reproductive and respiratory syndrome virus affects arterioles and the respiratory and reproductive tracts of pigs and is not listed as infecting dogs or cattle."
+   ],
+   "concept": "DNA virus species specificity and the Aujeszky's exception",
+   "disc": "Virology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 40 Viruses and their classification, p. 21",
+   "flags": [
+    "Intense itching in the affected dogs is an outside, non-deciding clinical detail; the slides state only that Aujeszky's virus of pigs can infect cows, dogs and cats."
+   ]
+  },
+  {
+   "id": "EX-W07-02",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Cytoplasmic replication of a DNA virus",
+   "steps": [
+    "A DNA virus that makes its messenger RNA in the cytoplasm is the exception to the rule that DNA viruses replicate in the nucleus",
+    "The cellular DNA dependent RNA polymerase sits in the nucleus, so a virus transcribing in the cytoplasm must bring an enzyme of its own"
+   ],
+   "stem": "A laboratory works up proliferative crusting skin lesions in several lambs and recovers an enveloped virus with a double stranded DNA genome. Labeled viral messenger RNA appears in the cytoplasm of infected cells, the nucleus stays free of viral product throughout, and host transcription is unaffected. Which component of this virion allows messenger RNA to be made where it is?",
+   "options": [
+    "Its own DNA dependent RNA polymerase",
+    "The host cell nuclear RNA polymerase",
+    "A reverse transcriptase packaged in the particle",
+    "A packaged RNA dependent RNA polymerase",
+    "Cellular chaperone proteins"
+   ],
+   "why": "As a general rule DNA viruses replicate in the nucleus and use the cellular DNA dependent RNA polymerase to produce their messenger RNAs. The slides give the poxviruses as the exception: they replicate in the cytoplasm and carry a DNA dependent RNA polymerase of their own, with the same function as the cellular enzyme but located in the cytoplasm. Messenger RNA made in the cytoplasm with the nucleus uninvolved therefore points to that packaged enzyme.",
+   "wrong": [
+    "The cellular enzyme is the one most DNA viruses use, but it works in the nucleus, which stays free of viral product in this isolate.",
+    "Reverse transcriptase makes DNA from an RNA template and belongs to the retroviruses, whose replication runs through a DNA intermediate in the nucleus.",
+    "An RNA dependent RNA polymerase is what negative sense RNA viruses carry inside the nucleocapsid, and this isolate has a double stranded DNA genome.",
+    "Chaperones are cellular proteins that carry an uncoated genome to the nucleus, which is transport rather than transcription."
+   ],
+   "concept": "poxvirus carries its own DNA dependent RNA polymerase for cytoplasmic transcription",
+   "disc": "Virology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals, p. 10; Lesson 40 Viruses and their classification, p. 21; Virology Coloring Book, Poxviridae page",
+   "flags": [
+    "Proliferative crusting skin lesions in lambs are context only; the coloring book lists Poxviridae as a DNA, enveloped virus causing skin lesions with orf among the zoonoses."
+   ]
+  },
+  {
+   "id": "EX-W07-03",
+   "exam": "EX",
+   "lec": "W7: Lesson 40 Viruses and Their Classification",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Biological vector transmission",
+   "steps": [
+    "Note that virus titre rises inside the mosquito before the mosquito can infect a host, so the vector is more than a carrier",
+    "Match replication inside the arthropod to the definition of a biological vector"
+   ],
+   "stem": "Horses in a coastal parish develop fever and then stumbling and head pressing during a wet season with heavy mosquito activity. The same virus is recovered from pooled mosquitoes, and laboratory work shows virus titre in those mosquitoes rising over several days before the mosquitoes can infect a new host. Which mode of transmission does this pattern define?",
+   "options": [
+    "Biological vector transmission",
+    "Mechanical vector transmission",
+    "Common vehicle transmission",
+    "Indirect contact transmission",
+    "Iatrogenic transmission"
+   ],
+   "why": "The slides define arboviruses as viruses that both transmit by and replicate in arthropod vectors, which is biological vector transmission. Rising titre inside the mosquito before onward infection shows replication in the vector, and the encephalitis viruses of Togaviridae are the slide example in horses.",
+   "wrong": [
+    "Mechanical transmission means the arthropod passively carries the agent with no development in it, as a housefly carries bacteria on its feet.",
+    "Common vehicle transmission covers fecal contamination of feed and water, which does not involve a mosquito.",
+    "Indirect contact transmission works through fomites such as bedding or equipment, not through a replicating vector.",
+    "Iatrogenic transmission follows veterinary procedures such as reused needles, which is not the route described here."
+   ],
+   "concept": "arbovirus replication in the vector (biological transmission)",
+   "disc": "Virology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 40 Viruses and their classification, pp. 27, 29; Week 7 Entomology, p. 9",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-04",
+   "exam": "EX",
+   "lec": "W7: Lesson 40 Viruses and Their Classification",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Bacteriophage host specificity",
+   "steps": [
+    "Apply the slide definition of a bacteriophage as a virus of bacteria and archaea with very narrow specificity"
+   ],
+   "stem": "A graduate student screening lagoon water from a dairy finds submicroscopic particles that multiply only in one species of bacterium in culture and leave all other bacteria in the panel untouched. No mammalian cell line supports them. What are these particles?",
+   "options": [
+    "Bacteriophages",
+    "Prions",
+    "Arboviruses",
+    "Oncogenic viruses",
+    "Defective interfering particles"
+   ],
+   "why": "Bacteriophages are defined on the slides as viruses that infect bacteria and archaea with very narrow specificity, which matches growth in only one bacterial species. Failure to grow in any mammalian cell line fits that narrow bacterial host range.",
+   "wrong": [
+    "Prions have no nucleic acid and do not multiply in bacterial culture; they accumulate as protease resistant protein in brain tissue.",
+    "Arboviruses replicate in arthropod vectors and vertebrate hosts, not in a single bacterial species.",
+    "Oncogenic viruses transform host cells of animals, which is not what growth in one bacterium describes.",
+    "Defective interfering particles carry mutant genomes and need a complete virus of their own family to replicate."
+   ],
+   "concept": "bacteriophage definition and narrow specificity",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 40 Viruses and their classification, p. 7",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-05",
+   "exam": "EX",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Comparing unrelated viruses",
+   "steps": [
+    "Recognize that virulence can only be compared among related viruses",
+    "Choose the measures the slides allow for unrelated viruses, which are morbidity and mortality rates"
+   ],
+   "stem": "A flock health report compares two outbreaks in the same commercial layer barn: one caused by a herpesvirus and one, months later, by a virus of a different family. The owner asks you to state which of the two viruses is more virulent. The strains were typed, and the two agents are unrelated. On what basis can the two outbreaks fairly be compared?",
+   "options": [
+    "Morbidity and mortality rates",
+    "Relative virulence of the strains",
+    "Attenuation of each strain",
+    "Tropism of each agent",
+    "Published incubation periods"
+   ],
+   "why": "The slides state that virulence can only be compared among related viruses, for example between influenza strains, and that unrelated viruses must instead be compared using other metrics such as morbidity and mortality rates. Two agents from different families therefore cannot be ranked by virulence, only by outbreak measures such as how many birds fell ill and how many died.",
+   "wrong": [
+    "Relative virulence is exactly what the slides forbid between unrelated viruses, so ranking the strains this way is not valid.",
+    "Attenuation describes a strain causing reduced or no disease compared with a related strain, again a within family comparison.",
+    "Tropism describes which hosts, tissues and cells each virus infects and does not measure how much disease each caused.",
+    "Incubation periods from the literature describe time to clinical signs and do not quantify disease burden in these two outbreaks."
+   ],
+   "concept": "virulence comparable only among related viruses",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis, p. 6",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-06",
+   "exam": "EX",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Matching sample to shedding route",
+   "steps": [
+    "Identify where in this animal virus is being shed, given vesicles on the skin and no other discharge",
+    "Choose the sample that collects virus from that shedding site"
+   ],
+   "stem": "A two year old alpaca in a small herd has crusted, ruptured blisters on the muzzle and around the coronary bands. The animal is bright, eats, has no nasal discharge, no cough and normal feces, and the herd has had no new arrivals. You want to collect the sample most likely to contain virus for laboratory confirmation. Which sample fits best?",
+   "options": [
+    "Fluid from an intact vesicle",
+    "Pooled feces",
+    "A nasal swab",
+    "A free catch urine sample",
+    "Whole milk from the lactating dam"
+   ],
+   "why": "The slides list skin shedding as scabs and fluid from vesicles, and this animal has lesions there and no respiratory, enteric or urinary signs to suggest shedding elsewhere. Sampling the active skin lesion collects virus from the site where it is actually being released.",
+   "wrong": [
+    "Pooled feces fits gastrointestinal shedding, and this animal has normal feces and no enteric signs.",
+    "A nasal swab fits respiratory shedding, which the absence of nasal discharge and cough argues against here.",
+    "Urine is a shedding route for some viruses but there is nothing pointing to urinary tract involvement in this animal.",
+    "Colostrum and milk shed virus from a lactating dam, which is not the patient described."
+   ],
+   "concept": "selecting the sample that matches the shedding site",
+   "disc": "Virology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Lesson 41 Viral pathogenesis, p. 14",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-07",
+   "exam": "EX",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Immunotolerance after in utero infection",
+   "steps": [
+    "Note that the calf is virus positive on repeated tests yet has no antibody against that virus",
+    "Link infection before immune maturity to immunotolerance and lifelong shedding"
+   ],
+   "stem": "A poorly grown yearling heifer is tested twice, eight weeks apart, as part of a herd investigation. Virus is detected in blood on both occasions, while antibody against that same virus is not detected either time. Herd records show her dam was moved into an infected group during mid gestation. Herdmates of the same age are antibody positive and virus negative. What best explains the heifer's results?",
+   "options": [
+    "Immunotolerance from infection before birth",
+    "Recent primary infection within the past week",
+    "Maternal antibody still circulating",
+    "Vaccine induced antibody response",
+    "Laboratory error in the antibody assay"
+   ],
+   "why": "The slides state that vertical transmission can cause immunotolerance, producing persistently infected animals, with bovine viral diarrhea as the example. Virus present on two tests eight weeks apart with no antibody, after in utero exposure in mid gestation, is that tolerant persistently infected pattern, while herdmates show the normal antibody positive, virus negative outcome of postnatal exposure.",
+   "wrong": [
+    "A recent primary infection would not stay virus positive without antibody across eight weeks.",
+    "Maternal antibody would make the heifer antibody positive, and it would not persist in a yearling.",
+    "Vaccine induced antibody would also make her antibody positive rather than antibody negative.",
+    "Laboratory error is unlikely when two separate samples give the same paired result and herdmates test as expected."
+   ],
+   "concept": "vertical transmission causing immunotolerant persistent infection",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis, p. 17",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-08",
+   "exam": "EX",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Viral entry through skin",
+   "steps": [
+    "Apply the slide rule that viruses entering by skin need a breach of that barrier"
+   ],
+   "stem": "A barn cat is presented after a fight with a stray, with two deep puncture wounds over the shoulder. The owner asks how a virus could get in through skin that is normally such a good barrier. What does entry through skin require?",
+   "options": [
+    "A breach of the skin barrier",
+    "Ciliated epithelium of the airway",
+    "A low environmental temperature",
+    "Mucosa associated lymphoid tissue",
+    "Gastric acid and bile salts"
+   ],
+   "why": "The slides state that most viruses infecting via skin require a breach in the physical integrity of this effective barrier, through bites, cuts or abrasions, and that many viruses use vectors to make that breach. The bite punctures here provide exactly that breach.",
+   "wrong": [
+    "Ciliated epithelium is a defense of the respiratory tract that viruses entering by that route must overcome.",
+    "Low temperature is listed among the nonspecific inhibitory conditions of the airway, not a requirement for skin entry.",
+    "Mucosa associated lymphoid tissue protects the conjunctiva and other mucous membranes rather than permitting skin entry.",
+    "Gastric acid and bile salts are hostile conditions faced by viruses entering through the gastrointestinal tract."
+   ],
+   "concept": "skin entry requires a breach of the barrier",
+   "disc": "Virology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis, p. 8",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-09",
+   "exam": "EX",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Environmental factors in viral disease",
+   "steps": [
+    "Apply the slide list of environmental factors that worsen the outcome of a viral infection to choose the change that helps"
+   ],
+   "stem": "Two groups of weaned pigs carry the same respiratory virus at the same prevalence. The group in a crowded, poorly ventilated pen during a cold spell is coughing and losing weight, while the group in open, warmer housing is barely affected. Which change should you advise first?",
+   "options": [
+    "Better ventilation and lower stocking",
+    "Separation of the two age groups",
+    "A change of the water medication",
+    "Earlier weaning of the next batch",
+    "Disinfection of boots at the pen entrance"
+   ],
+   "why": "The slides list environmental factors that cause stress, such as poor ventilation, overcrowding, bad weather and low temperatures, among the factors that determine the consequences of a viral infection. With the same virus at the same prevalence in both pens, correcting the housing conditions that differ between them is the intervention the lesson supports.",
+   "wrong": [
+    "Separating age groups limits spread between batches but does not relieve the crowding and cold already affecting this pen.",
+    "Water medication is not an answer to a viral infection, and the lesson notes antivirals cannot be given to food animals.",
+    "Earlier weaning adds a further stressor rather than removing one from the pigs that are already ill.",
+    "Boot disinfection reduces indirect spread onto the unit but leaves the environmental stressors in the pen unchanged."
+   ],
+   "concept": "correcting environmental stressors that worsen viral disease",
+   "disc": "Virology",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis, p. 3",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-10",
+   "exam": "EX",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Oncogenic virus families",
+   "steps": [],
+   "stem": "A client asks whether any viruses can cause tumors in animals. Which group of viral families does the lesson list as oncogenic?",
+   "options": [
+    "Pox, herpes, papilloma and retroviruses",
+    "Parvo, calici, reo and arteriviruses",
+    "Rhabdo, paramyxo, toga and flaviviruses",
+    "Picorna, corona, circo and asfarviruses",
+    "Adeno, orthomyxo, bunya and arenaviruses"
+   ],
+   "why": "The cellular pathogenesis slide names some pox, herpes, papilloma and retroviruses as the oncogenic viruses. Transformation is listed there as one outcome of infection alongside lysis, latency and chronic persistence.",
+   "wrong": [
+    "Parvo, calici, reo and arteriviruses are not the families listed as oncogenic on that slide.",
+    "Rhabdo, paramyxo, toga and flaviviruses are covered for neurologic, respiratory and vector borne disease instead.",
+    "Picorna, corona, circo and asfarviruses appear in the classification lecture but not on the oncogenic list.",
+    "Adeno, orthomyxo, bunya and arenaviruses are not given as oncogenic families in this lesson."
+   ],
+   "concept": "viral families listed as oncogenic",
+   "disc": "Virology",
+   "species": "Multiple",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis, p. 19",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-11",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Penetration by membrane fusion",
+   "steps": [
+    "Note that the blocked step occurs at the cell surface after attachment and that the particle is enveloped",
+    "Match blockade of envelope to membrane joining with the usual penetration route of enveloped viruses"
+   ],
+   "stem": "In a research laboratory, an enveloped respiratory virus of dogs is incubated with cells and a test compound. Attachment to the cell surface is normal, but the viral genome never reaches the cytoplasm, and electron microscopy shows particles still sitting at an intact plasma membrane rather than inside endosomes. Which penetration step has the compound blocked?",
+   "options": [
+    "Fusion of the envelope with the cell membrane",
+    "Receptor mediated endocytosis of the particle",
+    "Injection of the genome through the cell wall",
+    "Uncoating of the capsid in the cytoplasm",
+    "Chaperone transport of the genome to the nucleus"
+   ],
+   "why": "The slides state that enveloped viruses usually enter by membrane fusion, in which the envelope blends with the cell membrane and releases the contents into the cell. Normal attachment with particles stranded at an intact membrane and no endosomal uptake points to that fusion step being blocked.",
+   "wrong": [
+    "Receptor mediated endocytosis is the route used by most naked viruses, and no particles were found inside endosomes here.",
+    "Genome injection while the rest of the particle stays outside is described for phages infecting bacteria.",
+    "Uncoating frees the genome after penetration, so a block there would leave particles inside the cell, not at its surface.",
+    "Chaperone transport moves a freed genome to the nucleus, a step that comes after the genome has entered the cell."
+   ],
+   "concept": "membrane fusion as the penetration route of enveloped viruses",
+   "disc": "Virology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 42 Viral Replication and Antivirals, p. 8",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-12",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Infectious genome and polarity",
+   "steps": [
+    "Recognize that naked purified genome which starts protein synthesis alone must be read directly by ribosomes",
+    "Match that behaviour to positive sense single stranded RNA"
+   ],
+   "stem": "A laboratory purifies nucleic acid from two bovine viruses and transfects each into cells with no viral proteins present. Genome A produces viral proteins and infectious progeny on its own. Genome B produces nothing unless the matching virion protein is supplied with it. Which description fits genome A?",
+   "options": [
+    "Positive sense single stranded RNA",
+    "Negative sense single stranded RNA",
+    "Segmented negative sense RNA",
+    "Double stranded DNA replicated in the nucleus",
+    "Single stranded RNA copied first into DNA"
+   ],
+   "why": "The slides state that in most single stranded positive RNA viruses the nucleic acid can bind ribosomes directly and start translating, then codes for its own RNA dependent RNA polymerase. Genome B behaves like a negative sense genome, which must carry its own polymerase protein inside the nucleocapsid, so genome A is the positive sense one.",
+   "wrong": [
+    "Negative sense single stranded RNA cannot be read by ribosomes and must be transcribed first by a polymerase carried in the particle.",
+    "A segmented negative sense genome has the same requirement for a packaged polymerase, which fits genome B.",
+    "Double stranded DNA needs cellular or viral polymerases and transcription in the nucleus before any protein appears.",
+    "A genome copied first into DNA requires reverse transcriptase carried in the particle, so naked nucleic acid alone would not be infectious."
+   ],
+   "concept": "positive sense RNA genome translated directly by ribosomes",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals, p. 10",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-13",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Studying an unculturable virus",
+   "steps": [
+    "Recognize that the virus cannot be grown because the cell lines lack what it needs to enter and start replication",
+    "Choose the approach that bypasses receptors and promoters so replication can still be studied"
+   ],
+   "stem": "A virus repeatedly detected by molecular testing in piglets with diarrhea will not grow in any cell line in your laboratory, so no growth curve can be run and no progeny are produced. You still need to study how it replicates and to follow infected cells. Which approach does the lesson describe for a virus that does not grow in cell culture?",
+   "options": [
+    "Build an infectious clone in a plasmid",
+    "Extend the eclipse period in culture",
+    "Repeat the one step growth curve in suspension",
+    "Passage the isolate in a permissive cell line",
+    "Add a neuraminidase inhibitor to the culture"
+   ],
+   "why": "The slides state that if a virus does not grow in cell culture we can construct an infectious clone by inserting the viral genome into a plasmid, which circumvents the need for the receptors to enter that cell type and the promoters to start replication and transcription. They add that reporter genes such as a fluorescent marker can be added to these clones to make the virus easier to follow.",
+   "wrong": [
+    "The eclipse period is a measured interval of the growth curve, not something that can be lengthened to rescue a virus that will not grow.",
+    "Repeating the growth curve in suspension still depends on cells that support the full replication cycle, which none here do.",
+    "Passage in a permissive line is exactly what is impossible, since no available line supports this virus.",
+    "A neuraminidase inhibitor is an antiviral drug that would block release rather than allow replication to be studied."
+   ],
+   "concept": "infectious clone for a virus that will not grow in culture",
+   "disc": "Virology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals, p. 5",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-14",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Choosing a candidate for antiviral therapy",
+   "steps": [
+    "Antivirals are best suited to persistent infections, where there are repeated opportunities to interfere with replication",
+    "Exclude the acute cases, whose course may be too short, and the food animals, which may not receive antivirals at all"
+   ],
+   "stem": "Five clients ask you on the same day whether an antiviral drug would help their animal. Every diagnosis has been confirmed by the laboratory, all five animals are otherwise healthy adults, and none has had treatment yet. Based on the lesson, which of these patients is the most appropriate candidate for antiviral treatment?",
+   "options": [
+    "Cat with a chronic retroviral infection",
+    "Calf with acute rotaviral diarrhea",
+    "Weaned pig with acute enteric virus",
+    "Dog with acute parvoviral enteritis",
+    "Steer in a feedlot with an acute respiratory virus"
+   ],
+   "why": "The slides state that antiviral drugs are best suited for persistent infections such as retroviruses and herpesviruses, because there are more opportunities to interfere with viral replication than in acute infections whose course may be too short. They also state that antivirals cannot be used in food animals, which rules out the calf, the pig and the steer, while the dog's infection is acute.",
+   "wrong": [
+    "A calf with acute rotaviral diarrhea is a food animal, and the slides state antivirals cannot be used in food animals.",
+    "The weaned pig is likewise a food animal and the infection is acute and short in course.",
+    "The dog is not a food animal, but parvoviral enteritis runs an acute course that may finish before an antiviral can change the outcome.",
+    "The feedlot steer is a food animal, and an acute respiratory course also offers little window for an antiviral."
+   ],
+   "concept": "antivirals best suited to persistent infections",
+   "disc": "Pharmacology",
+   "species": "Multiple",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals, pp. 24, 25",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-15",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Chaperones and genome transport",
+   "steps": [
+    "Apply the slide point that viruses are not motile and rely on cellular chaperones to reach the nucleus"
+   ],
+   "stem": "A student asks how the genome of a DNA virus that replicates in the nucleus travels there after the capsid opens in the cytoplasm, given that virus particles have no means of movement of their own. What carries the genome to the nucleus?",
+   "options": [
+    "Cellular chaperone proteins",
+    "Viral matrix proteins",
+    "A viral packing sequence",
+    "The viral RNA dependent RNA polymerase",
+    "Capsomere subunits of the capsid"
+   ],
+   "why": "The slides state that viruses are not motile, so cellular proteins called chaperones may take the viral genome to the nucleus if the virus replicates at that site. This happens after uncoating, when the capsid has opened and freed the genome.",
+   "wrong": [
+    "Matrix proteins line the inside of the membrane where the nucleocapsid buds out, a role in release rather than transport inwards.",
+    "The packing sequence at one end of the genome binds a protein that lets the genome enter the procapsid during assembly.",
+    "An RNA dependent RNA polymerase copies RNA genomes and is not a transport protein for DNA.",
+    "Capsomeres are the protein subunits of the capsid itself and act as epitopes, not as carriers."
+   ],
+   "concept": "cellular chaperones transport the uncoated genome to the nucleus",
+   "disc": "Virology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals, p. 8",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-16",
+   "exam": "EX",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Antiviral target at virus release",
+   "steps": [
+    "Match a drug group named in the lesson to the replication step it blocks"
+   ],
+   "stem": "A human influenza antiviral is described to you as acting on an enzyme carried in the envelope spikes of the virus rather than on the genome. Which group of antiviral drugs does this description fit?",
+   "options": [
+    "Neuraminidase inhibitors",
+    "Integrase inhibitors",
+    "Protease inhibitors",
+    "Nucleic acid chain terminators",
+    "Attachment inhibiting monoclonal antibodies"
+   ],
+   "why": "The lesson lists neuraminidase inhibitors among the major antiviral groups and gives oseltamivir and zanamivir as the flu examples. Neuraminidase is one of the two envelope glycoproteins of influenza shown on the influenza slide, which fits an enzyme in the spikes rather than a genome target.",
+   "wrong": [
+    "Integrase inhibitors block insertion of viral DNA into the host genome, a step confined to retroviruses.",
+    "Protease inhibitors act on the cleavage of viral proteins during maturation, not on an envelope enzyme.",
+    "Chain terminators are nucleoside and nucleotide analogs incorporated into growing nucleic acid, so they do target the genome.",
+    "Monoclonal antibodies listed in the lesson act as attachment inhibitors at the cell surface rather than on a viral enzyme."
+   ],
+   "concept": "neuraminidase inhibitors as an antiviral group",
+   "disc": "Pharmacology",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals, pp. 35, 41; Virology Coloring Book, p. 10",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-17",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Silent substitution and code degeneracy",
+   "steps": [
+    "Note that one base changed while the protein sequence and its behaviour did not",
+    "Link redundancy of the genetic code to a substitution that codes for the same amino acid"
+   ],
+   "stem": "Two isolates of the same RNA virus are taken from a feedlot three months apart. Sequencing shows a single nucleotide difference between them in one gene. The predicted protein sequence is identical, the reading frame is intact, and the later isolate grows and spreads in the same way as the earlier one. Which change does this best describe?",
+   "options": [
+    "Synonymous substitution",
+    "Missense substitution",
+    "Nonsense substitution",
+    "Frameshift deletion of two bases",
+    "Reassortment of a genome segment"
+   ],
+   "why": "The lesson describes silent, also called synonymous, mutations as substitutions that code for the same or a sufficiently similar amino acid and so do not change protein function, which the degeneracy of the genetic code allows. An identical predicted protein with unchanged behaviour after a single base change is that outcome.",
+   "wrong": [
+    "A missense substitution codes for a different amino acid, so the predicted protein sequence would not be identical.",
+    "A nonsense substitution codes for a stop and would truncate the protein rather than leave it unchanged.",
+    "Deleting two bases is not a multiple of three, so the reading frame would shift and the protein would change.",
+    "Reassortment exchanges whole segments between viruses and would alter far more than one nucleotide."
+   ],
+   "concept": "silent (synonymous) substitution and degeneracy of the code",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, pp. 7, 11",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-18",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Quasispecies and rapid escape",
+   "steps": [
+    "Note that the resistant virus appears far too quickly to be explained by new mutation arising under treatment",
+    "Link the population of genome variants already present in the host to selection of a better fitted clone"
+   ],
+   "stem": "A cat with a chronic retroviral infection is enrolled in a trial of a single antiviral drug. Virus load falls for ten days, then rises again, and sequencing of the rebound virus shows a change that was present in a small fraction of the sequences taken before treatment started. Which property of RNA virus populations best explains this rebound?",
+   "options": [
+    "Pre-existing variants in the population",
+    "Reassortment between genome segments",
+    "Loss of the viral packing sequence",
+    "Phenotypic mixing in the laboratory",
+    "Epigenetic methylation of the viral genome"
+   ],
+   "why": "The lesson states that every RNA virus population within a host is a cloud of genome alternatives, quasispecies, and that this gives an evolutionary advantage because mutations are already present and waiting to be selected. Finding the rebound change in a minority of pretreatment sequences shows selection of a clone that was already there rather than a mutation created by the drug.",
+   "wrong": [
+    "Reassortment occurs only in viruses with segmented genomes, which retroviruses do not have.",
+    "The packing sequence lets the genome enter the procapsid during assembly and has nothing to do with drug escape.",
+    "Phenotypic mixing is a laboratory process in which the genome is not altered, so the change would not be hereditary.",
+    "Methylation is given as an epigenetic change that alters phenotype without a genotype change, which cannot explain a sequence difference."
+   ],
+   "concept": "quasispecies cloud provides variants for selection",
+   "disc": "Virology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, p. 17",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-19",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Tracing an outbreak source",
+   "steps": [
+    "Recognize that the question asked is where the virus came from, not which agent it is",
+    "Choose the method the lesson gives for tracing a source through accumulated mutations"
+   ],
+   "stem": "Three dairies in one valley report the same virus within a month. The agent has already been confirmed by molecular testing on every farm, and all three managers deny shared equipment or staff. The state veterinarian wants to know whether one farm seeded the others or whether the introductions were separate. Which laboratory approach answers that question?",
+   "options": [
+    "Whole genome sequencing of each isolate",
+    "Antibody titres from each affected group",
+    "Repeat molecular testing on more animals",
+    "Virus isolation in a permissive cell line",
+    "Electron microscopy of samples from each farm"
+   ],
+   "why": "The lesson states that cumulative point mutations are very useful for epidemiological purposes and allow the source to be traced through genetic signatures. Comparing the genomes from the three farms shows whether the isolates share those signatures, which titres and repeat detection cannot do.",
+   "wrong": [
+    "Antibody titres show that groups responded to infection but carry no genetic signature to link farms.",
+    "Repeat molecular testing on more animals confirms the agent again without comparing isolates to each other.",
+    "Virus isolation grows the agent but by itself does not compare the isolates genetically.",
+    "Electron microscopy shows particle structure, which is shared across all isolates of a family and cannot separate them."
+   ],
+   "concept": "cumulative mutations as genetic signatures for source tracing",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, p. 18",
+   "flags": [
+    "The slides say cumulative point mutations trace the source through genetic signatures; naming whole genome sequencing as the method is an outside, non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W07-20",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Risk of attenuated vaccine strains",
+   "steps": [
+    "Recognize that attenuation was achieved by forced passage in another host, which only selected clones that lost virulence",
+    "Identify the genetic event the lesson gives as able to restore virulence in such a strain"
+   ],
+   "stem": "A vaccine strain for a small ruminant virus was produced by repeated passage in cells of another species until it no longer caused disease in sheep. A flock owner asks why newer products use recombinant and messenger RNA technologies instead. Which risk of the passaged strain does the lesson give as the reason?",
+   "options": [
+    "Back mutation restoring virulence",
+    "Reassortment with a field strain",
+    "Loss of all surface epitopes",
+    "Integration into the host genome",
+    "Interference by defective particles in the vaccine"
+   ],
+   "why": "The lesson states that forced evolution in a new host is how many attenuated vaccines are obtained, but that back mutations or complementary mutations can bring virulence back, which is why safer vaccine technologies such as DNA recombinant and messenger RNA products were developed. Pasteur attenuating rabies in rabbit nerve cells is the slide example of that passage approach.",
+   "wrong": [
+    "Reassortment needs a segmented genome in both viruses and is not the reason the lesson gives for newer technologies.",
+    "Loss of all surface epitopes would make the vaccine useless rather than dangerous, and attenuation does not strip antigens.",
+    "Integration into the host genome is a property of retroviral replication, not a risk attributed to attenuated strains here.",
+    "Defective interfering particles are described as an evolution mechanism in some RNA viruses, not as the hazard of attenuation."
+   ],
+   "concept": "back mutation returning virulence to an attenuated strain",
+   "disc": "Virology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, p. 33",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-21",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Biotypes of one virus",
+   "steps": [
+    "Match within species variants defined by behaviour in cell culture to the term used for them"
+   ],
+   "stem": "Two isolates of one bovine virus are grown side by side. One destroys the cell monolayer and one leaves it intact, yet both are the same virus species and both react with the same antiserum. Which term describes these two forms?",
+   "options": [
+    "Biotypes",
+    "Serotypes",
+    "Genotypes",
+    "Quasispecies",
+    "Defective interfering particles"
+   ],
+   "why": "The lesson gives cytopathic and non cytopathic bovine viral diarrhea virus as the example of biotypes and notes that this distinction matters for epidemiology and control of the virus. Reacting with the same antiserum rules out a difference in surface antigens.",
+   "wrong": [
+    "Serotypes differ in the type and number of surface antigens the immune system recognizes, which would change the antiserum reaction.",
+    "Genotypes are defined by genetic constitution, and the lesson uses rabies genotypes rather than culture behaviour as that example.",
+    "Quasispecies are the cloud of genome variants within a single host, not two characterized laboratory isolates.",
+    "Defective interfering particles carry mutant genomes and need normal virus to replicate, which is not described for either isolate."
+   ],
+   "concept": "cytopathic and non cytopathic biotypes",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, p. 23",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-22",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Defective interfering particles",
+   "steps": [
+    "Match particles with mutant genomes that need complete virus to replicate to the term used in the lesson"
+   ],
+   "stem": "A rabies research group describes particles in their cultures that carry large deletions in the genome and can only replicate when complete virus of the same kind is present in the same cell. What are these particles called?",
+   "options": [
+    "Defective interfering particles",
+    "Quasispecies clones",
+    "Prions",
+    "Reassortants of a segmented virus",
+    "Bacteriophages"
+   ],
+   "why": "The lesson defines defective interfering particles as carrying mutant genomes that need the help of normal viral genomes to replicate and names rabies virus among the viruses in which they are described. It adds that these genomes tolerate large deletions and rearrangements, which fits the description given.",
+   "wrong": [
+    "Quasispecies clones are complete genomes within the population cloud and replicate without help from another virus.",
+    "Prions are protein only agents with no nucleic acid, so they cannot carry genome deletions.",
+    "Reassortants arise when segmented viruses exchange whole segments, and they are replication competent.",
+    "Bacteriophages infect bacteria and archaea rather than depending on a helper animal virus."
+   ],
+   "concept": "defective interfering particles requiring helper virus",
+   "disc": "Virology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, p. 29",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-23",
+   "exam": "EX",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 1,
+   "topic": "Genotype and phenotype",
+   "steps": [],
+   "stem": "While reviewing a report on a poultry virus, a student asks what the word phenotype means in this lesson. Which description fits?",
+   "options": [
+    "Biological properties expressed from the genotype",
+    "Genetic constitution of the virus",
+    "Surface antigens recognized by antibody",
+    "Cloud of genome variants within a host",
+    "Position of the start codon that sets the reading frame"
+   ],
+   "why": "The lesson defines phenotype as the biological properties that result from expression of the genotype, modified by environmental factors, while genotype is the genetic constitution that determines the basis of the phenotype. Keeping the two apart is why drift is described as phenotypic change arising from genetic change.",
+   "wrong": [
+    "Genetic constitution is the definition the lesson gives for genotype, not phenotype.",
+    "Surface antigens recognized by the immune system define a serotype within a species.",
+    "The cloud of genome variants within a host is the definition of quasispecies.",
+    "The start codon sets the reading frame, a separate concept from phenotype."
+   ],
+   "concept": "definition of phenotype versus genotype",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 43 Viral evolution, p. 5",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-24",
+   "exam": "EX",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Innate responses do not improve",
+   "steps": [
+    "Note that one arm of the response was identical on both exposures while the other was faster and stronger the second time",
+    "Attribute the unchanged arm to the innate system, which lacks memory"
+   ],
+   "stem": "A research colony of pigs is challenged with the same bacterium twice, eight weeks apart. On both occasions neutrophils and macrophages arrive at the site within hours, in the same numbers and with the same speed. Antibody, however, is detectable on day eight after the first challenge and within two days after the second. Which feature explains the unchanged arm?",
+   "options": [
+    "Absence of innate memory",
+    "Slow priming of innate cells",
+    "Loss of innate receptors with age",
+    "Narrow specificity of innate receptors",
+    "Suppression of innate cells by antibody"
+   ],
+   "why": "The comparison table states that the innate system lacks memory and that its effectiveness does not improve over time, while the adaptive system generates memory and improves with repeated exposure. That is why phagocyte arrival within minutes to hours looked the same twice while the antibody response came much faster on the second challenge.",
+   "wrong": [
+    "Innate cells are described as always ready and active within minutes to hours, so slow priming is the adaptive feature, not the innate one.",
+    "Receptors of the innate system are preformed and generic, and the lesson does not describe them being lost with age.",
+    "Innate receptors are broad rather than narrow, binding molecules shared by whole groups of microbes.",
+    "Antibody is described as helping phagocytes by acting as an opsonin, not as suppressing them."
+   ],
+   "concept": "innate immunity lacks memory and does not improve",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 44 Overview of the Immune System, pp. 13, 14, 22",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-25",
+   "exam": "EX",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Unique specificity of antibody",
+   "steps": [
+    "Note that antibody raised against the earlier surface protein no longer binds the new one",
+    "Attribute that failure to the unique specificity of adaptive receptors for one antigenic structure"
+   ],
+   "stem": "Serum from dogs that recovered from an earlier respiratory virus is tested against a newly circulating form of the same virus. The new form differs only in its surface glycoprotein. The old serum binds the earlier glycoprotein strongly and the new one poorly, while phagocytes from the same dogs engulf both forms equally well in culture. Which property explains the serum result?",
+   "options": [
+    "Unique specificity of antibody",
+    "Broad specificity of antibody",
+    "Memory generated by phagocytes",
+    "Opsonin independent phagocytosis",
+    "Preformed generic receptors on lymphocytes"
+   ],
+   "why": "The lesson teaches that the adaptive system has unique, exquisite specificity, with each B cell carrying one kind of receptor for one antigenic structure, and uses antibodies to the Delta and Omicron spike proteins as the example of antibody that no longer fits a changed surface protein. Phagocytes behave the same with both forms because their receptors bind molecules shared across whole groups of microbes.",
+   "wrong": [
+    "Broad specificity belongs to the innate system, and broad binding would have let the old serum recognize the new glycoprotein.",
+    "Phagocytes are innate cells and the lesson states the innate system generates no memory.",
+    "Phagocytosis that needs no opsonin explains the culture result, not the loss of serum binding.",
+    "Preformed generic receptors describe innate pattern recognition receptors, not the receptors of B lymphocytes."
+   ],
+   "concept": "exquisite specificity of adaptive receptors for one epitope",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 44 Overview of the Immune System, pp. 19 to 21",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-26",
+   "exam": "EX",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Killing of infected host cells",
+   "steps": [
+    "Note that the target is a host cell already carrying an intracellular agent, which antibody cannot reach",
+    "Select the adaptive effector cell that kills infected host cells"
+   ],
+   "stem": "A kitten has an intracellular pathogen replicating inside its own epithelial cells. Antibody in the serum is high, yet infected cells keep producing agent. The clinician explains that clearing those cells needs an adaptive effector that recognizes and kills host cells which are already infected. Which cell does that work?",
+   "options": [
+    "Cytotoxic T lymphocyte",
+    "Natural killer cell",
+    "Antibody secreting plasma cell",
+    "Neutrophil",
+    "Dendritic cell"
+   ],
+   "why": "The lesson lists cytotoxic T lymphocytes under adaptive cell mediated immunity as the cells that target and kill host cells infected with intracellular pathogens, as well as tumour cells. Antibody is described as targeting invaders while they are outside cells, which is why high serum antibody does not clear the infected epithelium.",
+   "wrong": [
+    "Natural killer cells also kill infected and tumour cells but belong to the innate system, not the adaptive effector arm described here.",
+    "Plasma cells are the effector B cells and make antibody, which works on invaders outside cells.",
+    "Neutrophils are innate phagocytes that engulf and kill microbes rather than killing the host's own infected cells.",
+    "Dendritic cells are innate sentinels that present antigen to T helper cells and do not kill infected cells."
+   ],
+   "concept": "cytotoxic T lymphocytes kill infected host cells",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 44 Overview of the Immune System, pp. 10, 11",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-27",
+   "exam": "EX",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Innate cell that kills tumour cells",
+   "steps": [
+    "Match the described function to the innate cell listed for it"
+   ],
+   "stem": "A lecture handout lists a cell that belongs to the innate immune system, needs no priming, and kills both host cells that are infected and host cells that have become tumour cells. Which cell is being described?",
+   "options": [
+    "Natural killer cell",
+    "Cytotoxic T lymphocyte",
+    "Macrophage",
+    "B lymphocyte",
+    "Plasma cell"
+   ],
+   "why": "The lesson lists natural killer cells among the main innate cells and gives their function as killing host infected cells and tumour cells. Innate cells respond within minutes to hours and need no priming, which fits the handout description.",
+   "wrong": [
+    "Cytotoxic T lymphocytes kill infected and tumour cells too, but they are adaptive cells that must be primed first.",
+    "Macrophages are innate sentinel, phagocytic and antigen presenting cells rather than killers of host cells.",
+    "B lymphocytes are adaptive cells whose function is to become plasma cells and make antibody.",
+    "Plasma cells are the effector B cells and secrete antibody, which targets invaders outside cells."
+   ],
+   "concept": "natural killer cell function",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 44 Overview of the Immune System, pp. 8, 9, 22",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-28",
+   "exam": "EX",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "topic": "Natural passive immunity in the newborn",
+   "steps": [
+    "Match the first feed of a newborn to the natural route of passive antibody transfer"
+   ],
+   "stem": "A beef producer calls about a newborn calf that will not stand to nurse within the first hours of life. You advise him to make sure the calf receives the dam's first milk promptly. Which immune protection are you securing for the calf?",
+   "options": [
+    "Colostral antibody from the dam",
+    "Active antibody made by the calf",
+    "Memory T cells from the dam",
+    "Complement proteins from the dam",
+    "Pattern recognition receptors from the dam"
+   ],
+   "why": "The lesson gives antibody in colostrum, made by the dam and acquired by the newborn, as the natural example of passive immunity, which is adaptive immunity developed in one animal and given to another. The transfer is of antibody, so the calf gains protection without having mounted a response of its own.",
+   "wrong": [
+    "Antibody made by the calf itself would be active immunity, which takes seven to ten days on first exposure.",
+    "Passive immunity is described as the transfer of antibody rather than of memory lymphocytes.",
+    "Complement proteins are innate molecules the calf has of its own and are not the point of the colostrum transfer.",
+    "Pattern recognition receptors are preformed receptors on the calf's own innate cells and are not transferable."
+   ],
+   "concept": "colostral antibody as natural passive immunity",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 44 Overview of the Immune System, pp. 32, 33",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-29",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Flea pupae and reinfestation",
+   "steps": [
+    "Note that adult fleas returned after a treatment that killed the adults in a house that stood empty",
+    "Identify the life stage that resists chemicals, stays dormant for long periods and emerges on cue"
+   ],
+   "stem": "A family treats all three dogs and sprays the carpets, then leaves for a five week holiday with the dogs boarded. Within two days of returning, adult fleas are again seen on the dogs and biting the children. No new animal entered the house while it stood empty. Which feature of the flea life cycle best explains this?",
+   "options": [
+    "Chemical resistant dormant pupae",
+    "Eggs cemented to the dogs' hairs",
+    "Larvae feeding on blood in the carpet",
+    "Adults surviving five weeks off a host",
+    "Adults jumping in from neighbouring houses"
+   ],
+   "why": "The lesson states that the pupa in its sticky silken cocoon is the most chemically resistant life stage and can remain dormant from eight days to two years, and that adults are stimulated to emerge by vibrations, carbon dioxide and temperature changes. A family and dogs walking back into a quiet house supply exactly those cues.",
+   "wrong": [
+    "Flea eggs are laid on the host but fall into the environment, and they hatch in two to six days rather than waiting five weeks.",
+    "Flea larvae feed on organic debris in carpets and bedding, not on blood.",
+    "Adult fleas can survive only about two weeks without a host, which is shorter than the empty period.",
+    "Immigration from neighbours is not needed to explain emergence, and the lesson attributes the sudden appearance to the resistant stage already present."
+   ],
+   "concept": "pupa as the chemically resistant dormant flea stage",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 7 Entomology, pp. 14, 15",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-30",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Alopecia pattern of flea allergy",
+   "steps": [
+    "Place the hair loss pattern on this cat against the pattern the lesson gives for each parasite",
+    "Match the distribution and the response to flea saliva to flea allergy dermatitis"
+   ],
+   "stem": "An indoor outdoor cat is itching so much that the owner hears her scratching at night. On examination the hair is thin and broken over the neck and down the back to the base of the tail, with small crusts; the face, ears and feet are spared, and no mites are found on tape impressions, skin scrapings or plucked hairs. Which condition best fits?",
+   "options": [
+    "Flea allergy dermatitis",
+    "Otodectic infestation",
+    "Sarcoptic infestation",
+    "Follicular demodicosis",
+    "Louse infestation of the coat"
+   ],
+   "why": "The lesson gives the cat pattern of flea allergy dermatitis as the neck and down the back to the tail base, and attributes the pruritus, inflammation and alopecia to an allergic reaction to flea saliva. Negative tape impressions and scrapings argue against the surface and burrowing mites.",
+   "wrong": [
+    "Otodectes resides on the skin surface including the ear canal, so signs centre on the ears rather than the dorsum.",
+    "Sarcoptes burrows in the stratum corneum and would be sought on superficial scraping, which was negative here.",
+    "Demodex lives in hair follicles and is found by deep scraping or plucked hairs, again negative in this cat.",
+    "Lice are visible to the naked eye on the coat and were not seen on examination or tape impression."
+   ],
+   "concept": "species specific alopecia distribution in flea allergy dermatitis",
+   "disc": "Parasitology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 7 Entomology, pp. 16, 25, 57 to 59, 61",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-31",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Paralysis from tick saliva",
+   "steps": [
+    "Note the ascending weakness with no fever and recovery after the engorged ticks were removed",
+    "Attribute the signs to neurotoxins in the saliva of certain ticks rather than to a transmitted pathogen"
+   ],
+   "stem": "A hunting dog becomes wobbly in the hind limbs after two days in dense woodland, and by the next morning cannot rise. He is bright, afebrile and eating. Three engorged ticks are found and removed, and the dog walks normally within 48 hours with no other treatment. Blood smear and tick borne disease testing are negative. What caused the signs?",
+   "options": [
+    "Neurotoxin in tick saliva",
+    "Anemia from tick feeding",
+    "A tick borne protozoal infection",
+    "A tick borne bacterial infection",
+    "Inflammation of the dermis at the bite sites"
+   ],
+   "why": "The lesson lists host paralysis from neurotoxins in the saliva of select ticks, naming Amblyomma, Ixodes and Dermacentor, among tick pathology. Recovery within two days of removing the ticks, with no fever and negative testing for transmitted agents, fits the salivary toxin rather than an infection.",
+   "wrong": [
+    "Anemia from heavy infestation causes weakness in small or young animals but would not resolve within 48 hours of removing three ticks.",
+    "A protozoal infection such as babesiosis would not clear without treatment and testing here was negative.",
+    "A bacterial tick borne infection such as borreliosis or anaplasmosis would likewise persist and was ruled out by testing.",
+    "Inflammation and infection within the dermis stay local to the bite sites and do not produce inability to rise."
+   ],
+   "concept": "tick salivary neurotoxin causing paralysis",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 7 Entomology, p. 51",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-32",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Limiting spread of skin mites",
+   "steps": [
+    "Note that fresh cases keep appearing in animals that share housing and handling equipment",
+    "Apply the slide route of mite spread to the measure that interrupts it"
+   ],
+   "stem": "A goat herd is treated for a surface living mite and improves, but three weeks later two newly purchased does and one previously clear yearling are itching and losing hair over the shoulders. The herd shares one pen, one set of clippers and the same bedding, and the owner grooms the show animals with a common brush. Which measure should you add first?",
+   "options": [
+    "Cleaning of shared bedding and tools",
+    "Shearing of all animals before treatment",
+    "Spraying of the pasture the herd grazes",
+    "Treatment of the farm dogs at the same time",
+    "Quarterly rotation of the drug group used"
+   ],
+   "why": "The lesson states that most skin mite infestations spread rapidly through direct physical contact with an infected animal or through contaminated bedding and grooming tools. Shared bedding, clippers and a common brush are the route still open in this herd, so cleaning them is the measure that closes it.",
+   "wrong": [
+    "Shearing may help a product reach the skin but it does not remove mites from the bedding and tools that keep reinfesting the herd.",
+    "Pasture spraying targets free living stages, and these mites are described as living on or in the skin of the host.",
+    "Mites are relatively host specific in the lesson, so treating the farm dogs does not address the goat cases.",
+    "Rotating drug groups addresses resistance, which is not what repeated contact with contaminated equipment explains."
+   ],
+   "concept": "mite spread by contact, bedding and grooming tools",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 7 Entomology, pp. 56, 60",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-33",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Collecting lice and nits for identification",
+   "steps": [
+    "Recognize that the parasite is on the hair and skin surface rather than burrowed or in follicles",
+    "Choose the collection method that captures both the cemented eggs and the adults for magnified identification"
+   ],
+   "stem": "In late January, housed beef cattle are rubbing on gates, with rough matted coats over the neck and jowl. On close inspection you see tiny pale oval objects firmly attached to hairs near the skin, and a few moving insects visible without magnification. You want to confirm the parasite and determine the genus. Which collection method fits best?",
+   "options": [
+    "Clear adhesive tape impression",
+    "Deep skin scraping to capillary bleeding",
+    "Plucking hairs and squeezing pustules",
+    "Centrifugal flotation of a fecal sample",
+    "Flea comb and a wet white paper towel"
+   ],
+   "why": "The lesson states that a clear adhesive tape impression can catch both nits and adults for magnified identification, alongside visual examination and fine toothed combing. The pale objects cemented to hairs near the skin are the operculated nits described for lice, which sit on the surface rather than in the skin.",
+   "wrong": [
+    "Deep scraping is reserved for mites in hair follicles and would not be needed for a parasite visible on the coat.",
+    "Plucking hairs and squeezing pustules is the method for follicular mites, not for insects cemented to the hair shaft.",
+    "Centrifugal flotation recovers parasite stages from feces and has no role in diagnosing an ectoparasite of the coat.",
+    "The wet paper towel method confirms flea dirt by its colour running brownish red and does not capture nits."
+   ],
+   "concept": "tape impression to collect nits and adult lice",
+   "disc": "Parasitology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Week 7 Entomology, pp. 20, 24, 25",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-34",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Confirming flea dirt",
+   "steps": [
+    "Apply the slide bedside method for deciding whether black specks in the coat are flea dirt"
+   ],
+   "stem": "An owner brings in a dog with black specks in the coat over the rump and insists the dog has no fleas. You comb some of the specks onto a surface at the examination table. Which simple step confirms that the specks are flea dirt?",
+   "options": [
+    "Wetting the specks on white paper",
+    "Mixing the specks in flotation solution",
+    "Staining the specks with methylene blue",
+    "Viewing the specks under oil immersion",
+    "Dissolving the specks in mineral oil on a slide"
+   ],
+   "why": "The lesson states that flea dirt is confirmed by placing the specks on a wet white paper towel and observing whether the colour runs brownish red when hydrated, which reflects the digested blood in flea feces. It lists this alongside identifying and speciating adult fleas on the host.",
+   "wrong": [
+    "Flotation solution is used to float parasite eggs and oocysts from feces, not to test debris from a coat.",
+    "Methylene blue is used in wet mounts to show the nuclei of motile protozoal trophozoites.",
+    "Oil immersion is for microscopic detail and is not needed for a colour change visible to the eye.",
+    "Mineral oil preparations are used to mount skin scrapings when looking for mites."
+   ],
+   "concept": "wet paper confirmation of flea dirt",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Week 7 Entomology, p. 17",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-35",
+   "exam": "EX",
+   "lec": "W7: Introduction to Entomology",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Six legged tick stage",
+   "steps": [],
+   "stem": "A sheep producer brings in tiny ticks collected from lambs after a day in brush. Under magnification each has three pairs of legs. Which tick stage is this?",
+   "options": [
+    "Larva",
+    "Nymph",
+    "Adult female",
+    "Adult male",
+    "Egg"
+   ],
+   "why": "The lesson states that tick larvae, also called seed ticks, are six legged, while nymphs and adults have eight legs. Three pairs of legs therefore identifies the larval stage.",
+   "wrong": [
+    "Nymphs are eight legged and larger than larvae, although they also lack a genital pore.",
+    "Adult females are eight legged, have a genital pore and a partial scutum that allows engorgement.",
+    "Adult males are eight legged and carry a complete scutum over the dorsal surface.",
+    "Eggs are laid in clusters in the environment and have no legs at all."
+   ],
+   "concept": "six legged tick larva (seed tick)",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 7 Entomology, pp. 48, 50",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-36",
+   "exam": "EX",
+   "lec": "W7: Ectoparasiticide Therapy",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Endectocide choice",
+   "steps": [
+    "Note that the calves carry both an internal parasite burden and an external infestation",
+    "Choose the group the lesson describes as potent endectocides, active against both"
+   ],
+   "stem": "A group of weaned calves is losing condition. Fecal testing shows a heavy gastrointestinal nematode burden, and on handling you find lice along the topline of most of the group. The owner wants to treat both problems with one product and the calves are not yet near slaughter. Which group of drugs does the lesson support here?",
+   "options": [
+    "Macrocyclic lactones",
+    "Isoxazolines",
+    "Neonicotinoids",
+    "Pyrethroid ear tags",
+    "Insect growth regulators"
+   ],
+   "why": "The lesson states that macrocyclic lactones are potent endectocides, acting as both anthelmintics and ectoparasiticides, and lists mites, lice, flies and ticks in different species among their targets. That dual activity is what lets one product address the nematode burden and the lice in these calves.",
+   "wrong": [
+    "Isoxazolines are insecticidal and acaricidal only, so they would leave the gastrointestinal nematodes untreated.",
+    "Neonicotinoids in the lesson are flea products for dogs and cats and have no anthelmintic activity.",
+    "Pyrethroid ear tags are listed for flies, lice and ticks in cattle but do nothing for internal parasites.",
+    "Insect growth regulators inhibit chitin synthesis or act as juvenile hormone agents in insects and have no anthelmintic effect."
+   ],
+   "concept": "macrocyclic lactones as endectocides for mixed burdens",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "General Aspects of Ectoparasiticide Therapy, pp. 17, 19, 20",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-37",
+   "exam": "EX",
+   "lec": "W7: Ectoparasiticide Therapy",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Mechanisms of ectoparasiticide resistance",
+   "steps": [
+    "Match a described change in the parasite population to one of the listed resistance mechanisms"
+   ],
+   "stem": "A research group reports that fleas from a treated kennel break down a topical compound far faster than fleas from an untreated colony, so less active drug remains in the insect. Which mechanism of resistance does this describe?",
+   "options": [
+    "Metabolic resistance",
+    "Cuticular thickening",
+    "Binding site change",
+    "Behavioural avoidance",
+    "Reduced egg production"
+   ],
+   "why": "The lesson lists five mechanisms of resistance to ectoparasiticides, one of which is metabolic resistance, the breakdown of the ectoparasiticide. Faster destruction of the compound inside the insect is that mechanism rather than a change in uptake or in the target.",
+   "wrong": [
+    "Cuticular thickening reduces uptake of the drug into the insect rather than destroying drug already inside it.",
+    "A binding site change leaves the drug intact but stops it acting at its target.",
+    "Behavioural avoidance means the insect avoids contact with the compound in the first place.",
+    "Reduced egg production is not one of the listed resistance mechanisms in the lesson."
+   ],
+   "concept": "metabolic resistance among the five resistance mechanisms",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "General Aspects of Ectoparasiticide Therapy, p. 23",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-38",
+   "exam": "EX",
+   "lec": "W7: Ectoparasiticide Therapy",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Pyrethroids in a lactating bitch",
+   "steps": [
+    "Apply the lesson restriction on pyrethroid use in a nursing dam"
+   ],
+   "stem": "A bitch nursing a litter of four week old puppies has fleas, and the owner has a permethrin spot on product at home that she has used on her other dogs. What should you advise about this product for this patient?",
+   "options": [
+    "Avoid it in a lactating bitch",
+    "Use it at half the usual volume",
+    "Apply it only along the tail base",
+    "Use it after bathing the bitch",
+    "Use it only once the puppies are weaned at six weeks"
+   ],
+   "why": "The pyrethroid slide states that these drugs are safe in most animals but are not to be used in lactating bitches. The lesson therefore directs you away from this product while she is nursing, rather than toward a modified way of applying it.",
+   "wrong": [
+    "Reducing the volume is not the stated precaution, and no dose adjustment is given for a lactating bitch.",
+    "Changing the application site does not remove the restriction on use during lactation.",
+    "Bathing before application changes absorption conditions but not the lactation restriction.",
+    "Setting a weaning date is not what the lesson states, and it leaves the current infestation untreated."
+   ],
+   "concept": "pyrethroid restriction during lactation",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "General Aspects of Ectoparasiticide Therapy, p. 19",
+   "flags": []
+  },
+  {
+   "id": "EX-W07-39",
+   "exam": "EX",
+   "lec": "W7: Introduction to Helminths Lab (secondary source, Fall 2024 manual)",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Taeniid eggs on fecal examination",
+   "steps": [
+    "Recognize that the egg described is shared by a whole group, so species cannot be named from it",
+    "Choose the further material that the manual says carries the differentiating features"
+   ],
+   "stem": "A fecal flotation from a farm dog shows round eggs with a striated shell surrounding an embryo bearing six hooks. The owner wants to know exactly which tapeworm his dog has, since he also keeps sheep. You explain that this egg appearance is shared across a group of species. What should you examine next to narrow the diagnosis?",
+   "options": [
+    "Gravid proglottid morphology",
+    "A second flotation in 24 hours",
+    "A fecal sedimentation preparation",
+    "A stained blood smear from the dog",
+    "An iodine wet mount of the same sample"
+   ],
+   "why": "The manual states that the striated shell with a six hooked onchosphere is shared by all Taenia and Echinococcus species, so such a finding should only be reported as a taeniid egg. It adds that proglottid morphology and host species then become more important in the differential diagnosis, which is why gross examination of fresh stool for proglottids is the next step.",
+   "wrong": [
+    "Repeating the flotation gives the same non specific egg appearance and adds nothing to species identification.",
+    "Sedimentation is the method of choice for fluke eggs, which do not float well, and this is a tapeworm egg.",
+    "A blood smear is used for blood borne parasites and does not identify an intestinal tapeworm.",
+    "An iodine wet mount improves contrast for protozoal cysts rather than differentiating tapeworm species."
+   ],
+   "concept": "taeniid egg cannot be speciated, proglottids needed",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Introduction to Helminth lab manual, pp. 5, 6",
+   "flags": [
+    "Lab manual is dated Fall 2024, a secondary source; used only where consistent with the lectures."
+   ]
+  },
+  {
+   "id": "EX-W07-40",
+   "exam": "EX",
+   "lec": "W7: Protozoa and Ectoparasite Lab (folds into Entomology)",
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Wet mount stain choice for cysts",
+   "steps": [],
+   "stem": "A formed fecal sample from a kitten is being examined for protozoal cysts on a wet mount. Which preparation does the lab manual recommend for examining amoeba and flagellate cysts?",
+   "options": [
+    "An iodine wet mount",
+    "A buffered methylene blue mount",
+    "A plain saline mount with no additive",
+    "A modified Ziehl Neelsen stained smear",
+    "A trichrome stained permanent smear"
+   ],
+   "why": "The manual states that an iodine wet mount is used to examine amoeba and flagellate cysts, with cytoplasm staining yellow to light brown and nuclei dark brown. Formed feces is also the consistency the manual pairs with cysts rather than trophozoites.",
+   "wrong": [
+    "Buffered methylene blue is used for motile trophozoites, and the manual notes that cysts do not stain with it.",
+    "Saline alone can show both stages but gives less contrast for resistant cyst stages than iodine does.",
+    "Modified Ziehl Neelsen is listed among permanent stains for prepared slides, not for a bedside wet mount.",
+    "Trichrome is likewise a permanent stain used for stained smears and record keeping."
+   ],
+   "concept": "iodine wet mount for protozoal cysts",
+   "disc": "Parasitology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Protozoa and Ectoparasite lab manual, pp. 2, 3",
+   "flags": []
+  }
+ ]
+}

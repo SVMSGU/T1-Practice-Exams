@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 2 Systems 1 VF: Set 2 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 2 Systems 1 VF: Set 2</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w2s2", "title": "Week 2 Systems 1 VF: Set 2", "other": "week-2-set-1.html", "otherLabel": "Try Set 1 for Week 2"};
+var QS = [{"lec": "Reproductive and Musculoskeletal Systems", "stem": "A 2-year-old sow was weaned from her litter 4 days ago. Today she stands still when the boar is nearby and accepts firm pressure on her back. Ultrasound shows several large ovarian follicles and no corpus luteum. A rapid rise in which hormone produced by these follicles best explains her behavior and her expected ovulation?", "options": ["Progesterone", "Testosterone", "Luteinizing hormone", "Follicle stimulating hormone", "Estrogen"], "correct": 4, "why": "Standing still for the boar shows she is receptive to mating, which the slides define as estrus. The slides state that ovarian follicles produce estrogen and that a fast increase in estrogen concentration eventually induces heat behavior and ovulation. Large follicles with no corpus luteum fit this stage. Testosterone made by theca cells is only the precursor that granulosa cells convert to estrogen.", "wrong": {"0": "Progesterone is a major female steroid, so it is a natural alternative. It is made by lutein cells of the corpus luteum after ovulation, and no corpus luteum is present.", "1": "Theca cells in the follicle do make testosterone, which makes this a close neighbor. That testosterone diffuses into granulosa cells to be converted to estrogen, and the slides credit estrogen with heat and ovulation.", "2": "LH is needed for follicular estrogen production because it stimulates the theca cells. It is a pituitary hormone, not a follicular product, and the slides name estrogen as the inducer of heat behavior.", "3": "FSH stimulates granulosa cells to convert testosterone to estrogen, so it acts upstream. It comes from the pituitary rather than the follicles, and the behavior change is attributed to estrogen."}}, {"lec": "Lesson 10 Nervous System", "stem": "A 7-year-old llama needs epidural analgesia before a standing procedure on the tail and perineum. The veterinarian advances the needle into the vertebral canal at the chosen site. Where should the local anesthetic be deposited relative to the meninges?", "options": ["Beneath the arachnoid membrane", "Outside the dura mater", "Within the subarachnoid space", "Inside the central canal", "Within a lateral ventricle"], "correct": 1, "why": "The slides define the epidural space as lying between the periosteum and the dura mater and state that it is used for epidural analgesia. The spinal dura mater is not attached to the bone, leaving this space filled with loose connective tissue and fat. The anesthetic is therefore deposited outside the dura mater, not within the CSF-filled spaces deeper to it.", "wrong": {"0": "Deeper meningeal layers lie along the needle path, which makes this tempting. Beneath the arachnoid is CSF-filled space inside the dura, not the epidural space described on the slides.", "2": "The subarachnoid space is a real space within the vertebral canal and is filled with CSF. It lies inside the dura, while the epidural space lies outside it between dura and periosteum.", "3": "The central canal contains CSF and connects with the ventricles. It is inside the spinal cord itself, which an epidural injection must not enter.", "4": "The lateral ventricles contain CSF and choroid plexuses. They are cavities inside the brain, far from a vertebral canal injection."}}, {"lec": "Homeostasis", "stem": "A 3-year-old mixed-breed dog is hit by a car and arrives with a deep thigh wound that has bled heavily. Heart rate is 180 bpm and arterial pressure is low. After the bleeding is controlled, arterial pressure stays low for several minutes while heart rate remains high. What is the most direct cause of the fall in arterial pressure?", "options": ["Increased heart rate", "Peripheral vasoconstriction", "Baroreceptor activation", "Reduced cardiac output", "Increased contractility"], "correct": 3, "why": "The slides state that after hemorrhage cardiac output decreases because of blood loss, and arterial pressure can drop to dangerous levels. Cardiac output equals heart rate times stroke volume, so output can fall with the loss of circulating blood even while heart rate is high. The high heart rate is the baroreceptor reflex compensating, not the cause of the drop. This is the circulatory shock scenario in which vital tissues are poorly perfused.", "wrong": {"0": "Heart rate is clearly abnormal, so it is tempting to blame it. A higher heart rate raises cardiac output (CO = HR x SV), and on the slides it is part of the sympathetic compensation that pushes pressure back up.", "1": "Vasoconstriction is part of the response to hemorrhage, so it is familiar in this setting. On the slides it helps normalize arterial pressure, so it opposes rather than causes the fall.", "2": "Baroreceptors in the aorta and carotid arteries are involved, which makes this a close neighbor. They sense the drop in pressure and trigger compensation; they do not produce the drop.", "4": "Contractility does change after hemorrhage, so this is plausible. The slides describe sympathetic signals increasing contractility as compensation, which supports pressure rather than lowering it."}}, {"lec": "Blood and Cardiovascular-Respiratory Systems", "stem": "A 5-year-old beef bull has poor exercise tolerance and a heart murmur. Echocardiography shows a large irregular mass on the valve that blood crosses as it enters the ventricle that pumps blood into the pulmonary artery. The valve that blood crosses when leaving that ventricle looks normal. Which valve carries the mass?", "options": ["Pulmonary valve", "Bicuspid valve", "Aortic valve", "Semilunar valve", "Tricuspid valve"], "correct": 4, "why": "The ventricle that pumps blood into the pulmonary artery is the right ventricle, which serves the pulmonary circuit. The slides describe the heart valves as inlet and outlet valves for the ventricles: the right ventricle's inlet is the tricuspid (atrioventricular) valve and its outlet is the pulmonary (semilunar) valve. The mass is on the inlet valve, so it is the tricuspid valve. The slides also note that the heart valves are pressure operated.", "wrong": {"0": "This valve belongs to the same ventricle, so it is the closest neighbor. It is the outlet valve of the right ventricle, and the stem says the outlet valve looks normal.", "1": "The bicuspid is an atrioventricular inlet valve like the tricuspid, which makes it tempting. It is the inlet of the left ventricle, which pumps into the aorta rather than the pulmonary artery.", "2": "The aortic valve is a semilunar outlet valve. It guards the exit of the left ventricle into the systemic circuit, not the entrance to the right ventricle.", "3": "Semilunar names a valve type, which could seem to fit any heart valve. On the slides the semilunar valves are the outlet valves (pulmonary and aortic), whereas this lesion is on an inlet valve."}}, {"lec": "Lesson 5 Body Regions, Planes, and Directional Terms", "stem": "A 3-year-old ewe is lame on the left hindlimb. On the lateral claw, an ulcer is located on the outer wall, the surface facing away from the space between the two claws. Which term describes the position of the ulcer on this claw?", "options": ["Axial", "Medial", "Plantar", "Abaxial", "Solar"], "correct": 3, "why": "The slides define axial as toward the main axis of the limb and abaxial as away from it, and note that these terms are used mainly for limbs and related structures. On a pair of claws, the surfaces facing the interdigital space face the limb's axis, so the outer wall is abaxial. The slide figure labels the outer surfaces of the digits abaxial in the same way.", "wrong": {"0": "Axial is the paired term used for the same digits. It refers to the surfaces facing toward the main axis, the interdigital side, opposite to this lesion.", "1": "Medial means toward the median plane, a valid direction on a limb. The ulcer is on the outer wall of the lateral claw, which faces away from the median plane.", "2": "Plantar is a correct hindlimb term, so it is tempting for a hind claw. It describes the sole side of the hindfoot, not the outer wall.", "4": "Solar is the hoof and digit term for the ground surface. This lesion is on the wall, not the sole."}}, {"lec": "Reproductive and Musculoskeletal Systems", "stem": "A 10-year-old Quarter Horse mare is 4 weeks pregnant after a previous early pregnancy loss. The veterinarian wants a hormone whose receptors lie inside the target cells, that keeps the uterine glands secreting, and that readies the uterus to carry the pregnancy. Which hormone fits these requirements?", "options": ["Estrogen", "Progesterone", "Testosterone", "Insulin", "Glucagon"], "correct": 1, "why": "A hormone that acts on intracellular receptors to trigger gene transcription is a lipophilic steroid, as the slides describe for sexual steroid hormones. Among the steroids, progesterone maintains the secretory activity of the endometrial glands, decreases uterine tone, increases cervix tone and prepares the uterus for pregnancy. Estrogen and testosterone share the steroid mechanism but have different effects. Insulin and glucagon are peptide hormones that bind membrane receptors.", "wrong": {"0": "Estrogen is a lipophilic steroid with intracellular receptors, so it meets the first requirement. Its effects on the slides are inducing heat behavior and ovulation, not maintaining the endometrium and quieting the uterus.", "2": "Testosterone is also a cholesterol-derived steroid acting on intracellular receptors. Its effects are male sex characteristics, libido and a powerful anabolic effect, none of which supports pregnancy.", "3": "Insulin is a familiar injectable hormone, which makes it a plausible drug choice. The slides class it as a peptide or protein hormone, and water-soluble hormones bind receptors on the plasma membrane because they cannot cross the bilayer.", "4": "Glucagon is another hormone named on the slides, so it can seem reasonable. It is also a peptide hormone acting at the membrane, and it has no stated reproductive role."}}, {"lec": "Lesson 5 Body Regions, Planes, and Directional Terms", "stem": "A female cat has a bite wound that spans the area around the anus and the genital opening after a fight. Which body region contains this wound?", "options": ["Perineum", "Inguinal region", "Pubic region", "Paralumbar fossa", "Flank"], "correct": 0, "why": "The slides define the perineum as the area around the anus and genital organs. It is divided into the anal triangle, formed by the anus and associated structures, and the urogenital triangle, formed by the genital organs and associated structures. A wound spanning the anus and genital opening is therefore in the perineum.", "wrong": {"1": "The inguinal regions are listed with the caudal abdominal region of the trunk. They are divisions of the abdominal wall, not the area around the anus and genitalia.", "2": "The pubic region is also part of the caudal abdominal region, which makes it sound close to the genitals. It is an abdominal wall division, whereas the area around the anus and genital organs is the perineum.", "3": "The paralumbar fossa is a named surgical region on the slides. It is used for large animal flank approaches and is not around the anus.", "4": "The flank is a common incision site on the slides for several species. It is on the side of the abdomen, not around the anus and genital opening."}}, {"lec": "Blood and Cardiovascular-Respiratory Systems", "stem": "A 4-year-old dairy goat has a hot, swollen udder half and a fever. Romanowsky-stained milk and blood smears show many granulocytes with fine, pale granules that barely take up the blue dye, alongside a few cells with intensely orange granules. Many of the pale-granuled cells contain engulfed bacteria. Which leukocyte predominates in these smears?", "options": ["Eosinophil", "Neutrophil", "Basophil", "Monocyte", "Lymphocyte"], "correct": 1, "why": "Fine, pale granules with only weak affinity for azure (blue) complexes identify neutrophils, using the human prototype the slides apply to granulocyte classification. The slides add that neutrophil granules contain lysozymes and that neutrophils are phagocytic cells, which fits the engulfed bacteria in an infected udder. Eosinophils (intensely orange granules) and basophils (deep purple granules) are excluded by granule color.", "wrong": {"0": "Eosinophils are granulocytes, so granular cytoplasm makes them a near neighbor. Their granules stain intensely orange from strong eosin binding, and their slide role is helminth and allergic responses rather than engulfing bacteria.", "2": "Basophils are granulocytes involved in inflammatory responses, which fits an inflamed udder. Their granules are deep purple because of strong azure affinity, the opposite of the weak affinity described here.", "3": "Monocytes are phagocytic and become macrophages in tissues, which makes them tempting when bacteria are engulfed. They are mononuclear cells, usually the largest leukocytes, and are not granulocytes.", "4": "Lymphocytes are major defense cells, and B lymphocytes give rise to antibody-producing plasma cells. They are mononuclear cells with a small rim of light blue cytoplasm, not granulocytes with pink granules."}}, {"lec": "X-Ray Physics and Safety", "stem": "A sedated dog needs thoracic radiographs, and two staff must stay in the room. Available technicians include one who is 3 months pregnant, one recent graduate, one already wearing lead gloves, one wearing a dosimetry badge and the most senior. Which technician should be kept out of the room during the exposures?", "options": ["Recent graduate", "Gloved technician", "Pregnant technician", "Badge-wearing technician", "Senior technician"], "correct": 2, "why": "The slides list tissue sensitivity to radiation and identify the fetus as the most sensitive. A pregnant technician therefore should not be assigned to stay in the room during exposures. Time, distance and shielding reduce exposure for the others, but PPE only protects from scatter and cannot remove the risk to the most sensitive tissue.", "wrong": {"0": "Inexperience may seem like a safety concern. Experience does not change tissue sensitivity, and the slides identify the fetus as most at risk.", "1": "Lead gloves might suggest this person handles the patient closest to the beam. The gloves absorb scatter, and wearing them does not make this technician more radiosensitive.", "3": "A dosimetry badge might imply high past exposure. On the slides the badge is a monitoring tool and does not mark anyone as more sensitive.", "4": "Accumulated career exposure is a reasonable worry. The slides still single out the fetus as the most sensitive tissue, so the pregnant technician is the priority."}}, {"lec": "Lesson 10 Nervous System", "stem": "A 6-year-old German Shepherd has an air-gun pellet lodged beside the spinal cord at one segment, and imaging shows the cord itself is not compressed. The muscles supplied by that segment cannot be moved voluntarily and are wasting. Skin sensation over the same segment is normal, and the dog reacts to pinching there. Which structure is most likely damaged?", "options": ["Ventral root", "Dorsal root", "Dorsal horn", "Dorsal columns", "Intermediate zone"], "correct": 0, "why": "The dog has lost motor output to the muscles of one segment while sensation from that segment is intact, so the efferent pathway is damaged and the afferent pathway is spared. The slides state that the ventral root carries motor (efferent) information away from the cord, while the dorsal root brings sensory (afferent) information in. Because the cord itself is not compressed, the lesion lies on the ventral root beside it.", "wrong": {"1": "The dorsal root is the other branch attaching the spinal nerve to the cord, so it is the closest neighbor. It carries incoming sensory information, and this dog's sensation is normal.", "2": "The dorsal horn receives afferent input from the dorsal roots. It lies inside the cord, which is not compressed, and damage there would affect sensation rather than motor output.", "3": "White matter columns carry information to and from the brain, so a tract lesion is tempting. The dorsal columns carry only ascending sensory information and lie inside the uncompressed cord.", "4": "Cells of the intermediate zone shape efferent output through the ventral horn, so a lesion there could affect movement. It is gray matter inside the cord, which imaging shows is not compressed."}}, {"lec": "Blood and Cardiovascular-Respiratory Systems", "stem": "A student examines a stained cross-section from a turkey's leg containing two vessels side by side. Vessel A has a thick muscular wall and a small round lumen. Vessel B has a thin wall, a wide lumen and a valve flap. Which vessel type is vessel A?", "options": ["Vein", "Capillary", "Artery", "Lymphatic vessel", "Portal vessel"], "correct": 2, "why": "The slides state that arteries have much thicker walls than veins because of the higher pressure of the blood flowing through them, and smaller lumens that help maintain blood pressure. Vessel A's thick wall and small lumen match an artery. Vessel B, with a thin wall, wide lumen and a valve, matches a limb vein.", "wrong": {"0": "Veins share the same general wall features as arteries, so they can look similar. Veins have thinner walls and larger lumens, which describes vessel B, not vessel A.", "1": "Capillaries are where molecules and ions are exchanged by diffusion, so they are in every tissue section. They are exchange vessels, not vessels with a thick muscular wall.", "3": "Lymphatic vessels run alongside blood vessels in dissected specimens. The thick-wall, small-lumen pattern on the slides belongs to arteries carrying blood at high pressure.", "4": "A portal system is two capillary beds joined in series, so portal vessels are a real category. The term describes a circulation arrangement, and nothing in this limb section indicates one."}}, {"lec": "Hormones, GI and Renal Systems", "stem": "A 4-year-old Border Collie has had a bone lodged in the mid esophagus for 2 days, completely blocking it on radiographs. When offered food, the dog chews and swallows eagerly, and gastric fluid sampled through a tube at that moment shows a rise in acid secretion. Which part of the digestive process explains this rise?", "options": ["Gastric phase", "Intestinal phase", "Luminal digestion", "Cephalic phase", "Brush border digestion"], "correct": 3, "why": "The obstruction means no food is reaching the stomach, so the gastric and intestinal phases, which respond to food in the stomach and chyme in the duodenum, cannot explain the secretion. The slides describe the cephalic phase as including chewing and swallowing, with cephalic gastric secretion occurring before food enters the stomach because of neurological signals. The rise in acid while the dog chews and swallows therefore reflects the cephalic phase.", "wrong": {"0": "The secretion is gastric acid, so the gastric phase is a natural guess. On the slides that phase is a period in which swallowed food activates gastric activity in the stomach, and no food is getting there.", "1": "The intestinal phase also regulates gastric activity. It occurs in the duodenum in response to arriving chyme and moderates gastric activity, and no chyme is reaching the duodenum.", "2": "Luminal digestion involves gastric juice, which links it to acid. It is the enzymatic breakdown of nutrients by gastric and pancreatic juices in the lumen, not the trigger for secretion before food arrives.", "4": "Brush border digestion is a real step in monogastric digestion. It occurs at the enterocytes of the small intestine, which food cannot reach in this dog."}}, {"lec": "Reproductive and Musculoskeletal Systems", "stem": "A 5-year-old Jersey cow calved yesterday. This morning she is weak and trembling, has difficulty standing, and her rumen contractions are much slower than normal. Heart rate is normal and she is still eating a little. Which single measurement best targets a cause shared by her limb weakness and her slow rumen?", "options": ["Blood calcium", "Blood glucose", "Plasma osmolality", "Blood pH", "Plasma albumin"], "correct": 0, "why": "Weakness and trembling involve skeletal muscle, while slow rumen contractions involve the smooth muscle that the slides place in the wall of the gastrointestinal tract. The slides state that in all muscle types calcium is essential for contraction, so a single calcium deficit can impair both. Measuring blood calcium therefore targets the shared cause. Calcium concentration is also one of the critical variables homeostasis keeps within a normal range.", "wrong": {"1": "Glucose is a critical homeostatic variable and energy source, so it is a reasonable screen in a weak cow. The slides do not identify glucose as the factor that triggers contraction in every muscle type.", "2": "Osmolality is another critical variable on the homeostasis slides. It reflects water balance and does not explain a shared failure of skeletal and smooth muscle contraction.", "3": "pH is a critical variable, and disturbances can make animals weak. The slides name calcium, not pH, as essential for contraction in all muscle types.", "4": "Albumin maintains colloid osmotic pressure, and low albumin causes edema. It has no stated role in triggering muscle contraction."}}, {"lec": "X-Ray Physics and Safety", "stem": "A cat's thorax is being radiographed. The light beam shows the x-ray field extending well beyond the cat onto the table and toward the gloved handler standing beside it. Which adjustment to the machine reduces scatter radiation before the exposure is made?", "options": ["Higher kVp", "Longer exposure time", "Higher mA", "Shorter source-image distance", "Tighter collimation"], "correct": 4, "why": "The collimator limits the size and shape of the x-ray field, and the slides list collimation under scatter reduction. Restricting the field to the area of interest stops the beam from spreading over the table toward the handler. This complements PPE, which only protects from scatter, and the rule of no body parts in the primary beam.", "wrong": {"0": "kVp is a main exposure factor, so changing it seems a natural adjustment. On the slides kVp controls x-ray energy, penetration and contrast, not the size of the field.", "1": "Time is one of the TDS safety principles, which makes this tempting. A longer exposure raises mAs and the time staff are exposed, the opposite of what is wanted.", "2": "mA is a technique factor the operator can change. Raising it increases the quantity of electrons and image density, not the restriction of the field.", "3": "Distance appears on both the technique and safety slides, so changing it is plausible. Moving the source toward the image does not restrict the field, and the slides give a standard SID of 100 cm."}}, {"lec": "Hormones, GI and Renal Systems", "stem": "A 12-year-old Arabian gelding developed firm, painful hindquarter muscles during a long endurance ride. The next day his urine output is low and his urine tests positive for myoglobin. Arterial pressure is normal, the bladder is small on rectal palpation, and serum creatinine, normal 1 month ago, is now increased. How is this horse's condition best classified?", "options": ["Pre-renal AKI", "Post-renal AKI", "Renal AKI", "Chronic kidney disease", "Normal urine adjustment"], "correct": 2, "why": "Creatinine that was normal a month ago and is now increased, with low urine output, indicates acute kidney injury rather than chronic kidney disease. The slides divide AKI into pre-renal (hypotension, heart failure), renal (NSAID toxicity and myoglobinuria) and post-renal (lower urinary tract obstruction). This horse has myoglobin in the urine after muscle damage, normal arterial pressure and a small bladder, which places the injury in the renal category.", "wrong": {"0": "A long ride could lower blood pressure, and low urine output occurs in every category, so pre-renal is tempting. Arterial pressure is normal here, and the slides list myoglobinuria under the renal category.", "1": "Low urine output could suggest a blockage downstream. Post-renal injury on the slides is due to lower urinary tract obstruction, and this horse's bladder is small rather than full.", "3": "Raised creatinine is also seen in CKD, which makes this a near neighbor. Creatinine was normal 1 month earlier, so the change is acute, not chronic.", "4": "The slides state that the kidneys adjust urine volume to meet actual requirements, so low output after a long ride could seem appropriate. Rising creatinine and myoglobin in the urine show injury, not a normal adjustment."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-01-22";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

@@ -1,0 +1,1213 @@
+{
+ "week": 15,
+ "lectures": [
+  {
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "file": "Lesson 89 Mechanic of Ventilation-1.pdf",
+   "outcomes": [
+    "Explain the mechanics of inspiration and expiration.",
+    "Define compliance and elastance.",
+    "Explain the relation of the following pressures: atmospheric, intrapulmonary and intrapleural.",
+    "Analyze why the lungs do not collapse in the thorax.",
+    "Define pneumothorax.",
+    "Explain the interaction of surface tension and surfactant.",
+    "Describe the hysteresis loop or dynamic compliance, including respiratory work.",
+    "Define the following terms: spirometer, spirogram, total lung capacity, tidal volume, inspiratory reserve volume, expiratory reserve volume, residual volume, functional residual volume, and vital capacity.",
+    "Define dead space.",
+    "Contrast the definitions of the anatomic and the physiologic dead space."
+   ]
+  },
+  {
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "file": "CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf",
+   "outcomes": [
+    "Recognize the composition of the main gases in the atmosphere.",
+    "Explain the role of the partial pressure of water vapor in the respiratory tract.",
+    "List the normal partial pressure of oxygen and carbon dioxide in the atmosphere and alveolar air.",
+    "Analyze the normal partial alveolar oxygen and carbon dioxide pressure according to the alveolar ventilation.",
+    "Identify the normal partial pressures of oxygen and carbon dioxide in the arterial and venous blood.",
+    "Describe the lungs' ventilation/perfusion (V/Q) ratios during ventilation and perfusion failures incorporating clinical examples."
+   ]
+  },
+  {
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "file": "CVR in class Lesson 91 Transport of Gases Week 15.pdf",
+   "outcomes": [
+    "Define the term oxygen capacity.",
+    "Determine which factors cause the sigmoid shape of the oxygen-hemoglobin dissociation curve.",
+    "Explain the advantages of the sigmoid shape of the oxygen-hemoglobin dissociation curve.",
+    "Analyze the conditions that shift the oxygen-hemoglobin dissociation curve to the right and to the left.",
+    "Describe the transport of carbon dioxide from tissue cells to the alveoli.",
+    "Describe the chemical reaction for the formation of bicarbonate and the importance of carbonic anhydrase.",
+    "Explain the role of chloride in forming and binding hydrogen ions in the erythrocyte.",
+    "Explain the importance of the carbamino binding of hydrogen ions in the erythrocyte.",
+    "Describe the transport mechanism of carbon dioxide in blood.",
+    "Define the Bohr effect, Haldane effect, and Hamburger Shift.",
+    "Introduce biological and clinically relevant examples about the transport of gases."
+   ]
+  },
+  {
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "file": "CVR in class Lesson 92 Regulation of the Respiratory function Week 15 F26.pdf",
+   "outcomes": [
+    "Locate the respiratory center in the brain.",
+    "Describe the functions of the inspiratory and expiratory groups of neurons and the pneumatic center, including the Pre-Botzinger complex.",
+    "Define an inspiratory ramp and a switch-off point.",
+    "Describe the Hering-Breuer inflation reflex.",
+    "Explain the chemical control of respiration: central and peripheral chemoreceptors.",
+    "Justify the advantage of the cerebrospinal fluid compared to blood plasma in regulating the blood partial pressure of carbon dioxide.",
+    "Integrative examples: acid/base balance and hypoxemia."
+   ]
+  },
+  {
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "file": "Lesson 93 Thoracic Imaging Basics.pdf",
+   "outcomes": [
+    "Demonstrate an understanding of radiographic technique relevant to the small animal thorax.",
+    "List and identify the standard radiographic views of the thorax in dogs and cats.",
+    "Identify and interpret the normal and comparative radiographic anatomy of the thorax in dogs and cats."
+   ]
+  },
+  {
+   "lec": "W15: CBL The Coughing Dog",
+   "file": "CBL_Coughing Dog T1_In Class Session.pdf",
+   "outcomes": [
+    "Apply your knowledge of respiratory anatomy to clinical and radiographic findings.",
+    "Create a problem list based on presenting complaint, history, and clinical exam.",
+    "Describe 2 methods of creating differential diagnosis lists: by anatomic location and by VITAMIN-D scheme.",
+    "Describe the purpose of differential diagnosis lists.",
+    "Identify reliable veterinary information resources for veterinarians and reliable resources for clients.",
+    "Identify the levels of prognosis."
+   ]
+  },
+  {
+   "lec": "W15: Lab 18 Lower Respiratory Tract",
+   "file": "System 1 Week 15 Lab 18 InClass Lab List.pdf; Lab 18 monitor slides.pdf",
+   "outcomes": [
+    "Identify the clinically relevant anatomical features of the lower airways (lab)."
+   ]
+  },
+  {
+   "lec": "W15: Lab 19 Imaging of the Thorax",
+   "file": "VM 510_CVR_lab 19 pre and in -class instructions.pdf",
+   "outcomes": [
+    "Identifying the positive Roentgen signs on thoracic radiographs."
+   ]
+  }
+ ],
+ "module": [
+  {
+   "id": "M3-W15-01",
+   "exam": "M",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "The wound opens the pleural space to the outside air (open pneumothorax).",
+    "With air in the pleural space, intrapleural pressure is no longer subatmospheric, so transpulmonary pressure (alveolar minus intrapleural) falls to zero and the lung recoils."
+   ],
+   "stem": "A 9-year-old Warmblood gelding is found after running through a wire fence, with a deep wound over the right 10th intercostal space. Air is heard moving in and out of the wound with each breath. Over the next hour his breathing becomes rapid and shallow, and lung sounds on the right are quiet. Which finding best explains the loss of right lung expansion?",
+   "options": [
+    "Zero transpulmonary pressure",
+    "More negative intrapleural pressure",
+    "Subatmospheric alveolar pressure",
+    "Slightly positive alveolar pressure",
+    "Positive transpulmonary pressure"
+   ],
+   "why": "Air entering through the chest wall wound is pneumothorax, air between the lung and chest wall. The slides state that in pneumothorax the transpulmonary pressure turns zero, and since transpulmonary pressure is what holds the lungs open, the elastic lung collapses.",
+   "wrong": [
+    "A more negative intrapleural pressure would widen the transpulmonary gradient and hold the lung open, the opposite of what air entering the pleural space does.",
+    "Alveolar pressure falls below atmospheric during every normal inspiration to draw air in, so it does not explain collapse.",
+    "Alveolar pressure is slightly positive during every normal expiration to push air out, so it is a normal phase of the cycle, not a cause of collapse.",
+    "A positive transpulmonary pressure is the normal state that keeps the lungs inflated in a closed thorax, which this horse has lost."
+   ],
+   "concept": "pneumothorax abolishes transpulmonary pressure",
+   "disc": "Respiratory",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 Mechanic of Ventilation-1.pdf p10, p11, p16",
+   "flags": [
+    "Quiet lung sounds on the affected side is an outside, non-deciding detail."
+   ]
+  },
+  {
+   "id": "M3-W15-02",
+   "exam": "M",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Collapse of small alveoli while larger ones stay inflated is radius-dependent collapse from unopposed surface tension (Laplace, pressure = 2T/r).",
+    "Surfactant is produced late in gestation, so a foal born 4 weeks early lacks it; no pleural air and no alveolar fluid exclude pneumothorax and edema dilution."
+   ],
+   "stem": "A Thoroughbred foal delivered 4 weeks before term breathes with steadily increasing effort over its first 6 hours. Its twin, also premature, died at birth. At necropsy the pleural space holds no free air, no fluid is found in the airways or alveoli, and histology shows many collapsed small alveoli scattered among larger alveoli that remain inflated. Which problem best explains these lung findings?",
+   "options": [
+    "Surfactant deficiency",
+    "Alveolar edema",
+    "Pneumothorax",
+    "Thickened blood-alveolar barrier",
+    "Unperfused alveoli"
+   ],
+   "why": "By Laplace's law (pressure = 2T/r), alveoli with small radii have higher internal pressures than larger ones, so when surface tension is unopposed the smaller alveoli collapse first. Surfactant lowers surface tension, but it is produced late in gestation and is deficient in premature newborns, which fits this foal and its twin.",
+   "wrong": [
+    "Alveolar edema dilutes surfactant and can cause the same collapse, but no fluid was found in the airways or alveoli.",
+    "Pneumothorax collapses the lung by making transpulmonary pressure zero, but the pleural space held no free air.",
+    "A thicker barrier slows diffusion of gases (Fick law) but does not explain radius-dependent collapse of small alveoli.",
+    "Unperfused alveoli are alveolar dead space, which wastes ventilation but does not make small alveoli collapse."
+   ],
+   "concept": "surfactant deficiency in premature neonates (Laplace collapse)",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 Mechanic of Ventilation-1.pdf p16, p19, p20, p23, p30; CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf p11",
+   "flags": [
+    "Twin necropsy is a non-deciding frame; necropsy exclusion findings (no pleural air, no alveolar fluid) are supplied."
+   ]
+  },
+  {
+   "id": "M3-W15-03",
+   "exam": "M",
+   "lec": "W15: Lab 18 Lower Respiratory Tract",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "The bovine basal lung border crosses the middle of the 9th rib at mid-thorax and the triceps covers the field cranial to the 5th intercostal space, so only a site between them lies over lung."
+   ],
+   "stem": "A Holstein cow has a cough and fever. The clinician wants to auscultate the left thoracic wall at mid-thorax height, at a site that lies over lung tissue and is not covered by the forelimb muscles. Where should she place the stethoscope?",
+   "options": [
+    "Middle of the 8th rib",
+    "Middle of the 10th rib",
+    "Middle of the 11th rib",
+    "Middle of the 12th rib",
+    "Middle of the 4th rib"
+   ],
+   "why": "In the cow, the basal border of the lung runs from the top of intercostal space 11 through the middle of the 9th rib to the 6th costochondral junction, and the caudal border of the triceps lies at about the 5th intercostal space. The middle of the 8th rib sits between these lines, and the lab slide notes that the steep bovine border gives a smaller lung field than in the horse.",
+   "wrong": [
+    "The middle of the 10th rib is caudal to the bovine basal border (middle of the 9th rib), so it lies over the costodiaphragmatic recess, not lung.",
+    "The middle of the 11th rib is on the costodiaphragmatic line of pleural reflection in the cow, caudal to the lung.",
+    "The middle of the 12th to 13th rib is the mid-thorax point of the horse's basal border; in the cow it is beyond both the lung and the pleural reflection.",
+    "The 4th rib lies cranial to the caudal border of the triceps (5th intercostal space), so the muscle covers this part of the lung."
+   ],
+   "concept": "bovine lung field auscultation boundaries",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lab 18 monitor slides.pdf p9 (rendered); System 1 Week 15 Lab 18 InClass Lab List.pdf p1",
+   "flags": [
+    "Cow lung field labels were checked on the rendered lab monitor image (basal border: top ICS 11, middle 9th rib, 6th CCJ; CDLPR: top rib 13, middle 11th rib, 8th costal cartilage; triceps caudal border at 5th ICS)."
+   ]
+  },
+  {
+   "id": "M3-W15-04",
+   "exam": "M",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "PaCO2 62 mmHg against a reference of 36 to 40 mmHg is hypercapnia.",
+    "Hypercapnia with a slowing rate and small breaths, normal MAP (above 60 mmHg), and no crackles is ventilation failure from anesthetic respiratory depression, not a perfusion or edema problem."
+   ],
+   "stem": "A 6-year-old cat breathing spontaneously on isoflurane after opioid premedication is having a dental procedure. Respiratory rate was 20 breaths/min at induction and is 8 breaths/min at 40 minutes, with small chest excursions. Mean arterial pressure is 78 mmHg, and no crackles are heard. Arterial PCO2 is 62 mmHg (reference 36 to 40). Which process best accounts for the change in this cat?",
+   "options": [
+    "Alveolar hypoventilation",
+    "Pulmonary hypoperfusion",
+    "Thickened alveolar barrier",
+    "Ventilator-induced lung injury",
+    "Cardiogenic pulmonary edema"
+   ],
+   "why": "Anesthetic drugs such as opioids and isoflurane cause respiratory depression; a lower rate or tidal volume reduces alveolar ventilation and CO2 accumulates (hypercapnia), as in the slide example of an anesthetized cat with PaCO2 above 45 mmHg. Normal pressure and the absence of crackles rule out the perfusion and edema examples.",
+   "wrong": [
+    "Hypoperfusion during anesthesia is linked to hypotension (slide example MAP below 60 mmHg), but this cat's MAP is 78 mmHg.",
+    "A thicker alveolar-capillary barrier slows diffusion, but CO2 is about 20 times more soluble than O2, and the stem shows a falling rate and small breaths.",
+    "Ventilator-induced lung injury occurs with mechanical ventilation and causes edema, but this cat is breathing on its own and has no crackles.",
+    "Cardiogenic edema is the slide example of a cat with tachypnea and crackles, while this cat has a slow rate and no crackles."
+   ],
+   "concept": "anesthetic hypoventilation and hypercapnia",
+   "disc": "Respiratory",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf p11, p12, p21, p23, p24",
+   "flags": []
+  },
+  {
+   "id": "M3-W15-05",
+   "exam": "M",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "A ventilated but unperfused lung region is a perfusion failure, so its gas drifts toward dead space (inspired air) values."
+   ],
+   "stem": "A 3-year-old dog is in hypovolemic shock after a severe limb laceration, with pale mucous membranes. Because pulmonary blood flow is reduced, one region of lung remains ventilated but receives almost no perfusion. Toward which values will the alveolar gas in that region drift?",
+   "options": [
+    "PO2 149 and PCO2 0 mmHg",
+    "PO2 40 and PCO2 45 mmHg",
+    "PO2 104 and PCO2 40 mmHg",
+    "PO2 100 and PCO2 36 mmHg",
+    "PO2 15 and PCO2 45 mmHg"
+   ],
+   "why": "Shock reduces blood delivery to the lungs, a perfusion failure. With no blood removing O2 or adding CO2, the slides state that alveolar partial pressures drift toward dead space values, PO2 about 149 mmHg and PCO2 about 0 mmHg.",
+   "wrong": [
+    "PO2 40 and PCO2 45 mmHg are venous values, the direction alveolar gas drifts in ventilation failure, not perfusion failure.",
+    "PO2 104 and PCO2 40 mmHg are the normal alveolar values maintained when ventilation and perfusion are matched.",
+    "PO2 100 and PCO2 36 mmHg fall within arterial reference ranges, which describe blood, not an unperfused alveolar region.",
+    "A PO2 of 15 mmHg is venous blood leaving exercising tissue, not alveolar gas in a region with no blood flow."
+   ],
+   "concept": "perfusion failure alveolar gas values",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf p21, p24; CVR in class Lesson 91 Transport of Gases Week 15.pdf p5",
+   "flags": []
+  },
+  {
+   "id": "M3-W15-06",
+   "exam": "M",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Hemoglobin that is more saturated at every PO2, with a lower P50, means the curve lies to the left of the control.",
+    "A left shift means higher O2 affinity, which promotes O2 binding to hemoglobin in the lung so blood leaving the lungs is highly oxygenated."
+   ],
+   "stem": "A camelid researcher compares blood from alpacas raised at 4,000 m in the Andes with blood from lowland sheep. At every PO2 between 20 and 80 mmHg, alpaca hemoglobin is more saturated with oxygen, and it reaches 50% saturation at a lower PO2 than sheep hemoglobin. Which benefit does this hemoglobin property give the alpacas?",
+   "options": [
+    "Fuller oxygen loading in lungs",
+    "Easier oxygen release to tissues",
+    "Higher oxygen capacity",
+    "More dissolved plasma oxygen",
+    "Faster alveolar oxygen diffusion"
+   ],
+   "why": "Higher saturation at the same PO2 and a lower P50 place the alpaca curve to the left. The slides state that a left shift promotes the binding of O2 to hemoglobin, and that high-altitude animals have a left-shifted curve so that blood leaving the lungs is highly oxygenated.",
+   "wrong": [
+    "Easier release to tissues is the effect of a right shift (low pH, high PCO2, heat, more 2,3-BPG), while this curve lies to the left.",
+    "Oxygen capacity is the maximum O2 bound to hemoglobin in 1 L of blood and changes with hemoglobin concentration, not with the position of the curve.",
+    "Dissolved O2 is set by partial pressure, not by how tightly hemoglobin binds O2.",
+    "Diffusion across the barrier depends on barrier thickness and partial pressures, and exchange is already complete in about 0.25 s; it is not a property of hemoglobin."
+   ],
+   "concept": "left-shifted dissociation curve in high-altitude animals",
+   "disc": "Physiology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "CVR in class Lesson 91 Transport of Gases Week 15.pdf p3, p6, p9, p10; CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf p11, p20",
+   "flags": [
+    "Alpaca versus sheep comparison and altitude value are outside, non-deciding frame; P50 is defined on the slide p9 think-pair-share, but the deciding facts (left shift promotes binding; high-altitude animals left-shifted) are on p6 and p10."
+   ]
+  },
+  {
+   "id": "M3-W15-07",
+   "exam": "M",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Pale conjunctivae, lethargy, and exercise intolerance suggest anemia.",
+    "Oxygen capacity depends on hemoglobin concentration, while arterial PO2 reflects only dissolved O2 and stays normal in anemia."
+   ],
+   "stem": "A 2-year-old Boer doe is presented for lethargy and exercise intolerance, and her conjunctivae are very pale. Respiratory rate is mildly increased, and an arterial sample shows PaO2 95 mmHg (reference 90 to 100). The owner asks why the doe is weak when her oxygen level is normal. Which measurement best answers the owner's question?",
+   "options": [
+    "Blood hemoglobin",
+    "Repeat arterial PO2",
+    "Arterial PCO2",
+    "Alveolar PO2",
+    "Dissolved plasma oxygen"
+   ],
+   "why": "Pallor, lethargy, weakness, and exercise intolerance are the slide's clinical signs of anemia. Oxygen capacity, the maximum O2 bound to hemoglobin in 1 L of blood, changes with hemoglobin concentration, whereas dissolved O2 depends on partial pressure and not on capacity, so a normal PaO2 does not rule out reduced carrying capacity.",
+   "wrong": [
+    "Repeating the arterial PO2 measures only partial pressure, which the slides say is independent of oxygen capacity and is already normal.",
+    "Arterial PCO2 reflects ventilation and CO2 removal, not how much oxygen hemoglobin can carry.",
+    "Alveolar PO2 is set by ventilation (about 104 mmHg) and does not reveal how much hemoglobin is available to carry O2.",
+    "Dissolved O2 is only about 3 mL per liter of blood and is determined by partial pressure, so it cannot show a loss of hemoglobin-bound oxygen."
+   ],
+   "concept": "oxygen capacity depends on hemoglobin concentration (anemia)",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CVR in class Lesson 91 Transport of Gases Week 15.pdf p3; CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf p17",
+   "flags": []
+  },
+  {
+   "id": "M3-W15-08",
+   "exam": "M",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "The muscle sample has more CO2 and H+ and is less saturated at the same PO2, so CO2 and H+ have lowered hemoglobin's O2 affinity, which is the Bohr effect."
+   ],
+   "stem": "During a race, venous blood from a horse's working hindlimb muscle has a high PCO2 and low pH. Tested at a fixed PO2 of 40 mmHg, this sample is less saturated with oxygen than a resting sample from the same horse. Which named effect explains the difference?",
+   "options": [
+    "Bohr effect",
+    "Haldane effect",
+    "Hamburger shift",
+    "Cooperative binding",
+    "Carbamino transport"
+   ],
+   "why": "On the tissue side, high CO2 and H+ bind to hemoglobin and decrease its affinity for O2, shifting the curve right and releasing O2. The slides name this effect of CO2 and H+ on O2 release the Bohr effect.",
+   "wrong": [
+    "The Haldane effect is the reverse direction in the lung, where O2 loading drives CO2 and H+ off hemoglobin.",
+    "The Hamburger shift is the bicarbonate and chloride exchange across the erythrocyte membrane, not a change in O2 affinity.",
+    "Cooperative binding explains the sigmoid curve shape, where one bound O2 raises affinity at the other heme groups, not the effect of CO2 and H+.",
+    "Carbamino hemoglobin carries about 23% of CO2, but carriage of CO2 alone is not the named effect on O2 release."
+   ],
+   "concept": "Bohr effect in exercising muscle",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 91 Transport of Gases Week 15.pdf p17, p4, p12, p16",
+   "flags": []
+  },
+  {
+   "id": "M3-W15-09",
+   "exam": "M",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Low bicarbonate and low pH with normal PCO2 indicates metabolic acidosis.",
+    "Metabolic acidosis increases ventilation mainly through peripheral chemoreceptors bathed in arterial blood, since bicarbonate cannot cross the blood-brain barrier."
+   ],
+   "stem": "A 5-day-old Holstein calf has had profuse diarrhea for 2 days. Today it is depressed and breathing faster and deeper than yesterday. Blood gas: pH 7.12 (reference 7.35 to 7.45), HCO3- 11 mmol/L (reference 20 to 30), PaCO2 38 mmHg (reference 36 to 40). Which structures are primarily driving the increased ventilation?",
+   "options": [
+    "Carotid and aortic bodies",
+    "Medullary central chemoreceptors",
+    "Bronchial stretch receptors",
+    "Pontine respiratory group",
+    "Retrotrapezoid nucleus neurons"
+   ],
+   "why": "Low bicarbonate and pH with normal PaCO2 is metabolic acidosis. The slides state that in metabolic acidosis the primary increase in ventilation is due to peripheral chemoreceptors (carotid and aortic bodies), which are bathed in arterial blood and detect H+.",
+   "wrong": [
+    "Medullary chemoreceptors measure CO2 as CSF pH and drive the response in respiratory acidosis, but PaCO2 is normal here and bicarbonate cannot cross the blood-brain barrier.",
+    "Stretch receptors in bronchial smooth muscle terminate inspiration when the lung is overstretched (Hering-Breuer reflex); they do not sense acid.",
+    "The pontine respiratory group switches off the inspiratory ramp to set breath length; it is not a chemoreceptor.",
+    "Retrotrapezoid neurons relay the central chemoreceptor signal from acidified CSF, which is the pathway for raised CO2, not for a fall in plasma bicarbonate."
+   ],
+   "concept": "peripheral chemoreceptors in metabolic acidosis",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 92 Regulation of the Respiratory function Week 15 F26.pdf p11, p13, p17, p18, p9, p7, p12",
+   "flags": [
+    "pH and HCO3- reference intervals supplied; diarrhea as the cause of bicarbonate loss is outside, non-deciding context."
+   ]
+  },
+  {
+   "id": "M3-W15-10",
+   "exam": "M",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "A rising PCO2 normally increases breathing at once; no increase in rate means the brainstem respiratory centers are depressed, which propofol does by potentiating GABA-A receptors."
+   ],
+   "stem": "A 4-year-old dog receives a larger than planned propofol bolus for induction. Over the next 2 minutes its breathing becomes slow and shallow, its mucous membranes turn cyanotic, and arterial PCO2 rises to 60 mmHg (reference 36 to 40) with no increase in respiratory rate. Which mechanism explains this failure to respond?",
+   "options": [
+    "GABA-A receptor potentiation",
+    "Carotid body K+ channel block",
+    "Hering-Breuer reflex activation",
+    "Astrocyte ATP release",
+    "Central chemoreceptor adaptation"
+   ],
+   "why": "Any rise in PCO2 normally causes an immediate increase in respiration. Propofol potentiates GABA-A receptors in the medullary respiratory centers and reduces the brainstem's sensitivity to CO2, so in excessive doses breathing slows, PCO2 rises, and cyanosis from hypoxemia follows.",
+   "wrong": [
+    "Blocking K+ channels in carotid body Type I cells depolarizes them and stimulates breathing, the opposite of this response.",
+    "The Hering-Breuer reflex ends an inspiration when the lung is overstretched, which does not fit slow, shallow breaths.",
+    "ATP released by astrocytes in acidified CSF excites neurons that drive the pre-Botzinger complex, which would increase breathing.",
+    "Central chemoreceptor adaptation takes 24 to 48 hours of raised PCO2, not 2 minutes after a drug bolus."
+   ],
+   "concept": "propofol respiratory depression mechanism",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 92 Regulation of the Respiratory function Week 15 F26.pdf p9, p12, p13, p15, p20",
+   "flags": [
+    "PCO2 value and reference interval supplied."
+   ]
+  },
+  {
+   "id": "M3-W15-11",
+   "exam": "M",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A minimum thoracic study needs two orthogonal views, so a ventrodorsal or dorsoventral view must follow the lateral.",
+    "In a patient with respiratory distress, the dorsoventral view in sternal recumbency is preferred."
+   ],
+   "stem": "A 10-year-old cat is presented with open-mouth breathing and marked abdominal effort. After a period of oxygen supplementation it can be handled for thoracic radiographs, and a right lateral view has been taken with the cat in right lateral recumbency. Which radiograph should be taken next?",
+   "options": [
+    "Dorsoventral, sternal recumbency",
+    "Ventrodorsal, dorsal recumbency",
+    "Left lateral, left recumbency",
+    "Repeat right lateral, expiration",
+    "No second view needed"
+   ],
+   "why": "A radiographic study must include at least two views 90 degrees from each other (orthogonal), so a lateral must be paired with a VD or DV view. The slides state that the dorsoventral view, taken in sternal recumbency, is preferable in a patient with respiratory distress, such as this open-mouth breathing cat.",
+   "wrong": [
+    "The VD view is orthogonal to the lateral, but it requires dorsal recumbency and is not the preferred view in respiratory distress.",
+    "A left lateral adds a second lateral, but it is parallel to the first, so the study still lacks the required orthogonal view.",
+    "Repeating the lateral at expiration only changes the respiratory phase; it is still not an orthogonal view.",
+    "A single view is a 2D image of 3D structures, and the slides require at least two orthogonal views."
+   ],
+   "concept": "radiographic view choice in respiratory distress",
+   "disc": "Imaging",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 93 Thoracic Imaging Basics.pdf p13 to p15, p18",
+   "flags": [
+    "Oxygen supplementation before radiographs is an outside, non-deciding detail."
+   ]
+  },
+  {
+   "id": "M3-W15-12",
+   "exam": "M",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 1,
+   "steps": [
+    "No reasoning step: recall where the vertebral heart score measurements start."
+   ],
+   "stem": "To calculate a vertebral heart score on a lateral thoracic radiograph of a dog, you have measured the long and short axes of the heart. Where on the thoracic spine do you begin laying off these measurements?",
+   "options": [
+    "Cranial border of T4",
+    "Caudal border of T4",
+    "Cranial border of T1",
+    "Cranial border of T6",
+    "Cranial border of T5"
+   ],
+   "why": "For the vertebral heart score, the long and short axes are copied onto the thoracic spine starting at the cranial border of T4. The total is reported to the nearest tenth of a vertebra.",
+   "wrong": [
+    "Starting at the caudal border of T4 would shorten the count by one vertebra; the slides start at its cranial border.",
+    "Starting at T1 would shift the scale cranially and inflate the score; the slides specify T4.",
+    "T6 is not the stated landmark, and starting there would change the vertebral count.",
+    "T5 is one vertebra caudal to the stated starting point, so the score would no longer be comparable."
+   ],
+   "concept": "vertebral heart score starting landmark",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 93 Thoracic Imaging Basics.pdf p66, p67",
+   "flags": []
+  },
+  {
+   "id": "M3-W15-13",
+   "exam": "M",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "The dog has a self-limiting infectious tracheobronchitis without fever or pneumonia, so care is supportive with isolation."
+   ],
+   "stem": "A 4-year-old Beagle returned from a boarding kennel 3 days ago with a harsh, dry cough that ends in a gag. Temperature, appetite, and energy are normal, and thoracic radiographs show no lung changes. Infectious tracheobronchitis is suspected. Which plan fits this dog?",
+   "options": [
+    "Isolation and supportive care",
+    "Antibiotic course",
+    "Routine cough suppressant",
+    "Long-term corticosteroids",
+    "Hospitalization for monitoring"
+   ],
+   "why": "Infectious tracheobronchitis is usually self-limiting, and antibiotics are not indicated unless there are signs of fever or pneumonia. Because it is very contagious, the client must isolate the dog from other dogs until signs resolve, with supportive care such as good nutrition and hydration.",
+   "wrong": [
+    "Antibiotics are reserved for dogs showing fever or pneumonia, and this dog has neither.",
+    "Cough suppressants are usually not recommended so the mucociliary escalator is not impeded; they are kept for severe coughing.",
+    "The slides allow only a short course of anti-inflammatory steroids to reduce the cough, not long-term use.",
+    "The disease is self-limiting and highly contagious, so admitting the dog adds spread risk to other hospital patients without need."
+   ],
+   "concept": "infectious tracheobronchitis supportive plan",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CBL_Coughing Dog T1_In Class Session.pdf p30 to p34",
+   "flags": []
+  }
+ ],
+ "final": [
+  {
+   "id": "F-W15-01",
+   "exam": "F",
+   "lec": "W15: Lesson 89 Mechanics of Ventilation",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Transpulmonary pressure = alveolar minus intrapleural pressure: -2 minus (-9) = +7 cm H2O."
+   ],
+   "stem": "In a teaching laboratory, a healthy anesthetized dog is breathing on its own. At one moment during inspiration, catheters read an alveolar pressure of -2 cm H2O and an intrapleural pressure of -9 cm H2O, both relative to atmospheric pressure. What is the transpulmonary pressure at that moment?",
+   "options": [
+    "+7 cm H2O",
+    "-7 cm H2O",
+    "-11 cm H2O",
+    "+11 cm H2O",
+    "0 cm H2O"
+   ],
+   "why": "Transpulmonary pressure is the difference between intrapulmonary (alveolar) and intrapleural pressure: -2 minus (-9) gives +7 cm H2O. The slides state that transpulmonary pressure is always positive in a closed thorax, which is what holds the lungs open.",
+   "wrong": [
+    "-7 cm H2O subtracts in the wrong order (intrapleural minus alveolar), giving a negative value the slides say does not occur in a closed thorax.",
+    "-11 cm H2O adds the two pressures instead of taking their difference.",
+    "+11 cm H2O adds the magnitudes of the two pressures, which is not the alveolar minus intrapleural difference.",
+    "Zero transpulmonary pressure occurs in pneumothorax, when the pleural space loses its negative pressure, not in a healthy dog."
+   ],
+   "concept": "calculating transpulmonary pressure",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 89 Mechanic of Ventilation-1.pdf p10, p11, p14, p16",
+   "flags": [
+    "Pressure values are new (not the think-pair-share values); teaching-lab catheters are an outside, non-deciding frame."
+   ]
+  },
+  {
+   "id": "F-W15-02",
+   "exam": "F",
+   "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Mean arterial pressure below 60 mmHg with unchanged rate, tidal volume, and normal PCO2 points to reduced pulmonary perfusion with normal ventilation.",
+    "The slide cause of anesthetic hypotension with poor perfusion is excessive anesthetic depth."
+   ],
+   "stem": "A 7-year-old dog is under isoflurane for a long orthopedic surgery, with stable values for the first hour. At 80 minutes, mean arterial pressure falls to 52 mmHg and pulse quality weakens. Respiratory rate and tidal volume are unchanged, arterial PCO2 is 39 mmHg (reference 36 to 40), and no crackles are heard, but PaO2 has dropped. Which cause best explains the new problem?",
+   "options": [
+    "Excessive anesthetic depth",
+    "Opioid respiratory depression",
+    "Cardiogenic pulmonary edema",
+    "Surfactant deficiency",
+    "Open pneumothorax"
+   ],
+   "why": "A MAP below 60 mmHg under anesthesia is the slide example of hypotension, where decreased cardiac output reduces pulmonary perfusion and causes hypoxemia despite normal ventilation. The slides list excessive anesthetic depth (or drug vasodilation) as the cause, and the normal PCO2 and unchanged breathing show ventilation is intact.",
+   "wrong": [
+    "Opioid depression lowers rate or tidal volume and raises PCO2, but this dog's breathing and PCO2 are unchanged.",
+    "Cardiogenic edema impairs ventilation through alveolar fluid and is the slide example with crackles, which this dog lacks.",
+    "Surfactant deficiency is a problem of premature neonates or alveolar edema, not of a sudden fall in arterial pressure.",
+    "Pneumothorax collapses the lung and would disturb ventilation, while this dog's rate, tidal volume, and PCO2 are unchanged."
+   ],
+   "concept": "anesthetic hypotension causes perfusion failure",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 90 Difussion of Gases Fall 2026.pdf p24, p23, p21; Lesson 89 Mechanic of Ventilation-1.pdf p23",
+   "flags": [
+    "Weak pulse quality is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "F-W15-03",
+   "exam": "F",
+   "lec": "W15: Lesson 91 Transport of Gases",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Oxygenated blood holds less CO2 on hemoglobin than deoxygenated blood at the same PCO2, so O2 binding lowers hemoglobin's affinity for CO2 and H+, which is the Haldane effect."
+   ],
+   "stem": "A laboratory compares two samples from a resting cow at the same PCO2. Blood taken after it passes the alveolar capillaries, now fully oxygenated, carries less CO2 bound to hemoglobin than deoxygenated blood from the pulmonary artery. Which named effect explains this difference?",
+   "options": [
+    "Haldane effect",
+    "Bohr effect",
+    "Hamburger shift",
+    "Cooperative binding",
+    "Left curve shift"
+   ],
+   "why": "Oxygen, H+, and CO2 influence each other's binding to hemoglobin: when O2 binds, the binding forces for H+ and CO2 decrease. In the lung, O2 loading promotes release of CO2 and H+ from hemoglobin for expiration, and the slides name this effect of O2 on CO2 and H+ the Haldane effect.",
+   "wrong": [
+    "The Bohr effect is the tissue-side reverse, where CO2 and H+ reduce O2 affinity and release O2.",
+    "The Hamburger shift is bicarbonate and chloride exchange through an antiport, not a change in hemoglobin affinity for CO2.",
+    "Cooperative binding is O2 binding raising affinity at the other heme groups, which shapes the sigmoid curve.",
+    "A left shift in the lung describes higher O2 affinity of hemoglobin, not the release of CO2 and H+ caused by O2 loading."
+   ],
+   "concept": "Haldane effect in pulmonary capillaries",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 91 Transport of Gases Week 15.pdf p16, p17, p13, p4, p6",
+   "flags": []
+  },
+  {
+   "id": "F-W15-04",
+   "exam": "F",
+   "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "PaCO2 58 mmHg (reference 36 to 40) is hypercapnia, which drives breathing through central chemoreceptors reading CSF pH.",
+    "The same PaCO2 with a lower rate and smaller breaths on day 3 means a weaker CO2 response, which fits central adaptation after 24 to 48 hours; PaO2 above 60 mmHg excludes peripheral oxygen sensing."
+   ],
+   "stem": "A 6-year-old dog has a slowly enlarging mass compressing its trachea. On day 1, arterial PCO2 is 58 mmHg (reference 36 to 40), respiratory rate is 40 breaths/min, and breaths are deep. On day 3, PCO2 is still 58 mmHg, but respiratory rate is 22 breaths/min with smaller breaths. Arterial PO2 stays above 80 mmHg throughout. Which change best explains the day 3 findings?",
+   "options": [
+    "Central chemoreceptor adaptation",
+    "Peripheral chemoreceptor activation",
+    "Hering-Breuer reflex inhibition",
+    "Loss of CSF buffer capacity",
+    "Pneumotaxic center failure"
+   ],
+   "why": "CO2 diffuses freely into CSF, and the low buffer concentration of CSF lets its pH mirror acute changes in PCO2, so central chemoreceptors drive breathing strongly on day 1. The slides state this central response can undergo adaptation after 24 to 48 hours, which explains the weaker drive at the same PCO2 by day 3.",
+   "wrong": [
+    "Peripheral chemoreceptors respond mainly to PaO2 below 60 mmHg, but this dog's PaO2 stays above 80 mmHg, and activation would raise, not lower, the drive.",
+    "The Hering-Breuer reflex ends inspiration when the lung is overstretched; it does not explain a weaker response to steady hypercapnia over days.",
+    "The low buffer concentration of CSF is what makes its pH track PCO2; less buffer would strengthen, not weaken, the response.",
+    "The pontine (pneumotaxic) group stops the inspiratory ramp to set breath length; it is not the CO2 sensor whose response adapts."
+   ],
+   "concept": "central chemoreceptor adaptation to chronic hypercapnia",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 92 Regulation of the Respiratory function Week 15 F26.pdf p12, p13, p9, p7",
+   "flags": [
+    "Tracheal mass as the cause of hypercapnia is an outside, non-deciding frame; PaO2, PCO2 reference interval, and respiratory rates supplied."
+   ]
+  },
+  {
+   "id": "F-W15-05",
+   "exam": "F",
+   "lec": "W15: Lab 18 Lower Respiratory Tract",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "Propofol suppresses protective airway reflexes, raising the risk of aspiration in a non-intubated patient.",
+    "An alveolar pattern in the ventral right cranial, right middle, and left cranial lobes is the cranioventral aspiration distribution; a diffuse interstitial pattern (viral) and pleural air are absent."
+   ],
+   "stem": "A 9-year-old Labrador Retriever had a short procedure under propofol, without an endotracheal tube, yesterday. Today it has a soft cough and tachypnea. Thoracic radiographs show increased soft tissue opacity with an alveolar pattern in the ventral parts of the right cranial, right middle, and left cranial lung lobes. The caudodorsal lung fields and pleural space appear normal. Which condition best fits these findings?",
+   "options": [
+    "Aspiration pneumonia",
+    "Viral pneumonia",
+    "Pneumothorax",
+    "Tracheal collapse",
+    "Infectious tracheobronchitis"
+   ],
+   "why": "Propofol can suppress protective airway reflexes, increasing the risk of aspiration in non-intubated patients. The lab radiographs show aspiration pneumonia as an alveolar pattern with a cranioventral distribution, most commonly in the right cranial, right middle, and left cranial lobes, which is exactly this distribution.",
+   "wrong": [
+    "Viral pneumonia on the lab slides has a diffuse interstitial pattern, not a lobar cranioventral alveolar one.",
+    "Pneumothorax is air between the lungs and chest wall, but this dog's pleural space is normal.",
+    "Tracheal collapse is a narrowing of the trachea and does not produce alveolar opacity in specific lung lobes.",
+    "Infectious tracheobronchitis is an inflammation of the upper airways spread by contact with other dogs, and it does not by itself produce a lobar alveolar pattern."
+   ],
+   "concept": "aspiration pneumonia radiographic distribution",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lab 18 monitor slides.pdf p3 to p5; CVR in class Lesson 92 Regulation of the Respiratory function Week 15 F26.pdf p20; CBL_Coughing Dog T1_In Class Session.pdf p13, p30; Lesson 89 Mechanic of Ventilation-1.pdf p16",
+   "flags": [
+    "Lab slides show bacterial pneumonia with the same cranioventral alveolar pattern, so bacterial pneumonia was deliberately not used as an option."
+   ]
+  },
+  {
+   "id": "F-W15-06",
+   "exam": "F",
+   "lec": "W15: CBL The Coughing Dog",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Nasal discharge, worsening productive cough, reduced appetite, and lethargy are the slide signs of pneumonia and fever.",
+    "Puppies are at higher risk of progression, and pneumonia is diagnosed with thoracic radiographs and a CBC."
+   ],
+   "stem": "A 10-week-old Boston Terrier puppy adopted from a shelter has a harsh, dry cough and is otherwise bright. Five days later it returns with bilateral nasal discharge, a productive cough that is worsening, reduced appetite, and lethargy. Which diagnostic step should come next?",
+   "options": [
+    "Thoracic radiographs and CBC",
+    "Heartworm rapid ELISA",
+    "Respiratory PCR swab",
+    "History and cough sound only",
+    "Otoscopic examination"
+   ],
+   "why": "Nasal discharge, a productive worsening cough, decreased appetite, and lethargy are the slide signs of pneumonia and fever, and progression to pneumonia is more common in puppies and brachycephalic breeds. The slides list thoracic radiographs and a CBC as the tests for pneumonia, with antibiotics possibly needed afterward.",
+   "wrong": [
+    "The rapid ELISA tests for heartworm disease, which does not explain new nasal discharge and productive cough in a young shelter puppy.",
+    "A PCR swab identifies the specific organisms causing kennel cough but does not show whether pneumonia has developed.",
+    "History and the sound of the cough suffice for uncomplicated kennel cough, but these new signs call for testing for pneumonia.",
+    "Ear workup is deferred when a patient is not stable, as with suspected pneumonia, so it is not the next step."
+   ],
+   "concept": "recheck plan when kennel cough progresses to pneumonia",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CBL_Coughing Dog T1_In Class Session.pdf p20, p31, p42, p43",
+   "flags": [
+    "Boston Terrier as a brachycephalic breed is outside, supporting knowledge."
+   ]
+  },
+  {
+   "id": "F-W15-07",
+   "exam": "F",
+   "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+   "weeks": [
+    15
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 1,
+   "steps": [
+    "No reasoning step: recall the caudal collimation limit for thoracic radiographs."
+   ],
+   "stem": "A technician is setting up a lateral thoracic radiograph of a dog. To include the whole thorax, which structure should mark the caudal edge of the collimated field?",
+   "options": [
+    "Whole diaphragm and part of liver",
+    "Caudal border of the cardiac silhouette",
+    "Caudal vena cava at the heart",
+    "Tracheal bifurcation",
+    "Tenth thoracic vertebra"
+   ],
+   "why": "Collimation for the thorax should include the thoracic inlet cranially and the whole diaphragm, including part of the liver, caudally. The beam is centered on the heart.",
+   "wrong": [
+    "The heart is the central point of the beam, so its caudal border lies well inside the field, not at its edge.",
+    "The caudal vena cava runs through the caudal thorax, and cutting the field there would exclude part of the diaphragm and lung.",
+    "The tracheal bifurcation is a mid-thoracic structure used for the heart's long axis, not a field boundary.",
+    "A fixed vertebra is not the stated landmark; on inspiration the diaphragm lies near T12 to T13, so T10 would cut it off."
+   ],
+   "concept": "thoracic radiograph collimation limits",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 93 Thoracic Imaging Basics.pdf p25, p24",
+   "flags": []
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W15: Lesson 89 Mechanics of Ventilation",
+    "outcomes": [
+     "Explain the mechanics of inspiration and expiration.",
+     "Define compliance and elastance.",
+     "Explain the relation of the following pressures: atmospheric, intrapulmonary and intrapleural.",
+     "Analyze why the lungs do not collapse in the thorax.",
+     "Define pneumothorax.",
+     "Explain the interaction of surface tension and surfactant.",
+     "Describe the hysteresis loop or dynamic compliance, including respiratory work.",
+     "Define the following terms: spirometer, spirogram, total lung capacity, tidal volume, inspiratory reserve volume, expiratory reserve volume, residual volume, functional residual volume, and vital capacity.",
+     "Define dead space.",
+     "Contrast the definitions of the anatomic and the physiologic dead space."
+    ],
+    "questions": [
+     {
+      "q": "Why does contraction of the diaphragm and external intercostal muscles draw air into the lungs, and why can expiration at rest be passive?",
+      "followup": "What changes when an animal must breathe out forcefully, such as when barking or panting heavily?"
+     },
+     {
+      "q": "Why do the lungs stay expanded in a closed thorax even though lung tissue tends to collapse?",
+      "followup": "What happens to transpulmonary pressure, and to the lung, if a wound lets air into the pleural space?"
+     },
+     {
+      "q": "Why do small alveoli tend to collapse before large ones, and how does surfactant counteract this?",
+      "followup": "Why would a premature newborn be at particular risk, and what can be given to help?"
+     },
+     {
+      "q": "Why does the inflation curve differ from the deflation curve in an air-filled lung but not in a saline-filled lung?",
+      "followup": "What share of respiratory work goes to overcoming surface tension, and what would increase that work?"
+     },
+     {
+      "q": "Why does a panting dog move a lot of air yet exchange relatively little gas with each breath?",
+      "followup": "How would you calculate minute ventilation, and why does dead space make tidal volume matter as much as rate?"
+     }
+    ]
+   },
+   {
+    "lec": "W15: Lesson 90 Diffusion of Gases and Lung Edema",
+    "outcomes": [
+     "Recognize the composition of the main gases in the atmosphere.",
+     "Explain the role of the partial pressure of water vapor in the respiratory tract.",
+     "List the normal partial pressure of oxygen and carbon dioxide in the atmosphere and alveolar air.",
+     "Analyze the normal partial alveolar oxygen and carbon dioxide pressure according to the alveolar ventilation.",
+     "Identify the normal partial pressures of oxygen and carbon dioxide in the arterial and venous blood.",
+     "Describe the lungs' ventilation/perfusion (V/Q) ratios during ventilation and perfusion failures incorporating clinical examples."
+    ],
+    "questions": [
+     {
+      "q": "Why is the partial pressure of oxygen in alveolar air lower than in the atmosphere?",
+      "followup": "What role does humidification of inspired air play in this difference?"
+     },
+     {
+      "q": "Why does increasing ventilation raise alveolar PO2 only up to a limit, and lower alveolar PCO2 without ever reaching zero?",
+      "followup": "What happens to the ventilation needed to keep PCO2 near 40 mmHg during exercise?"
+     },
+     {
+      "q": "Why do alveolar gases drift toward venous values in ventilation failure but toward inspired air values in perfusion failure?",
+      "followup": "Which anesthetic complications on the slides fit each type of failure?"
+     },
+     {
+      "q": "Why does blood still have time to equilibrate gases in the lung during exercise?",
+      "followup": "How long is blood in contact with the barrier at rest, and how long does exchange take?"
+     }
+    ]
+   },
+   {
+    "lec": "W15: Lesson 91 Transport of Gases",
+    "outcomes": [
+     "Define the term oxygen capacity.",
+     "Determine which factors cause the sigmoid shape of the oxygen-hemoglobin dissociation curve.",
+     "Explain the advantages of the sigmoid shape of the oxygen-hemoglobin dissociation curve.",
+     "Analyze the conditions that shift the oxygen-hemoglobin dissociation curve to the right and to the left.",
+     "Describe the transport of carbon dioxide from tissue cells to the alveoli.",
+     "Describe the chemical reaction for the formation of bicarbonate and the importance of carbonic anhydrase.",
+     "Explain the role of chloride in forming and binding hydrogen ions in the erythrocyte.",
+     "Explain the importance of the carbamino binding of hydrogen ions in the erythrocyte.",
+     "Describe the transport mechanism of carbon dioxide in blood.",
+     "Define the Bohr effect, Haldane effect, and Hamburger Shift.",
+     "Introduce biological and clinically relevant examples about the transport of gases."
+    ],
+    "questions": [
+     {
+      "q": "Why can an anemic animal have a normal arterial PO2 yet deliver too little oxygen to tissues?",
+      "followup": "Which measurement would reveal the problem, and why?"
+     },
+     {
+      "q": "Why would exercising muscle shift the curve to the right, while the lung shifts it to the left?",
+      "followup": "How does the high-altitude adaptation described on the slides fit this pattern?"
+     },
+     {
+      "q": "Why must hydrogen ions be buffered inside the erythrocyte as CO2 is converted to bicarbonate?",
+      "followup": "What role do carbonic anhydrase and the chloride exchange play in this process?"
+     },
+     {
+      "q": "Why does loading oxygen in the lung help unload CO2, and loading CO2 in tissue help unload oxygen?",
+      "followup": "Which named effects describe each direction?"
+     }
+    ]
+   },
+   {
+    "lec": "W15: Lesson 92 Regulation of Respiratory Function",
+    "outcomes": [
+     "Locate the respiratory center in the brain.",
+     "Describe the functions of the inspiratory and expiratory groups of neurons and the pneumatic center, including the Pre-Botzinger complex.",
+     "Define an inspiratory ramp and a switch-off point.",
+     "Describe the Hering-Breuer inflation reflex.",
+     "Explain the chemical control of respiration: central and peripheral chemoreceptors.",
+     "Justify the advantage of the cerebrospinal fluid compared to blood plasma in regulating the blood partial pressure of carbon dioxide.",
+     "Integrative examples: acid/base balance and hypoxemia."
+    ],
+    "questions": [
+     {
+      "q": "Why does the length of the inspiratory ramp signal determine breathing frequency?",
+      "followup": "Which neuron group switches inspiration off?"
+     },
+     {
+      "q": "Why is an overstretch reflex useful, and where are its receptors?",
+      "followup": "What signal do they send, and to where?"
+     },
+     {
+      "q": "Why does CSF pH track blood PCO2 so quickly, and why might that response fade over a few days?",
+      "followup": "Why can bicarbonate changes in blood not reach the central chemoreceptors in the same way?"
+     },
+     {
+      "q": "Why would metabolic acidosis and hypoxemia be detected mainly by peripheral chemoreceptors rather than central ones?",
+      "followup": "At what PaO2 do peripheral chemoreceptors begin to respond?"
+     },
+     {
+      "q": "What would you monitor for and expect if a dog received too much propofol, and why?",
+      "followup": "How does propofol change the brainstem's response to CO2?"
+     }
+    ]
+   },
+   {
+    "lec": "W15: Lesson 93 Thoracic Imaging Basics",
+    "outcomes": [
+     "Demonstrate an understanding of radiographic technique relevant to the small animal thorax.",
+     "List and identify the standard radiographic views of the thorax in dogs and cats.",
+     "Identify and interpret the normal and comparative radiographic anatomy of the thorax in dogs and cats."
+    ],
+    "questions": [
+     {
+      "q": "Why must a thoracic study include at least two orthogonal views?",
+      "followup": "Which view would you choose for an animal in respiratory distress, and why?"
+     },
+     {
+      "q": "Why should the collimated field include the thoracic inlet and the whole diaphragm?",
+      "followup": "What happens to the diaphragm position on an inspiratory versus expiratory radiograph?"
+     },
+     {
+      "q": "How would you use the vertebral heart score, and why is it more useful for following one patient than for comparing breeds?",
+      "followup": "Where does the measurement begin, and what are the normal ranges for dogs and cats?"
+     },
+     {
+      "q": "Why do chest conformation and species change the expected shape of the cardiac silhouette?",
+      "followup": "How do deep-chested, barrel-chested, and feline hearts differ on a lateral view?"
+     }
+    ]
+   },
+   {
+    "lec": "W15: CBL The Coughing Dog",
+    "outcomes": [
+     "Apply your knowledge of respiratory anatomy to clinical and radiographic findings.",
+     "Create a problem list based on presenting complaint, history, and clinical exam.",
+     "Describe 2 methods of creating differential diagnosis lists: by anatomic location and by VITAMIN-D scheme.",
+     "Describe the purpose of differential diagnosis lists.",
+     "Identify reliable veterinary information resources for veterinarians and reliable resources for clients.",
+     "Identify the levels of prognosis."
+    ],
+    "questions": [
+     {
+      "q": "Why build a differential diagnosis list before choosing tests?",
+      "followup": "How would you organize a list by anatomic location versus by VITAMIN-D?"
+     },
+     {
+      "q": "If you hear an expiratory wheeze, where in the respiratory tract is the disease, and why?",
+      "followup": "Which other locations would you list for a coughing patient?"
+     },
+     {
+      "q": "Why are antibiotics not routinely used for kennel cough?",
+      "followup": "What signs would change that decision?"
+     },
+     {
+      "q": "What would you do before and during a contagious coughing dog's visit to protect other patients?",
+      "followup": "What would you tell the owner about other dogs and daycare?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "The Ranch Dog and the Gate",
+   "intro": "Duke, a 5-year-old mixed-breed ranch dog, is brought in 30 minutes after being struck by a closing metal gate. He is breathing rapidly and shallowly, his gums are pale, and he resists lying on his side. Work through his care one decision at a time.",
+   "stages": [
+    {
+     "prompt": "Breath sounds are quiet on the left side, and air seems to be trapped in the chest. What pressure relationship has likely been lost, and why would the left lung fail to expand?",
+     "followup": "Using the definition of transpulmonary pressure, what value does it take once the pleural space contains air?"
+    },
+    {
+     "prompt": "After stabilization you want thoracic radiographs. Which two views would you take for this dyspneic dog, in which positions, and why?",
+     "followup": "What must the collimated field include, and how will you confirm which lateral you took?"
+    },
+    {
+     "prompt": "Duke's mean arterial pressure is 54 mmHg and his PaO2 is low, while his PCO2 is normal. Is this mainly a ventilation or a perfusion problem, and toward which values would gas in poorly perfused alveoli drift?",
+     "followup": "How would the blood gas differ if the main problem were hypoventilation?"
+    },
+    {
+     "prompt": "His packed cell volume and hemoglobin are low from internal bleeding, yet his arterial PO2 improves with treatment. Why might his tissues still be short of oxygen?",
+     "followup": "Which term describes the maximum oxygen hemoglobin can carry, and what does it depend on?"
+    },
+    {
+     "prompt": "Duke needs anesthesia for repair, and propofol is planned for induction. What breathing problems would you watch for, and why?",
+     "followup": "Which receptor does propofol act on, and how does it change the brainstem's response to CO2?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "The diaphragm is the main inspiratory muscle; it has aortic, esophageal, and caval openings and aids lymph flow and venous return (Lesson 89, p5, p8).",
+  "External intercostals lift ribs for inspiration; internal intercostals and abdominal muscles drive active expiration, as in barking or panting (Lesson 89, p6, p7, p9).",
+  "Elastance = 1/compliance; lung and chest wall recoils oppose each other, creating subatmospheric pleural pressure (Lesson 89, p10).",
+  "Transpulmonary pressure = alveolar minus intrapleural pressure, is always positive, and holds the lungs open (Lesson 89, p10, p11).",
+  "Pneumothorax is air between the lungs and chest wall; transpulmonary pressure turns zero and the lung collapses (Lesson 89, p16).",
+  "Spontaneous breathing uses negative pressure; mechanical ventilation uses positive pressure above atmospheric (Lesson 89, p13).",
+  "Laplace: deltaP = 2T/r, so small alveoli have higher pressure and tend to collapse (Lesson 89, p19).",
+  "Surfactant is made by type II pneumocytes, is produced late in gestation under cortisol stimulation, is deficient in premature newborns, and is diluted by alveolar edema (Lesson 89, p20, p23).",
+  "About 2/3 of respiratory work overcomes surface tension and 1/3 overcomes tissue elastic forces; hysteresis is mainly caused by surface tension (Lesson 89, p21).",
+  "Vital capacity = IRV + VT + ERV; functional residual capacity = ERV + RV (Lesson 89, p27).",
+  "Resting tidal volume is about 10 mL/kg; minute ventilation = VT x f (Lesson 89, p28, p29).",
+  "Physiologic dead space = anatomic + alveolar dead space; exercise decreases VD/VT (Lesson 89, p30, p32).",
+  "Atmospheric air is about 78.1% N2, 20.9% O2, 0.03% CO2; cattle are a named methane source (Lesson 90, p3).",
+  "Henry's law: dissolved gas is proportional to partial pressure and solubility; nitrogen dissolves poorly except under raised pressure in divers (Lesson 90, p7).",
+  "Alveolar water vapor (about 47 mmHg) lowers alveolar PO2 relative to atmospheric air (Lesson 90, p10).",
+  "Blood-alveolar barrier is about 1 micrometer; CO2 is about 20 times more water-soluble than O2 (Lesson 90, p11).",
+  "Ventilator-induced lung injury and ARDS involve permeability increase, edema, and inflammation of the barrier (Lesson 90, p12).",
+  "Normal alveolar PO2 about 104 mmHg and PCO2 about 40 mmHg; arterial reference PO2 90 to 100 and PCO2 36 to 40 mmHg (Lesson 90, p21).",
+  "Ventilation failure drifts alveolar gas toward venous values (PO2 40, PCO2 45); perfusion failure toward dead space values (PO2 149, PCO2 0) (Lesson 90, p21).",
+  "Gas exchange takes about 0.25 s; blood contacts the barrier about 0.75 s at rest (Lesson 90, p20).",
+  "Pulmonary edema (cardiogenic or inhalation injury) impairs ventilation; anesthetic hypotension (MAP below 60) and shock impair perfusion (Lesson 90, p23, p24).",
+  "About 98.5% of blood O2 is bound to hemoglobin; cells use only dissolved O2, set by partial pressure (Lesson 91, p3).",
+  "Anemia lowers O2 capacity; signs include pallor or jaundice, lethargy, weakness, collapse, and exercise intolerance (Lesson 91, p3).",
+  "Right shift causes: low pH, high PCO2, higher temperature, more 2,3-BPG; left shift in the lung and in high-altitude animals (Lesson 91, p6, p10).",
+  "Myoglobin has higher O2 affinity than hemoglobin and a non-sigmoid curve; heme is also in cytochromes, catalase, and nitric oxide synthase (Lesson 91, p8).",
+  "CO2 travels as 70% bicarbonate, 23% carbamino hemoglobin, 7% dissolved; carbonic anhydrase speeds bicarbonate formation (Lesson 91, p12, p13).",
+  "Hamburger shift is bicarbonate and chloride exchange across the erythrocyte membrane (Lesson 91, p13, p14).",
+  "Bohr effect: CO2 and H+ in tissue release O2; Haldane effect: O2 in the lung releases CO2 and H+ (Lesson 91, p16, p17).",
+  "Respiratory centers lie in the pons and medulla; the pre-Botzinger complex generates inspiratory rhythm (Lesson 92, p3, p6).",
+  "Hering-Breuer reflex: stretch receptors in bronchial smooth muscle end inspiration on overstretch (Lesson 92, p9).",
+  "Central chemoreceptors read CO2 as CSF pH (low CSF buffer, adapts after 24 to 48 h); bicarbonate cannot cross the BBB (Lesson 92, p12).",
+  "Peripheral chemoreceptors (carotid and aortic bodies, Type I cells) sense PaO2 below 60 mmHg, PCO2, and pH and drive responses to metabolic acidosis and hypoxemia (Lesson 92, p13, p18, p19).",
+  "CO2 dominates respiratory control; alveolar PO2 can fall below half of normal without much change in breathing (Lesson 92, p15).",
+  "Propofol potentiates GABA-A receptors and can cause hypoventilation, apnea, cyanosis, bradycardia, and hypotension (Lesson 92, p20).",
+  "Thoracic studies need at least two orthogonal views; DV in sternal recumbency is preferred in respiratory distress (Lesson 93, p15, p18).",
+  "Opacities from lucent to opaque: air, fat, soft tissue, bone, metal (Lesson 93, p26).",
+  "On lateral views the dependent crus shifts cranially: crura parallel in right lateral, diverge (Y) in left lateral (Lesson 93, p32).",
+  "VHS starts at the cranial border of T4; normal dogs 9.2 to 10.3, cats 7.5 +/- 0.3 or below 8.0 (Lesson 93, p66).",
+  "VD clock face: 11 to 1 aortic arch, 1 to 2 main pulmonary artery, 2:30 to 3 left auricle, 3 to 5 LV, 5 to 9 RV, 9 to 11 RA (Lesson 93, p56).",
+  "Pulmonary veins are ventral and central; vessels no wider than proximal third of rib 4 (lateral) or the 9th rib (VD) (Lesson 93, p73 to p75)."
+ ],
+ "offlimits": [
+  "Lesson 89 p32: dead space to tidal volume ratio slide mixes giraffe data with small and large animal averages (33%, 50 to 65%); numbers are garbled, so specific ratios were not tested.",
+  "Lesson 89 p17 and p33: polls (phase of highest transpulmonary pressure; horse VD/VT during exercise) have no answers shown; TPP was tested only from its definition with new values.",
+  "Lesson 89 p2: outcome lists 'functional residual volume' while p27 defines 'functional residual capacity'.",
+  "Lesson 90 p5: title-only question on high-altitude cattle, right ventricular afterload, and brisket edema; no content given.",
+  "Lesson 90 p13, p16, p19: think-pair-share and polls (barrier thickness, CO2 measured at start or end of expiration, source of alveolar CO2) have no answers shown; p22 poll includes a 159 mmHg option not matching the 149 mmHg on p21.",
+  "Lesson 90 p17 versus Lesson 91 p5: alveolar PO2 about 104 mmHg versus arterial blood PO2 95 mmHg and arterial reference 90 to 100 mmHg; values used only with their stated context.",
+  "Lesson 91 p5: dissociation curve text is garbled (percent released between 140 and 40 mmHg versus 95 to 40 mmHg); exact release percentages not tested.",
+  "Lesson 91 p9 and p15: carbon monoxide think-pair-share and Hamburger shift poll have no answers shown; only general left-shift meaning and the lung-side exchange were used.",
+  "Lesson 92 p6: diagram labels the pre-Botzinger complex as 'previously known as pneumotaxic center', conflicting with p7 placing the pneumotaxic center in the pontine group; p8, p13 questions (pacemaker ion channel, K+ block depolarization) and p21 knowledge check have no answers.",
+  "Lesson 93 p41: tracheal angle given as '15-300' (garbled); p65 subjective cardiac width by intercostal spaces uses unlabeled breed icons; p21 to p22 'why both laterals' gives no stated reason; p76 sternal lymph node labeled '(peritoneum)'.",
+  "Lab 18 monitor slides p3 and p5: aspiration and bacterial pneumonia share the same cranioventral alveolar pattern, so they cannot be distinguished by pattern alone; bacterial pneumonia was not used as an option.",
+  "Lab 18 lab list p1 is labeled 'Lesson 114' with editor comments; Lab 19 cases are on Asteris Keystone and were not available.",
+  "CBL p16, p36: polls on VITAMIN-D recall and reliable resource characteristics are opinion polls with no single answer."
+ ]
+}

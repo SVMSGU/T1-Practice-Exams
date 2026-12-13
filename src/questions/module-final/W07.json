@@ -1,0 +1,1005 @@
+{
+ "week": 7,
+ "lectures": [
+  {
+   "lec": "W7: Lesson 40 Viruses and Their Classification",
+   "file": "Lesson 40 Viruses and their classification in class.pdf",
+   "outcomes": [
+    "Define virus and prion; identify their structural components",
+    "Compare and contrast viruses and prions",
+    "Describe what is the base of viral classification, identifying the most relevant viral families in veterinary medicine that are DNA, RNA, segmented, naked or enveloped",
+    "Categorize the most important viral families and prions of veterinary medicine importance",
+    "Examine virus cycles that remain in certain populations vs those that spillover (especially those zoonotic and arboviruses)"
+   ]
+  },
+  {
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "file": "Lesson 41 Viral pathogenesis in class.pdf",
+   "outcomes": [
+    "Define the terms: clinical sign, virulence, tropism, viremia",
+    "Explain how these factors play a role in viral infection",
+    "Describe the clinical signs associated with viral diseases and how these are explained by viral pathogenesis processes",
+    "Describe the different mechanisms of viral entry to the host, primary replication, spread and secondary replication sites and the routes of viral shedding (sites)",
+    "Evaluate transmission: horizontal (direct, indirect) and vertical",
+    "Describe the fundamentals of viral cellular pathogenesis (mention oncogenesis but not explain) and cytopathic effect, and their direct and indirect damage to the cell",
+    "Apply concepts to practical scenarios with regards to clinical signs, viral pathogenesis, virulence, tropism, viremia, viral spread, viral shedding, vertical, horizontal, direct and indirect transmission"
+   ]
+  },
+  {
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "file": "Lesson 42 Viral Replication and Antivirals  in class.pdf",
+   "outcomes": [
+    "Characterize each step of the viral replication cycle and how antivirals can interfere with viral replication",
+    "Identify the drug targets and mechanisms of action of the major groups of antiviral drugs",
+    "Describe the indications of the major groups of antiviral drugs",
+    "Evaluate the adverse effects of the major groups of antiviral drugs"
+   ]
+  },
+  {
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "file": "Lesson 43 Viral evolution in class.pdf",
+   "outcomes": [
+    "Define the concepts of viral genotype, phenotype, variants, strains, biotypes, serotypes",
+    "Identify why viruses evolve very fast and recognize why the rate of evolution is faster in RNA vs DNA viruses",
+    "Describe phenotypic drift and the types of mutations that cause them (types of point mutation, substitutions, indels)",
+    "Recognize the existence of quasispecies within the host and their role in drug resistance",
+    "Describe phenotypic shift (recombination, reassortment and defective interfering particles) and how it affects vaccine escape",
+    "Discuss examples of evolution of viruses of veterinary importance"
+   ]
+  },
+  {
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "file": "Lesson #44 In-class_Immune System Overview_ Student_Fall2026.pdf",
+   "outcomes": [
+    "Distinguish between innate and adaptive immunity and how they communicate and work together",
+    "Distinguish between the broad specificity of the innate system and the unique specificity of the adaptive system",
+    "Distinguish between Passive and Active (adaptive) Immunity",
+    "Explain the role of passive immunity in rabies post-exposure treatment in unvaccinated humans"
+   ]
+  },
+  {
+   "lec": "W7: Introduction to Entomology",
+   "file": "Week 7 - Entomology In-Class.pdf",
+   "outcomes": [
+    "Define the basic biology and life cycle of arthropods",
+    "Differentiate insects from arachnids",
+    "Explain the biology of bot flies and myiasis",
+    "Discuss basics of transmission, pathology and diagnosis"
+   ]
+  },
+  {
+   "lec": "W7: Ectoparasiticide Therapy",
+   "file": "General Aspects of Ectoparasiticide Therapy-1.pdf",
+   "outcomes": [
+    "Compare the indications, pharmacokinetic/pharmacodynamic characteristics, adverse effects and drug-drug interactions of the major groups of ectoparasiticides",
+    "Compare adverse effects of ectoparasiticides",
+    "Analyze the general magnitude of the resistance to ectoparasites"
+   ]
+  },
+  {
+   "lec": "W7: Protozoa and Ectoparasite Lab (folds into Entomology)",
+   "file": "VM510 Infec Immun-Protozoa_Ectoparasite-Laboratory-Manual V2_Fall 2026.pdf",
+   "outcomes": [
+    "To determine the advantages and disadvantages of the direct wet mount fecal method for identifying typical clinically relevant protozoa stages",
+    "To perform wet mount diagnostic method used for protozoa",
+    "To recognize different types of protozoa genera and life stages in fecal and blood samples"
+   ]
+  },
+  {
+   "lec": "W7: Introduction to Helminths Lab (secondary source, Fall 2024 manual)",
+   "file": "Introduction to Helminth.pdf",
+   "outcomes": [
+    "Recognize and identify the adults and or proglottids of tapeworms (Dipylidium, Taeniids, Moniezia)",
+    "Identify eggs of tapeworms (Dipylidium and Moniezia)",
+    "Understand the life cycles of tapeworms",
+    "Understand the principles behind the fecal sedimentation technique and why it is the method of choice for fluke egg diagnostics",
+    "Know the general life cycle of trematodes",
+    "Recognize and identify adult worms and eggs of ascarids and hookworms",
+    "Understand the principles of fecal flotation techniques and be able to perform a fecal exam"
+   ]
+  },
+  {
+   "lec": "W7: Virology Coloring Book (reference, folds into Lessons 40 to 42)",
+   "file": "VirusColoringBook 2021.pdf",
+   "outcomes": []
+  }
+ ],
+ "module": [
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Piglet age and mortality are non-deciding clinical details.",
+    "Reoviridae removed as a distractor: Lesson 40 calls it enveloped on p18 and naked on p22."
+   ],
+   "id": "M2-W07-01",
+   "exam": "M",
+   "lec": "W7: Lesson 40 Viruses and Their Classification",
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "steps": [
+    "Detergent sensitivity means the virion is enveloped",
+    "Enveloped, non-segmented RNA with cytoplasmic replication and spikes fits Coronaviridae, the enveloped exception that infects the gut"
+   ],
+   "stem": "Several 1-week-old piglets in a farrowing barn develop profuse diarrhea, and some die. Intestinal samples go to the diagnostic laboratory. Electron microscopy shows virions with large surface spike projections, and the virus loses infectivity after mild detergent treatment. Sequencing finds a single non-segmented RNA genome, and in cell culture the virus replicates in the cytoplasm. Which viral family is the most likely cause?",
+   "options": [
+    "Coronaviridae",
+    "Caliciviridae",
+    "Orthomyxoviridae",
+    "Picornaviridae",
+    "Retroviridae"
+   ],
+   "why": "An envelope with large glycoprotein spikes (peplomers), a non-segmented RNA genome and cytoplasmic replication fit Coronaviridae. Most viruses that enter through the gut are naked and resist gastric acid and bile, but the slides single out coronaviruses as the enveloped exception that can enter by the gastrointestinal and respiratory routes (transmissible gastroenteritis virus of pigs is a coronavirus).",
+   "wrong": [
+    "Caliciviridae is one of the naked RNA families that resist the gut environment, but naked virions are not inactivated by mild detergent the way enveloped virions are.",
+    "Orthomyxoviridae is enveloped RNA with spikes, but its genome is segmented and it is one of the two RNA families that replicate in the nucleus, unlike this cytoplasmic, non-segmented virus.",
+    "Picornaviridae is an RNA family that resists the gut environment, but it is naked, so it cannot explain enveloped virions on electron microscopy.",
+    "Retroviridae is enveloped RNA with spikes, but it replicates in the nucleus through a DNA intermediate and carries a diploid genome, which does not match cytoplasmic replication here."
+   ],
+   "concept": "viral family identification from envelope, genome and replication site",
+   "disc": "Virology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 40 Viruses and their classification in class.pdf pp. 10, 11, 21, 22, 31; Lesson 41 Viral pathogenesis in class.pdf p. 8 (GI entry, coronavirus exception)"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Labeled virion detection by microscopy is an outside, non-deciding lab detail."
+   ],
+   "id": "M2-W07-02",
+   "exam": "M",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Virions seen inside the cells mean the cells carry the receptors needed for entry, so the line is susceptible.",
+    "No progeny at any point over 72 hours, far past an eclipse of 2 to 12 hours, while the same inoculum completes replication in another line, means the cells lack what is needed to finish replication, so the line is not permissive."
+   ],
+   "stem": "A diagnostic laboratory tries to isolate a porcine virus from lung tissue on a new cell line. Labeled virions are seen inside the cells 1 hour after inoculation. The supernatant is sampled every 6 hours for 72 hours: no infectious virus is ever detected and no cytopathic effect appears. The same inoculum yields progeny virus in a second cell line by 12 hours. Which term best describes the first cell line?",
+   "options": [
+    "Susceptible but non-permissive",
+    "Fully permissive",
+    "Non-susceptible",
+    "Prolonged eclipse period",
+    "Persistent noncytolytic infection"
+   ],
+   "why": "Entry shows the cell surface has the receptors that act as doors (susceptibility), but replication also needs additional cell molecules such as transcription factors (permissibility). Progeny never appear in the supernatant even though the same virus completes the cycle within 12 hours in another line, so this line is susceptible but not permissive, exactly the distinction drawn on the growth curve slide.",
+   "wrong": [
+    "Fully permissive cells complete the cycle and release progeny, as the second line did, but this line never produced infectious virus in the supernatant.",
+    "Non-susceptible cells lack the receptors, so the virus could not get in, yet labeled virions were seen inside the cells at 1 hour.",
+    "The eclipse period is the gap before progeny reappear, but it is 2 to 12 hours and constant within a family, so 72 hours with nothing, while the same virus finished in 12 hours elsewhere, is not an eclipse.",
+    "A persistent infection releases virus slowly without killing the cell, which would still put infectious virus into the sampled supernatant."
+   ],
+   "concept": "susceptible versus permissive cells in virus isolation",
+   "disc": "Virology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis in class.pdf p. 13 (susceptibility, permissibility); Lesson 42 Viral Replication and Antivirals  in class.pdf p. 4 (growth curve, eclipse 2 to 12 h, susceptible vs permissive cell lines); p. 15 (persistent release)"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [],
+   "id": "M2-W07-03",
+   "exam": "M",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Dairy cows are food animals, and the slides state antivirals cannot be used in food animals, so herd control must rely on prevention."
+   ],
+   "stem": "A dairy herd has an outbreak of viral diarrhea confirmed by RT-PCR. The owner, whose dog once received an antiviral drug, asks for an antiviral to treat the milking cows and stop the spread. Which approach should be the main strategy for this herd?",
+   "options": [
+    "Vaccination and biosecurity",
+    "Favipiravir in drinking water",
+    "Acyclovir for affected cows",
+    "Antiviral drug cocktail",
+    "Ribavirin injections"
+   ],
+   "why": "The slides state in capitals that antivirals cannot be used in food animals and that most veterinary viral infections are managed by alleviating clinical signs (supportive and palliative care). Preventative vaccination when available, biosecurity, depopulation and similar interventions are the main strategies to stop viral infections in animals.",
+   "wrong": [
+    "Favipiravir is described as a nucleoside analog for RNA viruses, which sounds like a fit, but no antiviral may be given to food animals such as milking cows.",
+    "Acyclovir is a guanosine analog for herpesviruses, so it does not fit this diarrhea outbreak, and it is still an antiviral barred from food animals.",
+    "Drug cocktails prevent resistance in chronic infections such as HIV, but this is an acute herd outbreak in food animals where antivirals are not permitted.",
+    "Ribavirin is a guanosine analog used for RNA viruses in people, but it is still an antiviral and cannot be used in dairy cattle."
+   ],
+   "concept": "antiviral restriction in food animals",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals  in class.pdf pp. 25, 34, 41"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Viral load monitoring in FeLV is a non-deciding outside detail."
+   ],
+   "id": "M2-W07-04",
+   "exam": "M",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "An initial fall then rise in viral load on one drug means a resistant clone already present in the quasispecies was selected and expanded, so drugs acting at several steps at once are needed."
+   ],
+   "stem": "A 4-year-old cat with confirmed feline leukemia virus infection starts zidovudine as its only antiviral. The viral load falls over the first month, then climbs again by month 3 despite good owner compliance. Sequencing shows a zidovudine-resistant viral clone has emerged. Which change to the antiviral plan best addresses this pattern?",
+   "options": [
+    "Multidrug cocktail",
+    "Higher zidovudine dose",
+    "Different single antiviral",
+    "Neuraminidase inhibitor",
+    "Antiviral withdrawal"
+   ],
+   "why": "RNA viruses exist in the host as quasispecies, so mutants are already present and a better-suited clone expands when a single drug applies selection pressure. The slides state that the basis of cocktail therapy is to prevent selecting an escapee, and that resistance in chronic infections such as FeLV, FIV and EIA is prevented by drugs targeting different steps at the same time.",
+   "wrong": [
+    "A higher dose of the same drug keeps the same single selection pressure, so the resistant clone that already escaped zidovudine continues to expand.",
+    "Switching to another single drug is closer, but one drug at a time still lets a pre-existing resistant clone be selected, which is why the slides use cocktails.",
+    "Neuraminidase inhibitors such as oseltamivir are listed on the slides only as influenza drugs, so they do not address a retrovirus.",
+    "Antivirals are best suited to persistent infections such as retroviruses, so stopping therapy discards the setting where they help most."
+   ],
+   "concept": "quasispecies selection and antiviral cocktail therapy",
+   "disc": "Virology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 43 Viral evolution in class.pdf p. 18 (quasispecies, cocktail therapy); Lesson 42 Viral Replication and Antivirals  in class.pdf pp. 24, 35, 39, 40, 41"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [],
+   "id": "M2-W07-05",
+   "exam": "M",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [],
+   "stem": "In a laboratory assay, blood neutrophils from a dog rapidly engulf bacteria coated with specific antibody. Which part of the antibody molecule do the neutrophil surface receptors bind?",
+   "options": [
+    "Fc region",
+    "Fab region",
+    "Epitope",
+    "Antigen",
+    "MHC molecule"
+   ],
+   "why": "This is antibody acting as an opsonin: the antibody binds the microbe through its Fab region, and the phagocyte expresses a receptor for the Fc part of the antibody, which lets it engulf and kill the coated microbe.",
+   "wrong": [
+    "The Fab region is the antigen-binding part that attaches the antibody to the bacterium, not the part the phagocyte receptor recognizes.",
+    "An epitope is the specific part of the antigen that the antibody recognizes, so it lies on the bacterium, not on the antibody.",
+    "The antigen is the foreign molecule on the bacterial surface that the antibody binds, not a region of the antibody itself.",
+    "MHC molecules sit on antigen-presenting cells and present antigen to T-helper cells, which is the other innate and adaptive interaction, not opsonization."
+   ],
+   "concept": "antibody as opsonin, Fc receptor binding",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson #44 In-class_Immune System Overview_ Student_Fall2026.pdf pp. 19, 26, 27, 28, 29"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [],
+   "id": "M2-W07-06",
+   "exam": "M",
+   "lec": "W7: Introduction to Entomology",
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "steps": [
+    "Larvae developing in the nasal passages of live animals with no skin wounds is obligatory respiratory myiasis, not wound myiasis.",
+    "A yellow larva with large black oral hooks and spinose ridges expelled by sneezing, with adults that do not feed, identifies the nasal bot of caprids."
+   ],
+   "stem": "Several ewes in a flock have sneezing, head shaking, and a thick purulent nasal discharge. No skin wounds are found on any sheep. During a sneezing bout, one ewe expels a yellow larva with large black oral hooks and spiny cuticular ridges. Adult flies hovering near the flock's noses are never seen feeding. Which parasite is the most likely cause?",
+   "options": [
+    "Oestrus ovis",
+    "Cochliomyia hominivorax",
+    "Musca domestica",
+    "Musca autumnalis",
+    "Sheep ked"
+   ],
+   "why": "Oestrus ovis causes respiratory myiasis in caprids: first stage larvae are deposited near the nostrils, crawl into the sinuses, cause purulent rhinitis and sneezing, and mature yellow larvae with large black oral hooks and spinose ridges are expelled by sneezing. Its adults have vestigial mouthparts and do not feed, matching the flies near the noses.",
+   "wrong": [
+    "Cochliomyia hominivorax also causes obligatory myiasis, but its larvae carry tiny backward-facing spines and two black tracheal tubes, not the large black oral hooks and spiny ridges of this expelled larva.",
+    "Musca domestica larvae are cream colored with two dark mouth hooks and cause facultative myiasis in open wounds or necrotic tissue, which these sheep lack.",
+    "Musca autumnalis, the face fly, gathers at the face, but its adults feed on mucus, tears and saliva, while the adults near this flock never feed.",
+    "Keds are wingless blood-sucking adult flies living in the fleece of caprids, so they do not explain larvae expelled from the nose."
+   ],
+   "concept": "nasal bot identification (obligatory respiratory myiasis)",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 7 - Entomology In-Class.pdf pp. 33, 35, 36, 37, 38, 39, 40"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [],
+   "id": "M2-W07-07",
+   "exam": "M",
+   "lec": "W7: Ectoparasiticide Therapy",
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Alopecia from mid-back to tail base and inner thighs with specks that run reddish-brown on wet paper is flea allergy dermatitis, a reaction to flea saliva.",
+    "Fipronil kills adults but does not stop fleas biting and feeding, so the dog needs a drug that prevents biting, which the slides attribute to imidacloprid."
+   ],
+   "stem": "A 5-year-old dog has intense pruritus and alopecia running down the middle of the back to the tail base and along the inner thighs. Dark specks from the coat turn reddish-brown on a wet white paper towel. The dog has received fipronil monthly for a year; only a few adult fleas are found, yet pruritus persists. Which product best addresses the cause of these signs?",
+   "options": [
+    "Topical imidacloprid",
+    "Fipronil spot-on",
+    "Oral lufenuron",
+    "Amitraz dip",
+    "Subcutaneous ivermectin"
+   ],
+   "why": "The alopecia pattern and positive flea dirt test point to flea allergy dermatitis, an allergic reaction to flea saliva, so every bite matters even when few fleas are present. Fipronil is not effective in preventing fleas from biting and feeding, whereas imidacloprid is a topical treatment of fleas in dogs and cats that prevents fleas from biting.",
+   "wrong": [
+    "Fipronil does kill adult fleas, which is why few are found, but the slides state it is not effective in preventing fleas from biting and feeding, so the saliva exposure continues.",
+    "Lufenuron is an insect development inhibitor that is larvicidal through chitin synthesis inhibition, so it does not stop adult fleas already biting the dog.",
+    "Amitraz is used for tick and mite infections, not for flea allergy dermatitis.",
+    "Macrocyclic lactones such as ivermectin are listed for mites, lice, flies and ticks and carry dose-dependent CNS risk in MDR1 mutant dogs, not for stopping flea bites."
+   ],
+   "concept": "flea allergy dermatitis drug choice (preventing flea bites)",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Week 7 - Entomology In-Class.pdf pp. 16, 17 (FAD pattern, flea dirt test); General Aspects of Ectoparasiticide Therapy-1.pdf pp. 15, 17, 18, 20, 21, 28"
+  }
+ ],
+ "final": [
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Clinical course (behavior change, incoordination) is an outside, non-deciding detail."
+   ],
+   "id": "F-W07-01",
+   "exam": "F",
+   "lec": "W7: Lesson 40 Viruses and Their Classification",
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "steps": [
+    "Numerous vacuoles in brain tissue are spongiform change",
+    "Spongiform change with plaques and no nucleic acid points to a prion, an abnormally folded protein"
+   ],
+   "stem": "A 6-year-old dairy cow develops progressive behavioral change and incoordination over several months and is euthanized. Brain histology shows numerous clear vacuoles throughout the neuropil, and immunohistochemistry stains brown plaques. No viral or bacterial nucleic acid is detected in the tissue. Which best describes the causative agent?",
+   "options": [
+    "Abnormally folded protein",
+    "Enveloped RNA virus",
+    "Naked DNA virus",
+    "Defective interfering particle",
+    "Integrated proviral DNA"
+   ],
+   "why": "A prion is an abnormally folded protein, richer in beta sheets, that resists proteases and accumulates into fibrils and plaques, producing vacuoles (spongy) and spongiform encephalopathies such as BSE in cattle. Prions have no nucleic acid, only protein, which explains the negative nucleic acid testing.",
+   "wrong": [
+    "An enveloped RNA virus always has a nucleic acid genome inside its capsid, so negative nucleic acid testing and protease-resistant plaques do not fit.",
+    "Naked DNA viruses are very resistant in the environment, but they still carry a DNA genome that would be detected.",
+    "Defective interfering particles carry mutant viral genomes and need normal virus to replicate, so they contain nucleic acid and are an evolution mechanism, not a cause of spongiform change.",
+    "Integrated proviral DNA is the retrovirus state inserted into the host genome, which is nucleic acid, not an abnormally folded protein."
+   ],
+   "concept": "prion versus virus (spongiform encephalopathy)",
+   "disc": "Virology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 40 Viruses and their classification in class.pdf pp. 12, 33; Lesson 43 Viral evolution in class.pdf p. 29; Lesson 42 Viral Replication and Antivirals  in class.pdf p. 18"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Fever then neurologic signs and wild bird reservoir are framing details; the deciding facts are on the viremia slides."
+   ],
+   "id": "F-W07-02",
+   "exam": "F",
+   "lec": "W7: Lesson 41 Viral Pathogenesis",
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "An enveloped RNA virus that replicates in mosquitoes is an arbovirus, so the horse had a systemic infection that began with fever.",
+    "Neurologic signs days later reflect virus reaching the brain, which the slides tie to the higher viral load of secondary viremia after replication in target tissues."
+   ],
+   "stem": "During mosquito season, an unvaccinated 7-year-old horse develops fever and anorexia. Five days later it becomes ataxic and has seizures. Testing identifies an enveloped RNA virus that also replicates inside mosquitoes, and wild birds on the farm carry the same virus without illness. Which event most directly allowed the virus to reach the central nervous system?",
+   "options": [
+    "Secondary viremia",
+    "Primary viremia",
+    "Cell-associated viremia",
+    "Free-virus viremia at the entry site",
+    "Transplacental viremia"
+   ],
+   "why": "Secondary viremia occurs when infection of additional tissues returns virus to the blood, usually at higher viral loads, and it is the form most associated with crossing the blood-brain barrier for neurotropic viruses and with arbovirus cycles. Arboviruses both transmit by and replicate in arthropod vectors, and togavirus encephalitis viruses cause neurologic disease in dead-end hosts.",
+   "wrong": [
+    "Primary viremia is the initial spread from the first site of infection and carries a lower viral load than secondary viremia, which the slides link to blood-brain barrier crossing.",
+    "Cell-associated viremia is the persistent form typical of chronic infections such as FIV and EIA, not an acute arboviral encephalitis.",
+    "Viremia near the entry site is the earliest, low-load phase, and the slides tie crossing of the blood-brain barrier to the higher viral load of secondary viremia.",
+    "Transplacental spread is vertical transmission from dam to offspring, while this adult horse acquired the virus from mosquitoes."
+   ],
+   "concept": "secondary viremia and neuroinvasion by arboviruses",
+   "disc": "Virology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 41 Viral pathogenesis in class.pdf pp. 9, 10, 11, 17; Lesson 40 Viruses and their classification in class.pdf pp. 27, 29; VirusColoringBook 2021.pdf p. 16 (Togaviridae reservoirs, dead-end hosts)"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [],
+   "id": "F-W07-03",
+   "exam": "F",
+   "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+   "construct": "monitoring",
+   "level": 2,
+   "steps": [
+    "Urinary signs with atypical crystals in a cat on high-dose GS-441524 indicate the drug itself is precipitating in urine, so the dose should be limited and water intake increased."
+   ],
+   "stem": "A 9-month-old cat with feline infectious peritonitis and neurologic signs is receiving high-dose GS-441524. Three weeks later it strains to urinate, and urinalysis shows atypical crystals unlike the usual calcium or magnesium types. Which adjustment is most appropriate?",
+   "options": [
+    "Lower dose, more water",
+    "Intensified GS-441524 course",
+    "Switch to topical acyclovir",
+    "Addition of zidovudine",
+    "Unchanged treatment plan"
+   ],
+   "why": "GS-441524 is eliminated mainly in urine and is only sparingly soluble in water, and stones in treated cats were composed of the drug itself. The slides state that urinary signs in a treated cat call for a stone search and that atypical crystalluria is an indication to limit the dose if possible and increase water consumption.",
+   "wrong": [
+    "Intensifying the course puts more poorly soluble drug into the urine, which increases rather than prevents stone formation.",
+    "Acyclovir is a guanosine analog for herpesviruses such as feline herpesvirus corneal ulcers, so it does not treat a feline coronavirus.",
+    "Zidovudine is a reverse transcriptase inhibitor for retroviruses, so it does not address FIP or the drug crystals.",
+    "Leaving the plan unchanged ignores atypical crystalluria, which the slides list as the signal to act before stones form."
+   ],
+   "concept": "GS-441524 urolith monitoring in FIP",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 42 Viral Replication and Antivirals  in class.pdf pp. 23, 29, 30, 31, 40"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Ducks sharing the barn is an outside framing detail."
+   ],
+   "id": "F-W07-04",
+   "exam": "F",
+   "lec": "W7: Lesson 43 Viral Evolution",
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Whole genes from two parent strains, none mixed, means whole segments were exchanged",
+    "Exchange of whole segments in a segmented virus is reassortment, causing antigenic shift"
+   ],
+   "stem": "Pigs on a farm share a barn with free-ranging ducks carrying avian influenza, and several farm workers recently had human influenza. Months later, the pigs shed a new influenza strain. Sequencing shows each of its genes matches either the avian or the human strain completely, with no gene that mixes sequence from both, and people in the region lack antibodies against its surface proteins. Which evolutionary process produced this strain?",
+   "options": [
+    "Reassortment",
+    "Recombination",
+    "Point substitution",
+    "Defective interfering particles",
+    "Phenotypic mixing"
+   ],
+   "why": "Reassortment only occurs in segmented-genome viruses such as Orthomyxoviridae, and the slides give the example of animal and human influenza strains reassorting in a common host, probably pigs. It causes shift, a sudden major antigenic change with pandemic potential because hosts have no immunity to the new strain.",
+   "wrong": [
+    "Recombination also causes shift, but it works by the polymerase jumping between templates (copy choice), as in coronaviruses and poliovirus, rather than swapping whole intact segments between strains.",
+    "Point substitutions accumulate as drift, producing slow minor changes, which cannot assemble complete segments from two different strains.",
+    "Defective interfering particles carry mutant genomes that need normal virus to replicate and were described for viruses such as rabies and West Nile, not as the source of a new influenza segment mix.",
+    "Phenotypic mixing does not alter the viral genome, so its changes are not hereditary, while this strain carries the new segments in its sequence and keeps spreading."
+   ],
+   "concept": "influenza reassortment and antigenic shift",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 43 Viral evolution in class.pdf pp. 9, 10, 25, 28, 29, 30; Lesson 40 Viruses and their classification in class.pdf pp. 22, 35"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Raccoon as biting species is an outside, non-deciding detail."
+   ],
+   "id": "F-W07-05",
+   "exam": "F",
+   "lec": "W7: Lesson 44 Overview of the Immune System",
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "A never-vaccinated person has no antibody against the virus and an adaptive response takes 7 to 10 days, so ready-made antibody (passive immunity) must be given alongside the vaccine series."
+   ],
+   "stem": "A veterinary technician with no history of vaccination is bitten on the hand by a raccoon whose brain later tests positive for Lyssavirus by DFA. The wound has been thoroughly washed, and vaccine doses are scheduled for days 0, 3, 7, and 14. Which additional product is indicated now?",
+   "options": [
+    "Human rabies immunoglobulin",
+    "Tetanus antitoxin",
+    "Parvovirus monoclonal antibody",
+    "Acyclovir",
+    "Zidovudine"
+   ],
+   "why": "Post-exposure prophylaxis for a person never vaccinated includes wound cleaning, HRIG, and vaccination on days 0, 3, 7 and 14. HRIG is antibody harvested from vaccinated people, an example of passive immunity, and as much as possible is injected into the bite sites.",
+   "wrong": [
+    "Tetanus antitoxin is the slides' example of passive antibody given to a horse, but it targets tetanus toxin, not the virus in this bite.",
+    "The canine parvovirus monoclonal antibody is passive immunity for unvaccinated dogs exposed to parvovirus, so it has the wrong target and species.",
+    "Acyclovir is a guanosine analog for herpesviruses and is not part of post-exposure prophylaxis.",
+    "Zidovudine is a reverse transcriptase inhibitor for retroviruses and is not part of post-exposure prophylaxis."
+   ],
+   "concept": "passive immunity in rabies post-exposure prophylaxis",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson #44 In-class_Immune System Overview_ Student_Fall2026.pdf pp. 14, 32, 34, 35, 36, 37, 41; VirusColoringBook 2021.pdf p. 15 (DFA for rabies)"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [
+    "Forelimb and flank distribution is an outside, non-deciding detail."
+   ],
+   "id": "F-W07-06",
+   "exam": "F",
+   "lec": "W7: Introduction to Entomology",
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Negative tape impression and superficial scraping make surface and burrowing mites less likely, and no flea dirt argues against fleas.",
+    "Pustules with patchy alopecia suggest a mite living in hair follicles, which needs deep skin scraping (or plucked hairs or squeezed pustules) to find."
+   ],
+   "stem": "An 8-month-old dog has patchy alopecia on both forelimbs with small pustules and mild pruritus. Two surface tests last week, clear adhesive tape on the coat and a light sample of the outer epidermis, were both negative, and no flea dirt is found. The lesions have now spread to the flank. Which diagnostic step is most appropriate next?",
+   "options": [
+    "Deep skin scraping",
+    "Clear tape impression",
+    "Superficial skin scraping",
+    "Fine-toothed combing",
+    "Centrifugal fecal flotation"
+   ],
+   "why": "Mites in hair follicles, such as Demodex (a non-sarcoptiform mite living on the skin surface and in follicles), are found by placing plucked hairs or squeezed pustule contents on a slide or by deep skin scraping. The earlier tests only sample the surface and the stratum corneum, so a deeper sample is needed.",
+   "wrong": [
+    "Tape impressions detect surface-dwelling mites and lice nits, and the adhesive tape test was already negative, so repeating it does not reach the follicles.",
+    "Superficial scraping finds burrowing mites in the stratum corneum such as Sarcoptes, and the light epidermal sample was already negative; it does not reach hair follicles.",
+    "Fine-toothed combing removes lice for magnified identification, not follicular mites.",
+    "Centrifugal fecal flotation concentrates helminth eggs, oocysts and cysts from feces, so it does not detect skin mites."
+   ],
+   "concept": "choosing the skin test by mite location (follicular mites)",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 7 - Entomology In-Class.pdf pp. 25, 57, 59, 61; Introduction to Helminth.pdf p. 9 (centrifugal flotation)"
+  },
+  {
+   "weeks": [
+    7
+   ],
+   "mods": [
+    2
+   ],
+   "flags": [],
+   "id": "F-W07-07",
+   "exam": "F",
+   "lec": "W7: Ectoparasiticide Therapy",
+   "construct": "management",
+   "level": 1,
+   "steps": [],
+   "stem": "A client with three indoor cats asks for an oral flea product that is larvicidal because it inhibits chitin synthesis in developing fleas. Which drug fits this description?",
+   "options": [
+    "Lufenuron",
+    "Nitenpyram",
+    "Afoxolaner",
+    "Fipronil",
+    "Permethrin"
+   ],
+   "why": "Lufenuron is an insect development inhibitor that is larvicidal due to chitin synthesis inhibition. It is given orally, with reasonable oral bioavailability and wide distribution, which matches the request.",
+   "wrong": [
+    "Nitenpyram is tempting as an oral flea drug for cats, but it is a neonicotinoid acting as a nicotinic receptor agonist, not a chitin synthesis inhibitor.",
+    "Afoxolaner is an oral isoxazoline effective against fleas, but it belongs to the GABA or glutamate receptor group, not the insect development inhibitors.",
+    "Fipronil kills adult fleas, but it is a GABA or glutamate receptor drug that distributes into sebum after topical use, not an oral chitin synthesis inhibitor.",
+    "Permethrin is a pyrethroid that acts on sodium channels, and the slides say pyrethroids must not be used in cats."
+   ],
+   "concept": "insect development inhibitor mechanism (lufenuron, chitin synthesis)",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "General Aspects of Ectoparasiticide Therapy-1.pdf pp. 5, 15, 16, 18, 19, 20"
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W7: Lesson 40 Viruses and Their Classification",
+    "outcomes": [
+     "Define virus and prion; identify their structural components",
+     "Compare and contrast viruses and prions",
+     "Describe what is the base of viral classification, identifying the most relevant viral families in veterinary medicine that are DNA, RNA, segmented, naked or enveloped",
+     "Categorize the most important viral families and prions of veterinary medicine importance",
+     "Examine virus cycles that remain in certain populations vs those that spillover (especially those zoonotic and arboviruses)"
+    ],
+    "questions": [
+     {
+      "q": "Why are enveloped viruses more often spread by direct contact or vectors, while naked viruses can spread through the environment?",
+      "followup": "Pick two naked and two enveloped families from the family slides and predict how each is most likely transmitted."
+     },
+     {
+      "q": "Why do RNA viruses more often have a wide host range and jump species than DNA viruses?",
+      "followup": "What does that predict about how often vaccines against RNA viruses such as influenza or foot and mouth disease need updating, compared with DNA virus vaccines?"
+     },
+     {
+      "q": "How does a prion differ from a virus in structure, and why does that change what you would find in the tissue?",
+      "followup": "Which prion diseases on the slides are zoonotic, which is not, and which is uncertain?"
+     },
+     {
+      "q": "Why do virologists classify viruses by genomic sequence relationships, and what can knowing the family tell you about a new virus?",
+      "followup": "For a newly found virus that is RNA, segmented and enveloped, what would you predict about its evolution and host range?"
+     },
+     {
+      "q": "What has to happen for a spillover event to occur, and why might the virus fail to keep spreading in the new host?",
+      "followup": "How is an arbovirus cycle different from a spillover from a reservoir such as Hendra or Nipah?"
+     }
+    ]
+   },
+   {
+    "lec": "W7: Lesson 41 Viral Pathogenesis",
+    "outcomes": [
+     "Define the terms: clinical sign, virulence, tropism, viremia",
+     "Explain how these factors play a role in viral infection",
+     "Describe the clinical signs associated with viral diseases and how these are explained by viral pathogenesis processes",
+     "Describe the different mechanisms of viral entry to the host, primary replication, spread and secondary replication sites and the routes of viral shedding (sites)",
+     "Evaluate transmission: horizontal (direct, indirect) and vertical",
+     "Describe the fundamentals of viral cellular pathogenesis (mention oncogenesis but not explain) and cytopathic effect, and their direct and indirect damage to the cell",
+     "Apply concepts to practical scenarios with regards to clinical signs, viral pathogenesis, virulence, tropism, viremia, viral spread, viral shedding, vertical, horizontal, direct and indirect transmission"
+    ],
+    "questions": [
+     {
+      "q": "Why do viruses that severely harm or kill their host limit their own spread?",
+      "followup": "How does the iceberg concept explain why many viral infections in a herd go unnoticed?"
+     },
+     {
+      "q": "Why is free-virus viremia usually short-lived while cell-associated viremia can persist?",
+      "followup": "Which chronic infections on the slides fit the cell-associated pattern, and what does that mean for testing them?"
+     },
+     {
+      "q": "Why is secondary viremia more likely than primary viremia to carry a neurotropic virus into the brain?",
+      "followup": "Why does secondary viremia also matter for arbovirus transmission cycles?"
+     },
+     {
+      "q": "What is the difference between a susceptible cell and a permissive cell?",
+      "followup": "If a virus enters a cell but no progeny ever appear, what is the cell missing?"
+     },
+     {
+      "q": "How can vertical transmission produce a persistently infected animal?",
+      "followup": "How does infection before birth lead to persistent infection, according to the slides?"
+     }
+    ]
+   },
+   {
+    "lec": "W7: Lesson 42 Viral Replication and Antivirals",
+    "outcomes": [
+     "Characterize each step of the viral replication cycle and how antivirals can interfere with viral replication",
+     "Identify the drug targets and mechanisms of action of the major groups of antiviral drugs",
+     "Describe the indications of the major groups of antiviral drugs",
+     "Evaluate the adverse effects of the major groups of antiviral drugs"
+    ],
+    "questions": [
+     {
+      "q": "Why is the eclipse period an important window for antiviral drugs?",
+      "followup": "Why is the eclipse time not the same as the incubation period?"
+     },
+     {
+      "q": "Why must a negative-sense RNA virus carry its own polymerase inside the virion, while a positive-sense RNA virus does not?",
+      "followup": "After uncoating, what happens first for rabies virus compared with a picornavirus?"
+     },
+     {
+      "q": "Why is acyclovir relatively non-toxic to uninfected cells, while many other antivirals cause side effects?",
+      "followup": "What does this tell you about the trade-off between safety and how many viruses a drug can treat?"
+     },
+     {
+      "q": "Why are antivirals better suited to persistent infections than to acute infections?",
+      "followup": "Which chronic infections do the slides name as targets for cocktail therapy?"
+     },
+     {
+      "q": "Why does a cocktail of antivirals prevent resistance better than a single drug?",
+      "followup": "Using the slide's numbers, about how many resistant viruses per day would you expect with one drug, two drugs, and three drugs?"
+     }
+    ]
+   },
+   {
+    "lec": "W7: Lesson 43 Viral Evolution",
+    "outcomes": [
+     "Define the concepts of viral genotype, phenotype, variants, strains, biotypes, serotypes",
+     "Identify why viruses evolve very fast and recognize why the rate of evolution is faster in RNA vs DNA viruses",
+     "Describe phenotypic drift and the types of mutations that cause them (types of point mutation, substitutions, indels)",
+     "Recognize the existence of quasispecies within the host and their role in drug resistance",
+     "Describe phenotypic shift (recombination, reassortment and defective interfering particles) and how it affects vaccine escape",
+     "Discuss examples of evolution of viruses of veterinary importance"
+    ],
+    "questions": [
+     {
+      "q": "Why do RNA viruses evolve faster than DNA viruses?",
+      "followup": "How does the quasispecies idea explain why drug resistance can appear so quickly?"
+     },
+     {
+      "q": "Why does inserting 3 nucleotides usually avoid a frameshift, while inserting 1 or 2 does not?",
+      "followup": "What would you expect to happen to the resulting protein after a frameshift?"
+     },
+     {
+      "q": "How do drift and shift differ in speed and in their effect on immunity?",
+      "followup": "Why does shift, but not drift, carry pandemic potential?"
+     },
+     {
+      "q": "Why can reassortment only happen in segmented viruses, and what has to be true of the host for it to occur?",
+      "followup": "How is recombination different from reassortment in how the new genome is built?"
+     },
+     {
+      "q": "Why can an attenuated vaccine strain sometimes regain virulence?",
+      "followup": "What did this lead to in vaccine technology?"
+     }
+    ]
+   },
+   {
+    "lec": "W7: Lesson 44 Overview of the Immune System",
+    "outcomes": [
+     "Distinguish between innate and adaptive immunity and how they communicate and work together",
+     "Distinguish between the broad specificity of the innate system and the unique specificity of the adaptive system",
+     "Distinguish between Passive and Active (adaptive) Immunity",
+     "Explain the role of passive immunity in rabies post-exposure treatment in unvaccinated humans"
+    ],
+    "questions": [
+     {
+      "q": "Why can the innate system respond within minutes to hours while the adaptive system needs about 7 to 10 days on first exposure?",
+      "followup": "What changes on a second exposure to the same antigen, and why?"
+     },
+     {
+      "q": "How can one macrophage receptor recognize many different Gram-negative bacteria?",
+      "followup": "How is that different from the way a single B cell recognizes antigen?"
+     },
+     {
+      "q": "How does an antibody act as an opsonin?",
+      "followup": "Which antibody region binds the microbe, and which binds the phagocyte?"
+     },
+     {
+      "q": "Why does a never-vaccinated person bitten by a rabid animal receive HRIG as well as vaccine?",
+      "followup": "Which part of that protocol is passive immunity and which is active, and where does HRIG come from?"
+     },
+     {
+      "q": "How do passive and active immunity differ in where the antibody comes from?",
+      "followup": "Give two examples of passive immunity in animals from the slides."
+     }
+    ]
+   },
+   {
+    "lec": "W7: Introduction to Entomology",
+    "outcomes": [
+     "Define the basic biology and life cycle of arthropods",
+     "Differentiate insects from arachnids",
+     "Explain the biology of bot flies and myiasis",
+     "Discuss basics of transmission, pathology and diagnosis"
+    ],
+    "questions": [
+     {
+      "q": "How would you tell an insect from an arachnid under the microscope?",
+      "followup": "How many legs would you expect on a tick larva compared with a tick nymph, and why does that matter for identification?"
+     },
+     {
+      "q": "Why is treating only the adult fleas on a pet often not enough to clear an infestation?",
+      "followup": "Which flea life stage is the most chemical resistant, and how long can it stay dormant?"
+     },
+     {
+      "q": "What separates facultative from obligatory myiasis?",
+      "followup": "Classify Musca domestica, Oestrus ovis and Cochliomyia hominivorax, and explain why."
+     },
+     {
+      "q": "Why do lice problems increase in housed cattle in late autumn and winter?",
+      "followup": "How would you tell a sucking louse from a chewing louse, and which one may cause anemia?"
+     },
+     {
+      "q": "Why does the choice of skin test depend on where the mite lives?",
+      "followup": "Match tape impression, superficial scraping and deep scraping to surface, burrowing and follicular mites."
+     }
+    ]
+   },
+   {
+    "lec": "W7: Ectoparasiticide Therapy",
+    "outcomes": [
+     "Compare the indications, pharmacokinetic/pharmacodynamic characteristics, adverse effects and drug-drug interactions of the major groups of ectoparasiticides",
+     "Compare adverse effects of ectoparasiticides",
+     "Analyze the general magnitude of the resistance to ectoparasites"
+    ],
+    "questions": [
+     {
+      "q": "Why does the formulation of an ectoparasiticide matter for efficacy, toxicity and client compliance?",
+      "followup": "Which formulations on the pyrethroid table are used in cattle?"
+     },
+     {
+      "q": "Why does lufenuron kill flea larvae but not adult fleas?",
+      "followup": "Which larval structure links the flea life cycle to this drug's target?"
+     },
+     {
+      "q": "Why do organophosphates and carbamates cause similar adverse effects, and how do they differ?",
+      "followup": "What signs would you expect and which antidotes are listed?"
+     },
+     {
+      "q": "Why must you think about the MDR1 mutation before giving a macrocyclic lactone?",
+      "followup": "Which neurotransmitter system is involved in those CNS effects?"
+     },
+     {
+      "q": "Which of the five resistance mechanisms involve changes inside the parasite, and which involve its behavior?",
+      "followup": "Which mechanism would best explain a flea population that no longer responds to a drug it once did?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "Fever and seizures on a horse farm",
+   "intro": "In late summer, several horses on a farm near a marsh develop fever, and two later become ataxic. Mosquitoes are abundant, and wild birds roost in the barn. Work through the case one decision at a time using this week's lectures.",
+   "stages": [
+    {
+     "prompt": "The laboratory reports an enveloped RNA virus that also replicates in mosquitoes. Based on its envelope and genome type, what would you predict about how it is transmitted and its host range?",
+     "followup": "Is this an arbovirus or a mechanically carried virus, and what is the difference?"
+    },
+    {
+     "prompt": "The horses had fever several days before neurologic signs. Explain the sequence of spread that most likely brought the virus to the brain.",
+     "followup": "Why is the brain reached after secondary rather than primary viremia?"
+    },
+    {
+     "prompt": "The owner asks for an antiviral drug for the sick horses. What would you tell the owner about what antivirals can and cannot do, and how most viral diseases in animals are managed?",
+     "followup": "Why are antivirals best suited to persistent rather than acute infections?"
+    },
+    {
+     "prompt": "You plan to vaccinate the unaffected horses. How soon after a first vaccination would you expect adaptive protection, and how would a booster change that?",
+     "followup": "Is vaccination passive or active immunity, and how would passive antibody differ?"
+    },
+    {
+     "prompt": "To reduce exposure, you choose an insecticide for the horses. Using the ectoparasiticide slides, which drug group and formulation is listed for flies in horses, and which group would you avoid because of adverse effects in horses and their riders?",
+     "followup": "Why does the biology of the vector (a biting fly needing blood meals) make vector control part of prevention?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Enveloped viruses are more sensitive to soap, detergent and alcohol disinfectants and less resistant to drying, so they spread mostly by direct contact or vectors; naked viruses spread through the environment (L40, p. 10)",
+  "The viral envelope is always host-derived (nuclear envelope, Golgi, RER or plasma membrane) by budding; viral envelope proteins act as epitopes (L40, p. 9)",
+  "Capsomeres of the capsid act as epitopes, important in the immune response to viruses (L40, p. 8)",
+  "DNA viruses generally replicate in the nucleus (exception poxviruses, cytoplasm), are mostly species specific, and their vaccines rarely need updating (L40, p. 21)",
+  "Aujeszky's virus (pig herpesvirus) is an exception to DNA virus host specificity and can infect cows, dogs and cats (L40, p. 21)",
+  "RNA viruses of veterinary importance are mostly enveloped and replicate in the cytoplasm; Retroviridae and Orthomyxoviridae replicate in the nucleus; Picorna, Calici and Reo are naked (L40, p. 22)",
+  "RNA viruses evolve faster, have wider host range and jump species more; flu and FMD vaccines need frequent updates (L40, p. 22)",
+  "Prions: abnormally folded, protease-resistant protein with no nucleic acid; cause spongiform encephalopathies (scrapie, BSE, CWD); BSE zoonotic, scrapie not, CWD uncertain (L40, pp. 12, 33)",
+  "Zoonosis: any disease naturally transmissible from vertebrate animals to humans; arboviruses transmit by and replicate in arthropod vectors (L40, p. 27)",
+  "Virulence can only be compared among related viruses; avirulent or attenuated strains can be used as vaccines (L41, p. 6)",
+  "Most viruses entering by the GI tract are naked; coronaviruses are the enveloped exception and can also enter by the respiratory tract (L41, p. 8)",
+  "Free-virus viremia is short-lived; cell-associated viremia persists in chronic infections such as FIV and EIA (L41, p. 10)",
+  "Secondary viremia has higher viral loads and is linked to blood-brain barrier crossing and arbovirus cycles (L41, p. 11)",
+  "Canine distemper virus is pantropic (very broad cell tropism) (L41, p. 12)",
+  "Susceptible cells have receptors for entry; permissive cells also have factors (for example transcription factors) to complete replication (L41, p. 13; L42, p. 4)",
+  "Vertical transmission can cause embryonic death, abortion, congenital disease, or immunotolerance with persistently infected animals (BVD) (L41, p. 17)",
+  "Aerosols are under 5 micrometers and can travel kilometers; droplets travel about a meter (L41, p. 16)",
+  "Cytopathic effect: ballooning, syncytia, inclusion bodies visible on histopathology; outcomes include transformation, lysis, persistent and latent infection (L41, pp. 19, 20)",
+  "Eclipse period is 2 to 12 hours, constant within a family, and is a key window for antivirals; it is unrelated to incubation time (L42, p. 4)",
+  "Enveloped viruses usually enter by membrane fusion; most naked viruses enter by receptor-mediated endocytosis; naked viruses often exit by lysis, enveloped by budding or exocytosis (L42, pp. 8, 14, 15)",
+  "Negative-sense RNA viruses must carry their own RNA-dependent RNA polymerase; positive-sense RNA genomes act directly as mRNA (L42, pp. 10, 19, 20)",
+  "Retroviruses use reverse transcriptase to make DNA flanked by LTRs that integrates into the host genome as provirus (L42, pp. 16 to 18)",
+  "Antivirals cannot be used in food animals; a few are used in cats, dogs and horses; vaccination, biosecurity and depopulation are the main control strategies (L42, pp. 25, 41)",
+  "Acyclovir is a guanosine analog prodrug activated only in herpes-infected cells; used for feline herpesvirus 1 corneal ulcers; reduces duration and severity but does not cure (L42, pp. 23, 28, 29)",
+  "GS-441524 for FIP is a nucleoside analog chain terminator; it is sparingly water soluble, excreted in urine, and can form uroliths; limit dose and increase water if atypical crystalluria (L42, pp. 30, 31)",
+  "RNA virus mutation rate about 1 per 10 to the 4th bases; drug cocktails prevent resistance in chronic infections (FeLV, FIV, EIA could benefit) (L42, pp. 39 to 41)",
+  "Drift: accumulated point mutations (substitutions, indels) give slow minor change; shift: sudden major antigenic change by recombination, reassortment or DI particles (L43, pp. 9, 10)",
+  "Indels of a non-multiple of 3 cause frameshift mutations, often truncating the protein (L43, pp. 15, 16)",
+  "Reassortment occurs only in segmented genomes; influenza animal and human strains reassort in pigs (L43, p. 28)",
+  "BVD biotypes are cytopathic and non-cytopathic; FMD has 7 serotypes; rabies vaccine protects against all biogroup I lyssaviruses (L43, pp. 22 to 24)",
+  "Innate immunity: minutes to hours, broad specificity via PRRs (for example LPS of Gram-negatives), no memory; adaptive: 7 to 10 days first exposure, 1 to 3 days after, memory (L44, pp. 13, 14, 18, 22)",
+  "Antibody as opsonin: Fab binds antigen, Fc binds phagocyte receptors; dendritic cells and macrophages present antigen on MHC to T-helper cells (L44, pp. 26 to 29)",
+  "Passive immunity examples: colostral antibody to the newborn, tetanus antitoxin to a horse, HRIG in rabies post-exposure prophylaxis, canine parvovirus monoclonal antibody (L44, pp. 32 to 41)",
+  "Canine parvovirus: replicates first in oropharyngeal lymphoid tissue then viremia; incubation 3 to 7 days; shed in feces (L44, p. 42)",
+  "Mechanical vs biological transmission by arthropods: house fly carries E. coli on its feet; ticks transmit Anaplasma biologically (Entomology, p. 9)",
+  "Fleas: holometabolous; pupa most chemical resistant, dormant 8 days to 2 years; intermediate host of Dipylidium caninum; vector of Bartonella henselae; flea dirt runs reddish-brown on wet paper (Entomology, pp. 14 to 17)",
+  "Lice are highly host specific; sucking lice (Anoplura) cause anemia; Haematopinus suis vectors swinepox; pediculosis rises in winter-housed livestock (Entomology, pp. 21 to 24)",
+  "Kissing bugs (Reduviidae) transmit Trypanosoma cruzi by stercorarian (fecal) transmission (Entomology, pp. 29, 30)",
+  "Tick larvae have 6 legs, nymphs and adults 8; Ixodes, Dermacentor and Amblyomma saliva can cause tick paralysis; ticks transmit Borrelia, Anaplasma, Babesia (Entomology, pp. 48, 51)",
+  "Ectoparasiticide safety: pyrethroids not in cats or lactating bitches; macrocyclic lactone CNS toxicity with MDR1 mutation; OP antidotes atropine and pralidoxime; amitraz alpha-2 effects in horses and cats (Ectoparasiticides, pp. 17, 19, 21)"
+ ],
+ "offlimits": [
+  "Lesson 42, p. 28: acyclovir is said to need a viral 'Tyrosine Kinase' for activation (likely meant thymidine kinase; p. 40 says zidovudine 'requires TK activation'). Items avoid naming the enzyme.",
+  "Lesson 42, p. 26 (image): zidovudine example labeled '(FELV, FIP)'; FIP is caused by a coronavirus, which conflicts with zidovudine as a reverse transcriptase inhibitor for retroviruses. Not tested for FIP.",
+  "Lesson 40, p. 18: Reoviridae labeled 'RNA genome, enveloped viruses', conflicting with p. 22 and the coloring book (naked). Reovirus envelope status used only from p. 22.",
+  "Lesson 40, p. 13 (virus vs prion compare table) and p. 32 (family activity table) are blank on the student version; not tested from those pages.",
+  "Lesson 44, pp. 30 to 31 (opsonized pathogen poll), pp. 38 to 39 (previously vaccinated post-exposure: why revaccinate, why no HRIG) and pp. 43 to 44 (parvovirus innate and adaptive responses): answers not shown. Not tested.",
+  "Ectoparasiticides, pp. 25 and 26: polls on pyrethroid toxicity species and the fipronil-failure drug choice, answers not shown. Avoided as tested answers even though pp. 18 and 19 state related facts.",
+  "Ectoparasiticides, p. 20: S-methoprene and pyriproxyfen called 'juvenile hormone antagonists' while p. 7 lists 'Juvenile Hormone Analogs'. Not tested.",
+  "Ectoparasiticides, p. 17: moxidectin trade name given as 'Advantage', the same trade name used for imidacloprid on p. 18. Trade names not tested.",
+  "Entomology polls with no answer shown: p. 5 (metamorphosis order), p. 6 (insect vs arachnid image), p. 26 (pediculosis in housed cattle), p. 42 (Musca domestica myiasis true/false), p. 54 (tick nymph legs). Not tested as poll answers.",
+  "Entomology, p. 22: 'Birds only have biting/chewing lice and goats' is garbled. Not tested.",
+  "Lesson 43, p. 12: point mutation table pairs a DNA strand with mismatched mRNA codons and labels; unclear. Not tested.",
+  "Lesson 43, p. 14: mutation rate poll answer not shown (rate stated separately on Lesson 42, p. 39).",
+  "Lesson 41, p. 3: subclinical infections called 'subacute or inapparent' (term misuse). Not tested.",
+  "Virology Coloring Book, p. 10: Orthomyxoviridae transmission 'Droplet (but not aerosol)' conflicts with Lesson 41, p. 16 (airborne aerosol example: influenza). Not tested.",
+  "Virology Coloring Book: layout garbled on several pages (Coronaviridae vaccine 'Not recommended for FEL and COV', Parvoviridae 'Feline to canine (no back forward)', resistance gauges). Used only for clearly legible facts.",
+  "Introduction to Helminth lab manual is dated Fall 2024 (secondary source); spelling of Paragonimus kellicoti/kellicotti is inconsistent. Used only for centrifugal flotation scope.",
+  "Protozoa and Ectoparasite lab manual, p. 5 prints shared login details for the digital microscopy system in the student document; faculty may want to remove them. Not used."
+ ]
+}

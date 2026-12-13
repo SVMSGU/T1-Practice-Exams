@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 4 Systems 1 VF: Set 2 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 4 Systems 1 VF: Set 2</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w4s2", "title": "Week 4 Systems 1 VF: Set 2", "other": "week-4-set-1.html", "otherLabel": "Try Set 1 for Week 4"};
+var QS = [{"lec": "Sympathetic Nervous System and Drugs", "stem": "A 10-year-old dog is started on propranolol to slow a fast heart rate. Over the next week it develops an expiratory wheeze and increased respiratory effort, and one morning it is weak with blood glucose 2.8 mmol/L (reference interval 3.9 to 6.4). Blockade of which receptor best explains both new problems?", "options": ["Beta1 adrenergic receptor", "Alpha1 adrenergic receptor", "Alpha2 adrenergic receptor", "Muscarinic cholinergic receptor", "Beta2 adrenergic receptor"], "correct": 4, "why": "Propranolol is the prototype non-selective beta blocker, so it blocks beta2 as well as beta1 receptors. The slides assign bronchodilation and stimulation of glucagon release to beta2 receptors, and they list bronchoconstriction and hypoglycemia among propranolol's adverse effects. Blocking beta2 receptors therefore explains both the wheeze and the low glucose, while the slower heart rate comes from beta1 blockade.", "wrong": {"0": "Tempting because propranolol is given here for its beta1 effect on the heart, but beta1 receptors mediate heart rate and contractility. Blocking them does not explain bronchoconstriction or low glucose.", "1": "Tempting because it is an adrenergic receptor, but alpha1 receptors mediate vasoconstriction and pupil dilation. Propranolol is a beta blocker and does not act on them.", "2": "Tempting because the slides link alpha2 receptors to glucose control through insulin release, but propranolol is a beta blocker. Alpha2 receptors also have no role in bronchodilation on the slides.", "3": "Tempting because muscarinic receptors act on bronchial smooth muscle, but the slides link muscarinic stimulation to bronchial contraction. Blocking them would relax the airways, not constrict them."}}, {"lec": "Cell Excitability", "stem": "In a teaching laboratory, an axon fires an action potential. A second stimulus of threshold strength given 3 ms later fails to trigger a spike, but a stimulus of twice threshold strength at the same 3 ms interval triggers a full spike. Which period is the axon in at 3 ms?", "options": ["Absolute refractory period", "Relative refractory period", "Overshoot phase", "Resting state", "Local potential"], "correct": 1, "why": "A threshold stimulus fails but a stronger, suprathreshold stimulus succeeds at the same moment. The slides define the relative refractory period as the period after the absolute refractory period during which a strong (suprathreshold) stimulus can initiate another action potential. In the absolute refractory period, not even an extremely strong stimulus could do so.", "wrong": {"0": "Tempting because the threshold stimulus fails, but in the absolute refractory period no stimulus, not even an extremely strong one, can trigger a spike. Here the stronger stimulus succeeds.", "2": "Tempting because it occurs during the action potential, but the overshoot is the brief reversal of polarity at the peak. A strong stimulus triggering a new full spike places the axon later, in recovery.", "3": "Tempting because the axon can fire again, but at rest a threshold stimulus would trigger a spike. Failure of the threshold stimulus shows the axon has not fully recovered.", "4": "This term describes a depolarization that does not reach threshold, not a stage of the axon's recovery. It does not describe the axon's state 3 ms after a spike."}}, {"lec": "Lesson 25 Ligands and Drug Targets", "stem": "A 14-year-old horse with asthma has received oral clenbuterol daily for 4 months. Breathing improved at first, but the same dose now gives little bronchodilation. Research testing of an airway smooth muscle biopsy shows a marked fall in the number of beta2 receptors on the cell membrane. Which process explains the lost response?", "options": ["Receptor desensitization", "Receptor upregulation", "Competitive antagonism", "Receptor downregulation", "Partial agonism"], "correct": 3, "why": "Clenbuterol is a beta2 agonist bronchodilator for equine asthma, and the slides state that chronic use of beta-adrenergic agonists causes downregulation of receptors with tolerance (tachyphylaxis). Downregulation is a decrease in total receptor number through endocytosis, internalization, and degradation, caused by long-term exposure to agonists. Fewer receptors mean lower sensitivity to the drug, which fits the reduced bronchodilation.", "wrong": {"0": "Tempting because it also reduces the response to an agonist, but the slides note it may occur without significant change in receptor number. This biopsy shows a marked fall in receptor number.", "1": "Tempting because it is the other form of receptor regulation, but it follows long-term antagonist use and increases sensitivity. This horse received an agonist and became less sensitive.", "2": "Tempting because the drug effect is reduced, but competitive antagonism requires an antagonist at the same receptor. No antagonist was given, and receptor number fell.", "4": "Tempting because a partial agonist produces a submaximal effect, but that is a fixed property of a drug, not a loss over time. Clenbuterol worked well at first."}}, {"lec": "Cell Excitability", "stem": "In a diagnostic laboratory, isolated nerve fibers are exposed to a cardiac glycoside (digitalis-type drug). Over several hours, intracellular potassium falls from 140 to 110 mmol/L while extracellular potassium stays at 4 mmol/L, and the resting membrane potential becomes gradually less negative. Which change best explains the shift in resting potential?", "options": ["Stronger potassium gradient", "Enhanced sodium conductance", "Reversed potassium leak", "Increased chloride influx", "Weaker potassium gradient"], "correct": 4, "why": "Cardiac glycosides (digitalis) act on the Na+/K+ ATPase, a non-receptor drug target on the slides. The pump creates and maintains the potassium gradient by moving potassium into the cell against its concentration gradient, so inhibiting it lets intracellular potassium fall and the gradient weaken. A weaker potassium gradient moves the membrane potential toward less negative values, the same direction the slides show when extracellular potassium rises in hyperkalemia.", "wrong": {"0": "Tempting because the gradient is the key variable, but a stronger gradient would make the membrane more negative. The slides show a stronger gradient when extracellular potassium falls, not when intracellular potassium falls.", "1": "Tempting because the slides tie enhanced sodium conductance to raised excitability, but they link it to hypocalcemia. This experiment changes potassium through the pump, with no change in calcium.", "2": "Tempting because the potassium gradient has changed, but the slides stress that the direction of the leak does not change. Potassium still leaks out, only with a weaker driving gradient.", "3": "Tempting because chloride currents change membrane potential, but the slides describe chloride influx as hyperpolarizing in an IPSP. That would make the membrane more negative, the opposite of what is seen."}}, {"lec": "Sympathetic Nervous System and Drugs", "stem": "A 7-year-old Boxer has fainting episodes. An ECG at the first visit shows runs of ventricular tachycardia, and a recheck ECG 2 weeks later shows they persist. The cardiologist wants a beta blocker used as an antiarrhythmic for this rhythm in dogs. Which drug fits?", "options": ["Atenolol", "Timolol", "Propranolol", "Sotalol", "Isoproterenol"], "correct": 3, "why": "The slides list sotalol, a non-selective beta blocker, as an antiarrhythmic drug for ventricular tachycardia in dogs. The persisting runs on the recheck ECG fit that indication. Atenolol is the slides' beta1 blocker for slowing the sinus rate, which is a different rhythm problem.", "wrong": {"0": "Tempting because it is the commonly used beta blocker in dogs and cats and is described as an antiarrhythmic, but the slides tie it to slowing the sinus rate. Sotalol is the one listed for ventricular tachycardia.", "1": "Tempting because it is also a non-selective beta blocker, but the slides list it for glaucoma. It is not their antiarrhythmic for ventricular tachycardia.", "2": "Tempting because it is the prototype beta blocker with negative chronotropic effects, but the slides give sotalol for ventricular tachycardia in dogs. They also list cardiac arrhythmias among propranolol's adverse effects.", "4": "This non-selective beta agonist increases heart rate and is used for bradycardia and heart block. It would worsen a tachycardia."}}, {"lec": "Cell Excitability", "stem": "In a teaching laboratory, an isolated nerve fiber with no transmitter present is given a sustained depolarizing stimulus. The membrane rises from -70 mV to a positive peak within about 1 ms, then begins to fall although the stimulus continues. Potassium channel blockers slow the fall but do not stop the peak from ending. Which event ends the rise at the peak?", "options": ["Potassium channel opening", "Sodium channel inactivation", "Sodium-potassium pump activity", "Chloride channel opening", "Calcium channel closure"], "correct": 1, "why": "Rapid sodium entry drives the upstroke, and the slides state that the inactivation gate also responds to depolarization but with some delay, then closes, so the rapid sodium channels close by auto-inactivation. That is why the rise stops at the peak even during a sustained stimulus. Blocking potassium channels slows repolarization, but the peak still ends because sodium entry has stopped.", "wrong": {"0": "Tempting because potassium efflux repolarizes the membrane after the peak, but potassium channel blockers here do not stop the peak from ending. Potassium efflux shapes the fall, not the end of the rise.", "2": "Tempting because the pump moves sodium out, but the slides describe it as creating and maintaining gradients and making the resting potential slightly negative. It does not end a spike's upstroke within a millisecond.", "3": "Tempting because chloride influx hyperpolarizes membranes, but the slides describe it in IPSPs after an inhibitory transmitter binds. No transmitter is present in this preparation.", "4": "Tempting because extracellular calcium modulates sodium channels, but the slides describe that as an effect on sodium conductance. Calcium channels on the slides open at axon terminals to trigger transmitter release."}}, {"lec": "Propagation of Impulses and Synapses", "stem": "While reviewing why a horse's brain can keep releasing glutamate, a student notes that astrocytes take up glutamate from the synaptic cleft. Into which compound do astrocytes convert it?", "options": ["Glutamine", "GABA", "Glycine", "Tyrosine", "Norepinephrine"], "correct": 0, "why": "The slides state that after release, glutamate is transported back into the presynaptic terminal or into astrocytes. Astrocytes convert glutamate into glutamine, which neurons then use to synthesize glutamate again. This recycling keeps glutamate available while ending its action in the cleft.", "wrong": {"1": "Tempting because GABA is made from glutamate, but that conversion happens in GABAergic presynaptic terminals by glutamate decarboxylase. Astrocytes do not make GABA during recycling.", "2": "Tempting because it is another amino acid transmitter, but the slides present glycine as the inhibitory transmitter whose release tetanus toxin blocks in the spinal cord. It is not a product of glutamate recycling.", "3": "Tempting because it is a precursor amino acid, but the slides give tyrosine as the starting material for norepinephrine. Astrocytes do not make it from glutamate.", "4": "This catecholamine is synthesized from tyrosine and degraded by MAO and COMT. It has no role in glutamate recycling."}}, {"lec": "CBL Logical Approach to a Case", "stem": "Four of 15 dairy goats on a farm have rubbed and scratched for 10 days, with hair loss over the neck and back. All are bright with a normal gait, normal feces, and normal appetite, and the ration has not changed. Close inspection of the hair coat shows tiny specks along the hair shafts. Which test should be done first?", "options": ["Fecal analysis", "Ectoparasite testing", "Blood work", "Feed analysis", "Skin bacterial culture"], "correct": 1, "why": "Building the problem list gives pruritus, patchy hair loss, and small specks in the hair coat, while feces, appetite, and diet are normal. On the class prioritized differential list, ectoparasites are the only rule-out for small specks on skin and feathers and sit at the top for feather loss and pruritus. The slides base the first diagnostic test on the top differential diagnosis, so the first test looks for ectoparasites. In the class example, specks sampled from the skin were examined under the microscope to identify the parasite.", "wrong": {"0": "Tempting because endoparasites and GI bacterial infection are rule-outs for appetite and vent problems, but these goats have normal feces and appetite. Neither appears on the class list for pruritus or specks.", "2": "Tempting as a general screen, but the slides tie the first test to the top differential diagnosis. Blood work does not target ectoparasites, the leading rule-out for specks.", "3": "Tempting because nutrition is a rule-out for feather or hair loss, but the ration is unchanged and nutrition sits last on the prioritized list for that problem. It does not explain the specks.", "4": "Tempting because bacterial dermatitis is a rule-out for pruritus and hair loss, but it does not explain the small specks, for which ectoparasites are the only rule-out. The first test should target the top rule-out."}}, {"lec": "Propagation of Impulses and Synapses", "stem": "In a teaching laboratory, one presynaptic neuron is stimulated three times in rapid succession while a postsynaptic neuron is recorded. Each stimulus adds a small depolarization on top of the previous one, and after the third the postsynaptic neuron reaches threshold and fires. Which process does this recording show?", "options": ["Spatial summation", "Inhibitory postsynaptic potential", "Temporal summation", "Saltatory conduction", "Electrical synapse coupling"], "correct": 2, "why": "A series of depolarizations from a single synapse adds up stepwise until threshold is reached. The slides define temporal summation of EPSPs exactly this way: a series of depolarizations from one synapse depolarize stepwise. A graded depolarization that is strong enough when it reaches the trigger zone then initiates an action potential.", "wrong": {"0": "Tempting as the other summation type, but spatial summation requires more than one synapse depolarizing simultaneously. Only one presynaptic neuron was stimulated.", "1": "This is a hyperpolarizing potential produced by potassium efflux or chloride influx. The recording shows depolarizations that lead to firing.", "3": "Tempting because it concerns impulse conduction, but it describes impulses jumping between nodes along a myelinated axon. It does not explain postsynaptic potentials adding together.", "4": "Tempting because current can pass directly between cells, but electrical synapses transmit the action potential through connexons without stepwise build-up. The stepwise build-up fits summed EPSPs at a chemical synapse."}}, {"lec": "Agonists and Antagonists", "stem": "In a pharmacology laboratory, a receptor preparation shows a steady baseline response with no ligand added. Drug P, which binds the same receptor as the agonist, lowers the response below baseline. Drug Q binds the same site but leaves the baseline unchanged and blocks the agonist's effect. Which term describes drug P?", "options": ["Inverse agonist", "Competitive antagonist", "Partial agonist", "Allosteric agonist", "Non-competitive antagonist"], "correct": 0, "why": "Drug P binds the agonist's receptor and pushes the response in the opposite direction, below the baseline. The slides define an inverse agonist as a drug that acts at the same receptor as an agonist but produces the opposite pharmacological effect, with H1 antihistamines and the beta blocker carvedilol as examples. Drug Q, which binds without changing the baseline and blocks the agonist, behaves as an antagonist lacking intrinsic activity.", "wrong": {"1": "Tempting because P binds the agonist's site, but antagonists bind with affinity yet lack intrinsic activity. That describes drug Q, which leaves the baseline unchanged; P changes it.", "2": "Tempting because partial agonists can oppose a full agonist, but they activate the receptor in the agonist direction with a submaximal effect. Drug P lowers the response below baseline.", "3": "Tempting because it is another agonist type, but an allosteric agonist binds a different region and drives the response in the agonist direction. P binds the agonist's receptor and produces the opposite effect.", "4": "Tempting because it also blocks agonist action, but the slides describe it as irreversible binding that blocks the response. Blocking alone would not push the response below baseline."}}, {"lec": "Sympathetic Nervous System and Drugs", "stem": "A 6-year-old male cat strains to pass a thin urine stream. After the exam and urinalysis, the clinician attributes the problem to excessive urinary sphincter tone and wants a drug that reduces it so the cat can urinate more easily. Which drug best fits?", "options": ["Phenylpropanolamine", "Ephedrine", "Prazosin", "Yohimbine", "Propranolol"], "correct": 2, "why": "Alpha1 receptors in the inner urinary bladder sphincter contract it, so lowering sphincter tone calls for an alpha1 antagonist. The slides list prazosin, a selective alpha1 blocker, to reduce urinary sphincter tone to relax the bladder and allow easier urination in dogs and cats. They also note that reflex tachycardia is less significant with prazosin, with hypotension as its adverse effect.", "wrong": {"0": "Tempting because it is the familiar urinary drug, but it is an alpha1 agonist that constricts the inner sphincter for incontinence. It would worsen this cat's straining.", "1": "Tempting because the slides list it for urinary incontinence, but it causes urinary bladder sphincter constriction. That is the opposite of what this cat needs.", "3": "This selective alpha2 blocker is used to reverse xylazine and detomidine. It has no listed urinary use.", "4": "This non-selective beta blocker acts on the heart, airways, and glucose metabolism on the slides. It does not reduce urinary sphincter tone."}}, {"lec": "Propagation of Impulses and Synapses", "stem": "Several grower pigs on one farm develop tremors and seizures 2 days after a new feed batch is introduced. Laboratory testing of the feed finds an experimental contaminant that blocks the enzyme glutamate decarboxylase in neurons. Which change in the central nervous system best explains the seizures?", "options": ["Reduced glutamate release", "Blocked glycine release", "Increased acetylcholine breakdown", "Reduced GABA synthesis", "Reduced glutamine production"], "correct": 3, "why": "The slides state that GABA is synthesized in the presynaptic GABAergic terminal from glutamate by glutamate decarboxylase (GAD). Blocking GAD therefore reduces GABA, the classical inhibitory neurotransmitter of the central nervous system. Loss of inhibitory input lets excitatory activity dominate, which fits tremors and seizures. The slides contrast this with glutamate, the excitatory transmitter.", "wrong": {"0": "Tempting because glutamate is the enzyme's substrate, but glutamate is the excitatory transmitter in the central nervous system. Less glutamate release would reduce excitation, not cause seizures.", "1": "Tempting because loss of the inhibitory transmitter glycine causes spastic paralysis, but the slides tie that to tetanus toxin acting on exocytosis in the spinal cord. This contaminant blocks GABA synthesis.", "2": "Tempting because acetylcholinesterase is a synaptic drug target, but more breakdown would lower acetylcholine in the cleft. It is unrelated to glutamate decarboxylase.", "4": "Tempting because astrocytes convert glutamate to glutamine for recycling, but that step does not use glutamate decarboxylase. The blocked enzyme makes GABA."}}, {"lec": "Agonists and Antagonists", "stem": "A diagnostic pharmacology laboratory studies isoflurane on GABA receptors from canine brain tissue. Isoflurane increases chloride current through the receptor, yet it does not displace labeled GABA from the GABA binding site, which stays fully available. Which description fits isoflurane's interaction with this receptor?", "options": ["Allosteric agonist", "Primary agonist", "Competitive antagonist", "Inverse agonist", "Partial agonist"], "correct": 0, "why": "Isoflurane increases the receptor's response without occupying the site where GABA binds, so it acts at a different region of the receptor. The slides define a drug that binds to a different region of the receptor and still initiates a response as an allosteric agonist, giving propofol and isoflurane modulating GABA receptors as the example. A primary agonist would bind the same site as the endogenous ligand.", "wrong": {"1": "Tempting because isoflurane increases the response, but a primary agonist binds the same site as the endogenous ligand. Isoflurane leaves the GABA site fully available.", "2": "Tempting because it involves the same receptor, but a competitive antagonist binds the agonist's site and blocks the response. Isoflurane increases the response and does not occupy the GABA site.", "3": "Tempting because it is another agonist type, but an inverse agonist produces an effect opposite to the agonist. Isoflurane increases chloride current in the same direction as GABA.", "4": "Tempting because partial agonists activate receptors, but the slides describe them as giving a submaximal effect and antagonizing a full agonist on the same receptors. Nothing here shows competition for the GABA site."}}, {"lec": "CBL Logical Approach to a Case", "stem": "A veterinarian taking a history for a pet pig with weight loss has noted: 1-year-old castrated male; vaccinated last spring, no past illness; lives in a backyard pen with two goats; weight loss for 6 weeks, worsening. Using the SHEDC mnemonic, which area should the next questions cover?", "options": ["Environment", "Health history", "Signalment", "Diagnostic plan", "Diet"], "correct": 4, "why": "The slides give SHEDC as a mnemonic for gathering history: Signalment, Health/health history, Environment, Diet, plus Complaint. Housing and other animals belong to Environment, vaccination and past disease belong to Health history, and the timeline covers the Complaint. Only Diet remains, which in the class case was recorded as the type of feed and where it was bought.", "wrong": {"0": "Tempting because husbandry questions are important, but housing and other animals are the Environment items already recorded. Asking them again adds nothing new.", "1": "Tempting because health questions are central, but the veterinarian has already recorded vaccination and past disease history. Under SHEDC those are the Health history items.", "2": "Tempting because it is the first letter of the mnemonic, but the signalment was already recorded. Repeating it will not fill the gap.", "3": "Tempting because weight loss needs tests, but the diagnostic plan comes after the clinical exam, problem list, and differential diagnoses. It is not part of history taking."}}, {"lec": "Sympathetic Nervous System and Drugs", "stem": "A 3-year-old dog with noise phobia is prescribed an oral drug that acts on presynaptic alpha2 receptors in the cardiovascular centers of the brain. At the recheck 3 weeks later the dog is calmer during storms, and the owner asks about stopping the drug after storm season. Which adverse effect should you warn the owner about?", "options": ["Reflex tachycardia", "Postural hypotension", "Rebound hypertension", "Hypoglycemia", "Bronchoconstriction"], "correct": 2, "why": "An alpha2 agonist acting in the cardiovascular centers of the central nervous system and used for anxiety and noise phobias in dogs is clonidine. It suppresses sympathetic outflow by decreasing norepinephrine release, which calms the dog and induces sedation. The slides list sedation, rebound hypertension, and bradycardia as its adverse effects, so rebound hypertension is the warning that matches a plan to stop the drug.", "wrong": {"0": "Tempting because it is a cardiovascular adverse effect of adrenergic drugs, but the slides attach it to alpha blockers such as phenoxybenzamine. Clonidine lowers sympathetic outflow and lists bradycardia instead.", "1": "Tempting because alpha2 agonists can lower blood pressure, but the slides list postural hypotension for phenoxybenzamine, an irreversible alpha blocker. It is not among clonidine's listed adverse effects.", "3": "Tempting because sympathetic drugs affect glucose, but the slides list hypoglycemia as an adverse effect of propranolol. Alpha2 stimulation inhibits insulin release, which does not lower glucose.", "4": "Tempting because it is a known adverse effect of sympathetic drugs, but it belongs to non-selective beta blockers such as propranolol. Clonidine acts on alpha2 receptors."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-02-05";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

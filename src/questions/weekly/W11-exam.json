@@ -1,0 +1,1717 @@
+{
+ "exam": [
+  {
+   "id": "EX-W11-01",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Dysplasia: pre-neoplastic change",
+   "steps": [
+    "Disordered organization with variation in cell size and shape, while the cell type is unchanged, is dysplasia rather than metaplasia or hyperplasia.",
+    "The cells stay confined to the epidermis with no invasion, so the lesion has not yet become a carcinoma."
+   ],
+   "stem": "A 12-year-old Paint gelding with a white, unpigmented muzzle has grazed in full sun for years. A slightly thickened, rough patch of skin on the muzzle is biopsied. The pathologist reports epidermal cells with disordered organization and variation in cell size and shape. The cells stay confined to the epidermis, with no invasion of the underlying tissue. Which change is present?",
+   "options": [
+    "Dysplasia",
+    "Metaplasia",
+    "Hyperplasia",
+    "Squamous cell carcinoma",
+    "Atrophy"
+   ],
+   "why": "Alterations in organization, cell size, and shape define dysplasia, which the slides place between metaplasia and neoplasia as a pre-neoplastic change. The slides pair solar, cutaneous dysplasia with squamous cell carcinoma as the next step, and the absence of invasion keeps this lesion short of neoplasia.",
+   "wrong": [
+    "Metaplasia replaces one mature cell type with another, while this epidermis keeps its cell type and instead shows disordered organization and abnormal cell size and shape.",
+    "Hyperplasia is an increase in cell number after chronic stimulation and does not by itself disorganize the tissue or change cell size and shape.",
+    "Squamous cell carcinoma is the malignant end point of solar dysplasia, but malignant tumors expand into surrounding tissue and this lesion shows no invasion.",
+    "Atrophy is a decrease in cell size from lack of use or stimulation and would not produce a thickened patch with disordered cells."
+   ],
+   "concept": "dysplasia identified from skin histology",
+   "disc": "General pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 16, 17, 10, 13, 79",
+   "flags": [
+    "Paint horse with an unpigmented muzzle and sun exposure is a non-deciding outside detail; the slides show solar, cutaneous dysplasia without naming a species."
+   ]
+  },
+  {
+   "id": "EX-W11-02",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Adaptive changes are reversible",
+   "steps": [
+    "More normal cells under hormonal stimulation is hyperplasia, and the slides state that this adaptation is reversible once the inciting cause goes away, so the progestin must be withdrawn."
+   ],
+   "stem": "A 2-year-old queen has received a progestin to suppress estrus for several months, and all mammary glands are now enlarged. Biopsy shows more normal mammary epithelial cells than usual, with normal organization and no invasion, attributed to hormonal stimulation. Which step is most likely to let the glands return toward normal?",
+   "options": [
+    "Progestin withdrawal",
+    "Bilateral mastectomy",
+    "Antineoplastic chemotherapy",
+    "Progestin dose increase",
+    "Radiation therapy"
+   ],
+   "why": "An increase in the number of normal mammary epithelial cells under hormonal stimulation is hyperplasia, and the slides list mammary gland hyperplasia due to endocrine stimulation as an example. The slides state that hypertrophy, hyperplasia, and atrophy are reversible if the inciting cause goes away, so withdrawing the progestin allows recovery.",
+   "wrong": [
+    "Bilateral mastectomy treats the change as if it were permanent, but hyperplasia regresses once the stimulus is removed.",
+    "Chemotherapy is aimed at neoplasia, the non-reversible change, while these glands show adaptive hyperplasia of normal cells.",
+    "A higher progestin dose would intensify the hormonal stimulation that is driving the hyperplasia.",
+    "Radiation therapy targets neoplasms, and the slides list ionizing radiation as a physical carcinogen rather than a fix for an adaptive change."
+   ],
+   "concept": "reversibility of hyperplasia after removing the stimulus",
+   "disc": "General pathology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 10, 18, 29",
+   "flags": [
+    "The progestin as the hormonal stimulus is an outside detail; the slides state mammary hyperplasia due to endocrine stimulation and reversibility when the cause goes away."
+   ]
+  },
+  {
+   "id": "EX-W11-03",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Initiation in carcinogenesis",
+   "steps": [
+    "A DNA change caused by a carcinogen in cells that still look and behave normally is initiation, the first stage, before any proliferation or progression."
+   ],
+   "stem": "A diagnostic research laboratory exposes cultured canine skin cells once to ionizing radiation. Weeks later the cells look normal and divide at a normal rate, but sequencing finds a new mutation in a tumor-suppressor gene. Which stage of carcinogenesis has occurred?",
+   "options": [
+    "Initiation",
+    "Promotion",
+    "Progression",
+    "Metastasis",
+    "Invasion"
+   ],
+   "why": "Initiation is an event that alters the DNA, here a genetic change caused by a physical carcinogen, ionizing radiation. The slides note that initiated cells may appear normal for years while harboring mutations that could give them a growth advantage later.",
+   "wrong": [
+    "Promotion requires proliferation of initiated cells in a growth environment that gives them an advantage, and these cells divide at a normal rate.",
+    "Progression involves additional mutations that make neoplastic cells genetically unstable and heterogeneous, which has not happened in these normal-appearing cells.",
+    "Metastasis is the spread of malignant cells to distant sites, and no neoplasm exists yet.",
+    "Invasion is expansion of a malignant tumor into surrounding tissue, which requires a neoplasm that is not present."
+   ],
+   "concept": "initiation stage identified in normal-appearing mutated cells",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 27, 28, 29",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-04",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Promotion in carcinogenesis",
+   "steps": [
+    "The cells already carry a carcinogen-induced DNA change, so initiation has already happened.",
+    "A second agent that gives these initiated cells a proliferative advantage, while the expanding cells remain uniform rather than heterogeneous, is driving promotion, not progression."
+   ],
+   "stem": "A research laboratory follows canine cells that already carry a carcinogen-induced DNA mutation and still look normal. A second agent is then applied repeatedly for months. Clusters of the mutated cells expand, while neighboring unmutated cells exposed to the same agent do not. The expanding cells remain uniform, with no new subpopulations. Which stage of carcinogenesis is the second agent driving?",
+   "options": [
+    "Promotion",
+    "Initiation",
+    "Progression",
+    "Angiogenesis",
+    "Metastasis"
+   ],
+   "why": "The slides define promotion as proliferation of the initiated cells, with promotors creating an intracellular growth environment in which initiated cells have a proliferative advantage. The DNA change came earlier (initiation), and the expanding cells are still uniform, so the genetic instability of progression has not appeared.",
+   "wrong": [
+    "Initiation is the original DNA-altering event, which happened before the second agent was applied.",
+    "Progression brings additional mutations that make the cells genetically unstable and heterogeneous, while these expanding cells are still uniform.",
+    "Angiogenesis is production of blood vessels to support a growing neoplasm during progression, not the growth advantage given to initiated cells.",
+    "Metastasis is spread of malignant cells to distant sites, and these cells have not formed a neoplasm or left the tissue."
+   ],
+   "concept": "promotion stage: proliferative advantage of initiated cells",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 27, 28, 52, 55, 56",
+   "flags": [
+    "Laboratory framing is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W11-05",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Angiogenesis supports tumor growth",
+   "steps": [
+    "A rapidly enlarging malignant mass whose cells make growth factors that recruit endothelial cells into new vessels is undergoing angiogenesis."
+   ],
+   "stem": "A 10-year-old cow has a malignant mass on the vulva that measured 2 cm at the first visit and 6 cm six weeks later. A new biopsy shows many newly formed small blood vessels through the mass, and the neoplastic cells are producing growth factors that recruit endothelial cells. Which process is sustaining the growth?",
+   "options": [
+    "Angiogenesis",
+    "Intravasation",
+    "Extravasation",
+    "Initiation",
+    "Hypertrophy"
+   ],
+   "why": "Very active neoplastic cells need a blood supply for oxygen and nutrients, and the slides describe angiogenesis as production of blood vessels that sustain increased cell proliferation. Neoplastic cells drive it by increasing production of growth factors that recruit endothelial cells, part of the progression of neoplasia.",
+   "wrong": [
+    "Intravasation is invasion of neoplastic cells into a vessel lumen during metastasis, not formation of new vessels inside the tumor.",
+    "Extravasation is migration of neoplastic cells out of a vessel at a distant site, not the recruitment of endothelial cells within the primary mass.",
+    "Initiation is the DNA-altering event at the start of carcinogenesis and does not supply blood to an established tumor.",
+    "Hypertrophy is an increase in cell size from increased functional demand, not the growth of new vessels."
+   ],
+   "concept": "angiogenesis sustaining neoplastic growth",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 56, 81, 7",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-06",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Tumor-suppressor genes and apoptosis",
+   "steps": [
+    "Growth signaling is normal, so the problem is not overproduction of growth factors or receptors (proto-oncogenes).",
+    "Damaged cells that fail to die point to loss of the genes that regulate apoptosis, the tumor-suppressor genes."
+   ],
+   "stem": "A 10-year-old cat has a malignant mammary mass removed. Molecular testing of the neoplastic cells shows normal production of growth factors and normal numbers of growth factor receptors, and no viral genetic material is found. However, cells with heavy DNA damage keep dividing instead of undergoing programmed cell death. Which genetic change best explains this behavior?",
+   "options": [
+    "Tumor-suppressor gene defect",
+    "Proto-oncogene overactivity",
+    "Retroviral insertion",
+    "DNA virus transforming proteins",
+    "Electrophile DNA binding"
+   ],
+   "why": "Tumor-suppressor genes regulate cell death (apoptosis) and code for the end of life of the cell, and the slides state that mutations in these genes allow the cell to keep going. Here growth signaling is normal but damaged cells escape programmed death, which matches a tumor-suppressor defect.",
+   "wrong": [
+    "Proto-oncogene overactivity causes overproduction of growth factors, transcription factors, and receptors, which testing found to be normal.",
+    "Retroviral insertion next to a proto-oncogene requires viral genetic material, and none was found.",
+    "DNA virus transforming proteins also require a viral genome in the cells, which testing excluded.",
+    "Electrophile binding is how chemical carcinogens damage DNA, a cause of mutation, not the gene defect that lets damaged cells avoid apoptosis."
+   ],
+   "concept": "tumor-suppressor gene loss allowing escape from apoptosis",
+   "disc": "General pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 24, 25, 28, 36, 41, 43",
+   "flags": [
+    "Molecular testing of tumor cells is a non-deciding outside framing detail."
+   ]
+  },
+  {
+   "id": "EX-W11-07",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Proto-oncogenes and growth signals",
+   "steps": [
+    "Apoptosis genes are intact, so a tumor-suppressor defect is excluded.",
+    "Abnormal host DNA driving overproduction of growth factor receptors and transcription factors, without any viral genes, points to an altered proto-oncogene."
+   ],
+   "stem": "A 9-year-old dog has a rapidly enlarging subcutaneous mass. Molecular testing shows that the genes regulating apoptosis are intact, and damaged neoplastic cells still undergo programmed cell death. However, abnormal host DNA in the neoplastic cells is driving overproduction of growth factor receptors and transcription factors. No viral genetic material is detected. Which genetic change best explains the growth?",
+   "options": [
+    "Proto-oncogene overactivity",
+    "Tumor-suppressor gene defect",
+    "Retroviral insertion",
+    "DNA virus transforming proteins",
+    "Electrophile DNA binding"
+   ],
+   "why": "The slides show proto-oncogenes as normal DNA that makes growth factors, and abnormal versions as DNA that leads to overproduction of growth factors, transcription factors, and receptors. Initiated cells with such changes respond more vigorously to growth signals, which fits this mass while apoptosis remains intact.",
+   "wrong": [
+    "A tumor-suppressor defect lets damaged cells escape apoptosis, but these cells still undergo programmed cell death.",
+    "Retroviral insertion next to a proto-oncogene requires viral genes, and no viral genetic material was detected.",
+    "DNA virus transforming proteins are coded by viral genes, which are absent here.",
+    "Electrophile binding is a way chemical carcinogens injure DNA, not the altered gene that is now overproducing growth signals."
+   ],
+   "concept": "proto-oncogene alteration causing growth signal overproduction",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 24, 25, 28, 41, 43",
+   "flags": [
+    "Molecular testing of tumor cells is a non-deciding outside framing detail."
+   ]
+  },
+  {
+   "id": "EX-W11-08",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Helicobacter, chronic inflammation, and neoplasia",
+   "steps": [
+    "Long-standing Helicobacter gastritis is chronic irritation and inflammation of the stomach.",
+    "The slides link this chronic inflammation to oxidative stress and cell changes that lead to neoplastic transformation (gastric adenocarcinoma)."
+   ],
+   "stem": "A 10-year-old dog has vomited intermittently for 2 years, and repeated gastric biopsies have shown Helicobacter-associated chronic gastritis. The dog has no known exposure to radiation, chemicals, moldy feed, or parasites. A new biopsy now shows gastric adenocarcinoma, and no viral genetic material is found in the tumor. Which process most likely linked the infection to the neoplasm?",
+   "options": [
+    "Inflammatory oxidative stress",
+    "Ultraviolet DNA cross-linking",
+    "Hepatic electrophile activation",
+    "Retroviral oncogene insertion",
+    "Bacterial transforming proteins"
+   ],
+   "why": "The slides list Helicobacter pylori under chronic irritation: chronic inflammation in the stomach leads to oxidative stress, changes to cells, and neoplastic transformation, shown as Helicobacter-induced gastritis progressing to gastric adenocarcinoma. The history excludes radiation, chemical, and viral carcinogens.",
+   "wrong": [
+    "UV radiation cross-links DNA as a physical carcinogen, and this dog has no radiation exposure and the tumor is in the stomach.",
+    "Hepatic activation to electrophiles describes indirect chemical carcinogens such as aflatoxin, and there was no chemical or moldy feed exposure.",
+    "Retroviral insertion requires viral genes, and none were found in the tumor.",
+    "Transforming proteins are made by DNA viruses, not bacteria, according to the slides."
+   ],
+   "concept": "Helicobacter chronic inflammation leading to gastric adenocarcinoma",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 29, 35, 37, 40, 41, 43",
+   "flags": [
+    "The slides name Helicobacter pylori without a species; placing Helicobacter gastritis in a dog is a framing detail."
+   ]
+  },
+  {
+   "id": "EX-W11-09",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 2,
+   "topic": "DNA viral carcinogens: hepadnavirus",
+   "steps": [
+    "Hepatocellular carcinoma in ducks caused by a DNA virus matches the hepadnavirus row of the DNA virus table."
+   ],
+   "stem": "Several adult ducks in a backyard flock die over one year. Necropsy finds liver masses, and histology confirms hepatocellular carcinoma. Testing detects a DNA virus in the tumor cells. Which viral group is most likely responsible?",
+   "options": [
+    "Hepadnavirus",
+    "Papillomavirus",
+    "Herpesvirus",
+    "Poxvirus",
+    "Retrovirus"
+   ],
+   "why": "The DNA virus table lists hepadnavirus in squirrels, woodchucks, and ducks as a cause of hepatocellular carcinoma. DNA viruses transform cells by coding for transforming proteins that make cell replication immortal.",
+   "wrong": [
+    "Papillomavirus causes papillomas in rabbits, dogs, and horses, not liver carcinoma in ducks.",
+    "Herpesvirus is listed with lymphosarcoma in chickens and other species, not hepatocellular carcinoma.",
+    "Poxvirus is listed with fibroma and histiocytoma in rabbits and monkeys.",
+    "Retroviruses are RNA viruses, and the agent found here is a DNA virus."
+   ],
+   "concept": "hepadnavirus as DNA viral cause of hepatocellular carcinoma",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 41, 42, 43",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-10",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "topic": "Preventing aflatoxin carcinogenesis",
+   "steps": [
+    "Aflatoxin is an indirect chemical carcinogen activated in the liver, so removing the contaminated feed removes the carcinogen."
+   ],
+   "stem": "At slaughter, several older beef cows from one farm have liver masses diagnosed as hepatocellular carcinoma. The herd has been fed peanut meal from one supplier for 2 years, and that meal has just tested positive for aflatoxin. Which step best prevents new cases in this herd?",
+   "options": [
+    "Contaminated feed removal",
+    "Reduced sunlight exposure",
+    "Retroviral control program",
+    "Esophageal worm control",
+    "Helicobacter eradication"
+   ],
+   "why": "Aflatoxins are an example of an indirect chemical carcinogen: after ingestion they are biotransformed in the liver, and the electrophiles bind liver cell DNA, initiating hepatocellular carcinoma. Removing the contaminated meal removes the carcinogen at its source.",
+   "wrong": [
+    "Reducing sunlight limits UV, a physical carcinogen of the skin, and does not affect a feed-borne liver carcinogen.",
+    "Retroviral control targets RNA viral carcinogens, while these tumors are linked to an aflatoxin-positive feed.",
+    "Esophageal worm control addresses Spirocerca lupi, which causes esophageal nodules in dogs, not liver tumors in cattle.",
+    "Helicobacter eradication targets chronic gastric inflammation, not a chemical carcinogen acting on the liver."
+   ],
+   "concept": "aflatoxin carcinogen removal from feed",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 29, 30 to 35, 37, 38, 40, 43",
+   "flags": [
+    "Peanut meal as the feed source is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W11-11",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Naming a malignant glandular epithelial tumor",
+   "steps": [
+    "Poor differentiation with anaplasia, bizarre mitotic figures, and spread into the surrounding dermis mark the tumor as malignant.",
+    "A malignant tumor of glandular epithelium takes the tissue of origin plus adenocarcinoma, so it is a sebaceous adenocarcinoma."
+   ],
+   "stem": "A 12-year-old dog has a skin mass on the back that grew from 1 cm to 4 cm over 2 months. Histology shows epithelial cells forming glandular structures that resemble sebaceous glands. The cells are poorly differentiated with marked anaplasia, bizarre mitotic figures are frequent, and the cells extend into the surrounding dermis with no capsule. Which diagnosis is most appropriate?",
+   "options": [
+    "Sebaceous adenocarcinoma",
+    "Sebaceous gland adenoma",
+    "Squamous cell carcinoma",
+    "Fibrosarcoma",
+    "Sebaceous gland hyperplasia"
+   ],
+   "why": "Anaplasia, bizarre mitotic figures, and expansion into surrounding tissue are the malignant features in the benign versus malignant comparison. The naming rules give malignant glandular epithelial tumors the tissue of origin plus adenocarcinoma, with sebaceous adenocarcinoma as the slide example.",
+   "wrong": [
+    "Sebaceous gland adenoma is the benign glandular tumor, which would be well differentiated, without atypia, and often well demarcated.",
+    "Squamous cell carcinoma is a malignant tumor of squamous epithelium, while these cells are gland-forming sebaceous cells.",
+    "Fibrosarcoma is a malignant tumor of fibrocytes, a mesenchymal cell, not of glandular epithelium.",
+    "Hyperplasia is an increase in cell number, while bizarre mitotic figures and anaplasia indicate malignant neoplasia."
+   ],
+   "concept": "naming a malignant glandular epithelial neoplasm",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 59, 60, 64, 69, 77, 78, 79",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-12",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Round cell nomenclature: histiocytoma",
+   "steps": [
+    "Recall: the benign round cell tumor of macrophages and dendritic cells is a histiocytoma."
+   ],
+   "stem": "A pathologist reports that a small skin mass from a 2-year-old dog is a benign neoplasm of macrophages and dendritic cells. Which name fits this round cell tumor?",
+   "options": [
+    "Histiocytoma",
+    "Histiocytic sarcoma",
+    "Plasmacytoma",
+    "Mast cell tumor",
+    "Lymphoma"
+   ],
+   "why": "The round cell nomenclature table lists macrophages and dendritic cells in multiple tissues with histiocytoma as the benign tumor and histiocytic sarcoma as the malignant one. Plasma cells, mast cells, and lymphocytes each have their own entries in the same table.",
+   "wrong": [
+    "Histiocytic sarcoma is the malignant tumor of the same cells, but this mass is benign.",
+    "Plasmacytoma is the benign tumor of plasma cells, not macrophages and dendritic cells.",
+    "Mast cell tumor is the name used for neoplasms of mast cells.",
+    "Lymphoma is the malignant neoplasm of lymphocytes."
+   ],
+   "concept": "round cell nomenclature: benign macrophage and dendritic cell tumor",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia p. 62",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-13",
+   "exam": "EX",
+   "lec": "W11: Lesson 63 Disturbances of Cell Growth and Neoplasia",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Monitoring for metastasis of a malignant vascular tumor",
+   "steps": [
+    "A malignant neoplasm of endothelial cells is a hemangiosarcoma, a malignant mesenchymal tumor.",
+    "Malignant tumors spread through blood vessels, and the splenic example on the slides metastasized to lungs, liver, and skin, so distant organs must be checked."
+   ],
+   "stem": "A 10-year-old dog has a splenic mass removed. Histopathology shows poorly differentiated endothelial cells lining irregular blood-filled channels, numerous mitotic figures, and invasion of surrounding splenic tissue. The incision is healing well 10 days after surgery, and the owner asks what follow-up matters most now. Which follow-up plan is most appropriate?",
+   "options": [
+    "Lung and liver screening",
+    "Incision site checks only",
+    "Repeat splenic histopathology",
+    "Bone marrow aspirate",
+    "No further monitoring"
+   ],
+   "why": "Endothelial cells with anaplasia, many mitoses, and invasion make this a hemangiosarcoma, the malignant endothelial tumor. The slides state that most mortality results from metastasis through lymphatic and blood vessels, and the primary splenic blood vessel tumor shown on the slides had spread to skin, lungs, and liver.",
+   "wrong": [
+    "Checking only the incision ignores distant spread, which causes most deaths from malignant tumors.",
+    "The spleen has already been removed and diagnosed, so repeating its histopathology adds nothing about spread.",
+    "Bone marrow aspirate confirms marrow disease such as leukemia, not blood-borne metastasis of an endothelial tumor to organs.",
+    "Stopping monitoring would suit a benign, well-demarcated tumor, not an invasive malignant one."
+   ],
+   "concept": "monitoring for blood-borne metastasis after a malignant endothelial tumor",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Lesson 63 Disturbances of cell growth and neoplasia pp. 61, 69, 77, 79, 80, 81, 82",
+   "flags": [
+    "The imaging method for screening is not specified on the slides and is not tested."
+   ]
+  },
+  {
+   "id": "EX-W11-14",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Normal equine red cell morphology",
+   "steps": [
+    "Small red cells that lack central pallor are normal for horses according to the species table.",
+    "Rouleaux form easily in healthy horses, and normal Hct, protein, and hydration exclude anemia, hyperglobulinemia, and dehydration, so no further workup is needed."
+   ],
+   "stem": "A healthy 7-year-old Warmblood gelding has a pre-purchase blood film. He is well hydrated, and Hct and total protein are within reference intervals. The film shows small red cells that lack central pallor, and many cells are stacked in rows like rolls of coins. The buyer asks whether further testing is needed. Which next step is most appropriate?",
+   "options": [
+    "No further workup",
+    "Saline agglutination test",
+    "Fecal flotation",
+    "Iron supplementation",
+    "Bone marrow aspirate"
+   ],
+   "why": "The species table lists equine red cells as small (MCV about 47 fL) and lacking central pallor, and the slides state that equine erythrocytes form rouleaux easily even in healthy horses. With normal Hct, protein, and hydration, these are expected equine findings rather than disease.",
+   "wrong": [
+    "A saline agglutination test separates agglutination from rouleaux in immune-mediated anemia, but this horse is not anemic and rouleaux are normal in horses.",
+    "Fecal flotation looks for chronic blood loss from parasites, which this non-anemic horse does not have.",
+    "Iron supplementation would address iron deficiency, but small cells without pallor are a normal equine feature.",
+    "Bone marrow aspirate is used for suspected marrow disease, and this horse has no anemia or abnormal cells."
+   ],
+   "concept": "normal equine red cell size, pallor, and rouleaux",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 9, 24, 25, 28; Lesson 78 Classifying Anemias p. 27",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-15",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Avian red cell lifespan",
+   "steps": [
+    "Recall: avian red cells circulate for about 28 days."
+   ],
+   "stem": "A poultry veterinarian explains to a producer how quickly chicken red cells are replaced. About how long do avian red cells survive in circulation?",
+   "options": [
+    "About 28 days",
+    "About 75 days",
+    "About 120 days",
+    "About 140 days",
+    "About 800 days"
+   ],
+   "why": "The exotics slide lists the lifespan of red cells in circulation as 28 days in birds and 800 days in amphibians. Avian red cells are also large, elliptical, nucleated, and use aerobic metabolism.",
+   "wrong": [
+    "About 75 days is one of the mammalian values in the species table, far longer than the avian figure.",
+    "About 120 days is a mammalian value from the species table, not the avian lifespan.",
+    "About 140 days is another mammalian value from the species table.",
+    "About 800 days is the lifespan given for amphibian red cells."
+   ],
+   "concept": "avian red cell lifespan",
+   "disc": "Physiology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 9, 14",
+   "flags": [
+    "The mammalian lifespan row on p. 9 has four values for five species, so distractors are not tied to a specific mammal."
+   ]
+  },
+  {
+   "id": "EX-W11-16",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Feline Mik antigen and donor choice",
+   "steps": [
+    "A reaction to a first transfusion from a Mik-positive donor of matching AB type means this cat is Mik negative, with natural antibodies against Mik.",
+    "Cats have alloantibodies to antigens they lack, so the next donor must be type A and also Mik negative."
+   ],
+   "stem": "A 7-year-old type A cat needs a transfusion for severe anemia. Last month he reacted to his first transfusion, given from a type A donor that was later found to be Mik positive. Several donor cats of different types are available today. Which donor is most appropriate?",
+   "options": [
+    "Type A, Mik-negative cat",
+    "Type A, Mik-positive cat",
+    "Type B, Mik-negative cat",
+    "Type B, Mik-positive cat",
+    "Type AB, Mik-negative cat"
+   ],
+   "why": "A reaction to a first transfusion from a Mik-positive donor of the same AB type shows this cat is Mik negative, and the blood group table states that Mik-negative cats have natural antibodies to Mik-positive cats. Because cats have alloantibodies to red cell antigens they lack, a type A, Mik-negative donor matches this cat in both the AB system and the Mik antigen.",
+   "wrong": [
+    "A type A, Mik-positive donor matches the AB type but carries the Mik antigen that this cat's natural antibodies attack.",
+    "A type B donor is Mik negative but carries the B antigen, which this type A cat lacks and has alloantibodies against.",
+    "A type B, Mik-positive donor carries both the mismatched B antigen and the Mik antigen.",
+    "A type AB donor is Mik negative but still carries the B antigen that this type A cat lacks."
+   ],
+   "concept": "Mik antigen natural antibodies and feline donor selection",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 12, 13, 44",
+   "flags": [
+    "The specific antibody profile of type A cats is inferred from the slide statement that cats have alloantibodies to antigens they lack."
+   ]
+  },
+  {
+   "id": "EX-W11-17",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Bovine blood group system",
+   "steps": [
+    "Recall: the bovine blood group system on the slides is the EAJ system."
+   ],
+   "stem": "A dairy veterinarian is recording blood group information for a Holstein bull. Which blood group system is listed for cattle?",
+   "options": [
+    "EAJ system",
+    "AB system",
+    "DEA system",
+    "Mik antigen system",
+    "Equine factor system"
+   ],
+   "why": "The blood group table lists the EAJ system for cattle and notes that it involves serum and tissue antigens. By contrast, dogs use the DEA system, cats the AB system, and horses a set of lettered factors.",
+   "wrong": [
+    "The AB system belongs to cats.",
+    "The DEA (dog erythrocyte antigen) system belongs to dogs.",
+    "Mik is an additional feline antigen.",
+    "Factors A, C, D, K, P, Q, and U are the equine blood groups."
+   ],
+   "concept": "bovine EAJ blood group system",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) p. 13",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-18",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Parentage testing",
+   "steps": [
+    "Inherited red cell factors are used for parentage, and when they cannot separate candidates, the method the slides say is replacing them is DNA sequence testing."
+   ],
+   "stem": "A breed registry must confirm the sire of a newborn Arabian foal. The mare and both candidate stallions were typed for equine red cell factors, but the two stallions share the same factors, so the results cannot separate them. Which approach is increasingly replacing red cell typing for parentage?",
+   "options": [
+    "DNA sequence testing",
+    "Equine factor typing",
+    "Red cell morphology review",
+    "Saline agglutination test",
+    "MCV comparison"
+   ],
+   "why": "Blood groups are inherited, immunogenic, species-specific red cell surface antigens, and parentage testing is one of their uses. The slides note that blood group parentage testing is increasingly being replaced with DNA sequences.",
+   "wrong": [
+    "Equine factor typing has already failed to separate the stallions and is the method the slides say is being replaced.",
+    "Red cell morphology describes size, color, and shape and does not identify inherited antigens for parentage.",
+    "The saline agglutination test separates agglutination from rouleaux and has no role in parentage.",
+    "MCV reflects average red cell size and cannot establish parentage."
+   ],
+   "concept": "DNA sequencing replacing blood group parentage testing",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 12, 13, 25",
+   "flags": [
+    "Stallions sharing identical factors is an outside framing detail."
+   ]
+  },
+  {
+   "id": "EX-W11-19",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Why polychromatophils stain purple",
+   "steps": [
+    "Purple-tinged large cells during recovery from blood loss are polychromatophils, whose purple color comes from RNA."
+   ],
+   "stem": "A 4-year-old Angus cow is recovering from a large blood loss that occurred 7 days ago. Her Diff-Quik-stained blood film shows many large, purple-tinged red cells scattered among the normal mature cells. What gives these cells their purple color?",
+   "options": [
+    "Residual RNA",
+    "Excess hemoglobin",
+    "Retained nucleus",
+    "Denatured hemoglobin",
+    "Bound antibody"
+   ],
+   "why": "Polychromatophilic erythrocytes form during accelerated erythropoiesis, and the slides state that their purple color is caused by RNA in this immature stage before release from the marrow. On new methylene blue stain the same cells appear as reticulocytes.",
+   "wrong": [
+    "Excess hemoglobin is tempting for a color change, but the slides attribute the purple tint of these immature cells to RNA.",
+    "A retained nucleus marks a metarubricyte, while polychromatophils are anucleate immature cells.",
+    "Denatured hemoglobin forms Heinz bodies after oxidative damage, not a diffuse purple tint.",
+    "Bound antibody causes agglutination or spherocytes in immune-mediated anemia, not purple color."
+   ],
+   "concept": "polychromasia caused by residual RNA",
+   "disc": "Clinical pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) p. 29; Lesson 78 Classifying Anemias pp. 10, 13, 15",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-20",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Formation of hypochromic red cells",
+   "steps": [
+    "Iron deficiency from chronic blood loss limits hemoglobin synthesis, producing pale hypochromic cells with low MCHC."
+   ],
+   "stem": "A 5-month-old pig has a heavy louse burden and a microcytic, hypochromic anemia attributed to iron deficiency from chronic blood loss. The blood film shows many red cells with an expanded pale center, and MCHC is below the reference interval. Which process produced these pale cells?",
+   "options": [
+    "Defective hemoglobin synthesis",
+    "Skipped cell division",
+    "Oxidative hemoglobin damage",
+    "Antibody-mediated membrane removal",
+    "Intravascular trauma"
+   ],
+   "why": "Hypochromic erythrocytes form through defective hemoglobin synthesis due to lack of iron, and they correlate with a decreased MCHC. The slides tie this to chronic blood loss leading to iron deficiency.",
+   "wrong": [
+    "Skipped cell division produces macrocytes, which are large cells, not pale small ones.",
+    "Oxidative hemoglobin damage produces Heinz bodies, not the pale centers of iron deficiency.",
+    "Antibody-mediated membrane removal produces spherocytes in immune-mediated hemolysis.",
+    "Intravascular trauma produces schizocytes and keratocytes, fragmented cells rather than pale cells."
+   ],
+   "concept": "hypochromic erythrocyte formation from iron lack",
+   "disc": "Clinical pathology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 27, 30, 34, 36, 40; Lesson 78 Classifying Anemias p. 42",
+   "flags": [
+    "Louse infestation as the source of chronic blood loss in a pig is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W11-21",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Age-related microcytosis in foals",
+   "steps": [
+    "Normal Hct with no bleeding or parasites excludes iron deficiency from chronic blood loss and any anemia needing a regenerative response.",
+    "The slides list foals under 6 months as an age variation for microcytosis, so small cells here are expected."
+   ],
+   "stem": "A healthy 3-month-old Quarter Horse foal has a routine CBC before weaning. He is bright and growing well, with pink mucous membranes, a normal Hct, and no history of bleeding or parasites. The MCV is below the adult reference interval, and the film shows many small red cells. His dam's CBC is normal. Which interpretation is most appropriate?",
+   "options": [
+    "Age-related microcytosis",
+    "Iron deficiency anemia",
+    "Breed-related microcytosis",
+    "Regenerative response",
+    "Spherocytosis"
+   ],
+   "why": "Microcytosis correlates with a low MCV, and the slides list foals under 6 months as an age variation alongside iron deficiency from chronic blood loss. This foal has no anemia and no source of blood loss, so the small cells reflect his age.",
+   "wrong": [
+    "Iron deficiency anemia follows chronic blood loss and causes anemia, while this foal has a normal Hct and no bleeding or parasites.",
+    "Breed-related microcytosis is listed for Akita and Shiba dogs, not Quarter Horse foals.",
+    "A regenerative response adds large macrocytes in response to anemia, not small cells in a non-anemic animal.",
+    "Spherocytes form in immune-mediated hemolysis and are seen only in dogs."
+   ],
+   "concept": "age-related microcytosis in foals",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 27, 28, 34",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-22",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Echinocytes after rattlesnake envenomation",
+   "steps": [
+    "Red cells covered with short, evenly spaced spiny projections are echinocytes.",
+    "A rapidly dried smear excludes slow drying artifact, normal sodium and hydration exclude hyponatremic dehydration, leaving rattlesnake venom."
+   ],
+   "stem": "A 5-year-old dog is presented an hour after yelping in tall grass, and the muzzle is swollen around two small puncture wounds. Hydration and plasma sodium are normal. A blood film made and dried immediately shows many red cells covered with short, evenly spaced, spiny projections. Which cause best explains the red cell change?",
+   "options": [
+    "Rattlesnake venom",
+    "Slow smear drying",
+    "Hyponatremic dehydration",
+    "Oxidant exposure",
+    "Intravascular trauma"
+   ],
+   "why": "Spiny red cells are echinocytes (echino means spiny), and the slides list their significance as slow drying artifact, hyponatremic dehydration, and rattlesnake venom. A promptly dried film and normal sodium and hydration leave envenomation from the bite as the cause.",
+   "wrong": [
+    "Slow drying artifact causes crenated cells, but this film was made and dried immediately.",
+    "Hyponatremic dehydration requires low sodium and water loss, and both are normal.",
+    "Oxidant exposure produces Heinz bodies, eccentrocytes, and pyknocytes rather than spiny cells.",
+    "Intravascular trauma produces fragmented schizocytes and keratocytes, not evenly spiny cells."
+   ],
+   "concept": "echinocytes caused by rattlesnake venom",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 33, 36, 37, 38, 39, 40",
+   "flags": [
+    "The bite presentation (puncture wounds, facial swelling) is a non-deciding outside detail; the slides list rattlesnake venom as a cause of echinocytes."
+   ]
+  },
+  {
+   "id": "EX-W11-23",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Agglutination falsely raises MCV",
+   "steps": [
+    "Clumps that fail to disperse in saline indicate true agglutination from antibody bridges.",
+    "Analyzers count and size clumps as large single cells, lowering the RBC count and raising the MCV, so the high MCV is an artifact rather than regeneration."
+   ],
+   "stem": "A 5-year-old mixed-breed dog has pale mucous membranes, and red cell clumps are visible in the EDTA tube. The clumps fail to disperse when saline is added. The analyzer reports a low RBC count and an MCV of 92 fL (60 to 77), but the reticulocyte concentration is within the reference interval. Which explanation best accounts for the high MCV?",
+   "options": [
+    "Clumps sized as single cells",
+    "Regenerative macrocytosis",
+    "Poodle dyscrasia macrocytosis",
+    "Rouleaux stacking",
+    "Lipemia artifact"
+   ],
+   "why": "Failure to disperse in saline confirms agglutination, in which antibodies form bridges between red cells. The slides state that agglutination interferes with counting and sizing because clumps are seen as large RBCs, decreasing the RBC count and increasing MCV, which also makes the calculated Hct unreliable.",
+   "wrong": [
+    "Regenerative macrocytosis would come with reticulocytosis, and the reticulocyte concentration is within the reference interval.",
+    "Poodle dyscrasia is a breed cause of macrocytosis, and this dog is a mixed breed with visible agglutination.",
+    "Rouleaux disperse with saline, while these clumps did not.",
+    "Lipemia is listed as a cause of a falsely high MCHC, not a high MCV."
+   ],
+   "concept": "agglutination artifact on red cell indices",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 24, 25, 27; Lesson 78 Classifying Anemias pp. 10, 16, 18",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-24",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Pyknocytes without oxidant exposure",
+   "steps": [
+    "Pyknocytes and eccentrocytes form from oxidative damage to the membrane and hemoglobin.",
+    "With no oxidant exposure and changes present since puppyhood, the remaining listed cause is a hereditary defect in red cell enzymes."
+   ],
+   "stem": "A 1-year-old dog has had a mild anemia on every recheck since 4 months of age. Each blood film shows pyknocytes and eccentrocytes but no spherocytes, fragments, or agglutination. The dog lives indoors, is fed only commercial food, and has never had access to onions, acetaminophen, zinc objects, or medications. Which cause best explains the red cell changes?",
+   "options": [
+    "Hereditary enzyme defect",
+    "Onion ingestion",
+    "Immune-mediated hemolysis",
+    "Intravascular coagulation",
+    "Iron deficiency"
+   ],
+   "why": "Pyknocytes form from oxidative damage to the membrane and hemoglobin, and the slides list their significance as overwhelming oxidant exposure or hereditary defects in red cell enzymes. With no oxidant exposure and changes present since a young age, a hereditary enzyme defect is the best fit.",
+   "wrong": [
+    "Onions are an oxidant cause of Heinz body anemia, but this dog has never had access to them.",
+    "Immune-mediated hemolysis produces spherocytes and agglutination, which are absent.",
+    "Intravascular coagulation causes schizocytes and keratocytes from red cell trauma, and no fragments are present.",
+    "Iron deficiency produces microcytic, hypochromic cells, not oxidative shape changes."
+   ],
+   "concept": "pyknocytes from hereditary red cell enzyme defects",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 25, 28, 30, 34, 36, 38, 39, 40",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-25",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Removing the oxidant in Heinz body anemia",
+   "steps": [
+    "Small round pale bodies on the red cell margin are Heinz bodies, which form from oxidative damage to hemoglobin.",
+    "Spherocytes and agglutination are absent, so the penicillin is not causing immune hemolysis; the zinc object is the listed oxidant to remove."
+   ],
+   "stem": "A 2-year-old dog is weak with pale mucous membranes. Radiographs show a zinc-containing metal object in the stomach, and the dog has also received penicillin for 5 days for a paw wound. The blood film shows many small, round, pale bodies protruding from the red cell margins, with no spherocytes, and saline disperses all clumps. Which step best addresses the cause of the anemia?",
+   "options": [
+    "Zinc object removal",
+    "Stopping the penicillin",
+    "Iron supplementation",
+    "Hookworm deworming",
+    "Flea control"
+   ],
+   "why": "The described inclusions are Heinz bodies, denatured hemoglobin that forms when oxidants overwhelm the red cell's reductive capacity, and the slides list zinc toxicosis among their causes. Without spherocytes or agglutination there is no evidence of penicillin-induced immune hemolysis, so removing the zinc source addresses the oxidant injury.",
+   "wrong": [
+    "Penicillin-induced hemolysis is immune mediated and would show spherocytes or agglutination, both absent here.",
+    "Iron supplementation addresses iron deficiency from chronic blood loss, not oxidative damage to hemoglobin.",
+    "Hookworms cause chronic blood loss and iron deficiency, which does not produce Heinz bodies.",
+    "Fleas also cause chronic external blood loss and iron deficiency rather than oxidative injury."
+   ],
+   "concept": "zinc toxicosis Heinz body anemia: removing the oxidant",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 7, 25, 40; Lesson 78 Classifying Anemias pp. 32, 42",
+   "flags": [
+    "The description of Heinz bodies as pale bodies protruding from the cell margin comes from the slide image, not slide text.",
+    "Removal method (endoscopy or surgery) is not specified and not tested."
+   ]
+  },
+  {
+   "id": "EX-W11-26",
+   "exam": "EX",
+   "lec": "W11: Lesson 77 RBC Morphology and Blood Groups",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Ferritin reflects iron stores",
+   "steps": [
+    "Ferritin is the iron storage protein that moves into the blood and can be measured, so it reflects stored iron."
+   ],
+   "stem": "A 7-year-old dog has a chronic nonregenerative anemia. The clinician wants to know whether body iron stores are depleted, as after chronic blood loss, or increased, as when cytokines shift iron into storage during inflammation. Which analyte best reflects stored iron?",
+   "options": [
+    "Serum ferritin",
+    "Serum transferrin",
+    "MCHC",
+    "Reticulocyte concentration",
+    "Plasma total protein"
+   ],
+   "why": "Iron is transported by transferrin and stored as ferritin in the liver and spleen, and the slides note that ferritin moves into the blood where it can be measured. Cytokines increase iron stores in inflammation, while chronic blood loss depletes them.",
+   "wrong": [
+    "Transferrin is the transport protein that carries iron to erythroid precursors, and cytokines decrease it, so it does not directly measure stores.",
+    "MCHC assesses hemoglobin and iron use in new cells, not the amount of iron held in storage.",
+    "Reticulocyte concentration classifies marrow responsiveness, not iron stores.",
+    "Plasma total protein helps detect blood loss but does not measure stored iron."
+   ],
+   "concept": "ferritin as a measure of iron stores",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "RBC Morphology and Blood Groups (Lesson 77) pp. 2, 5; Lesson 78 Classifying Anemias pp. 2, 16, 40, 42",
+   "flags": [
+    "The slides show an iron panel poll without an answer; this item relies only on the transport and storage statements on pp. 2 and 5."
+   ]
+  },
+  {
+   "id": "EX-W11-27",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Hemoglobin and oxygen-carrying capacity",
+   "steps": [
+    "Recall: hemoglobin concentration is the analyte that assesses oxygen-carrying capacity."
+   ],
+   "stem": "A 6-year-old doe goat with pale mucous membranes has a CBC. Which analyte on the erythrogram assesses her oxygen-carrying capacity?",
+   "options": [
+    "Hemoglobin concentration",
+    "Mean cell volume",
+    "Reticulocyte concentration",
+    "Plasma total protein",
+    "Mean cell hemoglobin concentration"
+   ],
+   "why": "The erythrogram review identifies hemoglobin concentration as the analyte that assesses oxygen-carrying capacity, while Hct, Hgb, and RBC count together assess red cell mass. A decrease in oxygen-carrying capacity is what leads to pale mucous membranes, weakness, and depression in anemia.",
+   "wrong": [
+    "Mean cell volume measures cell size.",
+    "Reticulocyte concentration assesses marrow responsiveness.",
+    "Plasma total protein is not an erythrocyte analyte and does not measure oxygen-carrying capacity.",
+    "MCHC assesses hemoglobin and iron synthesis within cells, not total oxygen-carrying capacity."
+   ],
+   "concept": "hemoglobin concentration as the measure of oxygen-carrying capacity",
+   "disc": "Clinical pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 2, 4, 5, 6, 8",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-28",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Timing of the reticulocyte response after blood loss",
+   "steps": [
+    "One day after hemorrhage, no reticulocytes is expected because reticulocytosis begins only after 3 to 4 days.",
+    "Reticulocytes peak 7 to 8 days after blood loss in cattle and dogs, so that is when a recheck best shows the marrow response."
+   ],
+   "stem": "A 2-year-old Border Collie bit through the edge of his tongue yesterday and bled heavily before the wound was sutured. Today his Hct is 23% (37 to 55), no reticulocytes are seen, and the owner fears the marrow has failed. The clinician plans one recheck to judge the marrow response at its strongest. When should it be scheduled?",
+   "options": [
+    "Day 7 to 8",
+    "Day 1 to 2",
+    "Day 3 to 4",
+    "Day 14 to 15",
+    "Day 21 to 22"
+   ],
+   "why": "The reticulocyte response after blood loss is similar in cattle and dogs: reticulocytosis begins at 3 to 4 days and peaks at 7 to 8 days. A lack of reticulocytes one day after bleeding is expected, and the summary notes that blood loss under 3 days looks nonregenerative.",
+   "wrong": [
+    "Day 1 to 2 is too early, since reticulocytosis has not begun and no reticulocytes are expected yet.",
+    "Day 3 to 4 is when reticulocytosis begins, not when it peaks.",
+    "By day 14 to 15 the expanded marrow releases more mature cells and fewer reticulocytes, so the count is already past its peak.",
+    "By day 21 to 22 the peak has long passed, and the more effective later response releases fewer reticulocytes."
+   ],
+   "concept": "timing of reticulocyte peak after blood loss",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 12, 20, 30, 51",
+   "flags": [
+    "Tongue laceration is a non-deciding outside framing detail."
+   ]
+  },
+  {
+   "id": "EX-W11-29",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Basophilic stippling in cattle",
+   "steps": [
+    "Eight days after bleeding, with polychromasia and a rising Hct, the marrow is regenerating.",
+    "Fine blue granules evenly scattered through bovine red cells during regeneration are basophilic stippling, which forms from ribosomal RNA that was not degraded."
+   ],
+   "stem": "A 5-year-old beef cow bled heavily from a wound 8 days ago, and her Hct is now rising. Her blood film shows polychromatophils and many red cells containing fine, blue, dot-like granules scattered evenly through the cytoplasm. Hemoparasite testing is negative, and there are no nucleated red cells. What is the source of these granules?",
+   "options": [
+    "Undegraded ribosomal RNA",
+    "Retained nuclear chromatin",
+    "Denatured hemoglobin",
+    "Antibody bridges",
+    "Oxidized membrane"
+   ],
+   "why": "Basophilic stippling in cattle is listed as an additional indicator of red cell regeneration, and it forms when ribosomal RNA is not degraded. The timing (8 days after bleeding) and polychromasia fit the regenerative phase of blood loss.",
+   "wrong": [
+    "Retained nuclear chromatin left after mitosis of nucleated red cells forms Howell-Jolly bodies, while the slides tie stippling in regenerating cattle to ribosomal RNA.",
+    "Denatured hemoglobin forms Heinz bodies after oxidative damage, not regenerative stippling.",
+    "Antibody bridges between cells cause agglutination, not granules inside the cells.",
+    "Oxidized membrane injury produces eccentrocytes, which change cell shape rather than adding granules."
+   ],
+   "concept": "basophilic stippling from undegraded ribosomal RNA",
+   "disc": "Clinical pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Lesson 78 Classifying Anemias pp. 12, 15; RBC Morphology and Blood Groups (Lesson 77) pp. 25, 38, 40",
+   "flags": [
+    "Description of stippling as fine blue evenly scattered dots is from the slide image, not slide text."
+   ]
+  },
+  {
+   "id": "EX-W11-30",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Morphologic classification by MCV and MCHC",
+   "steps": [
+    "MCV above and MCHC below the reference interval classify the anemia as macrocytic hypochromic."
+   ],
+   "stem": "A 4-year-old dog has an anemia of 6 days' duration. Hct is 24% (37 to 55), MCV is 82 fL (60 to 77), and MCHC is 29 g/dL (32 to 36). How is this anemia classified by red cell indices?",
+   "options": [
+    "Macrocytic hypochromic",
+    "Macrocytic normochromic",
+    "Normocytic normochromic",
+    "Microcytic hypochromic",
+    "Normocytic hyperchromic"
+   ],
+   "why": "Morphologic classification uses MCV and MCHC: MCV above the interval is macrocytic, and MCHC below the interval is hypochromic. The slide table links macrocytic hypochromic anemia to regeneration with young red cells.",
+   "wrong": [
+    "Macrocytic normochromic requires an MCHC within the reference interval, and this MCHC is low.",
+    "Normocytic normochromic requires both indices within reference intervals.",
+    "Microcytic hypochromic requires a low MCV, but this MCV is high.",
+    "Normocytic hyperchromic needs a normal MCV and high MCHC, the opposite of these values."
+   ],
+   "concept": "morphologic classification: macrocytic hypochromic",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 17, 18",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-31",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Recognizing intravascular hemolysis",
+   "steps": [
+    "Red plasma with red-brown urine that contains no red cells means free hemoglobin in plasma and urine (hemoglobinemia and hemoglobinuria), not urinary bleeding.",
+    "Free hemoglobin in plasma means red cells are lysing within blood vessels, which separates intravascular from extravascular hemolysis and blood loss."
+   ],
+   "stem": "A 3-year-old ewe is weak with pale mucous membranes. Hct is 18% (27 to 45). After centrifugation her plasma is red, and her urine is red-brown, but the urine sediment contains no red cells. Total protein is within the reference interval, and the sclerae are not yellow. Which process best explains these findings?",
+   "options": [
+    "Intravascular hemolysis",
+    "Extravascular hemolysis",
+    "Acute blood loss",
+    "Urinary tract bleeding",
+    "Anemia of inflammation"
+   ],
+   "why": "In intravascular hemolysis, marked damage to the red cell membrane causes the cells to lyse within blood vessels, releasing hemoglobin into plasma (hemoglobinemia) and urine (hemoglobinuria), seen as red plasma and urine. Normal protein argues against blood loss, and the absence of red cells in the urine rules out bleeding into the urinary tract.",
+   "wrong": [
+    "Extravascular hemolysis destroys red cells in the spleen and produces bilirubin and icterus, not red plasma.",
+    "Acute blood loss dilutes plasma protein, and protein here is normal with no free hemoglobin expected.",
+    "Urinary tract bleeding would put intact red cells in the urine sediment and would not make the plasma red.",
+    "Anemia of inflammation is a nonregenerative anemia from decreased production and does not release hemoglobin into plasma."
+   ],
+   "concept": "identifying intravascular hemolysis from plasma and urine color",
+   "disc": "Clinical pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 31, 32, 33, 40",
+   "flags": [
+    "Sheep Hct reference interval and the urine sediment finding are supplied in the stem; the slides do not give sheep values."
+   ]
+  },
+  {
+   "id": "EX-W11-32",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Why extravascular hemolysis causes icterus",
+   "steps": [
+    "In extravascular hemolysis, macrophages break down hemoglobin into bilirubin, which overwhelms liver uptake and causes icterus."
+   ],
+   "stem": "A 9-year-old Quarter Horse with immune-mediated hemolytic anemia has yellow mucous membranes and bilirubin in the urine. His plasma and urine are not red. Which step in the disease produced the yellow discoloration?",
+   "options": [
+    "Macrophage hemoglobin breakdown",
+    "Free plasma hemoglobin",
+    "Lysis of red cells within vessels",
+    "Splenic contraction",
+    "Plasma hemodilution"
+   ],
+   "why": "In extravascular hemolysis, macrophages in the spleen engulf damaged red cells and degrade hemoglobin to bilirubin, which overwhelms uptake by the liver and causes icterus, hyperbilirubinemia, and bilirubinuria. The absence of red plasma and urine shows that intravascular lysis is not the main process.",
+   "wrong": [
+    "Free plasma hemoglobin colors plasma and urine red, and neither is red here.",
+    "Lysis within vessels is intravascular hemolysis, which causes hemoglobinemia and hemoglobinuria rather than icterus.",
+    "Splenic contraction adds red cells to the blood and does not create bilirubin.",
+    "Hemodilution follows acute blood loss and lowers Hct and protein without causing yellow tissues."
+   ],
+   "concept": "bilirubin formation causing icterus in extravascular hemolysis",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 31, 32, 33, 53",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-33",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Anemia of inflammation in a horse",
+   "steps": [
+    "Horses rarely show reticulocytosis, so macrocytosis is the main sign of regeneration; stable normal MCV means the anemia is nonregenerative.",
+    "Normal creatinine and no fecal blood loss exclude renal failure and chronic blood loss, and months of inflammation point to inflammatory disease, the most common anemia of domestic mammals."
+   ],
+   "stem": "A 9-year-old Arabian gelding has had a lung abscess with intermittent fever for 2 months. His Hct has fallen from 38% to 27% (32 to 52). On serial CBCs the MCV and MCHC stay within reference intervals and no macrocytes appear. Total protein is high, creatinine is normal, and feces are negative for blood and parasites. Which underlying process best explains the anemia?",
+   "options": [
+    "Inflammatory disease",
+    "Chronic renal failure",
+    "Chronic blood loss",
+    "Extravascular hemolysis",
+    "Acute blood loss"
+   ],
+   "why": "Reticulocytosis is not commonly found in horses, so macrocytosis is the best evidence of a marrow response, and its absence marks this anemia as nonregenerative. Inflammatory disease shortens red cell life span, makes erythroid cells less responsive to EPO, and shifts iron into storage, and the slides call it the most common anemia of domestic mammals.",
+   "wrong": [
+    "Chronic renal failure causes a nonregenerative anemia through decreased EPO, but creatinine is normal.",
+    "Chronic blood loss leads to iron deficiency with microcytic hypochromic cells, and the indices and feces are normal.",
+    "Extravascular hemolysis is regenerative, so a horse would develop macrocytosis.",
+    "Acute blood loss would cause low protein and later a regenerative response, while protein is high and no macrocytes appear."
+   ],
+   "concept": "identifying anemia of inflammation as nonregenerative in a horse",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 10, 16, 20, 27, 39, 40, 41, 42",
+   "flags": [
+    "Equine Hct reference interval and the lung abscess are supplied framing details; the slides do not give equine values."
+   ]
+  },
+  {
+   "id": "EX-W11-34",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Treating the cause of chronic blood loss anemia",
+   "steps": [
+    "Microcytic, hypochromic indices with low protein indicate iron deficiency from chronic external blood loss.",
+    "Negative fecal flotation excludes hookworms and whipworms, leaving the heavy flea burden as the listed source to eliminate."
+   ],
+   "stem": "An 8-week-old kitten has carried a heavy flea burden for 4 weeks and is now lethargic with pale mucous membranes. Hct is 14% (30 to 45), MCV and MCHC are below their reference intervals, and total protein is low. Fecal flotation is negative, creatinine is normal, and there has been no exposure to oxidants. Which step best addresses the cause of the anemia?",
+   "options": [
+    "Flea control",
+    "Hookworm deworming",
+    "Oxidant source removal",
+    "Kidney disease management",
+    "Inflammation treatment"
+   ],
+   "why": "Chronic external blood loss depletes iron stores, which leads to defective hemoglobin synthesis and extra divisions in erythroid precursors, producing a microcytic, hypochromic anemia. The slides list fleas among the causes, along with hookworms, whipworms, ticks, and GI neoplasms, and note hypoproteinemia with parasitism, so removing the fleas removes the source of loss.",
+   "wrong": [
+    "Hookworms are a listed cause of chronic blood loss, but the negative fecal flotation argues against them.",
+    "Removing an oxidant source addresses Heinz body anemia, and this kitten has had no oxidant exposure.",
+    "Kidney disease causes a normocytic, normochromic anemia through decreased EPO, and creatinine is normal.",
+    "Anemia of inflammation is normocytic and normochromic, not microcytic and hypochromic with low protein."
+   ],
+   "concept": "removing fleas as the source of iron deficiency anemia",
+   "disc": "Clinical pathology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 18, 27, 42, 48, 49",
+   "flags": [
+    "Kitten Hct reference interval is supplied in the stem; flea control methods are not specified or tested."
+   ]
+  },
+  {
+   "id": "EX-W11-35",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Ineffective erythropoiesis (maturation arrest)",
+   "steps": [
+    "Early erythroid precursors are plentiful, so the marrow is not hypoplastic; the problem is that cells fail to complete maturation.",
+    "No infiltrating cells or fibrosis excludes marrow replacement and myelofibrosis, leaving ineffective erythropoiesis (maturation arrest)."
+   ],
+   "stem": "A 6-year-old cat has a normocytic, normochromic anemia that has worsened over 6 weeks, with no reticulocytes. Leukocyte and platelet counts are normal. A bone marrow aspirate shows plenty of early erythroid precursors (rubriblasts and prorubricytes) but very few later stages (rubricytes and metarubricytes). There are no abnormal infiltrating cells and no fibrosis. Which process best explains the anemia?",
+   "options": [
+    "Ineffective erythropoiesis",
+    "Erythroid hypoplasia",
+    "Marrow replacement",
+    "Myelofibrosis",
+    "Regenerative erythroid hyperplasia"
+   ],
+   "why": "In ineffective erythropoiesis, damage to erythroid precursors (for example from antibodies, viruses, or iron deficiency) causes incomplete or defective maturation, called maturation arrest, so red cell production falls. Here early precursors are present but later stages are missing, which fits that pattern rather than a lack of precursors.",
+   "wrong": [
+    "Erythroid hypoplasia means fewer erythroid precursors overall, but early precursors are plentiful here.",
+    "Marrow replacement by leukemia shows abnormal infiltrating cells, which are absent.",
+    "Myelofibrosis is fibrosis of the marrow, and no fibrosis is seen.",
+    "A regenerative marrow would release reticulocytes, and this cat has none."
+   ],
+   "concept": "ineffective erythropoiesis identified from marrow maturation pattern",
+   "disc": "Clinical pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Lesson 78 Classifying Anemias pp. 9, 16, 44, 49",
+   "flags": []
+  },
+  {
+   "id": "EX-W11-36",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Anemia in hypothyroidism",
+   "steps": [
+    "A mild, normocytic, normochromic, nonregenerative anemia with normal leukogram, protein, creatinine, and no GI bleeding excludes inflammation, renal failure, and blood loss.",
+    "In hypothyroidism, decreased metabolism reduces the marrow's responsiveness to EPO, giving a mild anemia."
+   ],
+   "stem": "A 7-year-old dog has a low serum thyroid hormone concentration. The CBC shows a mild normocytic, normochromic anemia with no reticulocytosis. The leukogram and total protein are normal, creatinine is normal, and there is no evidence of gastrointestinal bleeding or oxidant exposure. Which mechanism best explains this dog's anemia?",
+   "options": [
+    "Reduced metabolic stimulation",
+    "Decreased renal EPO production",
+    "Cytokine iron sequestration",
+    "Increased GI bleeding",
+    "Oxidative hemoglobin damage"
+   ],
+   "why": "The endocrine slide states that hypothyroidism leads to decreased metabolism and decreases responsiveness to EPO, and that the anemia is usually mild. The summary table lists the mechanism as reduced metabolic stimulation, with normocytic, normochromic cells.",
+   "wrong": [
+    "Decreased renal EPO production explains anemia of chronic kidney disease, and creatinine is normal.",
+    "Cytokine-driven iron shifts cause anemia of inflammation, but the leukogram and protein are normal.",
+    "Increased GI bleeding is the mechanism listed for hypoadrenocorticism, and there is no evidence of bleeding.",
+    "Oxidative hemoglobin damage produces Heinz bodies, and there was no oxidant exposure."
+   ],
+   "concept": "hypothyroidism anemia from reduced metabolic stimulation",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 40, 41, 45, 49",
+   "flags": [
+    "The thyroid hormone result is a supplied stem finding; the slides name hypothyroidism but not its test."
+   ]
+  },
+  {
+   "id": "EX-W11-37",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Relative erythrocytosis from dehydration",
+   "steps": [
+    "High Hct with high protein in a calf with diarrhea is relative erythrocytosis from water loss, which corrects when the calf is rehydrated."
+   ],
+   "stem": "A 10-day-old Holstein calf has had profuse watery diarrhea for 2 days and is weak. Hct is 50% (24 to 46), and total protein is 8.5 g/dL (5.0 to 7.0). The calf was handled quietly for sampling. Which step best corrects the high Hct?",
+   "options": [
+    "Fluid rehydration",
+    "Search for an EPO-secreting tumor",
+    "Oxygen supplementation",
+    "Bone marrow evaluation",
+    "Iron supplementation"
+   ],
+   "why": "The slides identify relative erythrocytosis from dehydration (water loss) as the most common cause of an increased Hct, with plasma loss leading to hemoconcentration. Restoring the lost water corrects the relative increase, so rehydration is the appropriate step.",
+   "wrong": [
+    "An EPO-producing neoplasm causes inappropriate secondary erythrocytosis, a rare cause, while this calf has an obvious source of water loss.",
+    "Oxygen supplementation would address appropriate secondary erythrocytosis from hypoxia, which is not present.",
+    "Bone marrow evaluation would look for primary clonal proliferation, which the slides call very rare.",
+    "Iron supplementation treats iron deficiency anemia and has no role in a high Hct."
+   ],
+   "concept": "relative erythrocytosis from dehydration corrected by rehydration",
+   "disc": "Clinical pathology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 52, 53",
+   "flags": [
+    "Calf reference intervals and fluid therapy as the correction are supplied outside details; the slides state dehydration as the cause."
+   ]
+  },
+  {
+   "id": "EX-W11-38",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Appropriate secondary erythrocytosis",
+   "steps": [
+    "Normal hydration, normal protein, and calm sampling exclude relative erythrocytosis from dehydration or splenic contraction.",
+    "Low arterial oxygen with a steadily rising Hct is absolute erythrocytosis driven by EPO released in response to tissue hypoxia (secondary appropriate)."
+   ],
+   "stem": "A 6-year-old alpaca has had chronic respiratory disease for 4 months, and arterial blood oxygen is low. His Hct has risen from 32% to 48% (25 to 45) over 3 months. He is well hydrated, total protein is within the reference interval, and he was sampled calmly. No masses are found on examination. Which cause best explains the rising Hct?",
+   "options": [
+    "Chronic tissue hypoxia",
+    "Dehydration",
+    "Splenic contraction",
+    "EPO-producing neoplasm",
+    "Polycythemia vera"
+   ],
+   "why": "The slides divide absolute erythrocytosis into primary (clonal marrow proliferation) and secondary, and they describe secondary appropriate erythrocytosis as tissue hypoxia stimulating EPO. Low arterial oxygen from chronic respiratory disease, with relative causes excluded, fits that pattern.",
+   "wrong": [
+    "Dehydration causes relative erythrocytosis with hemoconcentration, but the alpaca is well hydrated with normal protein.",
+    "Splenic contraction from pain or exercise is a relative cause listed in horses and dogs, and he was sampled calmly.",
+    "An EPO-producing neoplasm causes inappropriate erythrocytosis independent of hypoxia, while this alpaca is hypoxic and has no mass.",
+    "Polycythemia vera is primary clonal erythrocytosis, which the slides call very rare and which does not depend on hypoxia."
+   ],
+   "concept": "appropriate secondary erythrocytosis from tissue hypoxia",
+   "disc": "Clinical pathology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 52, 53",
+   "flags": [
+    "Alpaca Hct reference interval, arterial oxygen measurement, and chronic respiratory disease are supplied outside details."
+   ]
+  },
+  {
+   "id": "EX-W11-39",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Protein separates blood loss from hemolysis",
+   "steps": [
+    "Polychromasia and macrocytes make the anemia regenerative, so the main causes are blood loss and hemolysis.",
+    "Blood loss removes plasma protein and causes hypoproteinemia, while hemolysis does not, so plasma total protein separates the two."
+   ],
+   "stem": "An 8-year-old spayed Labrador retriever has become weak over 5 days, with pale mucous membranes. Hct is 19% (37 to 55), and the blood film shows polychromasia and macrocytes. No wound or external bleeding is seen, and the plasma is not red. Which test best helps identify the mechanism of this anemia?",
+   "options": [
+    "Plasma total protein",
+    "Reticulocyte concentration",
+    "Mean cell volume",
+    "Bone marrow aspirate",
+    "Serum creatinine"
+   ],
+   "why": "Regenerative anemia is caused by blood loss or hemolysis. The slides show that blood loss dilutes and lowers plasma total protein, producing hypoproteinemia, while the hemolytic cases on the slides keep protein within or above the reference interval.",
+   "wrong": [
+    "Reticulocyte concentration confirms regeneration, which polychromasia already shows, but does not separate blood loss from hemolysis.",
+    "MCV also reflects regeneration through macrocytes and is high in both blood loss and hemolysis.",
+    "Bone marrow aspirate is used for nonregenerative anemia from marrow disease, not for a regenerative anemia.",
+    "Serum creatinine assesses renal failure, a cause of nonregenerative anemia."
+   ],
+   "concept": "total protein to separate blood loss from hemolysis",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 16, 22, 27, 30, 31, 36, 44, 48",
+   "flags": [
+    "Hemolysis keeping protein normal is shown by the slide case data (pp. 22 and 36) rather than stated as a rule."
+   ]
+  },
+  {
+   "id": "EX-W11-40",
+   "exam": "EX",
+   "lec": "W11: Lesson 78 Classifying Anemias",
+   "weeks": [
+    11
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Reticulocyte concentration classifies marrow response",
+   "steps": [
+    "Normocytic, normochromic indices can occur in nonregenerative or early anemia, so the indices alone cannot decide whether the marrow is responding.",
+    "In a dog, classification by marrow responsiveness depends on reticulocyte concentration; MCV is the preferred marker only in horses."
+   ],
+   "stem": "A 6-year-old dog has had pale mucous membranes for 10 days. Hct is 22% (37 to 55), MCV is 72 fL (60 to 77), and MCHC is 34 g/dL (32 to 36). Total protein is normal, and the film shows no spherocytes or agglutination. A student reads the normal indices and concludes the anemia is nonregenerative. Which test best settles whether that conclusion is correct?",
+   "options": [
+    "Reticulocyte concentration",
+    "Repeat MCV",
+    "Bone marrow aspirate",
+    "Saline agglutination testing",
+    "Fecal flotation"
+   ],
+   "why": "Classification by marrow responsiveness defines regenerative anemia as reticulocytosis and nonregenerative anemia as no reticulocytosis. Normocytic, normochromic indices are linked to nonregenerative anemia with a question of timing, so the reticulocyte concentration is the deciding test in a dog.",
+   "wrong": [
+    "Repeating MCV is the preferred approach in horses, which rarely show reticulocytosis, but a dog's reticulocyte count measures the response directly.",
+    "Bone marrow aspirate is used after a nonregenerative anemia is established, to look for marrow disease.",
+    "The saline agglutination test addresses immune-mediated agglutination, which the film does not show.",
+    "Fecal flotation looks for chronic blood loss from parasites and does not show whether the marrow is responding."
+   ],
+   "concept": "reticulocyte concentration to classify marrow responsiveness in a dog",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 78 Classifying Anemias pp. 10, 16, 18, 27",
+   "flags": []
+  }
+ ]
+}

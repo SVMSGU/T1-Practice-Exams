@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C; --bg:#0F1826; --paper:#14202F; --on:#0F1826; }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { border-bottom:3px solid var(--navy); }
+.wrap { max-width:680px; margin:0 auto; padding:0 16px; }
+header .wrap { padding-top:22px; padding-bottom:14px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); margin:0 0 2px; }
+h1 { font-size:32px; margin:0; color:var(--navy); line-height:1.2; }
+h2 { font-size:20px; color:var(--navy); margin:0 0 10px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+main { padding:20px 0 28px; }
+p { margin:0 0 12px; }
+.purpose { font-size:18px; }
+.mod { margin-top:24px; }
+.week { display:flex; justify-content:space-between; align-items:center; gap:10px; background:var(--paper); border:1px solid var(--rule); border-left:4px solid var(--navy); border-radius:2px; padding:11px 14px; margin-bottom:8px; }
+.week b { font-family:var(--sans); font-size:17px; font-weight:700; color:var(--navy); }
+.week .sets { display:flex; gap:8px; flex:0 0 auto; }
+a.set { font-family:var(--sans); font-weight:700; font-size:15px; color:var(--on); background:var(--navy); border:1px solid var(--navy); border-radius:3px; padding:6px 12px; white-space:nowrap; text-decoration:none; }
+a.set:hover { background:var(--teal); border-color:var(--teal); }
+a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+.note { font-family:var(--sans); font-size:15px; color:var(--muted); }
+.note a, section a { color:var(--teal); font-weight:600; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:18px 20px; margin-top:22px; }
+section.sheet ul { margin:0; padding-left:20px; }
+section.sheet li { margin-bottom:8px; }
+footer { border-top:1px solid var(--rule); color:var(--muted); font-size:14px; text-align:center; padding:14px 16px 28px; }
+@media (max-width:600px) {
+  h1 { font-size:27px; }
+  .week { padding:10px 12px; }
+  .week b { font-size:16px; }
+  a.set { padding:6px 10px; }
+  section.sheet { padding:16px 14px; }
+}
+.week .wk { display:flex; flex-direction:column; gap:2px; }
+.when { font-family:var(--sans); font-size:14px; color:var(--muted); font-weight:600; }
+span.set.locked { font-family:var(--sans); font-weight:700; font-size:15px; color:var(--muted); background:transparent; border:1px dashed var(--rule); border-radius:3px; padding:6px 12px; white-space:nowrap; }
+.week.locked { border-left-color:var(--rule); }
+.week.locked b { color:var(--muted); }
+@media (max-width:600px) { .week { flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><p class="kicker">SGU SVM &middot; Systems 1</p><h1>T1 Practice</h1></div></header>
+<main class="wrap">
+  <p class="purpose">Practice for Systems 1, one week at a time. Each week's sets open on Friday, so you can test yourself on what you just learned.</p><img src="you-can-do-it.jpg" width="720" height="720" alt="Encouragement poster: Even on your hardest days, remember you can do it! A dog and cat sleep beside a laptop and veterinary textbooks." style="display:block;width:100%;max-width:420px;height:auto;margin:16px auto 8px;border-radius:12px">
+  <p class="note">Please read <a href="#before-you-start">Before you start</a> first.</p>
+  <section class="sheet" id="before-you-start">
+    <h2>Before you start</h2>
+    <ul>
+      <li>These practice sets help you pinpoint where to spend more time fixing knowledge gaps.</li>
+      <li>The questions are AI generated from the lecture slides. Faculty are the experts and likely shared more in lecture than the slides show.</li>
+      <li>Your answers and scores are not collected, saved by us, or shared. They stay in your browser. Visits are counted anonymously, with no names or personal information.</li>
+      <li>Review your class notes and talk with faculty about any topic you are unsure about.</li>
+      <li>Use this as one tool for planning your study time, not the only way you prepare for your exams.</li>
+    </ul>
+  </section>
+  <h2 style="margin-top:26px">Weekly practice sets</h2>
+  <p class="note">Take a week's set after you review that week. Your score by lecture shows what to reread. After you reread, talk through that week's Socratic questions (PDF) out loud, without your notes. Sets that have not opened yet show their opening date.</p>
+__MODULES__
+  <section class="sheet" aria-labelledby="final">
+    <h2 id="final">Final Mock Exam</h2>
+    <p class="finalrow" data-open="__FINAL_OPEN__" data-later="Opens about three weeks before finals.">Two timed blocks of 65 new questions across all of Systems 1 (VF, I&amp;I and CVR), 78 minutes each: <a href="final-block-1.html" data-ev="t1-open-final-b1">Block 1</a> and <a href="final-block-2.html" data-ev="t1-open-final-b2">Block 2</a>.<span class="when"></span></p>
+  </section>
+  <p class="note" style="margin-top:18px">Questions? Email <a href="mailto:razziz@sgu.edu">razziz@sgu.edu</a></p>
+</main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function isOpen(d) { return !!d && new Date() >= new Date(d + "T00:00:00-04:00"); }
+function nice(d) { return new Date(d + "T12:00:00-04:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
+function lockLinks(box) {
+  Array.prototype.forEach.call(box.querySelectorAll("a"), function (a) {
+    if (a.getAttribute("href").indexOf("mailto:") === 0) return;
+    var s = document.createElement("span"); s.className = a.className ? a.className + " locked" : "locked"; s.textContent = a.textContent;
+    s.setAttribute("aria-disabled", "true"); a.parentNode.replaceChild(s, a);
+  });
+}
+Array.prototype.forEach.call(document.querySelectorAll(".week[data-open]"), function (row) {
+  var d = row.getAttribute("data-open");
+  if (isOpen(d)) return;
+  row.classList.add("locked"); lockLinks(row.querySelector(".sets"));
+  row.querySelector(".when").textContent = d ? "Opens " + nice(d) : "Opening date to come";
+});
+Array.prototype.forEach.call(document.querySelectorAll(".modexam[data-open], .finalrow[data-open]"), function (p) {
+  var d = p.getAttribute("data-open");
+  if (isOpen(d)) return;
+  lockLinks(p);
+  p.querySelector(".when").textContent = " " + (d ? "Opens " + nice(d) + "." : p.getAttribute("data-later"));
+});
+Array.prototype.forEach.call(document.querySelectorAll("a[data-ev]"), function (a) { a.addEventListener("click", function () { gc(a.getAttribute("data-ev")); }); });
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

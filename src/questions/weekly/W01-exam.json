@@ -1,0 +1,1699 @@
+{
+ "exam": [
+  {
+   "id": "EX-W01-01",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 3,
+   "topic": "Panzootic distribution",
+   "steps": [
+    "Recognize the first winter's regional spike above a zero baseline as an epizootic",
+    "Recognize that confirmed spread of the same virus across four continents makes it a worldwide epidemic, a panzootic"
+   ],
+   "stem": "A country's poultry industry had no highly pathogenic avian influenza for years. One winter, H5N1 deaths spike far above that baseline in commercial flocks of a single region. Over the next 18 months, the same virus is confirmed in poultry on farms in Europe, Asia, Africa, and the Americas, with outbreaks active on all four continents at once. Which distribution term best describes the situation at 18 months?",
+   "options": [
+    "Panzootic",
+    "Epizootic",
+    "Enzootic",
+    "Sporadic",
+    "Localized outbreak"
+   ],
+   "why": "The first winter's regional spike above baseline fits an epizootic, but confirmed spread of the same virus across four continents makes this a worldwide epidemic. The slides define a pandemic (panzootic) as a worldwide epidemic and cite the initial HPAI H5N1 outbreaks in poultry as the epizootic example.",
+   "wrong": [
+    "Epizootic describes the first winter's regional spike, but it does not capture simultaneous spread across four continents.",
+    "Enzootic means the usual, predictable frequency of disease, which does not fit an industry that had no cases and then a surge.",
+    "Sporadic cases are occasional and irregular without a clear pattern, unlike a continuous wave confirmed across continents.",
+    "A localized outbreak could describe the first winter at most, not confirmed spread through Europe, Asia, Africa, and the Americas."
+   ],
+   "concept": "panzootic (worldwide epidemic) distribution",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version pages 13, 14",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-02",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Sporadic disease pattern",
+   "steps": [
+    "Recognize single, scattered cases years apart with no repeat location or rhythm as sporadic"
+   ],
+   "stem": "Over 15 years, a state records occasional anthrax deaths in single beef cows: one in a northern county in year 2, one in a southern county in year 7, and one in a western county in year 12. No county has a repeat case. Which term describes this pattern?",
+   "options": [
+    "Sporadic",
+    "Enzootic",
+    "Epizootic",
+    "Panzootic",
+    "Seasonal clustering"
+   ],
+   "why": "Single cases scattered across different counties years apart, with no predictable rhythm, match the slide definition of sporadic: occasional, irregular cases occurring in different places without a clear pattern. The slides give human rabies cases as the example.",
+   "wrong": [
+    "Enzootic requires a usual, constant frequency with predictable regularity, which these irregular single cases lack.",
+    "An epizootic is a rapid spike above baseline, but no year has more than one case.",
+    "A panzootic is a worldwide epidemic, far beyond isolated cases within one state.",
+    "Seasonal clustering implies repeated cases at a predictable time, yet these cases are years apart with no pattern."
+   ],
+   "concept": "sporadic disease distribution",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version page 14",
+   "flags": [
+    "Anthrax is used only as a framing agent (slides list it under climate change); the deciding fact is the slide definition of sporadic"
+   ]
+  },
+  {
+   "id": "EX-W01-03",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 1,
+   "topic": "Endemic non-infectious disease",
+   "steps": [],
+   "stem": "A national veterinary cancer registry shows lymphoma diagnosed in dogs in the United States at a steady, predictable rate year after year. Which term describes this disease frequency?",
+   "options": [
+    "Enzootic",
+    "Epizootic",
+    "Panzootic",
+    "Sporadic",
+    "Zoonotic"
+   ],
+   "why": "Enzootic (endemic) means the usual, constant frequency of a disease occurring with predictable regularity. The slides note that non-infectious diseases can also have endemic levels, using lymphoma in dogs in the US as the example.",
+   "wrong": [
+    "Epizootic requires an unexpected, rapid spike above baseline, not a steady rate.",
+    "Panzootic means a worldwide epidemic, not a stable national rate.",
+    "Sporadic cases are irregular without a clear pattern, the opposite of a predictable rate.",
+    "Zoonotic describes diseases transmitted between animals and humans, which says nothing about frequency and does not fit canine lymphoma."
+   ],
+   "concept": "endemic level of a non-infectious disease",
+   "disc": "One Health and public health",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version page 12",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-04",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 3,
+   "topic": "FAO role in food security",
+   "steps": [
+    "Recognize the need as food security, nutrition, agricultural production, and food safety",
+    "Match that need to FAO and exclude Quadripartite partners whose areas are already covered or unrelated"
+   ],
+   "stem": "A small island nation where most rural households depend on village chickens and goats for protein and income asks for international help. Children in these households are poorly nourished, and the government wants to strengthen agricultural production and food safety systems. Animal disease standards and human health systems are already supported by other partners. Which organization is the best fit to lead this request?",
+   "options": [
+    "FAO",
+    "WOAH",
+    "WHO",
+    "UNEP",
+    "CDC"
+   ],
+   "why": "The request centers on food security, nutrition, agricultural production, and food safety, which the slides assign to FAO, the United Nations agency for food security and agriculture that works to improve nutrition and food safety worldwide. In the sector summary table, FAO is the global leader for food safety.",
+   "wrong": [
+    "WOAH sets animal health and welfare standards, but the stem says animal disease standards are already supported.",
+    "WHO leads global human health and health systems, which other partners already cover here.",
+    "UNEP works on climate change, biodiversity loss, and pollution, none of which is the request.",
+    "CDC is a US agency for human health, not an international body serving another nation's food security."
+   ],
+   "concept": "FAO food security and nutrition role",
+   "disc": "One Health and public health",
+   "species": "Multiple",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version pages 23 to 26, 36",
+   "flags": [
+    "Offlimits note on WOAH/FAO trade overlap respected: item avoids trade of animal products"
+   ]
+  },
+  {
+   "id": "EX-W01-05",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 1,
+   "topic": "Codex Alimentarius",
+   "steps": [],
+   "stem": "A national food safety office checks a dairy processor against international food safety standards and guidelines that FAO and WHO created jointly to protect consumer health. What is this set of standards called?",
+   "options": [
+    "Codex Alimentarius",
+    "NLRAD",
+    "Code of Federal Regulations",
+    "PulseNet",
+    "Quadripartite"
+   ],
+   "why": "The slides state that the Codex Alimentarius (the Food Code) was created by FAO and WHO as international food safety standards and guidelines. It protects consumer health.",
+   "wrong": [
+    "The NLRAD is the US list of reportable animal diseases, not an international food code.",
+    "The Code of Federal Regulations holds US federal rules such as the NLRAD, not FAO and WHO food standards.",
+    "PulseNet is the DNA fingerprinting system CDC uses to link outbreak strains, not a set of food standards.",
+    "The Quadripartite is the WHO, WOAH, FAO, and UNEP partnership, not a body of food standards."
+   ],
+   "concept": "Codex Alimentarius origin and purpose",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version page 26",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-06",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Horizontal gene transfer in AMR",
+   "steps": [
+    "Exclude each external source of resistance on the slide list using the stem facts (housing, feed, water, visitors, equipment, caretaker)",
+    "Recognize a resistance gene moving from another species into E. coli in the same gut as bacteria sharing genes"
+   ],
+   "stem": "A new layer flock is placed in a newly built, disinfected house and has never received antibiotics. Its feed and well water test negative for resistant bacteria, there are no visitors or shared equipment, and the sole caretaker screens negative. Fecal E. coli from the hens carry a resistance trait previously seen only in a different bacterial species from these same hens. What best explains the resistant E. coli?",
+   "options": [
+    "Horizontal gene transfer",
+    "Environmental contamination",
+    "Farm-to-farm spread",
+    "Human carriage",
+    "Feed contamination"
+   ],
+   "why": "With new housing, clean feed and water, no visitors or shared equipment, and a negative caretaker, every outside source on the slide list is excluded. The slides list horizontal gene transfer, in which bacteria share resistance genes, as a reason chickens with no antibiotic use can still carry AMR, and that fits a gene moving into E. coli from another species in the same gut.",
+   "wrong": [
+    "Environmental contamination of soil, water, or feed is a slide explanation, but the new disinfected house and negative water rule it out.",
+    "Farm-to-farm spread needs contact with other animals, people, or equipment, which this flock does not have.",
+    "Farmers or visitors can carry resistant bacteria, but there are no visitors and the caretaker screens negative.",
+    "Feed can introduce antibiotics or resistant bacteria indirectly, but this feed tested negative."
+   ],
+   "concept": "horizontal gene transfer of resistance in untreated poultry",
+   "disc": "Bacteriology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version pages 46, 52",
+   "flags": [
+    "Gene found in another bacterial species and caretaker screening are framing details; deciding fact (bacteria share resistance genes) is on page 52"
+   ]
+  },
+  {
+   "id": "EX-W01-07",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "AMR risk factor from survey data",
+   "steps": [
+    "Read the survey: only the medication history differs between high and low resistance groups"
+   ],
+   "stem": "A laboratory cultures fecal E. coli from 50 small broiler farms and reviews treatment records. Multidrug resistance occurs on 62% of farms that medicated birds in the past year versus 18% of never-medicated farms. Housing, flock size, breed, and feed supplier show no association. Which factor do these data identify as the main risk?",
+   "options": [
+    "Prior antibiotic use",
+    "Flock size",
+    "Bird breed",
+    "Commercial feed source",
+    "Housing type"
+   ],
+   "why": "Resistance is more than three times as common on farms that medicated birds in the past year, while the other factors show no association. This matches the slide case finding that prior antimicrobial drug usage significantly increases the risk of antimicrobial-resistant E. coli in chickens, and the community message that using antibiotics too often in chickens increases resistant bacteria.",
+   "wrong": [
+    "Flock size is tempting as a general risk, but the data show no association with number of birds.",
+    "Breed might seem to affect susceptibility, but the data show no association with breed.",
+    "Feed can carry resistant bacteria per the slides, but here feed supplier shows no association.",
+    "Housing can harbor resistant bacteria, but housing type shows no association in these data."
+   ],
+   "concept": "prior antimicrobial use as AMR risk factor",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "One Health_Instructor version pages 49, 55",
+   "flags": [
+    "Percentages are supplied values; the slide states the direction of the association only"
+   ]
+  },
+  {
+   "id": "EX-W01-08",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "One Health team for AMR",
+   "steps": [
+    "Recognize the new finding as water and soil contamination",
+    "Match water, soil, and waste monitoring to environmental scientists, a role not yet on the team"
+   ],
+   "stem": "A One Health team investigating multidrug-resistant E. coli in village poultry already includes a veterinarian, a physician, a microbiologist, an epidemiologist, poultry producers, and district agricultural and health authorities. New testing finds the same resistant bacteria in a stream below poultry manure piles and in soil around household wells. Which collaborator should the team add next?",
+   "options": [
+    "Environmental scientists",
+    "Additional microbiologists",
+    "Public health officers",
+    "Medicinal chemists",
+    "Climate scientists"
+   ],
+   "why": "The new finding is contamination of water and soil, and the slides list environmental scientists for water, soil, and waste contamination on the One Health AMR team. The environmental sector's role is to monitor water, soil, and waste and improve sanitation.",
+   "wrong": [
+    "More laboratory capacity is tempting, but a microbiologist is already on the team and the gap is environmental monitoring.",
+    "Public health officers belong to the human health sector, which the physician and health authorities already represent.",
+    "Medicinal chemists appear on the broader One Health list, but they do not monitor water, soil, or waste.",
+    "Climate scientists are environmental partners, but the problem here is manure runoff into water and soil, not climate."
+   ],
+   "concept": "environmental scientists on the One Health AMR team",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "One Health_Instructor version pages 10, 51, 54",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-09",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Veterinarian's role in One Health",
+   "steps": [
+    "Recognize linked animal, human, and environmental findings as a One Health problem",
+    "Select the slide-stated veterinary role: collaboration with human, animal, and environmental health officials"
+   ],
+   "stem": "A veterinarian confirms brucellosis in a village dairy cattle herd. Over the next month, the district hospital reports fever in several families who drink the herd's raw milk, and heavy rains have washed manure from the calving area into a shared stream. Under a One Health approach, what is the veterinarian's most important role now?",
+   "options": [
+    "Cross-sector collaboration",
+    "Treating infected cattle",
+    "Treating affected people",
+    "Vaccine and drug development",
+    "Herd welfare focus"
+   ],
+   "why": "Linked findings in cattle, people, and a shared stream span the animal, human, and environmental sectors. The slides state that the veterinarian's One Health role is to collaborate with officials in human, animal, and environmental health to prevent and control disease and protect population health.",
+   "wrong": [
+    "Caring for the herd is part of the job, but focusing only on animals ignores the human cases and the contaminated stream.",
+    "Treating people with zoonotic disease is a physician's role, not the veterinarian's.",
+    "Research on new medicines and vaccines does not address an active outbreak across three sectors.",
+    "Animal well-being matters, but the slides reject a focus on animal health alone as the One Health role."
+   ],
+   "concept": "veterinarian's collaborative role in One Health",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "One Health_Instructor version pages 5, 39, 40",
+   "flags": [
+    "Brucellosis from cattle to humans is on page 5; raw milk route detail is supported by the oral route poster (Lesson 4 page 44)"
+   ]
+  },
+  {
+   "id": "EX-W01-10",
+   "exam": "EX",
+   "lec": "W1: One Health",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "AMR community message",
+   "steps": [
+    "Recognize monthly dosing of healthy birds as overuse that selects resistant bacteria, so the fix is treating only when needed under veterinary advice"
+   ],
+   "stem": "After a survey finds multidrug-resistant E. coli in village chickens, a veterinarian learns that most keepers add an antibiotic to the drinking water for one week every month to keep birds strong, even when none are sick. Which change should her message to the keepers recommend?",
+   "options": [
+    "Treatment only when needed",
+    "Dosing through feed instead",
+    "Shorter routine courses",
+    "Skipping flock vaccination",
+    "Sharing equipment between farms"
+   ],
+   "why": "Giving an antibiotic every month to birds that are not sick is the overuse the slides warn about: using antibiotics too often in chickens can increase resistant bacteria. The slide community message tells keepers to use antibiotics only when necessary and follow veterinary advice, alongside clean farms, safe water, and good hygiene.",
+   "wrong": [
+    "Changing the route keeps the same routine use in healthy birds, which is the overuse that increases resistant bacteria.",
+    "Shorter courses still expose healthy birds to the drug every month, so the routine overuse continues.",
+    "The slides list vaccination and disease prevention as veterinary sector tools against AMR, so dropping vaccination works against the goal.",
+    "Contact with other farms' equipment is a slide route of farm-to-farm spread of resistant bacteria, so sharing adds risk."
+   ],
+   "concept": "AMR risk communication to producers",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "One Health_Instructor version pages 52, 54, 55",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-11",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "How ticks acquire the Lyme spirochete",
+   "steps": [
+    "Interpret negative lab-hatched larvae from infected females as no passage of the spirochete through eggs",
+    "Recognize that infection appears after larvae feed on small mammals and birds, the reservoir hosts, rather than on deer (not competent reservoirs) or dogs and humans (dead-end hosts)"
+   ],
+   "stem": "A field team in a northeastern US forest tests Ixodes scapularis at each life stage for Borrelia burgdorferi. Larvae hatched in the laboratory from eggs of infected, engorged females are all negative. Larvae caught after feeding on mice, chipmunks, and songbirds, and the nymphs that molt from them, are often positive. Through which route do ticks in this cycle mainly acquire the spirochete?",
+   "options": [
+    "Feeding on small hosts",
+    "Passage through eggs",
+    "Adult blood meals on deer",
+    "Feeding on dogs",
+    "Feeding on humans"
+   ],
+   "why": "The Lyme cycle figure on the slides shows eggs hatching into spirochete-free larvae, which then pick up the spirochete when they feed on a first host such as a mouse, squirrel, or bird. Negative lab-hatched larvae and positive fed larvae and nymphs show exactly that pattern. The slides name the white-footed mouse as the main reservoir in the northeastern US, so infected small hosts are where ticks acquire Borrelia.",
+   "wrong": [
+    "Infected females might be expected to pass the agent to their eggs, but larvae hatched from those eggs were negative, matching the figure's spirochete-free larvae.",
+    "Deer are essential blood meal hosts for adult ticks, but the slides state they are not competent reservoirs and do not significantly infect feeding ticks.",
+    "Dogs get Lyme disease from tick bites, but the slides name dogs as incidental, dead-end hosts that do not maintain the spirochete.",
+    "People are infected by nymph and adult bites, but humans are incidental, dead-end hosts in the figure, not a source of infection for ticks."
+   ],
+   "concept": "tick acquisition of Borrelia from small reservoir hosts (spirochete-free larvae)",
+   "disc": "Bacteriology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L2_Zoonoses_Student version pages 22, 23, 24",
+   "flags": [
+    "Chipmunks named as an example small mammal (outside detail, non-deciding); figure shows mice, squirrels, and birds as larval and nymphal hosts",
+    "Replaces a JEV reservoir item that reused the case of ledger item M1-W01-04"
+   ]
+  },
+  {
+   "id": "EX-W01-12",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 2,
+   "topic": "In-ovo vertical transmission",
+   "steps": [
+    "Recognize infection at hatch with no post-hatch contact as egg-borne vertical spread"
+   ],
+   "stem": "A hatchery receives eggs from a breeder flock later found infected with a bacterial pathogen. The chicks hatch in a newly disinfected incubator and already carry the pathogen at hatch, before any contact with other birds, feed, or water. Which route best explains this?",
+   "options": [
+    "In-ovo infection",
+    "Direct contact",
+    "Water-borne spread",
+    "Airborne spread",
+    "Colostrum"
+   ],
+   "why": "Chicks infected at hatch with no contact afterward acquired the agent inside the egg. The slides define vertical transmission as infection of the embryo in utero in mammals or in ovo in birds, reptiles, and fish.",
+   "wrong": [
+    "Direct contact is horizontal spread between animals, but these chicks had no contact before infection.",
+    "Water-borne spread is indirect horizontal transmission, and the chicks had no water before infection.",
+    "Airborne spread is horizontal, and the disinfected incubator held no infected birds.",
+    "Colostral transmission is a mammalian vertical route, and birds do not nurse."
+   ],
+   "concept": "in-ovo vertical transmission",
+   "disc": "General pathology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L2_Zoonoses_Student version page 8",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-13",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 2,
+   "topic": "Portal of exit",
+   "steps": [
+    "Place fecal shedding in the chain of transmission as the way the agent leaves the reservoir"
+   ],
+   "stem": "Investigators map the chain of transmission for avian influenza on a duck farm. Infected ducks shed virus in their feces into a pond, and other birds later drink the pond water. In this chain, what does the fecal shedding by the infected ducks represent?",
+   "options": [
+    "Portal of exit",
+    "Portal of entry",
+    "Reservoir",
+    "Mode of transmission",
+    "Susceptible host"
+   ],
+   "why": "Feces are how the virus leaves the infected birds, which is the portal of exit in the six-element chain. The slide chain of infection for avian influenza lists respiratory secretions and feces as the portals of exit.",
+   "wrong": [
+    "The portal of entry is where the agent enters a new host, here the oral route of birds drinking the water.",
+    "The reservoir is the source that maintains the virus, the infected ducks themselves, not their feces.",
+    "The mode of transmission is the pathway between hosts, here contaminated pond water, not the act of shedding.",
+    "The susceptible host is the bird that drinks the water and becomes infected."
+   ],
+   "concept": "portal of exit in the chain of transmission",
+   "disc": "General pathology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L2_Zoonoses_Student version page 6; Week 1 In-Class General Strategies Disease Prevention Control Animals page 45",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-14",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Host factors in the epidemiologic triangle",
+   "steps": [
+    "Exclude agent and environment because sick and healthy animals share both",
+    "Recognize age and vaccination status as host characteristics"
+   ],
+   "stem": "On a beef farm, 9 of 20 unvaccinated weaned calves develop a respiratory infection. The 40 vaccinated adult cows share the same pasture, water, and weather and are exposed to the same organism, confirmed by culture from both groups, yet none become ill. Using the epidemiologic triangle, which component best explains why illness is limited to the calves?",
+   "options": [
+    "Host factors",
+    "Agent factors",
+    "Environmental factors",
+    "Agent-environment interface",
+    "Vector factors"
+   ],
+   "why": "Calves and cows share the same agent and environment, so the difference lies in the animals themselves. The slide triangle lists host characteristics as age, prior exposure, susceptibility, co-infection, and immune response, with immunization as a host intervention.",
+   "wrong": [
+    "Agent factors such as virulence would affect both groups, but the same organism was cultured from both.",
+    "Environmental factors such as climate and housing are shared by calves and cows here.",
+    "The agent-environment interface is where breeding grounds and sanitation are addressed, and both are identical for both groups.",
+    "The epidemiologic triangle has agent, host, and environment components, and no vector is involved in this outbreak."
+   ],
+   "concept": "host characteristics in the epidemiologic triangle",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L2_Zoonoses_Student version page 4",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-15",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 2,
+   "topic": "Borrelia mayonii",
+   "steps": [
+    "Apply the slide fact that the rare Lyme-associated species other than B. burgdorferi is B. mayonii in north-central US I. scapularis"
+   ],
+   "stem": "A hiker in Minnesota, in the north-central United States, develops a Lyme-like illness after a deer tick (Ixodes scapularis) bite. Laboratory testing identifies a Lyme disease-associated spirochete that is not Borrelia burgdorferi. Which agent is most likely?",
+   "options": [
+    "Borrelia mayonii",
+    "Borrelia burgdorferi",
+    "Leptospira spp.",
+    "Raccoon rabies variant",
+    "Toxocara canis"
+   ],
+   "why": "The slides state that Lyme disease is caused by Borrelia burgdorferi and, rarely, the Lyme-associated species Borrelia mayonii. That rare species has only been identified in Ixodes scapularis ticks in the north-central United States.",
+   "wrong": [
+    "Borrelia burgdorferi is the usual Lyme agent, but testing excluded it here.",
+    "Leptospira is a spirochete, but it spreads through urine exposure, not tick bites.",
+    "The raccoon rabies variant is a virus spread by bites from raccoons, not ticks.",
+    "Toxocara is a roundworm acquired by ingesting eggs, not a tick-borne spirochete."
+   ],
+   "concept": "Borrelia mayonii as a rare Lyme agent",
+   "disc": "Bacteriology",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L2_Zoonoses_Student version page 22; Week 1 Zoonoses Prevention Humans Lesson 4 In Class page 35",
+   "flags": [
+    "Minnesota named as a north-central state (outside detail, non-deciding)"
+   ]
+  },
+  {
+   "id": "EX-W01-16",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Pesticide resistance and tick exposure risk",
+   "steps": [
+    "Exclude host-based explanations: deer and mouse numbers unchanged, dogs are dead-end hosts",
+    "Recognize tick counts rebounding on treated plots as loss of chemical control, a listed exposure risk"
+   ],
+   "stem": "A northeastern US town sprays its parks every summer with the same tick-killing chemical. In the first years, tick counts on treated plots fell sharply, but over the last 4 years, counts have returned to pre-spraying levels and Lyme disease in residents and dogs keeps rising. Deer and white-footed mouse numbers are unchanged. What best explains the loss of control?",
+   "options": [
+    "Pesticide resistance",
+    "Deer as reservoirs",
+    "Dogs as reservoirs",
+    "Shorter attachment times",
+    "Rising mouse numbers"
+   ],
+   "why": "Tick numbers rebounding on plots still treated with the same chemical point to ticks that survive it. The slides list resistance to pesticides, together with climate change and increased tick densities, as exposure risks for Lyme disease.",
+   "wrong": [
+    "Deer are important blood meal hosts for adult ticks but are not competent reservoirs, and their numbers are unchanged.",
+    "Dogs are incidental, dead-end hosts that do not maintain Borrelia in nature.",
+    "Transmission usually needs more than 24 hours of attachment, and nothing suggests that changed or that it would raise tick counts.",
+    "The white-footed mouse is the main reservoir, but the stem states mouse numbers are unchanged."
+   ],
+   "concept": "pesticide resistance as a Lyme exposure risk",
+   "disc": "Parasitology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L2_Zoonoses_Student version pages 24, 25",
+   "flags": [
+    "Exposure-risk slide lists the risks without explanation; item uses only the listed term"
+   ]
+  },
+  {
+   "id": "EX-W01-17",
+   "exam": "EX",
+   "lec": "W1: Veterinarian's Role and Zoonoses",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Reporting a newly emerging disease",
+   "steps": [
+    "Recognize the disease as new or foreign to the US even though it is not listed",
+    "Apply the rule that emerging or foreign diseases must be reported like notifiable diseases, immediately to SAHO and APHIS-VS"
+   ],
+   "stem": "On a first visit, a swine veterinarian sees sudden skin lesions in two pigs; a week later, 30 pigs are affected and several have died. The disease matches nothing known in the United States and is not on the national list of reportable animal diseases. The owner suggests mentioning it in the next monthly laboratory summary because nothing listed is involved. How should the veterinarian classify the reporting requirement?",
+   "options": [
+    "Immediate notification",
+    "Monthly monitored report",
+    "No report required",
+    "Owner's discretion",
+    "Department of Health only"
+   ],
+   "why": "Notifiable diseases require immediate notification to federal and state veterinary authorities. The slides add that, beyond the listed diseases, any newly emerging disease or one foreign to the US must also be reported, to State Animal Health Officials and APHIS-VS area offices.",
+   "wrong": [
+    "Monthly reporting to USDA-APHIS is for monitored diseases that are enzootic in the US, not a new or foreign disease.",
+    "Being off the list does not remove the duty, because emerging and foreign diseases must also be reported.",
+    "The NLRAD creates a legal obligation to report, which the owner cannot waive.",
+    "Notifiable animal diseases must be reported to SAHO and APHIS-VS, not only to the health department."
+   ],
+   "concept": "reporting of emerging or foreign animal diseases",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L2_Zoonoses_Student version pages 14, 16, 19, 20",
+   "flags": [
+    "Page 16 does not state the timing for unlisted emerging diseases explicitly; item treats them with notifiable diseases (immediate notification). Faculty to confirm"
+   ]
+  },
+  {
+   "id": "EX-W01-18",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 2,
+   "topic": "Disease classification by importance",
+   "steps": [
+    "Place foot-and-mouth disease in the slide classification (major epidemic diseases)"
+   ],
+   "stem": "Foot-and-mouth disease is confirmed in cattle on one farm in a country previously free of it. The producer asks whether it falls in the same category as bovine tuberculosis or the endemic diseases he manages himself with his veterinarian. Which category does this disease belong to?",
+   "options": [
+    "OIE major epidemic disease",
+    "OIE major zoonotic disease",
+    "Endemic disease",
+    "Monitored enzootic disease",
+    "Emerging zoonosis"
+   ],
+   "why": "The slide classification lists FMD and HPAI as OIE major epidemic diseases, managed under national and global legislation with eradication as the goal. Bovine TB and brucellosis are major zoonotic diseases under government programs.",
+   "wrong": [
+    "Bovine TB and brucellosis are the slide examples of major zoonotic diseases, not FMD.",
+    "Endemic diseases are left to producers and owners, which does not fit FMD in a free country.",
+    "Monitored diseases are those enzootic in the US reported monthly, not a newly introduced epidemic disease.",
+    "FMD is not presented as a zoonosis on the slides, so this category does not fit."
+   ],
+   "concept": "OIE major epidemic disease classification",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals page 4; L2_Zoonoses_Student version page 20",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-19",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Biosecurity principle: risk assessment",
+   "steps": [
+    "Match the farm's practices to two of the three biosecurity principles (separation, cleaning and disinfection)",
+    "Recognize the failure to identify how agents enter as the missing principle, risk assessment"
+   ],
+   "stem": "A pig farm isolates incoming gilts in a separate barn and cleans and disinfects pens between groups. Last month a respiratory disease entered the herd, and the investigation found feed trucks driving to barn doors and visitors' boots going straight into barns, routes that no one had ever evaluated. Which biosecurity principle did the farm's program lack?",
+   "options": [
+    "Risk assessment",
+    "Separation of animals",
+    "Cleaning and disinfection",
+    "Vaccination coverage",
+    "Surveillance"
+   ],
+   "why": "The farm already separates healthy animals from infectious agents and cleans and disinfects, two of the three slide principles. Routes of entry that no one had ever evaluated show the missing first principle: risk assessment.",
+   "wrong": [
+    "Separating healthy animals from infectious agents is already done with the isolation barn.",
+    "Cleaning and disinfection between groups is already in place.",
+    "Vaccination increases host immunity, but it is not one of the three principles of biosecurity.",
+    "Surveillance is a separate control strategy and is not one of the three biosecurity principles."
+   ],
+   "concept": "biosecurity principles: risk assessment",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 6, 17",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-20",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Establishing reference intervals",
+   "steps": [
+    "Recognize that intervals must come from the laboratory's own instrument and method, so another lab's values cannot be used",
+    "Recognize that 25 animals is below the slide minimum of 60 healthy adults (more than 100 better)"
+   ],
+   "stem": "A camelid hospital buys a new chemistry analyzer and wants its own reference intervals for adult llamas. No other laboratory has generated llama intervals on this instrument and method. A technician proposes deriving the intervals from 25 healthy adult llamas in the region that are already enrolled. What should the hospital do before publishing its intervals?",
+   "options": [
+    "Enroll at least 60 llamas",
+    "Use the 25-llama data",
+    "Borrow another lab's interval",
+    "Add sick llamas",
+    "Add juvenile llamas"
+   ],
+   "why": "Reference intervals are generated by each laboratory for its own instrument and method from healthy adult animals of the species in that location. The slides state that at least 60 animals are needed, and more than 100 is better, so 25 is too few.",
+   "wrong": [
+    "The 25 llamas are healthy adults, but the slides require at least 60.",
+    "Intervals from other labs cannot be applied because different instruments and methods give disparate results.",
+    "Reference intervals describe results expected in healthy animals, so sick animals do not belong in the group.",
+    "The slides specify healthy adult animals for generating intervals, so juveniles do not belong."
+   ],
+   "concept": "reference interval sample size and selection",
+   "disc": "Clinical pathology",
+   "species": "Camelid",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 14, 16",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-21",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Post-treatment fecal exam",
+   "steps": [
+    "Recognize clinical recovery and completed deworming as not proof of cure",
+    "Apply the shelter protocol: fecal exam after anthelmintic treatment and helminth check before adoption"
+   ],
+   "stem": "A shelter admits a litter of 7-week-old puppies with potbellies and diarrhea; fecal flotation shows roundworm eggs, and each pup receives an approved anthelmintic on arrival. Two weeks later the pups are bright and eating well, and the second dose is given. An adopter wants to take one home today. Under the shelter's written helminth protocol, what should happen before release?",
+   "options": [
+    "Repeat fecal exam",
+    "Third dewormer dose",
+    "Blood count",
+    "Heartworm test",
+    "Release without testing"
+   ],
+   "why": "Looking well after two doses does not show the infection is cleared. The slide shelter protocol calls for a fecal exam after anthelmintic treatment and a check for helminths before discharge or adoption.",
+   "wrong": [
+    "The slides call for an initial dose repeated 2 weeks later, not a third dose before adoption.",
+    "A blood count may show eosinophilia, but the protocol uses fecal examination to check for helminths.",
+    "Heartworm preventatives also control roundworms, but a heartworm test does not check for intestinal helminths.",
+    "Clinical recovery is tempting reassurance, but the plan requires a helminth check before adoption."
+   ],
+   "concept": "fecal recheck after anthelmintic treatment",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 31, 33",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-22",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Feces removal to stop egg embryonation",
+   "steps": [
+    "Interpret eggs at different developmental stages in old run feces as eggs embryonating in the environment",
+    "Recognize that prompt feces removal removes eggs before they become infective"
+   ],
+   "stem": "A shelter deworms and fecal-tests all dogs and cats on arrival and quarantines new animals, but staff clean runs only once a week, so feces sit for days. Flotation of material scraped from the runs shows roundworm eggs at several stages, from single-celled eggs to eggs containing a coiled larva. New infections keep appearing in long-stay dogs. Which added measure best breaks this cycle?",
+   "options": [
+    "Prompt feces removal",
+    "More frequent deworming",
+    "Longer quarantine",
+    "Isolating sick animals",
+    "Pre-adoption fecal check"
+   ],
+   "why": "Eggs passed in feces are unembryonated and develop into embryonated eggs with an infective larva in the external environment, as the Toxocara cycle shows. Feces left for days allow that development, and the slide shelter plan lists environmental control by prompt feces removal and disposal.",
+   "wrong": [
+    "Deworming treats infected animals, but it does not remove eggs already developing in the runs.",
+    "Quarantine of new arrivals is already in place and does not affect eggs in long-stay runs.",
+    "Isolating sick animals is part of the plan, but eggs in the environment still reach dogs that look healthy.",
+    "A check before adoption detects infection, but it does not stop eggs maturing in the runs."
+   ],
+   "concept": "environmental control of Toxocara eggs",
+   "disc": "Parasitology",
+   "species": "Multiple",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 30, 33",
+   "flags": [
+    "Egg developmental stages described from the page 30 Toxocara cycle figure"
+   ]
+  },
+  {
+   "id": "EX-W01-23",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 3,
+   "topic": "Paratenic host in the Toxocara cycle",
+   "steps": [
+    "Recognize larvae that stay in tissue without maturing as a transport (paratenic) stage",
+    "Recall from the Toxocara cycle that rabbits carry larvae and transmit them by ingestion (foodborne)"
+   ],
+   "stem": "A hunter's son develops larvae migrating through his tissues after eating undercooked wild rabbit; he does not play in soil and has no contact with dogs. Rabbits from the same area, where free-roaming dogs and cats defecate, have roundworm larvae in their tissues, but the larvae never mature into adult worms in rabbits. In the Toxocara cycle, what role do these rabbits play?",
+   "options": [
+    "Paratenic host",
+    "Definitive host",
+    "Intermediate host",
+    "Reservoir host",
+    "Amplification host"
+   ],
+   "why": "The Toxocara cycle shows rabbits and birds as paratenic hosts that carry L3 larvae in their tissues, with foodborne transmission when people eat them. Adult worms develop only in the small intestine of the definitive host, the dog or cat.",
+   "wrong": [
+    "The definitive host carries adult worms in the small intestine, which never occurs in rabbits here.",
+    "An intermediate host supports asexual or developmental stages, but these larvae simply wait in tissue without developing.",
+    "A reservoir host maintains the pathogen in nature, a role that belongs to the dogs and cats passing eggs.",
+    "An amplification host multiplies the pathogen to boost transmission, but larvae do not multiply in rabbits."
+   ],
+   "concept": "paratenic host in the Toxocara cycle",
+   "disc": "Parasitology",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals page 30; L2_Zoonoses_Student version page 10",
+   "flags": [
+    "Paratenic host is labeled only on the page 30 CDC cycle figure, not defined in text; faculty to confirm it is testable"
+   ]
+  },
+  {
+   "id": "EX-W01-24",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Serology for avian influenza surveillance",
+   "steps": [
+    "Recognize the program as surveillance of healthy birds, not diagnosis of sick flocks",
+    "Match surveillance to serology, as the slides state"
+   ],
+   "stem": "A state animal health official plans a statewide program to look for past avian influenza exposure in backyard flocks, live bird markets, and commercial farms. The birds sampled will be healthy, with no recent deaths, and thousands of samples are expected each year. Suspect sick flocks will be handled separately through diagnostic testing at the approved laboratory. Which test category fits this program?",
+   "options": [
+    "Serology",
+    "Molecular RNA detection",
+    "Virus isolation",
+    "Subtyping tests",
+    "Necropsy"
+   ],
+   "why": "This is a surveillance program in healthy birds looking for past exposure, not diagnosis of active disease. The slides state that serology is used for surveillance, while molecular RNA detection, virus isolation, and subtyping establish a diagnosis at the approved laboratory.",
+   "wrong": [
+    "Detection of viral RNA in tissues is a diagnostic test for active infection, which the separate sick-flock pathway covers.",
+    "Virus isolation is a diagnostic test for suspect cases, not a screening tool for thousands of healthy birds.",
+    "Subtyping tests characterize a virus already detected, so they do not fit screening of healthy birds.",
+    "Necropsy needs dead birds, and these birds are healthy."
+   ],
+   "concept": "serology for avian influenza surveillance",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 51, 54",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-25",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Approved laboratory for AI diagnosis",
+   "steps": [
+    "Recognize sudden high mortality in poultry exposed to migrating waterfowl as suspected avian influenza, which goes to an approved laboratory such as NVSL"
+   ],
+   "stem": "A backyard turkey flock that shares a lake shore with migrating ducks has sudden severe disease, and 12 of 20 birds die within 2 days. The State Animal Health Official collects swabs and tissues to confirm the suspected cause. Where should the samples be sent?",
+   "options": [
+    "NVSL in Ames, Iowa",
+    "Any private clinic lab",
+    "State public health lab",
+    "CDC laboratory",
+    "FDA laboratory"
+   ],
+   "why": "Sudden severe disease and high mortality in poultry that share water with migrating ducks point to suspected avian influenza, since wild aquatic birds are reservoirs and HPAI causes severe disease with high mortality. The slides direct samples to an approved laboratory, naming the National Veterinary Services Laboratories (NVSL) in Ames, Iowa as the example.",
+   "wrong": [
+    "A private clinic laboratory is convenient but is not named as an approved lab for AI confirmation.",
+    "State public health labs serve human health, while the slides direct AI samples to an approved veterinary lab such as NVSL.",
+    "CDC protects human health and tracks disease outbreaks, but it is not the approved lab for poultry samples.",
+    "FDA regulates foods, milk, and animal feed, not avian influenza diagnosis."
+   ],
+   "concept": "approved laboratory (NVSL) for avian influenza",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 44, 47, 51",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-26",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Zone surveillance after HPAI response",
+   "steps": [
+    "Recognize that depopulation, disposal, and cleaning on the infected premises are complete",
+    "Choose the remaining response step that detects spread beyond the farm: surveillance in zones"
+   ],
+   "stem": "HPAI H5 is confirmed on a commercial layer farm. Over the next three weeks, the premises is quarantined, all birds are depopulated, carcasses are safely disposed of, and the houses are cleaned and disinfected. Poultry farms in the surrounding area have had no deaths so far. Which next step best tracks whether the virus has spread beyond the farm?",
+   "options": [
+    "Surveillance in zones",
+    "Regional vaccination",
+    "Second cleaning cycle",
+    "Immediate restocking",
+    "Wild bird culling"
+   ],
+   "why": "Quarantine, depopulation, disposal, and cleaning on the infected farm are already complete. The slide HPAI response plan includes surveillance in different zones to detect spread to surrounding flocks.",
+   "wrong": [
+    "Vaccination may be part of a response strategy, but it does not show whether the virus has already spread.",
+    "More cleaning addresses only the infected premises, not flocks beyond it.",
+    "Restocking does nothing to detect spread and would put new birds on a recently infected site.",
+    "The slides call for surveillance in wild birds, not culling them, and culling does not track spread to poultry."
+   ],
+   "concept": "zone surveillance in HPAI response",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals page 54",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-27",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 1,
+   "topic": "Financial effects of zoonoses",
+   "steps": [],
+   "stem": "After an outbreak of highly pathogenic avian influenza, a country's poultry exporters lose access to several foreign markets. Which financial effect of zoonoses does this represent?",
+   "options": [
+    "Trade loss",
+    "Production losses",
+    "Disease costs",
+    "Lost time",
+    "Illness"
+   ],
+   "why": "Losing access to foreign markets is a trade loss. The slides group trade loss with lost income, disease costs, and reputation as financial effects of zoonoses.",
+   "wrong": [
+    "Production losses are an animal health effect, such as fewer eggs, not lost market access.",
+    "Disease costs are spending on control and treatment, not lost export markets.",
+    "Lost time is a human health effect of illness.",
+    "Illness is a human or animal health effect, not a financial one."
+   ],
+   "concept": "financial effects of zoonoses (trade loss)",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals page 40",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-28",
+   "exam": "EX",
+   "lec": "W1: Lesson 3 Disease Prevention and Control in Animals",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Wild bird exclusion for backyard flocks",
+   "steps": [
+    "Recognize wild waterfowl as AIV reservoirs that spread virus during migration",
+    "Recognize wild birds entering the open run to eat feed as a biosecurity breach and choose exclusion of wild birds"
+   ],
+   "stem": "A hobby farmer keeps 30 backyard turkeys in an open-topped run with uncovered feed troughs. Each spring and fall, flocks of migrating geese and gulls land in the run to eat the spilled feed. Last spring, avian influenza was detected in wild waterfowl in the county. The owner already changes boots before entering the run. Which measure should be the priority in this flock's preparedness plan?",
+   "options": [
+    "Wild bird exclusion",
+    "Dedicated run boots",
+    "Monthly serology",
+    "Routine vaccination",
+    "Depopulation now"
+   ],
+   "why": "Wild aquatic birds are reservoirs, and migrating birds spread the virus to poultry by direct or indirect exposure when biosecurity is breached. The slide USDA statement urges owners to reduce opportunities for wildlife to spread virus to their birds, so keeping wild birds out of the run and away from the feed is the priority.",
+   "wrong": [
+    "Changing boots is already done and addresses fomites, not direct contact with wild birds.",
+    "Serology supports surveillance, but it detects exposure rather than preventing introduction.",
+    "The slides mention vaccination only as a possible part of the response after detection, not as routine prevention.",
+    "Depopulation is a response once HPAI is detected, and this flock is not infected."
+   ],
+   "concept": "excluding wild birds from backyard poultry",
+   "disc": "Virology",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 1 In-Class General Strategies Disease Prevention Control Animals pages 38, 44, 54",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-29",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 3,
+   "topic": "Direct contact route",
+   "steps": [
+    "Exclude fomite, aerosol, vector, and oral routes using the stem facts",
+    "Recognize pathogen contact with open wounds as direct contact"
+   ],
+   "stem": "A teenager on a farm visit lifts a 2-week-old lamb with bare hands that have open scratches. The lamb's dam later tests positive for a zoonotic bacterium, and the teenager becomes ill. No one shared buckets, ropes, or bedding, no insects were present, the barn was dust-free and well ventilated, no birthing occurred that day, and she ate and drank nothing at the farm. Through which route was she most likely exposed?",
+   "options": [
+    "Direct contact",
+    "Fomite contact",
+    "Aerosol inhalation",
+    "Vector bite",
+    "Oral ingestion"
+   ],
+   "why": "The transmission routes poster defines direct contact as exposure when the pathogen from an infected animal or environment touches open wounds, mucous membranes, or skin. Each other route is excluded by a stem fact.",
+   "wrong": [
+    "Fomites such as obstetrical chains, brushes, needles, and bedding were not shared.",
+    "Aerosol exposure mostly comes from birthing tissues or dust, and there was neither.",
+    "Vector transmission needs an insect, and none were present.",
+    "Oral exposure needs ingestion of contaminated food, water, or unwashed hands, and she ate and drank nothing."
+   ],
+   "concept": "direct contact route of zoonotic transmission",
+   "disc": "One Health and public health",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 43, 44",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-30",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 2,
+   "topic": "Raccoon-carried agent spread in urine",
+   "steps": [
+    "Recognize urine exposure as the Leptospira route among agents raccoons carry"
+   ],
+   "stem": "A family's dog drinks from backyard puddles where raccoons urinate each night, and the children play in the same area. Of the zoonotic agents raccoons are known to carry, which one is spread mainly through exposure to an infected animal's urine?",
+   "options": [
+    "Leptospira",
+    "Baylisascaris procyonis",
+    "Raccoon rabies variant",
+    "Borrelia burgdorferi",
+    "Toxocara cati"
+   ],
+   "why": "Raccoons carry Giardia, Leptospira, a raccoon rabies variant, and raccoon roundworm. Leptospira reaches people and animals through direct exposure of mucosa or abraded skin to spirochetes in urine.",
+   "wrong": [
+    "Raccoon roundworm spreads by ingestion of embryonated eggs from feces, not urine.",
+    "Rabies virus spreads in saliva through bites, not urine.",
+    "Borrelia burgdorferi is transmitted by Ixodes ticks, not raccoon urine.",
+    "Toxocara cati is a cat roundworm spread by eggs in feces, not a raccoon agent spread in urine."
+   ],
+   "concept": "raccoons as Leptospira reservoirs",
+   "disc": "Bacteriology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 13, 35",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-31",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 2,
+   "topic": "Forms of baylisascariasis",
+   "steps": [
+    "Match eye involvement with normal neurological and abdominal findings to the ocular form"
+   ],
+   "stem": "A 7-year-old at a rural camp often plays in a shed full of old raccoon droppings. Weeks later he has sudden vision loss in one eye, and an ophthalmologist sees a moving worm larva in the retina. Neurological and abdominal examinations are normal. Which form of raccoon roundworm disease is this?",
+   "options": [
+    "Ocular",
+    "Neural",
+    "Visceral",
+    "Adult worm infection",
+    "Subclinical carriage"
+   ],
+   "why": "Raccoon roundworm causes ocular, visceral, or neural larva migrans, mostly in children. A larva in the retina with vision loss and normal neurological and abdominal findings fits the ocular form.",
+   "wrong": [
+    "The neural form involves the nervous system, and the neurological exam is normal.",
+    "The visceral form involves internal organs, and the abdominal exam is normal.",
+    "Humans are accidental hosts in which larvae migrate through tissues; adult worms develop in the definitive host, the raccoon.",
+    "Sudden vision loss is a clinical sign, so this is not subclinical."
+   ],
+   "concept": "ocular larva migrans from Baylisascaris",
+   "disc": "Parasitology",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class page 19",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-32",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Environmental embryonation of Baylisascaris eggs",
+   "steps": [
+    "Recognize that both latrines contain similar numbers of eggs, so dose does not explain the difference",
+    "Recall that raccoons pass unembryonated eggs that become infective only after embryonating in the environment"
+   ],
+   "stem": "Two days after raccoons start using a deck corner as a latrine, a toddler is seen eating soil from the fresh droppings and stays well. Months later, a neighbor's child plays at a latrine under a play structure that raccoons have used for over a year and later develops larva migrans. Egg counts per gram are similar at both sites. What best explains why the older latrine caused disease?",
+   "options": [
+    "Environmental embryonation",
+    "Higher egg counts",
+    "Contamination by dog feces",
+    "Hatching in the human gut",
+    "Raccoon rabies"
+   ],
+   "why": "Raccoons, the definitive hosts, pass uninfected (unembryonated) eggs, and embryonation takes place in the external environment. Fresh droppings two days old hold eggs not yet infective, while an old latrine holds embryonated eggs that hatch in the human gut and release migrating larvae.",
+   "wrong": [
+    "A larger dose is tempting, but egg counts are similar at both sites.",
+    "Dogs can rarely act as definitive hosts, but the stem gives no dog involvement and this would not explain the timing.",
+    "Eggs hatch in the human gut only after embryonated eggs are swallowed, so hatching itself does not separate the two latrines.",
+    "Raccoon rabies is spread by bites, not latrines, and does not cause larva migrans."
+   ],
+   "concept": "embryonation of Baylisascaris eggs in the environment",
+   "disc": "Parasitology",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 18, 19, 20",
+   "flags": [
+    "Concept reused from M1-W01-13 (cause) with a different construct (mechanism)",
+    "Exact embryonation time is not on the slides; stem uses 2 days versus over a year to avoid a timing claim"
+   ]
+  },
+  {
+   "id": "EX-W01-33",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Safe removal of denning raccoons",
+   "steps": [
+    "Apply the slide plan: safe removal of raccoons through trained wildlife control officials"
+   ],
+   "stem": "A homeowner finds a raccoon mother and her kits denning in the crawl space under his house, with droppings piled near the entrance. He asks a USDA veterinarian how to get the animals out. What is the best first recommendation?",
+   "options": [
+    "Wildlife control officials",
+    "Sealing the entrance now",
+    "Poison bait",
+    "Feeding to lure them outside",
+    "Waiting for them to leave"
+   ],
+   "why": "The slides direct safe removal of raccoons by trapping the mother, removing the babies, and relocating them away from the neighborhood. The homeowner should call trained wildlife control officials to do this.",
+   "wrong": [
+    "Sealing the entrance now would trap the kits inside instead of removing them as the slides direct.",
+    "Poisoning is not part of the slide plan of trapping, removing, and relocating.",
+    "Feeding encourages raccoons to stay near homes rather than removing them.",
+    "Waiting leaves the den and latrine in place and keeps people exposed to raccoon roundworm."
+   ],
+   "concept": "safe removal of raccoons from homes",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 22, 23",
+   "flags": [
+    "Feeding and waiting distractors fail on general logic plus the slide removal plan, not a direct slide statement"
+   ]
+  },
+  {
+   "id": "EX-W01-34",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Animal contact history in occupational leptospirosis",
+   "steps": [
+    "Recognize the initial viral syndrome diagnosis as a missed exposure",
+    "Recall from the slide scenario that correct diagnosis was delayed until the animal handling history was obtained"
+   ],
+   "stem": "A 34-year-old pet shop employee is hospitalized with high fever, headache, and muscle pain and is first diagnosed with a viral syndrome. After 5 days without improvement, a new physician learns that she cleaned rodent cages bare-handed, with small cuts on her fingers, 10 days before illness. Leptospirosis is then confirmed. What part of the initial workup would most have shortened the time to diagnosis?",
+   "options": [
+    "Animal contact history",
+    "Repeat viral panel testing",
+    "Travel history",
+    "Food history",
+    "Chest imaging"
+   ],
+   "why": "Rodents are the most important reservoir of Leptospira, and exposure of abraded skin to urine is a key route. In the slide occupational case, the proper diagnosis was delayed after an initial viral syndrome diagnosis until the history of handling the animal was obtained.",
+   "wrong": [
+    "Repeating viral tests keeps the search on the wrong diagnosis and would not reveal the rodent exposure.",
+    "Travel history matters in other settings, but the exposure here was at her workplace.",
+    "Food history looks for an oral route, but leptospirosis here came from urine on abraded skin.",
+    "Imaging may show organ damage but does not identify the animal exposure that points to leptospirosis."
+   ],
+   "concept": "animal exposure history in leptospirosis diagnosis",
+   "disc": "Bacteriology",
+   "species": "Human",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 35, 37",
+   "flags": [
+    "Pet shop setting and clinical signs are framing details; the deciding fact is the slide statement about delayed diagnosis until animal handling history"
+   ]
+  },
+  {
+   "id": "EX-W01-35",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Cooking meat to prevent foodborne zoonoses",
+   "steps": [
+    "Link illness to undercooked pink meat (not well-cooked meat, animal contact, or drinks) as oral exposure through an improperly cooked animal product",
+    "Choose the W.A.S.H. food safety measure: cook meats to the proper temperature"
+   ],
+   "stem": "At a backyard pig roast, 9 of 30 guests develop diarrhea, fever, and cramps 2 days later, and Salmonella is isolated from them and from leftover shoulder meat that was still pink at the center. Guests who ate only the outer, well-browned meat stayed well. No guest touched live pigs, and drinks were bottled. For next year's roast, which measure best prevents this?",
+   "options": [
+    "Cooking to proper temperature",
+    "Hand washing after animal contact",
+    "Gloves for carcass handling",
+    "Washing raw vegetables",
+    "Avoiding wild animals"
+   ],
+   "why": "Only guests who ate the undercooked center of the meat became ill, and no one touched live pigs, so this is oral exposure from an animal product. The transmission routes poster states that oral exposure occurs when animal products such as milk or meat are not pasteurized or cooked properly, and the slides list salmonellosis as a zoonosis from animals or animal products to humans. Under W.A.S.H., preparing food safely means cooking meats to the proper temperature.",
+   "wrong": [
+    "Hand washing after animal contact blocks hand-to-mouth spread, but no guest touched live pigs.",
+    "The W.A.S.H. poster recommends gloves when cleaning animal areas or treating sick animals, but the guests were infected by eating meat, not by handling it.",
+    "Washing raw fruits and vegetables is a W.A.S.H. food measure, but illness tracked with undercooked meat, not produce.",
+    "Avoiding wild animals protects against agents wildlife carry, but this Salmonella came from a roasted farm pig."
+   ],
+   "concept": "cooking meat to block oral (foodborne) zoonotic exposure",
+   "disc": "One Health and public health",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 44, 46; One Health_Instructor version page 5",
+   "flags": [
+    "Attack numbers and pink meat are supplied case details; deciding facts are the oral route (page 44) and W.A.S.H. cook meats to proper temperature (page 46)",
+    "Replaces an item that reskinned the slide pet rat leptospirosis case"
+   ]
+  },
+  {
+   "id": "EX-W01-36",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Rodent control for leptospirosis",
+   "steps": [
+    "Recognize leptospirosis after flooding in cattle and workers",
+    "Recall that rodents are the most important reservoir and target them over deer, cattle, or dogs"
+   ],
+   "stem": "After a season of heavy rain and flooding on a dairy, several cows become ill and two workers develop fever; Leptospira is confirmed in both. Rats are numerous in the feed barn, wild deer drink from the farm pond, and the farm dogs roam the pastures. The sick cows are being treated. Which long-term measure targets the most important reservoir on this farm?",
+   "options": [
+    "Rodent control",
+    "Deer fencing",
+    "Draining the pond",
+    "Culling recovered cows",
+    "Confining the dogs"
+   ],
+   "why": "Leptospirosis is prevalent in warm areas with high rainfall and flooding, and the slide cycle names rodents as the most important reservoir host, chronically shedding Leptospira in urine as carriers without clinical signs. Controlling the rats targets that reservoir.",
+   "wrong": [
+    "Wild animals can be reservoirs, but the slides name rodents, not deer, as the most important.",
+    "Contaminated soil and water carry spirochetes, but draining the pond does not remove the animals that keep shedding.",
+    "Livestock can serve as reservoirs, but rodents are named as the most important.",
+    "Domestic animals such as dogs can be reservoirs, but they are not the most important reservoir."
+   ],
+   "concept": "rodents as the most important Leptospira reservoir",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 34, 35",
+   "flags": [
+    "Concept relates to S2-W01-11 (rats as carrier hosts, identification); this item uses a prevention construct"
+   ]
+  },
+  {
+   "id": "EX-W01-37",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Zoonotic risk from dogs with leptospirosis",
+   "steps": [
+    "Apply the consensus statement: risk from sick dogs to humans is low, especially with basic precautions"
+   ],
+   "stem": "A dog hospitalized with confirmed leptospirosis is improving. Staff wear gloves and gowns, clean urine promptly, walk the dog to a designated area, and wash hands routinely. A new kennel assistant asks how likely she is to catch the infection from this dog while these practices continue. Which risk level is best supported?",
+   "options": [
+    "Low",
+    "High",
+    "Absent",
+    "Moderate",
+    "Unpredictable"
+   ],
+   "why": "A specialist consensus statement on leptospirosis in dogs states that zoonotic transmission from sick dogs to humans is possible but the risk is low, especially when basic precautions are taken. This clinic already uses the slide precautions.",
+   "wrong": [
+    "The consensus statement describes the risk as low, especially with basic precautions, not high.",
+    "The statement says the potential exists for transmission from sick dogs to humans, so the risk is not absent.",
+    "The statement rates the risk as low, not moderate, and this clinic already uses the basic precautions.",
+    "The statement gives a clear estimate, low risk with basic precautions, so the risk is not described as unpredictable."
+   ],
+   "concept": "zoonotic risk from dogs with leptospirosis",
+   "disc": "Bacteriology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 36, 41",
+   "flags": [
+    "Slide cites the statement as 'ACIM' (likely ACVIM); item says 'specialist consensus statement' to avoid the typo"
+   ]
+  },
+  {
+   "id": "EX-W01-38",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Avoiding vectors at peak times",
+   "steps": [
+    "Recognize the remaining risk as mosquito-borne (vector) exposure",
+    "Apply W.A.S.H. vector avoidance: avoid peak activity times at dusk and dawn"
+   ],
+   "stem": "A horse owner in a West Nile virus area rides daily along a marsh trail. Her horses are vaccinated, she drains standing water from old troughs, and she uses repellent. She has no skin wounds and does not handle manure. Mosquitoes on the trail are worst in early morning and early evening. Which personal measure should she add to protect herself?",
+   "options": [
+    "Avoiding dusk and dawn",
+    "Wearing gloves",
+    "Covering wounds",
+    "Hand washing after riding",
+    "Dust mask"
+   ],
+   "why": "Her remaining risk is the mosquito vector, a slide route by which an insect carries a pathogen from an animal to a person. The W.A.S.H. poster tells people to avoid disease vectors, including vector areas and peak activity times at dusk and dawn.",
+   "wrong": [
+    "Gloves are for cleaning animal areas or treating sick animals, not for mosquito bites.",
+    "Wound care protects open skin from direct contact, and she has no wounds.",
+    "Hand washing blocks oral and contact routes, not a mosquito-borne virus.",
+    "A mask is for dust during cleaning, which does not apply to mosquito exposure."
+   ],
+   "concept": "avoiding vector peak activity times",
+   "disc": "One Health and public health",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 44, 46; One Health_Instructor version page 9",
+   "flags": [
+    "West Nile virus as the vector-borne example is from One Health page 9"
+   ]
+  },
+  {
+   "id": "EX-W01-39",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "identification",
+   "level": 1,
+   "topic": "High-risk groups for zoonoses",
+   "steps": [],
+   "stem": "A veterinarian talks with clients about precautions against zoonoses. Besides children and the elderly, which other high-risk group should receive specific advice?",
+   "options": [
+    "Immunocompromised people",
+    "Healthy young adults",
+    "Recently vaccinated adults",
+    "Veterinary students",
+    "Pet shop owners"
+   ],
+   "why": "The slides list discussing precautions for high-risk groups as part of the veterinarian's public health role. Those groups are children, the elderly, and immunocompromised people.",
+   "wrong": [
+    "Healthy young adults are not named as a high-risk group.",
+    "Recent vaccination does not place a person in a named high-risk group.",
+    "Veterinary personnel have occupational exposure, but students are not named among the high-risk groups.",
+    "Pet shop owners may be exposed, but they are not one of the named high-risk groups."
+   ],
+   "concept": "high-risk groups for zoonoses",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class page 49",
+   "flags": []
+  },
+  {
+   "id": "EX-W01-40",
+   "exam": "EX",
+   "lec": "W1: Lesson 4 Zoonoses Prevention in Humans",
+   "weeks": [
+    1
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Wound care at a petting farm",
+   "steps": [
+    "Recognize an open cut as a portal for direct-contact transmission",
+    "Apply the W.A.S.H. wound care measure: cover wounds before contact with animals"
+   ],
+   "stem": "A father with a healing cut on his hand plans to take his family to a petting farm with goats and calves. The farm has handwashing stations, sells only cooked food, and has no ticks or mosquitoes. The animals are healthy and there is no birthing season. He asks what to do about his hand before touching the animals. Which measure best addresses his specific added risk?",
+   "options": [
+    "Covering the wound",
+    "Insect repellent",
+    "Dust mask",
+    "Cooking food well",
+    "Avoiding dusk and dawn"
+   ],
+   "why": "An open cut lets pathogens enter by direct contact, which the transmission poster defines as a pathogen touching open wounds or mucous membranes. Under W.A.S.H. wound care, people should cover wounds before contact with animals and not let animals lick them.",
+   "wrong": [
+    "Repellent avoids vectors, and the farm has no ticks or mosquitoes.",
+    "A mask is for dust and aerosols during cleaning or birthing, which are not present.",
+    "Cooking food blocks oral exposure, and the farm already sells only cooked food.",
+    "Avoiding peak vector times does not help when there are no vectors and the risk is his open cut."
+   ],
+   "concept": "covering wounds before animal contact",
+   "disc": "One Health and public health",
+   "species": "Multiple",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class pages 7, 44, 46",
+   "flags": []
+  }
+ ]
+}

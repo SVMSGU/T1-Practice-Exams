@@ -1,0 +1,1650 @@
+{
+ "set1": [
+  {
+   "id": "S1-W06-01",
+   "exam": "S1",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "The label profile (50S, bacteriostatic, Gram-positive cocci, anaerobes, Toxoplasma) identifies a lincosamide.",
+    "Lincosamides are contraindicated in horses because of potentially fatal enterocolitis, which explains the diarrhea."
+   ],
+   "stem": "A 12-year-old pony gelding has a hoof abscess. The owner gives him leftover capsules prescribed for the family dog's tooth root abscess. The label describes a bacteriostatic drug that binds the 50S ribosomal subunit and covers Gram-positive cocci, anaerobes, and Toxoplasma. Two days later the pony is depressed with profuse, foul diarrhea. Which drug class did the pony most likely receive?",
+   "options": [
+    "Lincosamides",
+    "Macrolides",
+    "Amphenicols",
+    "Nitroimidazoles",
+    "Tetracyclines"
+   ],
+   "why": "The label profile (50S binding, bacteriostatic, activity against Gram-positive cocci, anaerobes, and Toxoplasma) matches the lincosamides such as clindamycin, which are used in dogs for wounds, abscesses, and dental infections. The slides state that lincosamides are contraindicated in horses and rabbits because of the risk of potentially fatal enterocolitis. Antibiotic-induced dysbiosis is listed as a cause of severe enterocolitis in horses, rabbits, and guinea pigs. The pony's profuse diarrhea two days after dosing fits this species-specific risk.",
+   "wrong": [
+    "Macrolides are tempting because they also bind the 50S subunit, are bacteriostatic, and can cause severe colitis in adult horses. However, their listed spectrum is Gram-positive bacteria, Mycoplasma, and Campylobacter, not anaerobes and Toxoplasma.",
+    "Amphenicols are 50S inhibitors, bacteriostatic, and active against anaerobes, so they share much of the label. They are broad spectrum with Gram-negative coverage, and the slides list no Toxoplasma activity and no equine enterocolitis warning for them.",
+    "Metronidazole covers anaerobes and protozoa, so the spectrum overlaps. It disrupts DNA synthesis and is bactericidal rather than a bacteriostatic 50S inhibitor, and its listed protozoa are Giardia and Entamoeba.",
+    "Tetracyclines are bacteriostatic protein synthesis inhibitors, and some cover protozoa. They bind the 30S subunit, not the 50S subunit described on the label."
+   ],
+   "concept": "lincosamide enterocolitis risk in horses",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 28, 49, 51, 53, 63, 65, 66, 67",
+   "flags": [],
+   "topic": "Lincosamides and equine enterocolitis"
+  },
+  {
+   "id": "S1-W06-02",
+   "exam": "S1",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A 4-month-old Great Dane is a growing animal, so fluoroquinolones (cartilage damage) are excluded.",
+    "A routine, susceptible UTI does not justify reserved or toxic drugs (carbapenem, aminoglycoside, chloramphenicol), leaving a potentiated sulfonamide listed for UTI."
+   ],
+   "stem": "A 4-month-old Great Dane puppy has had increased urination and cloudy urine for 4 days. Urine culture grows Escherichia coli that is susceptible to every drug listed below. The puppy is bright and alert, eating well, and the owner will treat at home. Which drug is the most appropriate choice?",
+   "options": [
+    "TMP-SMX",
+    "Enrofloxacin",
+    "Gentamicin",
+    "Meropenem",
+    "Chloramphenicol"
+   ],
+   "why": "A 4-month-old Great Dane is a young, fast-growing animal, and the slides say fluoroquinolones should be avoided in growing animals because of cartilage damage. Potentiated sulfonamides such as TMP-SMX cover Gram-positive and Gram-negative bacteria, are bactericidal in potentiated form, and are listed for UTI in companion animals. Choosing a routine, appropriate drug instead of a reserved one follows rational use and stewardship. The owner should still watch for hypersensitivity, a listed sulfonamide risk in dogs.",
+   "wrong": [
+    "Enrofloxacin is tempting because it is broad spectrum, bactericidal, and covers Gram-negative rods. The slides say to avoid fluoroquinolones in growing animals because of cartilage damage, and to avoid routine use.",
+    "Gentamicin targets aerobic Gram-negative bacteria such as Enterobacterales, so it fits the organism. It is nephrotoxic and ototoxic, ineffective orally, and listed as not for routine use in companion animals.",
+    "Meropenem is active against Gram-negative bacteria, including multidrug-resistant strains. Carbapenems are reserved for serious multidrug-resistant infections and are not first-line therapy, and this isolate is susceptible to routine drugs.",
+    "Chloramphenicol is broad spectrum and effective for resistant infections in companion animals. This isolate is not resistant, and the drug carries a human safety risk of aplastic anemia for the people handling it."
+   ],
+   "concept": "antibiotic choice for UTI in a growing puppy",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 30, 58, 59, 60, 61, 63, 74, 75",
+   "flags": [
+    "Clinical signs of UTI are an added frame; the decision rests on slide facts (fluoroquinolones in growing animals, TMP-SMX for UTI)."
+   ],
+   "topic": "Antibiotic choice in a growing puppy"
+  },
+  {
+   "id": "S1-W06-03",
+   "exam": "S1",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A bacterium that survives 30 minutes of boiling must be present as spores, because the slides state that spores survive boiling.",
+    "Heat- and moisture-tolerant instruments need true sterilization that kills spores, and the autoclave is the gold standard."
+   ],
+   "stem": "At an equine clinic, stainless steel instruments were used to debride a deep, soil-contaminated wound on a horse. A technician boiled them for 30 minutes before reuse. A quality-control culture from the boiled instruments still grows the same bacterium isolated from the wound. The instruments tolerate heat and moisture. Which processing method should be used next?",
+   "options": [
+    "Autoclaving",
+    "Second boiling cycle",
+    "Ultraviolet light",
+    "70% alcohol soak",
+    "Chlorhexidine soak"
+   ],
+   "why": "Growth after boiling points to spores, because the slides state that boiling is moist heat in which spores survive. Sterilization is complete destruction of all microbes, and the autoclave uses pressurized steam that destroys all microorganisms, including bacterial spores. Steam penetrates materials and denatures proteins, causing irreversible damage to microbial cells. The slides call autoclaving the gold standard for sterilization in veterinary laboratories and clinical practice, and these instruments tolerate heat and moisture.",
+   "wrong": [
+    "Repeating the same step is tempting because boiling is a moist heat method. Spores survive boiling, so a second cycle will fail for the same reason the first one did.",
+    "Radiation is listed as a sterilization method, and ionizing radiation inactivates spores. However, UV light is listed for theaters and inoculating hoods, not for processing surgical instruments.",
+    "70% alcohol is better than 100% alcohol for disinfection, so it seems a sensible upgrade. Alcohols are not sporicidal, so the surviving spores would not be destroyed.",
+    "Chlorhexidine is a common antiseptic and disinfectant in clinics. The slides state that chlorhexidine is not sporicidal."
+   ],
+   "concept": "sterilization method after boiling fails against spores",
+   "disc": "One Health and public health",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Biosecurity, Sterilization and Disinfection pp. 29, 31, 32, 33",
+   "flags": [
+    "The wound organism is unnamed and soil contamination is non-deciding outside framing; the 30-minute boil is a supplied value. Autoclave settings differ across slides and are not tested."
+   ],
+   "topic": "Autoclaving and bacterial spores"
+  },
+  {
+   "id": "S1-W06-04",
+   "exam": "S1",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "A thorn wound followed by nodules along lymphatic vessels, with no respiratory signs, is a subcutaneous mycosis acquired by traumatic implantation rather than inhalation.",
+    "A dimorphic fungus causing subcutaneous infection with lymphatic spread, most common in horses and mules, is Sporothrix schenckii."
+   ],
+   "stem": "A 9-year-old mule used for trail work had a thorn puncture on a hindlimb 4 weeks ago. Firm nodules now run in a line up the limb along the lymphatic vessels. There is no cough or nasal discharge, and the hair coat is normal. A biopsy shows yeast cells in tissue, and culture shows growth as both a mold and a yeast. Which organism is most likely?",
+   "options": [
+    "Sporothrix schenckii",
+    "Blastomyces dermatitidis",
+    "Histoplasma capsulatum",
+    "Cryptococcus neoformans",
+    "Trichophyton mentagrophytes"
+   ],
+   "why": "A thorn puncture followed by nodules along lymphatic vessels is the pattern of sporotrichosis, which the slides describe as infection through skin wounds with lymphatic spread. Sporothrix schenckii is a dimorphic fungus from soil and plant material, and horses and mules are the animals most commonly affected. Diagnosis on the slides is identification of cigar-shaped yeast cells in tissue and dimorphic growth on Sabouraud agar. It is the example of a subcutaneous mycosis acquired through traumatic skin injury.",
+   "wrong": [
+    "Blastomyces is also dimorphic and can cause cutaneous lesions in disseminated disease, so a yeast plus mold culture fits it too. It infects by inhalation with primary lung infection and coughing, and this mule has no respiratory signs and a wound-entry history.",
+    "Histoplasma is a dimorphic fungus that can disseminate. It enters by inhalation of spores from soil enriched with bat or bird droppings and appears as small yeasts inside macrophages.",
+    "Cryptococcus can cause skin nodules, which makes it tempting. It is an encapsulated yeast that stays in yeast form in both the environment and the host, and infection is airborne.",
+    "Trichophyton mentagrophytes is a mold that infects animals. It is a dermatophyte of keratinized tissues such as skin, hair, and claws, and this mule's hair coat is normal."
+   ],
+   "concept": "sporotrichosis identification from lymphatic nodules and cigar-shaped yeast",
+   "disc": "Mycology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Mycology pp. 7, 25, 33, 34, 36, 38, 40",
+   "flags": [],
+   "topic": "Sporotrichosis in a mule"
+  },
+  {
+   "id": "S1-W06-05",
+   "exam": "S1",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Disease tied to one feed batch, with no spread and no fungal invasion, is a mycotoxicosis rather than a fungal infection.",
+    "Fusarium on maize in pigs points to zearalenone in the mycotoxin table."
+   ],
+   "stem": "Several gilts on a pig farm develop swollen vulvas and reproductive failure 3 weeks after a new batch of damp-stored maize is introduced. Pigs on other rations are unaffected, the problem does not spread to pen-mates on different feed, and tissues show no fungal invasion. The feed laboratory isolates Fusarium species from the maize. Which toxin is most likely responsible?",
+   "options": [
+    "Zearalenone",
+    "Aflatoxins",
+    "Ochratoxin",
+    "Ergotamine",
+    "Sporidesmin"
+   ],
+   "why": "Disease tied to one feed batch, with no spread between animals and no fungal invasion of tissue, fits mycotoxicosis, which the slides define as non-contagious disease from toxic fungal metabolites in feed. The slide table links Fusarium species on maize, wheat, barley, and sorghum to zearalenone and the estrogenic syndrome. Pigs are listed as the most sensitive species. Laboratory confirmation is detection of the toxin in feed samples.",
+   "wrong": [
+    "Aflatoxins are tempting because maize is a listed substrate and pigs are an affected species. They are produced by Aspergillus flavus and A. parasiticus, not Fusarium.",
+    "Ochratoxin also affects pigs and contaminates maize and barley. It comes from A. ochraceus and P. viridicatum, not Fusarium.",
+    "Ergotamine affects pigs and is found on grains. It is produced by Claviceps purpurea on seed heads of grasses and grains, not by Fusarium.",
+    "Sporidesmin is a mycotoxin of grazing animals. It comes from Pithomyces chartarum on pasture and litter, causes facial eczema, and mainly affects sheep and cattle."
+   ],
+   "concept": "zearalenone from Fusarium-contaminated maize",
+   "disc": "Mycology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Mycology pp. 46, 47, 49",
+   "flags": [
+    "Swollen vulvas are an outside clinical detail; the slide names only 'estrogenic syndrome'. Deciding facts are Fusarium and the mycotoxicosis features."
+   ],
+   "topic": "Zearalenone mycotoxicosis in pigs"
+  },
+  {
+   "id": "S1-W06-06",
+   "exam": "S1",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Broad-based budding yeast in a dog with cough and skin lesions identifies blastomycosis.",
+    "A stable dog needing months of oral therapy fits itraconazole, first-line for blastomycosis and preferred over ketoconazole long term."
+   ],
+   "stem": "A 3-year-old hunting dog from an endemic area has 2 weeks of cough, fever, and draining skin lesions. A skin lesion aspirate shows broad-based budding yeast. The dog is stable enough for outpatient care, and kidney and liver values are within reference intervals. The owner needs an oral drug for a course of several months. Which antifungal is the best first choice?",
+   "options": [
+    "Itraconazole",
+    "Fluconazole",
+    "Ketoconazole",
+    "Amphotericin B",
+    "Griseofulvin"
+   ],
+   "why": "Broad-based budding yeast in a dog with cough and skin lesions identifies blastomycosis, a systemic mycosis acquired by inhaling Blastomyces conidia. The slides list itraconazole as first-line for histoplasmosis and blastomycosis in many cases, and azoles generally have good oral bioavailability. For long-term systemic therapy in dogs or cats, itraconazole is preferred over ketoconazole because ketoconazole has the most severe adverse effects. Because itraconazole can damage the liver with long-term therapy, liver values should be rechecked during the course.",
+   "wrong": [
+    "Fluconazole is an oral azole that is generally safer. The slides assign it to cryptococcosis because of its good CNS penetration, not to blastomycosis.",
+    "Ketoconazole is an oral, broad-spectrum azole that covers many fungi. It has the most severe adverse effects, including hepatotoxicity and endocrine effects, and itraconazole is preferred for long-term therapy.",
+    "Amphotericin B is used for severe systemic infections such as blastomycosis and is fungicidal. It is given IV, is nephrotoxic, and is a last choice, which does not fit a stable dog that needs months of oral therapy.",
+    "Griseofulvin is an oral antifungal. It is a narrow-spectrum drug for ringworm only and distributes mainly to skin, hair, and nails."
+   ],
+   "concept": "antifungal choice for blastomycosis",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Introduction to Mycology pp. 40, 41; Antifungal Therapy pp. 13, 23, 27, 28, 29, 30",
+   "flags": [],
+   "topic": "Itraconazole for blastomycosis"
+  },
+  {
+   "id": "S1-W06-07",
+   "exam": "S1",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Negative fecal flotations and a clean kennel rule out a patent infection in the dam and environmental exposure.",
+    "Toxocara canis larvae lie hypobiotic in the dam's tissues and reactivate about 3 weeks before parturition to infect the fetus."
+   ],
+   "stem": "A breeder's bitch was treated against adult roundworms before breeding, and three fecal flotations during pregnancy were negative. She whelps in a clean, disinfected kennel with no other dogs in contact. At 2 weeks of age, her puppies are found to carry Toxocara canis. Which source best explains the puppies' infection?",
+   "options": [
+    "Reactivated tissue larvae",
+    "Seasonal hypobiosis",
+    "Patent infection in the dam",
+    "Environmental egg ingestion",
+    "Transport host ingestion"
+   ],
+   "why": "Negative fecal flotations show the dam had no egg-laying adults, and a clean kennel with 2-week-old nursing puppies makes environmental exposure unlikely. The slides describe physiological arrested development in Toxocara canis: larvae enter a hypobiotic state in the dam's tissues. These larvae are reactivated about 3 weeks before parturition and migrate to infect the fetus. This explains why the litter was infected even though the dam had been treated against adult worms.",
+   "wrong": [
+    "Seasonal arrested development is tempting because it also involves dormant larvae. The slides use it for Ostertagia ostertagi in cattle, where larvae overwinter in the abomasum, not for transfer to a fetus.",
+    "An active adult infection in the dam would be a direct source of eggs. Three negative fecal flotations during pregnancy argue against reproducing adults.",
+    "Ingestion of an infective stage is the most common route of helminth infection. These puppies are 2 weeks old in a clean, disinfected kennel with no other dogs, so environmental exposure does not explain infection this early.",
+    "A transport host carries immature stages without development. Nursing puppies of this age have not eaten any other animal, so this route does not apply."
+   ],
+   "concept": "Toxocara canis physiological hypobiosis and fetal infection",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Helminths pp. 13, 14, 26",
+   "flags": [
+    "The age at which infected puppies are detected is a supplied detail; it is not a prepatent period value from the slides."
+   ],
+   "topic": "Toxocara canis larval reactivation"
+  },
+  {
+   "id": "S1-W06-08",
+   "exam": "S1",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Licking a topical cattle product leads to oral absorption of the drug, as the slides note for macrocyclic lactones.",
+    "A littermate reacting to a heartworm preventive suggests an inherited sensitivity (MDR-1 deficiency), and depression, ataxia, tremors, salivation, mydriasis, and coma match macrocyclic lactone toxicity in MDR-1 deficient dogs."
+   ],
+   "stem": "A 3-year-old collie on a cattle farm is seen licking a steer's back shortly after the herd received a pour-on dewormer. That evening the dog is depressed, salivating, and ataxic, with tremors and dilated pupils. By morning it is comatose. A littermate once had a similar reaction to a monthly heartworm preventive. Which anthelmintic group was most likely in the pour-on?",
+   "options": [
+    "Macrocyclic lactones",
+    "Imidazothiazoles",
+    "Benzimidazoles",
+    "Tetrahydropyrimidines",
+    "Salicylanilides"
+   ],
+   "why": "Licking a topical product leads to oral absorption of macrocyclic lactones, which the slides note specifically for licking behaviour. Macrocyclic lactones are used as heartworm preventatives, so a littermate's reaction to one points to a shared, inherited sensitivity. MLs are safe in most animals, but MDR-1 deficiency leads to depression, ataxia, tremors, salivation, mydriasis, coma, and death, matching this dog's progression. This explains why a product that is safe for the cattle was dangerous for this dog.",
+   "wrong": [
+    "Levamisole is tempting because it causes salivation, muscle tremors, and ataxia through cholinergic effects. Its listed signs also include urination, defecation, and collapse, and the slides do not link it to MDR-1 deficiency or dilated pupils.",
+    "Benzimidazoles are common ruminant dewormers. The slides describe them as very well tolerated by all domestic animals, with teratogenicity of albendazole as the main concern.",
+    "Pyrantel and morantel are used in cattle and dogs. No adverse effects were observed even at higher doses, so they do not explain severe neurologic signs.",
+    "Closantel can cause weakness and decreased vision, so it overlaps a little. Its listed effects are anorexia, labored breathing, weakness, and decreased vision, without the MDR-1 link, tremors, or coma."
+   ],
+   "concept": "MDR-1 deficiency and macrocyclic lactone toxicity",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Anthelmintic Therapy pp. 17, 18, 19, 26, 30",
+   "flags": [
+    "Collie breed, pour-on formulation, and the littermate history are outside, non-deciding details; the deciding facts (licking leads to oral ML absorption, ML use as heartworm preventatives, MDR-1 sign list) are on Anthelmintic Therapy p. 30."
+   ],
+   "topic": "Macrocyclic lactones in MDR-1 dogs"
+  },
+  {
+   "id": "S1-W06-09",
+   "exam": "S1",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Crystalluria, hematuria, low platelets, and reduced tear production match the sulphonamide adverse effect profile.",
+    "A two-drug tablet for coccidia fits a potentiated sulphonamide rather than other anticoccidial groups."
+   ],
+   "stem": "A 10-week-old puppy with coccidiosis is sent home with a two-drug combination tablet for coccidia, but the owner loses the label. Ten days later the puppy has blood in the urine and crystals on urinalysis, and bloodwork shows a low platelet count. A tear test shows reduced tear production. Which drug group was most likely prescribed?",
+   "options": [
+    "Sulphonamides",
+    "Triazines",
+    "Thiamine analogues",
+    "Diamidines",
+    "Ionophores"
+   ],
+   "why": "Crystalluria and hematuria are urinary tract disturbances, thrombocytopenia is a hematopoietic disorder, and reduced tear production points to keratoconjunctivitis sicca. The slides list exactly these adverse effects for sulphonamides and potentiated sulphonamides, which are anticoccidial drugs that inhibit production of dihydrofolic acid. Combinations such as sulfadimethoxine with ormetoprim or sulfadiazine with trimethoprim fit the two-drug tablet. These drugs undergo renal excretion, which fits the urinary effects.",
+   "wrong": [
+    "Toltrazuril and related triazines are oral anticoccidial drugs. They are considered safe with a wide margin of safety, so they do not explain these adverse effects.",
+    "Amprolium is an anticoccidial that inhibits thiamine transport. It is a single drug with a wide safety margin and no adverse effects reported.",
+    "Diamidine derivatives cause kidney damage, which overlaps with the urinary findings. They are used for piroplasms rather than coccidia, and their listed effects do not include low platelets or dry eye.",
+    "Polyether ionophores are anticoccidials used mainly in feed. Their listed adverse effects are cardiotoxicity and skeletal muscle toxicity, not urinary crystals, low platelets, or dry eye."
+   ],
+   "concept": "sulphonamide adverse effect pattern",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antiprotozoal Therapy pp. 5, 9, 10, 11, 12; Antibiotic Decision Making p. 58",
+   "flags": [],
+   "topic": "Sulphonamide adverse effects"
+  },
+  {
+   "id": "S1-W06-10",
+   "exam": "S1",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Mycobacterium tuberculosis is a BSL-3 agent: serious or fatal risk to humans, with treatment available."
+   ],
+   "stem": "A veterinary diagnostic laboratory with facilities at several biosafety levels receives lymph node samples from a dairy cow suspected of infection with Mycobacterium tuberculosis. The agent can cause serious or fatal disease in people, and treatment options exist. At which biosafety level should staff culture these samples?",
+   "options": [
+    "BSL-3",
+    "BSL-2",
+    "BSL-4",
+    "BSL-1",
+    "Open bench"
+   ],
+   "why": "The slides list Mycobacterium tuberculosis as a BSL-3 agent, the level used for exotic or local agents that pose serious or fatal risk to humans and the environment. BSL-3 work is done in a specially designed facility, with all work inside Class II or III biosafety cabinets and restricted access by trained personnel. The note that treatment options may be available for these pathogens separates BSL-3 from BSL-4.",
+   "wrong": [
+    "BSL-2 handles agents of moderate risk such as Salmonella Typhimurium and Ehrlichia canis. M. tuberculosis poses serious or fatal risk, which needs a higher level.",
+    "BSL-4 is the highest level and would contain the agent. It is reserved for agents that are fatal with no treatment or vaccine, such as Ebola virus, and this agent has treatment options.",
+    "BSL-1 is for agents that do not cause disease in healthy humans, such as Bacillus subtilis. A pathogen with serious risk to people cannot be handled at this level.",
+    "Working outside a hood is allowed only at BSL-1. Agents at BSL-2 and above require biosafety cabinets."
+   ],
+   "concept": "biosafety level for Mycobacterium tuberculosis",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Biosecurity, Sterilization and Disinfection pp. 18, 19, 20, 21, 22",
+   "flags": [
+    "Lymph node samples from a cow are an outside framing; the slide lists M. tuberculosis as a BSL-3 agent."
+   ],
+   "topic": "Biosafety levels"
+  },
+  {
+   "id": "S1-W06-11",
+   "exam": "S1",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 2,
+   "steps": [
+    "Many short, undulating hair-like organelles plus a macronucleus and micronucleus define a ciliate."
+   ],
+   "stem": "A grower pig has diarrhea. A fresh fecal wet mount shows large protozoa covered in many short, hair-like organelles that beat in an undulating pattern. Staining reveals two kinds of nuclei, one large and one small. To which protozoal group does this organism belong?",
+   "options": [
+    "Ciliate",
+    "Flagellate",
+    "Rhizopod",
+    "Sporozoan",
+    "Hemoprotozoan"
+   ],
+   "why": "Many short hair-like organelles moving in an undulating pattern are cilia, and two types of nuclei (macronucleus and micronucleus) are a defining feature of ciliates. The slides list Balantidium coli as an example, and ciliates have a direct life cycle that cycles between cyst and trophozoite stages. Their cilia are used for swimming, crawling, feeding, and sensation.",
+   "wrong": [
+    "Flagellates are motile protozoa found in feces, such as Giardia. They move with one or more whip-like flagella and have an elongated, torpedo-shaped form, not many short cilia.",
+    "Rhizopods such as Entamoeba are motile in wet mounts. They move and feed with pseudopodia, which are cytoplasmic extensions, not hair-like organelles.",
+    "Sporozoans such as Eimeria are common intestinal protozoa in livestock. They have no free-living motile stage, so they would not be seen moving on a wet mount.",
+    "Hemoprotozoa are vector-borne protozoa. They develop in the host's blood, not in the intestine, and are transmitted by blood-sucking arthropods."
+   ],
+   "concept": "ciliate identification by locomotion and nuclei",
+   "disc": "Parasitology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Introduction to Protozoa pp. 12, 13, 14, 16, 18, 44",
+   "flags": [
+    "Balantidium in pigs is a standard association not stated on the slides; the decision rests on the cilia and two nuclei."
+   ],
+   "topic": "Protozoal groups by locomotion"
+  },
+  {
+   "id": "S1-W06-12",
+   "exam": "S1",
+   "lec": "W6: Bacteriology Lab Techniques",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "A viscous string in 3% KOH means the cell wall broke down and released DNA, which happens with Gram-negative bacteria."
+   ],
+   "stem": "A technician tests a colony from a blood agar plate by mixing it into a drop of 3% potassium hydroxide on a slide. When the loop is lifted after about a minute, the mixture is thick and pulls up in sticky strings. How should this colony be classified?",
+   "options": [
+    "Gram-negative",
+    "Gram-positive",
+    "Acid-fast",
+    "Dermatophyte",
+    "Yeast"
+   ],
+   "why": "In the KOH test, 3% KOH breaks down the cell wall of Gram-negative bacteria and releases DNA, which is seen as a viscous gel or strings within about a minute. Gram-positive bacteria do not form this gel, with the exception of some Bacillus species. The test is used to distinguish Gram-positive from Gram-negative bacteria grown on agar media such as blood agar.",
+   "wrong": [
+    "Gram-positive is the other result of this test, so it is the natural alternative. Gram-positive bacteria do not form a viscous gel in 3% KOH.",
+    "Acid-fast staining is an important differential stain in diagnostic microbiology. It is used for mycobacteria and is not what the KOH string test detects.",
+    "KOH is also used in mycology, which makes this tempting. Dermatophytes are examined with 10% KOH on hair samples for fungal elements, not with 3% KOH on bacterial colonies.",
+    "Yeasts such as Candida form smooth, creamy colonies that could be mistaken for bacterial colonies. Yeasts are identified by Gram stain as purple budding cells and by culture on Sabouraud agar, not by KOH string formation."
+   ],
+   "concept": "KOH string test interpretation",
+   "disc": "Bacteriology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Bacteriology Lab p. 36; Lab Manual pp. 1, 6; Mycology Lab p. 10; Introduction to Mycology p. 10",
+   "flags": [],
+   "topic": "KOH string test"
+  },
+  {
+   "id": "S1-W06-13",
+   "exam": "S1",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Overexpressed CDR1 and CDR2 (ABC transporters) mean the yeast pumps the azole out: efflux-pump resistance."
+   ],
+   "stem": "A dog with Candida cystitis improves on fluconazole, but the infection returns 6 weeks later despite continued treatment. Culture and susceptibility testing shows the new isolate is azole resistant, and molecular testing finds overexpression of the CDR1 and CDR2 transporter genes. Which resistance mechanism does this finding indicate?",
+   "options": [
+    "Efflux pumps",
+    "Biofilm formation",
+    "Target alteration",
+    "Enzymatic degradation",
+    "Cell wall modification"
+   ],
+   "why": "CDR1 and CDR2 are ABC transporters, and the slides list their overexpression in Candida as an emerging resistance concern. Efflux pumps let fungi expel the drug from their cells, reducing drug efficacy. Culture and susceptibility testing is advised in fungal infections that do not respond, because some fungi show acquired resistance.",
+   "wrong": [
+    "Biofilm formation is a real resistance mechanism, and a protective matrix can limit drug penetration. It is not explained by overexpression of transporter genes.",
+    "Mutations in drug target sites can prevent drug binding, and altered ergosterol synthesis is listed for azoles. The finding here is increased transporter expression, not a changed target.",
+    "Some fungi produce enzymes that break down compounds. Transporter genes move drug out of the cell rather than destroy it.",
+    "Changes in cell wall composition can hinder drug penetration. CDR1 and CDR2 are ABC transporters that expel drug, not cell wall components."
+   ],
+   "concept": "efflux pump antifungal resistance in Candida",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antifungal Therapy pp. 28, 33, 34, 37; Introduction to Mycology p. 11",
+   "flags": [
+    "Candida cystitis in a dog draws on the slide listing of urinary tract infections; the 6-week relapse is a supplied detail."
+   ],
+   "topic": "Antifungal resistance mechanisms"
+  },
+  {
+   "id": "S1-W06-14",
+   "exam": "S1",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Theileria equi is stated to be a piroplasm, and the drug group listed for piroplasms is the diamidine derivatives."
+   ],
+   "stem": "A 6-year-old horse from a tick-infested pasture has fever and lethargy. PCR on blood confirms Theileria equi, a tick-borne piroplasm that develops in the host's blood. The owner asks for an antiprotozoal drug that targets this type of parasite. Which drug is the most appropriate choice?",
+   "options": [
+    "Diminazine diaceturate",
+    "Sulfadiazine-trimethoprim",
+    "Toltrazuril",
+    "Amprolium",
+    "Monensin"
+   ],
+   "why": "The slides classify antiprotozoal drugs by target, and the group listed for piroplasms is the diamidine derivatives, including diminazine diaceturate. Diamidines have a large volume of distribution and a very long elimination half-life. Their adverse effects include liver damage, kidney damage, pulmonary congestion, and oedema, so the horse should be monitored during treatment.",
+   "wrong": [
+    "Potentiated sulphonamides are widely used antiprotozoal drugs. The slides list them against coccidia, not piroplasms.",
+    "Toltrazuril is a triazine derivative with a wide margin of safety. It is listed for coccidia and Sarcocystis neurona, not piroplasms.",
+    "Amprolium is a safe antiprotozoal with no adverse effects reported. It is a thiamine analogue used against coccidia.",
+    "Monensin is a widely used anticoccidial. It is a polyether ionophore that causes cardiotoxicity in horses, so it is both the wrong target and dangerous for this patient."
+   ],
+   "concept": "diamidine therapy for piroplasms",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antiprotozoal Therapy pp. 5, 9, 10, 11, 12, 19; Introduction to Protozoa pp. 43, 44",
+   "flags": [
+    "Imidocarb (also a piroplasm drug) is left out of the options because its class is inconsistent across slides."
+   ],
+   "topic": "Antiprotozoal drugs for piroplasms"
+  },
+  {
+   "id": "S1-W06-15",
+   "exam": "S1",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 1,
+   "steps": [],
+   "stem": "At a lamb necropsy, a flat, segmented, tape-like worm with a scolex is found in the small intestine. Sections show the worm has no digestive tract at all. Which helminth group is this?",
+   "options": [
+    "Cestode",
+    "Trematode",
+    "Nematode",
+    "Acanthocephalan",
+    "Schistosome"
+   ],
+   "why": "Cestodes have no gut and absorb nutrients through their body surface. They are found in the definitive host's intestine and consist of a scolex, neck, and strobila made of proglottids. Trematodes have a blind gut, and nematodes have a complete gut with a mouth and an anus.",
+   "wrong": [
+    "Trematodes are flat worms too. They have an incomplete, blind digestive tract and are not made of proglottids.",
+    "Nematodes are common intestinal parasites. They are cylindrical and have both a mouth and an anus.",
+    "Acanthocephalans are listed as a separate phylum of helminths. The slides describe them only as thorny-headed worms, not as tape-like worms made of proglottids.",
+    "Schistosomes are trematodes with separate sexes. Like other trematodes they have a gut, and they are not tape-like or segmented."
+   ],
+   "concept": "cestode anatomy: no gut",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Introduction to Helminths pp. 6, 7, 39, 41, 42, 43",
+   "flags": [],
+   "topic": "Helminth groups: gut"
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W06-01",
+   "exam": "S2",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Ehrlichia canis is a rickettsial organism, which places it in the tetracycline spectrum.",
+    "For tick-borne disease in companion animals, doxycycline is the preferred, better tolerated tetracycline."
+   ],
+   "stem": "A 5-year-old dog from a tick-infested property has fever, lethargy, and reduced appetite. PCR on blood is positive for Ehrlichia canis, a rickettsial organism handled at biosafety level 2. Kidney values are normal, and the owner can give oral tablets at home. Which antibiotic is the best choice?",
+   "options": [
+    "Doxycycline",
+    "Oxytetracycline",
+    "Amoxicillin",
+    "Gentamicin",
+    "Metronidazole"
+   ],
+   "why": "Ehrlichia canis is a rickettsial organism, and tetracyclines are the class whose spectrum includes Mycoplasma, Chlamydia, and Rickettsia. Within that class, the slides state that doxycycline is preferred in companion animals for tick-borne diseases. Doxycycline is better tolerated than older tetracyclines. Tetracyclines are bacteriostatic protein synthesis inhibitors acting on the 30S subunit.",
+   "wrong": [
+    "Oxytetracycline is in the correct class and covers Rickettsia. Doxycycline is the preferred tetracycline for tick-borne disease in companion animals because it is better tolerated than older tetracyclines.",
+    "Amoxicillin is a common first-line option in companion animals. Penicillins inhibit cell wall synthesis and mainly cover Gram-positive bacteria, and their listed spectrum does not include rickettsial organisms.",
+    "Gentamicin is bactericidal and potent. It targets aerobic Gram-negative bacteria, is ineffective orally, and is nephrotoxic, so it fits neither the organism nor home oral treatment.",
+    "Metronidazole is common for GI infections in companion animals. Its spectrum is anaerobic bacteria and protozoa such as Giardia, not rickettsial organisms."
+   ],
+   "concept": "doxycycline for tick-borne rickettsial disease",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 51, 55, 56, 64, 66; Biosecurity p. 20",
+   "flags": [],
+   "topic": "Doxycycline for tick-borne disease"
+  },
+  {
+   "id": "S2-W06-02",
+   "exam": "S2",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Heat-sensitive serum is sterilized by filtration rather than heat.",
+    "Filtration's listed weakness is that Mycoplasma passes through the filter."
+   ],
+   "stem": "A diagnostic laboratory sterilizes bovine serum for cell culture medium by passing it through a sterile membrane filter, because heat would damage the serum. Cell cultures grown with the new serum look normal at first. Two weeks later, the cultures show contamination that is traced back to the filtered serum. Which organism most likely got through the sterilization step?",
+   "options": [
+    "Mycoplasma",
+    "Bacillus spores",
+    "Fungal spores",
+    "Salmonella",
+    "Leptospira"
+   ],
+   "why": "Serum and injectable solutions are sterilized by filtration because they cannot be heated. The slides note the key limitation of this method: Mycoplasma will pass through the filter. Contamination traced to filtered serum therefore points to Mycoplasma rather than to the organisms a filter holds back. For items that tolerate them, the same slide lists autoclaving and ionizing radiation instead.",
+   "wrong": [
+    "Spores are tempting because they survive boiling and many disinfectants. Spores defeat heat and chemical methods, but the slides single out Mycoplasma, not spores, as passing through filters.",
+    "Fungal spores survive up to 10 months in the environment, so they are a common contaminant. The slides do not list them as passing through filters; Mycoplasma is the organism named.",
+    "Salmonella survives about 8 months in a favorable environment. Its persistence is an environmental issue, and filtration is not described as failing against it.",
+    "Leptospira is a bacterium that survives about 10 days in a favorable environment. It is not the organism the slides name as passing through filters."
+   ],
+   "concept": "filtration sterilization and Mycoplasma",
+   "disc": "One Health and public health",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Biosecurity, Sterilization and Disinfection pp. 29, 35",
+   "flags": [
+    "Cell culture framing is outside the slides; the deciding fact is filtration and Mycoplasma (p. 29)."
+   ],
+   "topic": "Filtration and Mycoplasma"
+  },
+  {
+   "id": "S2-W06-03",
+   "exam": "S2",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "Large thick-walled round structures filled with many small round bodies are spherules containing endospores.",
+    "Spherules with endospores in a dog from a dusty desert region of the southern USA identify Coccidioides, excluding budding or capsulated yeasts."
+   ],
+   "stem": "A 4-year-old dog living in a dusty desert region of the southern USA has cough, fever, and draining skin lesions. A fine-needle aspirate of a lesion shows large, round, thick-walled structures, each packed with many small round bodies. No budding yeast cells or capsules are seen. Which organism is most likely?",
+   "options": [
+    "Coccidioides immitis",
+    "Blastomyces dermatitidis",
+    "Histoplasma capsulatum",
+    "Cryptococcus neoformans",
+    "Aspergillus fumigatus"
+   ],
+   "why": "Large round structures filled with endospores are spherules, the tissue form the slides list for Coccidioides immitis. Coccidioides is a soil or dust-borne dimorphic fungus that occurs mainly in the southern USA and South America, and dogs are commonly affected after inhaling arthrospores. Its clinical signs include respiratory, systemic, cutaneous, and neurologic signs. Serology is the primary diagnostic method, and culture is the gold standard.",
+   "wrong": [
+    "Blastomyces is a dimorphic fungus that commonly causes cough and skin lesions in dogs. In tissue it appears as broad-based budding yeast, which was not seen.",
+    "Histoplasma causes respiratory and systemic disease in dogs. It appears as small intracellular yeasts in macrophages, not spherules, and its source is soil enriched with bat or bird droppings.",
+    "Cryptococcus is an inhaled fungus that causes systemic disease. It is an encapsulated yeast, and no capsules or yeast cells were seen.",
+    "Aspergillus causes respiratory disease after inhalation of spores, including nasal aspergillosis in dogs. It is a mold with septate hyphae, not a fungus that forms spherules."
+   ],
+   "concept": "coccidioidomycosis identification from spherules",
+   "disc": "Mycology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Introduction to Mycology pp. 22, 37, 40, 41, 42, 43, 44",
+   "flags": [
+    "Concept reuse with a different construct: F-W06-03 interprets dimorphic fungal microscopy for Histoplasma; this item diagnoses the organism from described spherules."
+   ],
+   "topic": "Coccidioidomycosis"
+  },
+  {
+   "id": "S2-W06-04",
+   "exam": "S2",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "An immunocompromised dog failing a fungistatic azole needs fungicidal therapy.",
+    "Amphotericin B is the fungicidal drug for severe disseminated mycoses, and normal kidney values allow its nephrotoxic risk."
+   ],
+   "stem": "A 7-year-old dog on long-term immunosuppressive therapy for an immune-mediated disease is diagnosed with disseminated histoplasmosis involving the lungs, liver, and spleen. After 3 weeks of oral itraconazole the dog is worse and is hospitalized with IV access. Kidney values are within reference intervals. Which drug is the best choice now?",
+   "options": [
+    "Amphotericin B",
+    "Fluconazole",
+    "Ketoconazole",
+    "Terbinafine",
+    "Higher-dose itraconazole"
+   ],
+   "why": "Immunocompromised patients often require fungicidal therapy, and the azoles are fungistatic in most cases, which helps explain the failure on itraconazole. Amphotericin B is the fungicidal drug on the slides: it binds ergosterol, forms pores, and causes fungal cell death. It is used for severe systemic and disseminated infections and is given IV. Because it is nephrotoxic in a dose-dependent way, the normal kidney values matter and kidney function must be monitored.",
+   "wrong": [
+    "Fluconazole is generally safer than other azoles. It is still fungistatic in most cases, and its listed strength is CNS penetration for cryptococcosis.",
+    "Ketoconazole is broad spectrum and covers many systemic fungi. It is a fungistatic azole with the most severe adverse effects, so it adds no killing power.",
+    "Terbinafine is often well tolerated and has some systemic uses. Its main listed use is dermatophytosis, and it is not the slides' fungicidal choice for disseminated infections.",
+    "Itraconazole is first-line for histoplasmosis in many cases. This immunocompromised dog failed on it, it remains a fungistatic azole, and long-term use can damage the liver."
+   ],
+   "concept": "fungicidal therapy in an immunocompromised patient",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Antifungal Therapy pp. 6, 23, 24, 26, 28, 29, 30",
+   "flags": [
+    "The immune-mediated disease and its drugs are unnamed outside details."
+   ],
+   "topic": "Fungicidal versus fungistatic therapy"
+  },
+  {
+   "id": "S2-W06-05",
+   "exam": "S2",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Ketoconazole inhibits host CYP450 and P-glycoprotein, so a hepatically metabolized drug accumulates."
+   ],
+   "stem": "A dog receiving a hepatically metabolized drug for a chronic condition is started on oral ketoconazole for a fungal infection. Within 2 weeks the dog shows signs of overdose of the first drug, although its dose was not changed. Which property of ketoconazole best explains this interaction?",
+   "options": [
+    "Cytochrome P450 inhibition",
+    "Ergosterol binding",
+    "Squalene epoxidase inhibition",
+    "Beta-glucan synthesis inhibition",
+    "Enterohepatic recirculation"
+   ],
+   "why": "Azoles inhibit ergosterol synthesis through cytochrome P450 inhibition, and the slides note that they also inhibit CYP450 and P-glycoprotein efflux pumps, which delays the metabolism of other drugs. A hepatically metabolized drug therefore accumulates even at an unchanged dose. Drug-drug interactions are listed as a key factor when choosing antifungal agents.",
+   "wrong": [
+    "Ergosterol binding is a real antifungal mechanism. It belongs to polyenes such as amphotericin B and does not affect how the host metabolizes other drugs.",
+    "Terbinafine inhibits squalene epoxidase, and the slides note it also inhibits cytochrome P450. Ketoconazole is an azole, and squalene epoxidase is not its target.",
+    "Beta-glucan synthesis inhibition targets the fungal cell wall. It is the mechanism of echinocandins, not azoles, and it does not change host drug metabolism.",
+    "Enterohepatic recirculation is a pharmacokinetic feature on the slides. It is described for griseofulvin, not ketoconazole, and does not raise levels of another drug."
+   ],
+   "concept": "azole CYP450 drug interactions",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Antifungal Therapy pp. 9, 13, 14, 26, 27, 28, 29",
+   "flags": [
+    "The first drug and its overdose signs are left unnamed."
+   ],
+   "topic": "Azole drug interactions"
+  },
+  {
+   "id": "S2-W06-06",
+   "exam": "S2",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "Larvae ingested in autumn that cause disease after months of housing, with no new intake, are overwintering hypobiotic larvae.",
+    "Encysted larvae in abomasal glands with late winter disease identify Type 2 ostertagiosis, and no fluke eggs or cough exclude neighbors."
+   ],
+   "stem": "Yearling heifers grazed a wet pasture through autumn and were then housed on clean bedding with no grazing all winter. In late winter, several develop diarrhea and weight loss. Fecal tests find no fluke eggs, and none of the heifers coughs. Necropsy of one heifer shows many encysted larvae in the gastric glands of the abomasal wall. Which condition is most likely?",
+   "options": [
+    "Type 2 ostertagiosis",
+    "Type 1 ostertagiosis",
+    "Fasciolosis",
+    "Dictyocaulus infection",
+    "Coccidiosis"
+   ],
+   "why": "Larvae of Ostertagia ostertagi ingested in autumn overwinter in the gastric glands of the abomasum and resume development in spring, which the slides describe as seasonal arrested development. Type 2 disease occurs in late winter or spring and involves encysted larvae in the stomach wall. Disease after months of housing with no new larval intake fits these reactivated larvae. The absence of fluke eggs and cough argues against fasciolosis and lungworm.",
+   "wrong": [
+    "Type 1 ostertagiosis involves the same parasite, so it is the closest neighbor. These heifers had no grazing for months, and the slides tie late winter or spring disease from encysted larvae to Type 2.",
+    "Wet pasture suggests snails and liver fluke. Fasciola moves to the liver and leaves via the bile ducts, not the abomasal wall, and no fluke eggs were found.",
+    "Dictyocaulus lungworm larvae migrate through the body to their predilection site in the respiratory tract. These heifers have no cough, and the lesions are in the abomasum.",
+    "Coccidia such as Eimeria have a direct life cycle completed in a single host. They are protozoa that form oocysts, not nematode larvae encysted in abomasal glands."
+   ],
+   "concept": "Type 2 ostertagiosis from seasonal hypobiosis",
+   "disc": "Parasitology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Introduction to Helminths p. 26; Anthelmintic Therapy pp. 8, 9; Introduction to Protozoa p. 28",
+   "flags": [
+    "The slides contrast Type 1 and Type 2 but describe only Type 2 timing; Type 1 is excluded by the stem's housing history."
+   ],
+   "topic": "Type 2 ostertagiosis"
+  },
+  {
+   "id": "S2-W06-07",
+   "exam": "S2",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Gastrointestinal nematode eggs without fluke eggs call for a nematode drug, not a flukicide or cestocide.",
+    "Milk entering the food chain makes residues decisive, and eprinomectin has limited distribution into milk."
+   ],
+   "stem": "A dairy herd of lactating cows has reduced milk yield, and fecal egg counts show a heavy gastrointestinal nematode burden with no fluke eggs. Milk from every cow is shipped daily for human consumption, and the farmer wants to avoid discarding milk. Which drug is the best choice?",
+   "options": [
+    "Eprinomectin",
+    "Doramectin",
+    "Nitroxynil",
+    "Closantel",
+    "Praziquantel"
+   ],
+   "why": "Heavy gastrointestinal nematode counts with no fluke eggs call for a nematode drug, and milk entering the food chain makes residues the deciding issue. Among the macrocyclic lactones, which are broad spectrum against mature and immature nematodes, eprinomectin has limited distribution into milk and is eliminated with bile and faeces. Withdrawal periods exist so that residues fall below the Maximum Residue Limit before milk is used, so a drug that stays out of milk fits a milking herd.",
+   "wrong": [
+    "Doramectin is tempting because it is a macrocyclic lactone with broad activity against mature and immature nematodes. The slides describe limited distribution into milk only for eprinomectin, so doramectin has no listed advantage for a herd whose milk is shipped daily.",
+    "Nitroxynil is effective against abomasal nematodes as well as flukes. It is not approved for dairy cattle.",
+    "Closantel is effective against some nematodes as well as flukes. It is mainly a flukicide, is extensively bound to plasma proteins, and has no listed advantage for milk residues.",
+    "Praziquantel is a very safe drug with a high therapeutic index. It treats tapeworms, not gastrointestinal nematodes."
+   ],
+   "concept": "anthelmintic choice for lactating dairy cattle",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Anthelmintic Therapy pp. 26, 27, 30; Antibiotic Decision Making p. 27",
+   "flags": [
+    "Reduced milk yield is an added clinical detail. Moxidectin replaced as a distractor because some moxidectin products carry no milk withdrawal in practice."
+   ],
+   "topic": "Eprinomectin in dairy cattle"
+  },
+  {
+   "id": "S2-W06-08",
+   "exam": "S2",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Motile, torpedo-shaped organisms with flagella are flagellates such as Giardia, so drugs for amoebae and flagellates apply.",
+    "Food-producing calves exclude nitroimidazoles, and fenbendazole is much safer than albendazole."
+   ],
+   "stem": "Several 3-week-old dairy heifer calves have pasty diarrhea. A fresh fecal wet mount shows motile, torpedo-shaped protozoa that swim with whip-like appendages, and a fecal antigen test confirms Giardia. The calves are being raised for the milking herd. Which drug is the most appropriate choice?",
+   "options": [
+    "Fenbendazole",
+    "Metronidazole",
+    "Ronidazole",
+    "Albendazole",
+    "Amprolium"
+   ],
+   "why": "Motile, torpedo-shaped organisms with flagella are flagellates, and Giardia is a flagellate with a direct life cycle. The slides list nitroimidazoles, nitrofurans, paromomycin, benzimidazoles, tetracyclines, and lincosamides for amoebae and flagellates. Nitroimidazoles must not be used in livestock, and among the benzimidazoles albendazole causes myelosuppression and is teratogenic, while fenbendazole is much safer. Fenbendazole therefore fits a food-producing calf.",
+   "wrong": [
+    "Metronidazole is active against Giardia and is common for GI infections in companion animals. Nitroimidazoles are not permitted in food animals in many countries and are carcinogenic, teratogenic, and mutagenic.",
+    "Ronidazole is a nitroimidazole with activity against flagellates. Like metronidazole, it should not be used in livestock.",
+    "Albendazole is a benzimidazole active against amoebae and flagellates. It can cause myelosuppression and is teratogenic, while fenbendazole is much safer.",
+    "Amprolium is a safe antiprotozoal used in livestock. It is a thiamine analogue used against coccidia, not flagellates."
+   ],
+   "concept": "antiprotozoal choice for Giardia in a food animal",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Antiprotozoal Therapy pp. 5, 6, 7, 10; Introduction to Protozoa pp. 16, 35; Antibiotic Decision Making pp. 67, 68",
+   "flags": [
+    "Giardia in calves and the fecal antigen test are outside framing; drug list and safety facts are on the slides."
+   ],
+   "topic": "Antiprotozoals for flagellates in calves"
+  },
+  {
+   "id": "S2-W06-09",
+   "exam": "S2",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "A positive rapid immunoassay with a negative flotation may be a false positive, because false positives are a listed disadvantage of immunodiagnostic tests, so a highly specific confirmation is needed.",
+    "Deciding whether two isolates match requires identification below genus level, and PCR identifies parasites to species or strain level."
+   ],
+   "stem": "Alpaca crias on a farm that hosts school visits have diarrhea. A rapid enzyme immunoassay on feces is positive for a zoonotic protozoan, but a fecal flotation is negative. Two children who visited last week are also ill. Public health officials want to confirm the crias' result and know whether the crias' and children's parasites match. Which test should be performed next?",
+   "options": [
+    "PCR",
+    "Repeat rapid EIA",
+    "Direct wet mount",
+    "Blood smear",
+    "Centrifugal flotation"
+   ],
+   "why": "Immunodiagnostic tests are inexpensive, fast, and user-friendly, but the slides list false positives as a disadvantage, so a positive rapid test with a negative flotation needs confirmation. PCR has high sensitivity and specificity and can identify parasites at the genus, species, or strain level, which is what source tracing requires. Its disadvantages are cost, complexity, risk of cross contamination, and the need for laboratory proficiency.",
+   "wrong": [
+    "Repeating a fast, inexpensive test is tempting. It carries the same false positive risk and cannot identify species or strain.",
+    "A wet mount is quick and shows motile stages. It has low sensitivity and only shows presence or absence, not species or strain.",
+    "Blood smears are a listed diagnostic method for protozoa. They suit parasites that develop in blood, not an intestinal protozoan in diarrheic feces.",
+    "Centrifugal concentration is more sensitive than direct microscopy for resistant stages, and a flotation was already negative. It also needs an experienced examiner and does not identify strain level."
+   ],
+   "concept": "PCR confirmation of a zoonotic protozoan",
+   "disc": "Parasitology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Introduction to Protozoa pp. 7, 46, 49, 52, 53, 54, 55",
+   "flags": [
+    "Camelid setting and school visits are outside framing."
+   ],
+   "topic": "Protozoal diagnostic test selection"
+  },
+  {
+   "id": "S2-W06-10",
+   "exam": "S2",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Oval budding yeast with pseudohyphae and creamy white colonies in a turkey crop identify Candida (crop mycosis).",
+    "Nystatin is the narrow-spectrum polyene listed for Candida albicans infections in turkeys."
+   ],
+   "stem": "Several 3-week-old turkey poults are weak and eating poorly. At necropsy, the crop lining is thickened with white plaques. A Gram-stained crop scraping shows purple, oval budding yeast cells along with chains of elongated cells that resemble hyphae. Culture on Sabouraud agar grows smooth, creamy white colonies. Which antifungal is the best choice for the flock?",
+   "options": [
+    "Nystatin",
+    "Griseofulvin",
+    "Terbinafine",
+    "Clotrimazole",
+    "Amphotericin B"
+   ],
+   "why": "Oval budding yeast with pseudohyphae and smooth, creamy white colonies on Sabouraud agar identify Candida, and crop mycosis (thrush) is the most common Candida disease in poultry, especially chicks and turkeys. Nystatin is a narrow-spectrum polyene for Candida and Malassezia infections only, and the slides list it for Candida albicans infections in turkeys. Nystatin has limited adverse effects and is given topically or orally for the GI tract rather than IV.",
+   "wrong": [
+    "Griseofulvin is a narrow-spectrum oral antifungal. It is used for ringworm only and distributes mainly to skin, hair, and nails.",
+    "Terbinafine is often well tolerated. Its listed indications are dermatophytosis and Malassezia dermatitis in dogs and cats, not Candida in poultry.",
+    "Clotrimazole is an azole with antifungal activity. It is for topical use only, listed for dermatophytes, filamentous fungi, nasal aspergillosis, and otitis externa.",
+    "Amphotericin B is a polyene like nystatin and binds ergosterol. It is toxic, given IV, and kept as a last choice for severe systemic infections, not crop infection in a flock."
+   ],
+   "concept": "nystatin for crop candidiasis in turkeys",
+   "disc": "Pharmacology",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Introduction to Mycology pp. 10, 11, 12, 15; Antifungal Therapy pp. 15, 21, 23, 24, 28",
+   "flags": [],
+   "topic": "Candida crop mycosis in turkeys"
+  },
+  {
+   "id": "S2-W06-11",
+   "exam": "S2",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Levamisole's cholinergic effects produce salivation, tremors, ataxia, urination, defecation, and collapse, and horses are more susceptible than cattle."
+   ],
+   "stem": "A 10-year-old horse is dewormed with levamisole from the farm's cattle supply. Within an hour it is salivating, with muscle tremors, ataxia, frequent urination and defecation, and then it collapses. The cattle dosed the same day show no problems. Which property of this drug explains the horse's reaction?",
+   "options": [
+    "Cholinergic effects",
+    "Tubulin binding",
+    "Glycolysis disruption",
+    "Oxidative phosphorylation uncoupling",
+    "Immune restoration"
+   ],
+   "why": "Levamisole is an imidazothiazole with cholinergic effects, and the slides list salivation, muscle tremors, ataxia, urination, defecation, and collapse as its adverse effects. Cattle are more tolerant and horses are more susceptible, which matches what happened on this farm. Levamisole also modulates and restores immune function, but that is not the cause of these signs.",
+   "wrong": [
+    "Interaction with tubulin is a major nematode drug target. It is the mechanism of benzimidazoles, which are very well tolerated by all domestic animals.",
+    "Disruption of glycolysis is a target in trematodes. It is the mechanism of clorsulon, a safe drug with a high therapeutic index.",
+    "Uncoupling of oxidative phosphorylation causes hyperthermia and hyperpnoea with nitroxynil. That is a flukicide mechanism, and the signs differ from these cholinergic signs.",
+    "Levamisole does modulate and restore immune function, which makes this tempting. That effect does not produce salivation, tremors, urination, and defecation."
+   ],
+   "concept": "levamisole cholinergic toxicity in horses",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Anthelmintic Therapy pp. 5, 6, 17, 18, 24, 28",
+   "flags": [],
+   "topic": "Levamisole toxicity"
+  },
+  {
+   "id": "S2-W06-12",
+   "exam": "S2",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "steps": [
+    "Mycobacteria need a disinfectant listed as tuberculocidal: peracetic acid or chlorine dioxide."
+   ],
+   "stem": "A dairy barn is being decontaminated after cattle were confirmed with Mycobacterium bovis, which can survive about 6 months in a favorable environment. Stalls have already been cleaned of manure and bedding. The team needs a disinfectant that is tuberculocidal for the stall surfaces. Which product should be applied?",
+   "options": [
+    "Peracetic acid",
+    "Household soap",
+    "Chlorhexidine",
+    "Plain hot water",
+    "Quaternary ammonium"
+   ],
+   "why": "The slides state that peracetic acid and chlorine dioxide are tuberculocidal. Mycobacterium bovis can survive about 6 months in a favorable environment, so effective disinfection of the barn matters. Cleaning first was correct, because organic matter inactivates many chemicals, and a minimum of 30 minutes contact time is required.",
+   "wrong": [
+    "Household soap is a detergent used in cleaning, which already happened here. Detergents are listed for pathogen inactivation, but the slides name only peracetic acid and chlorine dioxide as tuberculocidal.",
+    "Chlorhexidine is a widely used detergent-type antiseptic. It is not listed as tuberculocidal.",
+    "Hot water helps rinse surfaces after cleaning. It is not a chemical disinfectant and is not listed as tuberculocidal.",
+    "Quaternary ammonium compounds are listed among detergents for pathogen inactivation. The slides name only peracetic acid and chlorine dioxide as tuberculocidal."
+   ],
+   "concept": "tuberculocidal disinfectant choice",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Biosecurity, Sterilization and Disinfection pp. 27, 31, 32, 34, 35, 36, 41",
+   "flags": [
+    "70% alcohol and phenolic distractors removed because both are tuberculocidal in practice although not listed as such on the slides."
+   ],
+   "topic": "Tuberculocidal disinfectants"
+  },
+  {
+   "id": "S2-W06-13",
+   "exam": "S2",
+   "lec": "W6: Mycology Lab",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Hair mounts for dermatophytes need 10% KOH; 3% KOH is only for the bacterial Gram differentiation test."
+   ],
+   "stem": "A student is preparing a wet mount of hairs plucked from the edge of a scaly, hairless patch on a kitten to look for dermatophyte arthrospores. She reaches for the potassium hydroxide bottle used earlier that day for the bacterial string test. Which reagent should she use for the hair mount?",
+   "options": [
+    "10% KOH",
+    "3% KOH",
+    "Crystal violet",
+    "Lactophenol cotton blue",
+    "Safranin"
+   ],
+   "why": "The mycology lab specifies 10% KOH for hair mounts and warns not to use 3% KOH, which is the concentration for differentiating Gram-positive from Gram-negative bacteria. The 10% KOH dissolves keratin and reveals fungal hyphae and arthrospores. The slide is left 10 to 20 minutes for the KOH to react with the hair shaft and is examined at 40x without oil.",
+   "wrong": [
+    "3% KOH is the same chemical and is already on the bench. It is the concentration for the bacterial KOH string test, and the lab says not to use it for hair mounts.",
+    "Crystal violet is the primary stain in the Gram stain. Gram stain is used for yeasts and bacteria, not for clearing hair to see dermatophyte elements.",
+    "Lactophenol cotton blue stains fungal chitin blue and is used in mycology. It is applied to material from a fungal colony grown in culture, not to raw hair samples.",
+    "Safranin is the Gram stain counterstain. It does not dissolve keratin to reveal fungal elements in hair."
+   ],
+   "concept": "KOH concentration for dermatophyte hair mounts",
+   "disc": "Mycology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Mycology Lab pp. 9, 10, 12, 14; Introduction to Mycology p. 30; Bacteriology Lab p. 11",
+   "flags": [],
+   "topic": "KOH hair mount"
+  },
+  {
+   "id": "S2-W06-14",
+   "exam": "S2",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "steps": [
+    "Her main exposure is rare meat, and ingestion of the infective stage in undercooked meat is a listed Toxoplasma route."
+   ],
+   "stem": "A pregnant veterinary technician asks how to lower her risk of toxoplasmosis. She often eats rare lamb, and she does not own a cat. She has heard that Toxoplasma gondii can pass to the fetus. Which measure most directly addresses her main exposure route?",
+   "options": [
+    "Thorough cooking of meat",
+    "Screening of blood donors",
+    "Tick repellent use",
+    "Cat litter box hygiene",
+    "Water filtration"
+   ],
+   "why": "The slides list Toxoplasma gondii transmission as fecal-oral, vertical (transplacental), and ingestion of the infective stage in meat or on unwashed fruit and vegetables. Her main exposure is rare meat, and ingestion of raw or undercooked meat containing the infective stage is a listed mode of transmission. Cooking meat thoroughly removes that route, which also lowers the chance of transplacental infection of the fetus.",
+   "wrong": [
+    "Blood transfusion is a listed route for protozoal transmission. It is not her exposure, and the slides list meat, fecal-oral, and transplacental routes for Toxoplasma.",
+    "Vector-borne transmission applies to protozoa such as Babesia and Leishmania. Toxoplasma is not listed as vector-borne.",
+    "Fecal-oral spread is a listed Toxoplasma route, so this is reasonable general advice. She has no cat, so it does not address her main exposure.",
+    "Contaminated water is a fecal-oral route for zoonotic protozoa such as Giardia and Cryptosporidium. Her identified risk is rare meat."
+   ],
+   "concept": "Toxoplasma zoonotic prevention by meat route",
+   "disc": "One Health and public health",
+   "species": "Human",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Introduction to Protozoa pp. 7, 23, 24, 25, 46",
+   "flags": [],
+   "topic": "Toxoplasma prevention"
+  },
+  {
+   "id": "S2-W06-15",
+   "exam": "S2",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [],
+   "stem": "A dog with bacterial otitis externa is prescribed ear drops containing polymyxin B. By which mechanism does this drug act against bacteria?",
+   "options": [
+    "Cell membrane disruption",
+    "Cell wall synthesis inhibition",
+    "Protein synthesis inhibition",
+    "DNA gyrase inhibition",
+    "Folate synthesis inhibition"
+   ],
+   "why": "Polymyxins are the slides' example of cell membrane disruptors: they disrupt the structural integrity of the bacterial cell membrane and are bactericidal. The slides group antibiotics into five mechanisms, and polymyxins are the only class listed under membrane disruption. Their listed adverse effects are nephrotoxicity, neurotoxicity, and neuromuscular blocking effects.",
+   "wrong": [
+    "Cell wall synthesis inhibition is tempting because it is also a bactericidal mechanism aimed at the bacterial envelope. It belongs to the beta-lactams such as penicillins, cephalosporins, and carbapenems, which block peptidoglycan synthesis, not to polymyxins.",
+    "Protein synthesis inhibition is a common antibiotic mechanism, binding the 30S or 50S ribosomal subunit. It is the mechanism of tetracyclines, macrolides, aminoglycosides, lincosamides, and amphenicols, not polymyxins.",
+    "DNA gyrase inhibition is tempting because it is a bactericidal mechanism of broad-spectrum drugs. Inhibiting DNA gyrase and topoisomerase IV is the fluoroquinolone mechanism, not the polymyxin one.",
+    "Folate synthesis inhibition is one of the five listed mechanisms. It is the antimetabolite mechanism of sulfonamides and trimethoprim, which are mostly bacteriostatic."
+   ],
+   "concept": "polymyxin mechanism of action",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Antibiotic Decision Making pp. 4, 15 to 20, 30",
+   "flags": [
+    "Otitis externa and ear drop formulation are outside, non-deciding framing."
+   ],
+   "topic": "Polymyxin mechanism of action"
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Bacteriostatic",
+   "def": "A drug that inhibits bacterial growth and multiplication, such as tetracyclines and macrolides."
+  },
+  {
+   "term": "Bactericidal",
+   "def": "A drug that kills bacteria directly, such as penicillins, cephalosporins, aminoglycosides, and fluoroquinolones."
+  },
+  {
+   "term": "Narrow-spectrum antibiotic",
+   "def": "An antibiotic that acts against a specific, limited group of bacteria, used when the causative agent is known or strongly suspected."
+  },
+  {
+   "term": "Metaphylactic use",
+   "def": "Treatment of a group of animals when some are clinically affected and others are at high risk of the same infection."
+  },
+  {
+   "term": "Withdrawal period",
+   "def": "The time required after the last antibiotic dose before animal products can be safely used for consumption."
+  },
+  {
+   "term": "Antimicrobial stewardship",
+   "def": "A systematic approach to optimizing antimicrobial use for the best clinical outcomes while minimizing antimicrobial resistance."
+  },
+  {
+   "term": "Bio-exclusion",
+   "def": "Strategies aimed at preventing the introduction of infectious agents into a population or facility."
+  },
+  {
+   "term": "Biocontainment",
+   "def": "Measures designed to limit the spread of infectious agents within and beyond an affected population, particularly during an outbreak."
+  },
+  {
+   "term": "Sterilization",
+   "def": "Complete destruction of all microbes, including spores."
+  },
+  {
+   "term": "Disinfection",
+   "def": "Killing of pathogens on inanimate objects."
+  },
+  {
+   "term": "Dimorphic fungus",
+   "def": "A fungus that grows as a mold in the environment and as a yeast in animal tissue."
+  },
+  {
+   "term": "Mycotoxicosis",
+   "def": "Disease caused by ingesting feed contaminated with toxic fungal metabolites; it occurs without fungal invasion and is non-contagious."
+  },
+  {
+   "term": "Fungicidal",
+   "def": "Kills fungi (for example, amphotericin B), in contrast to fungistatic drugs that only inhibit growth (for example, azoles)."
+  },
+  {
+   "term": "Prepatent period",
+   "def": "The time in the definitive host from infection to the presence of reproducing adults; it determines treatment intervals."
+  },
+  {
+   "term": "Metacercaria",
+   "def": "The trematode stage that is the only stage infective to the definitive host, acquired by ingestion."
+  },
+  {
+   "term": "Syngamy",
+   "def": "Complete fusion of genetic material from two gametes to form a zygote that encysts to form an oocyst."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W6: Lesson 30 Antibiotic Decision Making",
+    "questions": [
+     {
+      "q": "Why would you choose a narrow-spectrum drug over a broad-spectrum drug once culture and susceptibility results are available?",
+      "hint": "Look at the slide 'Broad-Spectrum Does Not Mean Better' and the rational use list.",
+      "strong": "A strong answer includes: once culture and susceptibility identify the pathogen, targeted therapy with a narrow-spectrum drug (for example, penicillin G for Gram-positive bacteria) covers the cause; unnecessary broad-spectrum therapy increases selection pressure, disrupts the microbiota, increases adverse effects, and promotes resistance; rational use lists 'prefer narrow-spectrum drugs' and 'use susceptibility testing when available'.",
+      "push": "According to the slides, when is broad-spectrum empirical therapy still justified?"
+     },
+     {
+      "q": "Why are some antibiotics bacteriostatic and others bactericidal, and how does the mechanism of action relate to this?",
+      "hint": "Go through the five mechanism slides and note the cidal or static label on each.",
+      "strong": "A strong answer includes: cell wall synthesis inhibitors (penicillins, cephalosporins, carbapenems) are bactericidal because blocking peptidoglycan causes cell lysis; protein synthesis inhibitors are mixed, with tetracyclines and macrolides bacteriostatic and aminoglycosides bactericidal (they cause misreading of mRNA); DNA/RNA synthesis inhibitors such as fluoroquinolones are mostly bactericidal; membrane disruptors (polymyxins) are bactericidal; antimetabolites (sulfonamides, trimethoprim) are mostly bacteriostatic, though potentiated sulfonamides are bactericidal.",
+      "push": "Aminoglycosides and tetracyclines both act on the 30S subunit. What feature on the slides explains why only aminoglycosides are bactericidal?"
+     },
+     {
+      "q": "Why does the same drug class (for example, the amphenicols) have different rules for food animals and companion animals?",
+      "hint": "Compare the food animal and companion animal rows for chloramphenicol and florfenicol.",
+      "strong": "A strong answer includes: chloramphenicol is prohibited in food animals because of a human safety risk (aplastic anemia), while florfenicol is preferred and widely used for BRD; in companion animals chloramphenicol is used for resistant infections; food animal rules exist because residues in meat, milk, and eggs can enter the human food chain, and withdrawal periods keep residues below the Maximum Residue Limit, protect sensitive consumers from drug allergies, and prevent low-dose exposure that drives resistance.",
+      "push": "Which other drug classes on the slides are restricted, banned, or not approved for routine use in food animals, and why?"
+     },
+     {
+      "q": "A horse needs an antibiotic. Which drug classes would you avoid, and why?",
+      "hint": "Search the adverse effect slides and the class slides for the word 'horses'.",
+      "strong": "A strong answer includes: lincosamides are contraindicated in horses and rabbits because of potentially fatal enterocolitis; some macrolides can cause severe, potentially fatal diarrhea or colitis in adult horses; antibiotic dysbiosis can cause fatal enterocolitis in horses, rabbits, and guinea pigs; pleuromutilins cause GI disturbances in horses.",
+      "push": "Once culture results identify a susceptible Gram-positive organism in a horse, how would you choose a drug that limits this risk?"
+     },
+     {
+      "q": "How does using antibiotics in animals contribute to antimicrobial resistance that can affect people?",
+      "hint": "Use the 'What is AMR?' slide together with the residue and stewardship slides.",
+      "strong": "A strong answer includes: antimicrobial exposure selects for resistant microbes that survive treatment; resistant bacteria multiply and can transfer resistance genes; residues in animal products give low-dose exposure that drives resistance; variation in use and regulation spreads AMR globally; stewardship (prevent infections, optimize and monitor use, monitor AMR, review and de-escalate, educate, implement programs) protects animal, human, and environmental health as part of One Health.",
+      "push": "Why is all antibiotic resistance antimicrobial resistance, but not all antimicrobial resistance antibiotic resistance?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+    "questions": [
+     {
+      "q": "Why does a disinfectant fail when it is applied to a surface still covered in manure or blood?",
+      "hint": "Read the 'General Rule for Disinfection' slide and the factors that affect inactivation.",
+      "strong": "A strong answer includes: organic matter inactivates many chemicals, so the rule is clean then disinfect; other factors are the type of pathogen (spores versus viruses), contact time (minimum 30 minutes), concentration (undiluted is not always best; 70% alcohol is better than 100%), and temperature; solutions should be prepared fresh because they deteriorate in storage.",
+      "push": "Which disinfectant group on the slides still acts in organic matter, and does it kill spores?"
+     },
+     {
+      "q": "Why do laboratories use four biosafety levels instead of one set of rules?",
+      "hint": "Compare the risk statement, facility features, and example agents on each BSL slide.",
+      "strong": "A strong answer includes: containment is matched to the risk of the agent; BSL-1 agents do not cause disease in healthy humans and work may be done outside a hood; BSL-2 agents are moderate risk (restricted access, biohazard signs, autoclave, Class II BSC); BSL-3 agents pose serious or fatal risk but treatment may exist (specially designed facility, Class II or III BSC, e.g., Bacillus anthracis, Mycobacterium tuberculosis); BSL-4 agents are fatal with no treatment or vaccine (isolated sealed facility, Class III BSC, double-door autoclave, positive-pressure suits, e.g., Ebola virus, Hantavirus).",
+      "push": "At which level would you place Salmonella Typhimurium or Ehrlichia canis, and what features would that laboratory need?"
+     },
+     {
+      "q": "What is the difference between bio-exclusion and biocontainment on a livestock farm?",
+      "hint": "One strategy keeps pathogens out; the other keeps them from spreading.",
+      "strong": "A strong answer includes: bio-exclusion prevents introduction of infectious agents, through control of entry points (seaports and airports; vehicles, personnel, animals including new introductions and wildlife, and fomites) and dedicated or disposable clothing with strict hygiene; biocontainment limits spread within and beyond an affected population during an outbreak, through movement restrictions, quarantine with veterinary oversight, suspension of markets and shows, and enhanced infection control.",
+      "push": "Which core stewardship action on the antibiotic slides depends directly on good biosecurity?"
+     },
+     {
+      "q": "Why is autoclaving considered the gold standard for sterilization?",
+      "hint": "Compare autoclaving with boiling and dry heat on the sterilization slides.",
+      "strong": "A strong answer includes: the autoclave uses pressurized steam (moist heat) that destroys all microorganisms, including bacterial spores; steam penetrates materials and denatures proteins, causing irreversible damage; boiling is moist heat but spores survive; the standard setting is 121 C at 15 psi for 15 to 30 minutes, with 134 C for faster cycles (settings differ slightly between slides).",
+      "push": "Which sterilization method on the slides would you choose for plastic petri dishes or catheters, and why?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Introduction to Mycology",
+    "questions": [
+     {
+      "q": "Why do antibacterial drugs fail against fungi?",
+      "hint": "List what fungal cells have that bacteria do not.",
+      "strong": "A strong answer includes: fungi are eukaryotic organisms with chitin as the primary cell wall component and ergosterol in the membrane, so the bacterial targets of antibacterial drugs are absent; the slides list fungi as resistant to antibacterial drugs; prolonged antibacterial therapy is a predisposing factor for mycoses, for example intestinal candidiasis after normal gut flora is disrupted.",
+      "push": "Why can antibacterial therapy actually make a fungal problem worse?"
+     },
+     {
+      "q": "How would you tell Candida from Malassezia on a stained smear?",
+      "hint": "Compare the cell shapes on the Gram stain and lab photos.",
+      "strong": "A strong answer includes: both stain purple on Gram stain and reproduce by budding; Candida cells are oval or round budding yeast and may form pseudohyphae (chains of buds that stay attached); Malassezia pachydermatis is a lipophilic, peanut- or footprint-shaped budding yeast; samples for Malassezia include tape impressions, impression smears, ear swabs, and skin scrapings.",
+      "push": "Which clinical signs of otitis externa or chronic dermatitis would make you sample a dog for Malassezia?"
+     },
+     {
+      "q": "Why do you sample from the active edge of a ringworm lesion, and what would you do if the KOH mount is negative?",
+      "hint": "Where is fungal activity highest, and what does the lab say about a negative KOH or Wood's lamp?",
+      "strong": "A strong answer includes: the active edge of a lesion has the highest fungal activity, so hairs are plucked (not cut) from the edge; absence of fungal elements on Wood's lamp and 10% KOH does not rule out infection; final confirmation is culture on Sabouraud agar (about 14 to 21 days), with identification by colony appearance and lactophenol cotton blue stain.",
+      "push": "Why does the lab seal dermatophyte culture plates with permeable tape?"
+     },
+     {
+      "q": "Why is a dimorphic fungus a yeast in the animal but a mold in the environment, and how does that explain the route of infection?",
+      "hint": "Look at the 'Dimorphic fungi' slide: animal body versus environment.",
+      "strong": "A strong answer includes: dimorphic fungi grow as a yeast in the animal body and as a mold (mycelial phase) in the environment; spores from the environmental mycelia are inhaled, so Blastomyces, Histoplasma, and Coccidioides cause primary lung infection that may disseminate; Sporothrix instead enters through skin wounds and spreads along lymphatics.",
+      "push": "Why is Sporothrix the exception to the inhalation route, and what lesion pattern does that produce?"
+     },
+     {
+      "q": "How does mycotoxicosis differ from a fungal infection?",
+      "hint": "Ask whether the fungus is inside the animal at all.",
+      "strong": "A strong answer includes: mycotoxicosis is disease from ingesting feed contaminated with mycotoxins, toxic fungal metabolites; it occurs without fungal invasion, is non-contagious and usually sporadic, and can be acute or chronic; a fungal infection involves the fungus growing in host tissue; examples are aflatoxins (Aspergillus flavus), zearalenone (Fusarium, pigs), and sporidesmin (facial eczema in sheep).",
+      "push": "Why would treating the animals with antifungal drugs not solve a mycotoxicosis outbreak?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Lesson 39 Antifungal Therapy",
+    "questions": [
+     {
+      "q": "Why are there fewer antifungal drug targets than antibacterial targets?",
+      "hint": "Compare fungal cells with the host's own cells.",
+      "strong": "A strong answer includes: fungi are eukaryotic like animal cells, so there are fewer selective drug targets; the main targets are the cell wall (chitin and beta-1,3-glucan, not present in mammalian cells, targeted by echinocandins) and ergosterol in the membrane (bound by polyenes; synthesis blocked by azoles and allylamines); therapy is often long, frequently fungistatic, and associated with toxicity.",
+      "push": "How does this similarity between fungal and host cells help explain the toxicity of antifungal drugs?"
+     },
+     {
+      "q": "When would you choose a fungicidal drug over a fungistatic drug?",
+      "hint": "Find the 'Decision point' on the fungistatic versus fungicidal slide.",
+      "strong": "A strong answer includes: fungicidal drugs kill fungi (amphotericin B), while fungistatic drugs inhibit growth (azoles in most cases); immunocompromised patients often require fungicidal therapy; amphotericin B is used for severe systemic or disseminated infections such as cryptococcosis and blastomycosis.",
+      "push": "How would the patient's kidney function change your decision to use amphotericin B?"
+     },
+     {
+      "q": "Why would you pick fluconazole for a cat with cryptococcal CNS signs?",
+      "hint": "Which azole reaches the central nervous system?",
+      "strong": "A strong answer includes: fluconazole is listed for cryptococcosis because of good CNS penetration; it is generally safer than other azoles; it is eliminated in urine, unlike ketoconazole and itraconazole, which are metabolized in the liver and eliminated with bile; cats metabolize drugs differently and show azole sensitivity.",
+      "push": "If the same cat also had a fungal cystitis, which property of fluconazole would help?"
+     },
+     {
+      "q": "Why should griseofulvin be avoided in a pregnant animal, and what is its special risk in cats?",
+      "hint": "Read the adverse effects section of the griseofulvin slide.",
+      "strong": "A strong answer includes: griseofulvin is teratogenic in cats, dogs, and livestock, so it is avoided in pregnant animals; its most serious adverse effects occur in cats (leukopenia, anemia, increased hepatic enzyme activity, neurotoxicosis); it is a narrow-spectrum oral drug for ringworm, absorbed better with food, distributed to skin, hair, and nails, and metabolized in the liver.",
+      "push": "Which drug group is increasingly replacing griseofulvin for dermatophytosis?"
+     },
+     {
+      "q": "How do fungi become resistant to antifungal drugs?",
+      "hint": "List the mechanisms on the antifungal resistance slides.",
+      "strong": "A strong answer includes: efflux pumps (for example, overexpression of CDR1 and CDR2 ABC transporters in Candida), cell wall modifications, target alteration (including altered ergosterol synthesis), biofilm formation, enzymatic degradation, and metabolic pathway changes; resistance is an emerging concern in Candida and Aspergillus.",
+      "push": "Which antifungal stewardship actions on the slides would reduce the development of resistance?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Introduction to Helminths",
+    "questions": [
+     {
+      "q": "Why do trematode infections depend on snails, and what does that mean for where outbreaks happen?",
+      "hint": "What is the first intermediate host of every trematode?",
+      "strong": "A strong answer includes: all trematodes need at least two hosts and the first intermediate host is always a mollusk (usually a snail); one miracidium multiplies asexually in the snail into many cercariae; snails live in ponds and slightly acidic marshy areas, die in winter, multiply rapidly in spring, and survive adverse seasons in soil; so outbreaks occur where wet, marshy grazing supports snails.",
+      "push": "Why might the risk of fluke infection rise after spring?"
+     },
+     {
+      "q": "How would you tell a cyclophyllidean egg from a pseudophyllidean egg?",
+      "hint": "Look for an operculum and an oncosphere.",
+      "strong": "A strong answer includes: cyclophyllidean eggs contain an oncosphere (hexacanth) and have no operculum; pseudophyllidean eggs have an operculum; cyclophyllideans have suckers and hooks and one intermediate host, while pseudophyllideans have bothria, two or more intermediate hosts, and multiple larval stages.",
+      "push": "Which larval stage would you expect in the fish second intermediate host of a pseudophyllidean tapeworm?"
+     },
+     {
+      "q": "Why does the prepatent period matter when you plan deworming intervals?",
+      "hint": "Read the definition of the prepatent period.",
+      "strong": "A strong answer includes: the prepatent period is the time in the definitive host from infection to the presence of reproducing adults; it determines the treatment interval in programmes designed to suppress fecal egg output, so animals are treated again before newly acquired worms start laying eggs.",
+      "push": "Why can a fecal egg count be negative during the prepatent period even though the animal is infected?"
+     },
+     {
+      "q": "How do the body cavity, gut, and reproduction differ among nematodes, trematodes, and cestodes?",
+      "hint": "Use the summary table and the slides for each group.",
+      "strong": "A strong answer includes: nematodes are cylindrical pseudocoelomates with a fluid-filled body cavity, a complete gut with mouth and anus, and separate sexes; trematodes are flat, leaf-like acoelomates with a blind gut and are mostly hermaphrodites (schistosomes have separate sexes); cestodes are tape-like with no gut, absorb nutrients through the cuticle, and have both male and female organs in each proglottid.",
+      "push": "Which of the three groups can have either a direct or an indirect life cycle?"
+     },
+     {
+      "q": "Why have few vaccines against helminths been developed?",
+      "hint": "Read the host-parasite relationship slide.",
+      "strong": "A strong answer includes: helminths co-evolved with their hosts, usually cause chronic rather than fatal infections, and can modulate the host immune system to their advantage; they also have complex life cycles with multiple hosts and tissue migrations and large genomes (100 to 400 Mb, about 20,000 genes), so few anti-helminth vaccines have been developed.",
+      "push": "How does modulating the host immune system help a worm reach its goal of reproducing?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Anthelmintic Therapy",
+    "questions": [
+     {
+      "q": "Why does the age of a liver fluke infection change which flukicide you choose?",
+      "hint": "Use the antitrematodal efficacy table and the individual flukicide slides.",
+      "strong": "A strong answer includes: immature flukes migrate through the intestinal wall and liver tissue before adults settle in the bile ducts, and each flukicide works on different fluke ages; triclabendazole works on all stages of liver flukes; nitroxynil works on adults but not immature flukes under about 7 weeks; closantel covers adult and immature flukes from about 6 weeks; clorsulon covers flukes older than about 8 weeks; albendazole works only on adult flukes. (Exact week cut-offs differ slightly between the table and text slides.)",
+      "push": "Where in the host are young flukes compared with adult flukes, and why does that matter for drug choice?"
+     },
+     {
+      "q": "Why might a herding-breed dog react badly to a drug that is safe in most dogs?",
+      "hint": "Look at the adverse effects of macrocyclic lactones and emodepside.",
+      "strong": "A strong answer includes: dogs with MDR-1 deficiency react to drugs that are safe in most dogs; macrocyclic lactones cause depression, ataxia, tremors, salivation, mydriasis, coma, and death in MDR-1 deficient dogs; emodepside causes ataxia, salivation, tremor, panting, and agitation in MDR-mutation dogs; licking a topical product leads to oral absorption of MLs.",
+      "push": "How could a dog be exposed to a macrocyclic lactone that was applied topically to another animal?"
+     },
+     {
+      "q": "If egg counts in a herd stay high after treatment with several drug classes, what would you do next?",
+      "hint": "Which drug on the slides is effective against nematodes resistant to other classes?",
+      "strong": "A strong answer includes: persistent egg counts after several drug classes suggest anthelmintic resistance; monepantel has broad-spectrum activity against mature and immature ruminant nematodes and is effective against nematodes resistant to benzimidazoles, levamisole, macrocyclic lactones, and closantel; no adverse effects were observed even at higher doses; overcoming resistance is a take-home goal.",
+      "push": "Why would switching to another drug from a class that has already failed be a poor plan?"
+     },
+     {
+      "q": "Why would you choose praziquantel for a dog with tapeworms rather than a macrocyclic lactone?",
+      "hint": "Compare the spectrum of praziquantel with that of the macrocyclic lactones.",
+      "strong": "A strong answer includes: praziquantel is a cestocide for tapeworms in dogs, cats, ruminants, and horses, while macrocyclic lactones are broad spectrum against nematodes and ectoparasites, not tapeworms; praziquantel has good oral bioavailability, rapid first-pass effects with an active metabolite, and a high therapeutic index (safe).",
+      "push": "Which combination product on the slides treats both nematodes and cestodes in dogs and cats?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Introduction to Protozoa",
+    "questions": [
+     {
+      "q": "How are protozoa grouped, and what feature defines each group?",
+      "hint": "Protozoa are classified by how they move.",
+      "strong": "A strong answer includes: rhizopods move and feed with pseudopodia (Entamoeba); ciliates have many short cilia and a macronucleus and micronucleus (Balantidium); flagellates move with whip-like flagella (Giardia, Trypanosoma, Leishmania, Tritrichomonas); sporozoans have no free-living motile stage and reproduce by schizogony (asexual) and syngamy (sexual), forming environmentally resistant oocysts (Eimeria, Cryptosporidium, Toxoplasma).",
+      "push": "Which form of sexual reproduction is seen in ciliates, and how does it differ from syngamy?"
+     },
+     {
+      "q": "Why do protozoal infections make differential diagnosis hard?",
+      "hint": "See the differential diagnosis slide.",
+      "strong": "A strong answer includes: protozoal infections present with nonspecific clinical signs and many protozoa share similar signs, so differential diagnosis is challenging; you distinguish them by combining clinical signs, history, and laboratory tests, and different tests detect different stages with different sensitivity and cost.",
+      "push": "How would a history of tick exposure narrow your list of possible protozoal diseases?"
+     },
+     {
+      "q": "When would you choose a wet mount over a centrifugal flotation for a fecal sample?",
+      "hint": "Which stage does each test detect?",
+      "strong": "A strong answer includes: a wet mount is quick, easy, and inexpensive and shows motile stages, but has low sensitivity and only shows presence or absence; centrifugal flotation detects resistant cyst stages, is easy to perform, and is more sensitive than direct microscopy, but is time consuming, labor intensive, and needs an experienced examiner.",
+      "push": "Which test from the slides would you choose for a protozoan that develops in the blood?"
+     },
+     {
+      "q": "How does a vector-borne protozoan life cycle differ from a direct life cycle?",
+      "hint": "Compare the direct life cycle slides with the vector-borne slides.",
+      "strong": "A strong answer includes: in a direct life cycle the parasite completes development in a single host (Giardia, Eimeria); in a vector-borne indirect life cycle, blood-sucking arthropods such as flies and ticks transmit the parasite, which must develop in the arthropod before it can pass to the definitive host; these protozoa develop in host blood (hemoprotozoa); asexual multiplication occurs in vertebrate and arthropod hosts, and sexual reproduction occurs in the arthropod vector (Leishmania, Babesia).",
+      "push": "Besides arthropod vectors, which other transmission routes on the slides could move a blood protozoan between hosts?"
+     },
+     {
+      "q": "Why do Giardia, Toxoplasma, and Cryptosporidium matter to public health?",
+      "hint": "Look at the veterinary zoonosis slide.",
+      "strong": "A strong answer includes: Giardia, Toxoplasma gondii, and Cryptosporidium are zoonotic protozoa of public health significance; Giardia and Cryptosporidium spread fecal-orally; Toxoplasma spreads fecal-orally, vertically (transplacentally), and by ingestion of the infective stage in meat and on unwashed fruit and vegetables; preventive measures include biosecurity, sanitation protocols, and (limited) vaccination.",
+      "push": "Why is Toxoplasma a particular concern for pregnant people and pregnant animals?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Antiprotozoal Therapy",
+    "questions": [
+     {
+      "q": "Why does knowing where the protozoa sit in the body change your choice of drug?",
+      "hint": "See the 'Therapeutic decision making' slide.",
+      "strong": "A strong answer includes: where the protozoa are located decides local versus systemic treatment and the pharmacokinetic requirements of the drug; drugs with a large volume of distribution and good passage across membranes (nitroimidazoles, tetracyclines, lincosamides, triazines) reach tissues, while drugs with a small volume of distribution (paromomycin, amprolium) stay more local; immunity, hygiene, and coccidia vaccination also shape decisions.",
+      "push": "Why might a drug with a small volume of distribution still be useful for an intestinal protozoan?"
+     },
+     {
+      "q": "Why are nitroimidazoles not used in livestock?",
+      "hint": "Read the adverse effects column for nitroimidazoles.",
+      "strong": "A strong answer includes: nitroimidazoles (metronidazole, tinidazole, ronidazole, benznidazole) are carcinogenic, teratogenic, and mutagenic, and cause neurotoxicity; the slides say do not use them in livestock, and they are banned in food animals in many countries, so residues must not enter the human food chain.",
+      "push": "Which drug from the slides would you use instead for flagellates in a food animal, and why is it safer than albendazole?"
+     },
+     {
+      "q": "A horse eats a medicated poultry ration. What would you be worried about, and why?",
+      "hint": "Which anticoccidials are put in poultry feed, and what do they do to horses?",
+      "strong": "A strong answer includes: polyether ionophores (monensin, lasalocid, narasin, maduramicin, salinomycin, semduramicin) cause cardiotoxicity in horses and guinea fowl and skeletal muscle toxicity in other species; their mechanism is cellular swelling with inhibition of mitochondrial function and ATP hydrolysis; co-administration with tiamulin alters their effects.",
+      "push": "Why does the safety of an ionophore in chickens not predict its safety in horses?"
+     },
+     {
+      "q": "How do potentiated sulphonamides work against coccidia, and what adverse effects would you watch for?",
+      "hint": "Look at the sulphonamide row on the anticoccidial slides.",
+      "strong": "A strong answer includes: sulphonamides inhibit production of dihydrofolic acid and therefore folic acid, and potentiated forms (with ormetoprim or trimethoprim) are bactericidal; they are rapidly absorbed, widely distributed, and renally excreted; adverse effects are urinary (crystalluria, hematuria, obstruction), hematopoietic (thrombocytopenia, anemia, leukopenia), dermatologic, idiosyncratic, and keratoconjunctivitis sicca.",
+      "push": "How does renal excretion help explain the urinary adverse effects of sulphonamides?"
+     },
+     {
+      "q": "Which drug group would you choose for a piroplasm infection, and what risks come with it?",
+      "hint": "Find the piroplasm column on the classification slide.",
+      "strong": "A strong answer includes: diamidine derivatives (diminazine diaceturate; imidocarb dipropionate, whose class is listed inconsistently) are the drugs for piroplasms; they have a large volume of distribution and a very long elimination half-life; adverse effects include liver damage, kidney damage, pulmonary congestion, and oedema; their mechanism of action is unclear.",
+      "push": "Which antiprotozoal groups on the slides are described as having a wide safety margin, and how does that compare with the diamidines?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "The owner wants to add six market goats to the herd this week. What biosecurity steps would you advise before and during their arrival?",
+     "guide": "Facilitator guide: The group should decide on bio-exclusion, because the aim is to keep new pathogens out of the existing herd. New animal introductions are a listed on-farm entry pathway, along with vehicles, personnel, and fomites. Good answers keep the new goats separate on arrival, use dedicated or disposable clothing and strict hygiene, and clean then disinfect shared equipment, since organic matter inactivates many disinfectants."
+    },
+    {
+     "prompt": "Two weeks later, several young kids have diarrhea. Which fecal test would you run first, and why?",
+     "guide": "Facilitator guide: The group should start with a direct wet mount of fresh feces, which is quick, easy, and inexpensive and shows motile protozoal stages such as flagellates. Because the wet mount has low sensitivity, a negative result should be followed by centrifugal flotation, which concentrates resistant cyst and oocyst stages and is more sensitive, though it needs an experienced examiner. Immunodiagnostic tests or PCR can follow if species identification is needed, remembering that protozoal diarrhea has nonspecific signs."
+    },
+    {
+     "prompt": "Egg counts in the adult goats stay high after the owner gives ivermectin and then albendazole. What does this suggest, and what drug would you choose next?",
+     "guide": "Facilitator guide: The group should conclude that the worms are likely resistant to the macrocyclic lactones and the benzimidazoles, since egg counts stayed high after both. The slides list monepantel as effective against nematodes resistant to benzimidazoles, levamisole, macrocyclic lactones, and closantel, with broad activity against mature and immature ruminant nematodes and no adverse effects at higher doses. Moxidectin is another macrocyclic lactone and fenbendazole another benzimidazole, so both belong to classes that have already failed."
+    },
+    {
+     "prompt": "The farm dog now has head shaking and a foul-smelling brown ear discharge. Which sample would you collect, and how would you process it?",
+     "guide": "Facilitator guide: The group should collect an ear swab (or a tape impression or impression smear) and Gram stain it; peanut- or footprint-shaped purple budding yeast identifies Malassezia pachydermatis, and culture on Sabouraud agar can confirm the species. Malassezia is a skin commensal that overgrows with predisposing factors such as allergic dermatitis and moisture. Antibacterial therapy is not indicated, because antibiotics do not work against fungi and prolonged antibacterial therapy is itself a predisposing factor for mycoses; an antifungal is the right choice."
+    },
+    {
+     "prompt": "A lactating doe has a hoof abscess. Culture grows Gram-positive cocci susceptible to penicillin and to enrofloxacin. Which drug would you choose, and what must you tell the owner about the milk?",
+     "guide": "Facilitator guide: The group should choose penicillin, a narrow-spectrum drug aimed mainly at Gram-positive bacteria, because culture and susceptibility results allow targeted therapy and the slides prefer narrow-spectrum drugs. Enrofloxacin is broad spectrum, is a critically important antimicrobial, and its use in food animals is highly restricted or prohibited in many jurisdictions. The owner must observe the withdrawal period: milk cannot be sold or consumed until residues fall below the Maximum Residue Limit, following label directions."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 14 Systems 1 CVR: Set 2 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 14 Systems 1 CVR: Set 2</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w14s2", "title": "Week 14 Systems 1 CVR: Set 2", "other": "week-14-set-1.html", "otherLabel": "Try Set 1 for Week 14"};
+var QS = [{"lec": "Lesson 82 Drugs for Congestive Heart Failure", "stem": "A 2-year-old Boxer has a loud heart murmur, exercise intolerance, and a mildly increased resting respiratory rate. Echocardiography shows a fibrous ridge just below the aortic valve that narrows the left ventricular outflow tract, with thickened left ventricular walls. The clinician is choosing drug classes for this dog. Which drug class should be avoided?", "options": ["Loop diuretics", "Beta-blockers", "ACE inhibitors", "Aldosterone antagonists", "Inodilators"], "correct": 4, "why": "A ridge below the aortic valve narrowing the outflow tract is subaortic stenosis. The slides state that inodilators are contraindicated in patients with outflow tract obstruction, and the pimobendan slide lists subaortic stenosis and hypertrophic cardiomyopathy as conditions to avoid, where increasing cardiac output is harmful. Inodilators combine increased contractility with vasodilation, which works against a fixed obstruction.", "wrong": {"0": "Loop diuretics such as furosemide relieve fluid buildup and congestion. The slides do not list outflow obstruction as a reason to avoid them.", "1": "Beta-blockers slow the heart rate and protect the heart from excess stress hormones. They are listed on the slides as interacting with pimobendan, not as contraindicated in outflow obstruction.", "2": "ACE inhibitors relax blood vessels and lower the workload on the heart as neurohormonal modulators. No contraindication with subaortic stenosis is given on the slides.", "3": "Aldosterone antagonists block salt and water retention and heart tissue scarring. They are not the class the slides restrict in outflow tract obstruction."}}, {"lec": "Lesson 87 Trachea and Bronchial Tree", "stem": "A 6-year-old dog needs surgery on a segment of trachea lying within the mediastinum, just cranial to the tracheal bifurcation. Before resecting the segment, the surgeon must identify and ligate the arteries supplying it. Which vessels should the surgeon expect?", "options": ["Cranial and caudal thyroid arteries", "Bronchoesophageal arteries", "Common carotid arteries", "Internal carotid arteries", "Maxillary arteries"], "correct": 1, "why": "The slides divide the tracheal blood supply by region: the cervical part receives the cranial and caudal thyroid arteries. The thoracic part, enclosed within the mediastinum, is supplied by the bronchoesophageal arteries, with venous return through the bronchoesophageal veins to the azygous vein. A segment just cranial to the bifurcation is in the thoracic part.", "wrong": {"0": "The cranial and caudal thyroid arteries do supply the trachea, which makes them a near neighbor. The slides assign them to the cervical part, not the part within the mediastinum.", "2": "The common carotid artery runs in the carotid sheath beside the cervical trachea. It is a relation of the trachea, not its listed blood supply.", "3": "The internal carotid artery is the vessel cooled by guttural pouch air on its way to the brain. It does not supply the trachea.", "4": "The maxillary artery is one of the vessels exposed beside the equine guttural pouch. It has no role in supplying the trachea."}}, {"lec": "Lesson 86 Upper Airway Obstruction Pathogenesis", "stem": "A 5-year-old bull mastiff is examined for the first time for lifelong loud snoring that has worsened over the past year, with frequent gagging. Its muzzle is short and its face flattened. The clinician records several upper airway findings and explains that one of them developed as a result of the long-standing obstruction rather than causing it. Which finding is this?", "options": ["Macroglossia", "Hypoplastic trachea", "Aberrant nasopharyngeal turbinates", "Protruding palatine tonsils", "Stenotic nares"], "correct": 3, "why": "The BOAS slides separate primary airway abnormalities, which are anatomical malformations, from secondary ones that develop over time. Enlarged or protruding palatine tonsils are listed as secondary, resulting from chronic airway pressure changes, irritation, and inflammation. Years of obstruction fit the gradual development of such a change.", "wrong": {"0": "An enlarged tongue is a primary malformation relative to the shortened head. It contributes to obstruction but is not a consequence of it.", "1": "A hypoplastic trachea is listed among the primary malformations that are sometimes present. It is conformational rather than acquired.", "2": "Aberrant nasopharyngeal turbinates are a prominent primary malformation of BOAS. They are not produced by chronic pressure changes.", "4": "Stenotic nares are a primary malformation of the short-muzzled skull. They are a cause of obstruction, not a result of it."}}, {"lec": "Lesson 85 Upper Airways Structure and Function", "stem": "Two adult horses are housed in cold, dry weather. One breathes normally; the other has had a tracheostomy tube in place for 4 days after an upper airway obstruction. Measurements show the tracheostomy horse loses noticeably more heat and water in its expired air. Which feature of normal breathing does the tracheostomy horse lack?", "options": ["Turbulent laryngeal airflow", "Immunoglobulin A in mucus", "Guttural pouch air cooling", "Laminar alveolar airflow", "Cooled nasal passage walls"], "correct": 4, "why": "The slides describe countercurrent heat exchange in the upper respiratory tract: during inspiration air is warmed and humidified, which cools the passage walls. During expiration the exhaled air passes over these cool surfaces and gives up some of its heat and water. A tracheostomy tube sends expired air out below the larynx, so it never reaches the cooled nasal walls, and more heat and water are lost.", "wrong": {"0": "Airflow in the upper airway is fast and turbulent because of its small cross-sectional area, which explains noise. Turbulence is not what recovers heat and water.", "1": "IgA attached to proteoglycans in the mucus layer is part of the mucosal barrier against pathogens. It does not recover heat or water from expired air.", "2": "Guttural pouch air cools the internal carotid artery for brain cooling during exercise. It does not recover heat and water from expired air.", "3": "Laminar, slow flow occurs in the distal lungs because of their large total cross-sectional area. It is present in both horses and is unrelated to heat recovery."}}, {"lec": "Lesson 88 Lungs, Diaphragm, and Thoracic Wall", "stem": "At necropsy of a 6-month-old steer that died of pneumonia, the lung surface is divided into many small polygonal units separated by pale bands. The dark consolidated areas stop sharply at these bands. Which tissue forms these boundaries?", "options": ["Interlobar fissures", "Visceral pleural folds", "Bronchiolar smooth muscle rings", "Connective tissue septa", "Annular ligaments"], "correct": 3, "why": "The slides define lobules as smaller divisions of the lung created by connective tissue septa. Ruminants and pigs have lungs that are both well lobated and lobulated, and lobulation is very clear in the bovine lung. The pale bands outlining polygonal units are these septa, which is why the consolidation stops sharply at them.", "wrong": {"0": "Interlobar fissures separate whole lobes, the larger divisions of the lung. The small polygonal units here are lobules within a lobe.", "1": "The visceral (pulmonary) pleura covers the lung surface as a serous membrane. It does not divide the lung into small polygonal units.", "2": "Smooth muscle forms rings in bronchioles and layers in bronchi. It does not divide the lung tissue into visible lobules.", "4": "Annular ligaments connect the tracheal rings to each other. They are not found in the lung tissue."}}, {"lec": "Lesson 81 Heart Failure", "stem": "A 12-year-old horse under general anesthesia suddenly loses much of its myocardial contractility, and cardiac output drops below the resting requirement. Within about 30 seconds the heart rate rises from 32 to 52 beats/min, contraction strengthens, and right atrial pressure rises although no fluids have been given. Urine output is unchanged. Which mechanism produced these early changes?", "options": ["Renal fluid retention", "Sympathetic stimulation", "Myocardial recovery", "Vagal stimulation", "Atrial pressure decline"], "correct": 1, "why": "The slides state that sympathetic stimulation acts within seconds after heart failure, strengthening the heart muscle and causing venoconstriction that reinforces venous return. Together with the higher preload from blood backing up in the atria, it raises output, although a deficiency remains. Atrial pressure rising without fluids fits this venoconstriction plus blood backing up into the atria. The 30-second timeline and unchanged urine output place these changes before the kidneys respond.", "wrong": {"0": "Renal retention of water and NaCl does raise preload, but it begins after a few minutes and builds over days. Urine output has not changed yet, and kidneys do not raise heart rate.", "2": "The heart recovers gradually and partially over minutes to weeks. It cannot explain changes within 30 seconds.", "3": "Vagal stimulation slows conduction and heart rate, as with digoxin's parasympathetic action. This horse's heart rate rose.", "4": "Low output makes blood back up in the atria, so atrial pressure rises rather than falls. A falling atrial pressure would lower output."}}, {"lec": "Lesson 85 Upper Airways Structure and Function", "stem": "Pigs housed in a dusty barn inhale many particles that are trapped in the mucus of the nasal passages. In which direction does the ciliated epithelium move this mucus?", "options": ["Toward the pharynx", "Toward the nostrils", "Toward the sinuses", "Toward the trachea", "Toward the cribriform plate"], "correct": 0, "why": "The slides state that the ciliated epithelium moves mucus and trapped particles toward the pharynx, where they can be swallowed or expelled. Turbinates first slow the airflow so particles settle into the mucous layer. This clearance protects the lower respiratory tract.", "wrong": {"1": "Moving mucus to the nostrils seems natural for clearing the nose. The slides state that ciliary transport carries it toward the pharynx instead.", "2": "The sinuses are diverticula of the nasal cavity, not a clearance route. Carrying mucus into them would not remove particles.", "3": "Moving particles toward the trachea would deliver them to the lower airways. The upper airway clearance protects the lower tract by directing mucus to the pharynx.", "4": "The cribriform plate is the caudal limit of the nasal cavity, separating it from the brain. Mucus is not cleared toward it."}}, {"lec": "Lesson 88 Lungs, Diaphragm, and Thoracic Wall", "stem": "Grower pigs in a poorly ventilated barn are exposed to an irritant oxidizing gas. Lung sections show injury concentrated in small airways lined by low columnar to cuboidal ciliated epithelium, with no cartilage or glands and a complete ring of smooth muscle. Depletion of which cell type in these airways would most reduce their protection against the oxidant?", "options": ["Goblet cells", "Club cells", "Type II pneumocytes", "Type I pneumocytes", "Airway basal cells"], "correct": 1, "why": "Cuboidal ciliated epithelium without cartilage or glands and with a complete smooth muscle ring identifies the bronchiole. The slides state that Clara (bronchiolar exocrine) cells in the bronchiole secrete proteins that protect the bronchiolar lining against oxidative pollutants and inflammation. They also produce surfactant that helps keep the lumen patent, so their depletion leaves these airways exposed.", "wrong": {"0": "Goblet cells secrete mucin and are part of the respiratory epithelium of the trachea and bronchi. The slides credit oxidant protection in the bronchiole to Clara cells.", "2": "Type II pneumocytes also produce surfactant, which makes them a near neighbor. They line the alveoli, not the bronchioles described here.", "3": "Type I pneumocytes are thin squamous cells that form the air blood barrier in the alveoli. They are not in the bronchiolar lining.", "4": "Basal cells are progenitors that renew the epithelium. They are not described as protecting the lining against oxidants."}}, {"lec": "Lesson 82 Drugs for Congestive Heart Failure", "stem": "A 12-year-old dog with congestive heart failure still has edema after 4 weeks of furosemide; serum potassium is normal. The clinician wants to add a diuretic that inhibits Na+ and Cl- reabsorption at the distal convoluted tubule. Which drug fits?", "options": ["Spironolactone", "Mannitol", "Chlorthalidone", "Bumetanide", "Amiloride"], "correct": 2, "why": "The diuretic table in the lecture lists chlorthalidone and hydrochlorothiazide as thiazides, which inhibit Na+ and Cl- reabsorption and increase Na+ and water elimination, specifically at the distal convoluted tubule. Furosemide acts in the loop, so a thiazide adds diuresis at a different segment. Normal potassium means there is no specific need for a potassium-sparing drug.", "wrong": {"0": "Spironolactone also acts in the distal tubules, which makes it tempting. It blocks aldosterone and causes potassium retention rather than directly inhibiting Na+ and Cl- reabsorption.", "1": "Mannitol is an osmotic diuretic that raises oncotic pressure within the kidney. It is not a distal convoluted tubule drug and is not listed for heart failure.", "3": "Bumetanide is a loop diuretic like furosemide, so it acts at the same segment. It would not add a different site of action.", "4": "Amiloride is a potassium-sparing diuretic grouped with spironolactone. It is not the thiazide described in the stem."}}, {"lec": "Lesson 83 Upper Respiratory Tract Anatomy", "stem": "At a slaughter plant, several finishing pigs from one supplier farm have a snout bent to one side or upward. The farm reports that piglets of 2 to 6 weeks often sneeze and snort with serous to mucopurulent nasal discharge. The inspector cuts the snouts transversely to confirm the farm problem. Which structure should be examined for the characteristic lesion?", "options": ["Nasal conchae", "Frontal sinus", "Guttural pouch", "Pharyngeal diverticulum", "Laryngeal ventricles"], "correct": 0, "why": "Atrophic rhinitis affects young pigs 1 to 8 weeks old, with early sneezing, snorting, and serous or mucopurulent discharge, and a variable number develop lateral or dorsal deviation of the snout. The slides state that toxins diffused into the turbinates (conchae) cause osteopathy and hypoplastic rhinitis, and that lesions are usually restricted to the turbinates, nasal septum, and nasal and facial bones. Examining the nasal conchae in the cut snouts confirms the farm diagnosis.", "wrong": {"1": "The frontal sinus is a common site of sinusitis, for example after dehorning in cattle. The slides place atrophic rhinitis lesions in the turbinates, not the sinuses.", "2": "Guttural pouches are found in horses and related odd-toed species. Pigs do not have them.", "3": "The pharyngeal diverticulum of pigs matters because it can make intubation difficult. It is not where atrophic rhinitis lesions develop.", "4": "The laryngeal ventricles are blind lateral sacs of the laryngeal cavity. They are not involved in atrophic rhinitis."}}, {"lec": "Lesson 84 The Larynx", "stem": "Laryngoscopy in a 7-year-old dog under light anesthesia shows that both arytenoid cartilages abduct normally on inspiration, but the vocal processes fail to move toward the midline to narrow the glottis. Weakness of which muscle best explains this finding?", "options": ["Cricoarytenoideus dorsalis", "Cricothyroideus", "Cricoarytenoideus lateralis", "Sternothyroideus", "Cricopharyngeus and thyropharyngeus"], "correct": 2, "why": "The slides describe the cricoarytenoideus lateralis as an adductor of the vocal processes that thus narrows the glottis. Normal abduction on inspiration shows the cricoarytenoideus dorsalis is working, so the deficit is on the closing side. Both muscles are supplied by the caudal laryngeal nerve, the end of the recurrent laryngeal nerve.", "wrong": {"0": "The cricoarytenoideus dorsalis is the only muscle that abducts the arytenoids and opens the glottic cleft. Abduction is normal here, so this muscle is functioning.", "1": "The cricothyroideus is supplied by the cranial laryngeal nerve and stretches the vocal folds for phonation. It is not described as the adductor of the vocal processes.", "3": "The sternothyroideus is an extrinsic muscle that draws the larynx caudally. It moves the whole larynx rather than the vocal processes.", "4": "The cricopharyngeus and thyropharyngeus connect the larynx to the laryngopharynx and constrict the laryngopharynx. They do not move the vocal processes or close the glottis."}}, {"lec": "Lesson 81 Heart Failure", "stem": "A 13-year-old Miniature Poodle with pulmonary edema was started on a high furosemide dose. Three days later the crackles have resolved and resting respiratory rate is normal, but the dog is weak and lethargic, with weak femoral pulses and cool extremities. Serum potassium is 4.2 mmol/L (reference interval 3.6 to 5.5 mmol/L). Which change is most appropriate?", "options": ["Spironolactone", "Furosemide increase", "Hydrochlorothiazide", "Lower diuretic dose", "Added venodilator"], "correct": 3, "why": "Diuresis lowers filling pressure and moves the patient along the same Frank-Starling curve, which relieves pulmonary edema. The slides warn that excessive diuresis or venodilation, shifting from point A to point D, may lower LVEDP so far that stroke volume is impaired and cardiac output becomes inadequate. Resolved edema with new weakness and weak pulses fits that overshoot, and the normal potassium removes an electrolyte explanation, so the diuretic dose should come down.", "wrong": {"0": "Spironolactone is a potassium-sparing diuretic that is useful when a loop diuretic causes potassium loss. Potassium is normal here, and adding another diuretic would lower filling pressure further.", "1": "More furosemide would push filling pressure even lower. The dog already shows the low output of excessive diuresis.", "2": "Hydrochlorothiazide adds diuresis at the distal convoluted tubule. Further volume loss would worsen the low output rather than correct it.", "4": "Venodilation also reduces filling pressure, and the slides group it with diuresis as a cause of shifting to point D. It would deepen the problem."}}, {"lec": "Lesson 84 The Larynx", "stem": "A 6-year-old pony had pus drained from one guttural pouch 3 weeks ago and now has difficulty swallowing. A swallowing study shows that the hyoid apparatus and larynx are not drawn rostrally during swallowing. Arytenoid movement during breathing is normal on both sides. Damage to which nerve best explains the swallowing finding?", "options": ["Hypoglossal nerve", "Glossopharyngeal nerve", "Recurrent laryngeal nerve", "Cranial laryngeal nerve", "Mandibular nerve"], "correct": 0, "why": "The extrinsic muscle table lists the thyrohyoideus and geniohyoideus, which draw the larynx rostrally during swallowing, as supplied by the hypoglossal nerve (CN XII). The guttural pouch dissection shows the hypoglossal nerve among the neurovascular structures adjacent to the pouch. A pouch lesion damaging CN XII would therefore stop the larynx moving forward in swallowing.", "wrong": {"1": "The glossopharyngeal nerve also lies beside the guttural pouch, which makes it tempting. Through the pharyngeal plexus it serves the muscles that constrict the laryngopharynx, not those that draw the larynx forward.", "2": "The recurrent laryngeal nerve supplies most intrinsic laryngeal muscles, including the cricoarytenoideus dorsalis. Arytenoid movement is normal, so this nerve is working.", "3": "The cranial laryngeal nerve supplies only the cricothyroideus, an intrinsic muscle. It does not move the larynx as a whole.", "4": "The mandibular nerve supplies the mylohyoideus, which elevates the floor of the mouth. It does not draw the larynx rostrally."}}, {"lec": "Lesson 86 Upper Airway Obstruction Pathogenesis", "stem": "A 3-month-old calf recovers from damage to its tracheal epithelium. A biopsy 3 weeks later shows a restored pseudostratified epithelium with new ciliated and goblet cells. Which progenitor cells gave rise to the new goblet cells?", "options": ["Club cells", "Ciliated epithelial cells", "Type II pneumocytes", "Pulmonary macrophages", "Airway basal cells"], "correct": 4, "why": "The slides describe airway basal cells as stem-cell-like progenitors found in the upper and lower airways. Depending on regulation of Notch signaling, they give rise to ciliated cells, mucus-secreting goblet cells, or other specialized epithelial cells. They are firmly attached to neighboring cells and anchor the epithelium to the basal membrane by hemidesmosomes.", "wrong": {"0": "Club cells can give rise to ciliated cells, which makes them a near neighbor. The slides describe them as secretory cells of the small airways, not the source of tracheal goblet cells.", "1": "Ciliated epithelial cells are terminally differentiated. They cannot divide to produce goblet cells.", "2": "Type II pneumocytes are cuboidal cells in the alveoli that produce surfactant. They do not renew tracheal epithelium.", "3": "Pulmonary macrophages are phagocytic cells derived from monocytes. They are not epithelial progenitors."}}, {"lec": "Lesson 83 Upper Respiratory Tract Anatomy", "stem": "A 14-year-old horse has a 2-week history of left-sided nasal discharge. Radiographs show a fluid line in the frontal sinus that continues into the cavity of the dorsal nasal concha. At a recheck 3 weeks later the discharge has increased, and radiographs show new fluid in a second sinus. Into which sinus has the fluid most likely spread?", "options": ["Rostral maxillary sinus", "Sphenopalatine sinus", "Caudal maxillary sinus", "Guttural pouch", "Maxillary recess"], "correct": 2, "why": "In the horse the frontal sinus and the cavity of the dorsal nasal concha form one conchofrontal sinus. The slides state that the conchofrontal sinus is connected to the caudal maxillary sinus, so fluid in it can reach that compartment. This contrasts with cattle, in which the frontal and maxillary sinuses do not connect.", "wrong": {"0": "The rostral maxillary sinus is a separate compartment of the bony maxillary sinus. The slides connect the conchofrontal sinus to the caudal, not the rostral, compartment.", "1": "The sphenopalatine sinus is also connected to the caudal maxillary sinus, so it is a near neighbor. It does not open directly from the conchofrontal sinus.", "3": "The guttural pouch is a diverticulum of the auditory tube, not a paranasal sinus. It does not communicate with the frontal sinus.", "4": "The maxillary recess is the dog's space between the maxilla and ethmoid bone, not a true sinus. Horses have a true maxillary sinus."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-04-16";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

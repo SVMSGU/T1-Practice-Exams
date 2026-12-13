@@ -1,0 +1,1233 @@
+{
+ "week": 14,
+ "lectures": [
+  {
+   "lec": "W14: Lesson 81 Heart Failure",
+   "file": "Lesson 81 Congestive Heart failure.pdf",
+   "outcomes": [
+    "Describe how the cardiac reserve is affected by heart failure.",
+    "Explain the term \"compensated heart failure\".",
+    "Contrast the difference between compensated and decompensated heart failure and describe the general prognosis in both cases.",
+    "Explain the role of the kidneys in decompensated heart failure.",
+    "Describe how a failing heart can be strengthened immediately after the failure and in the long term.",
+    "Explain how a higher preload could be beneficial in heart failure."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "file": "CVR in class Lesson 82 drugs and congestive heart failure (1).pdf",
+   "outcomes": [
+    "Define the therapeutic goals in animals with congestive heart failure.",
+    "Define the therapeutic targets in animals with congestive heart failure.",
+    "Compare and contrast the indications and adverse effects of drugs used in the treatment of congestive heart failure."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "file": "Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf (with Lab 16 / Lesson 105 lab list)",
+   "outcomes": [
+    "Describe the clinical anatomy and integrated medical imaging of the nasal plane, nasal cavity, paranasal sinuses, and pharynx using the most common clinical examples."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 84 The Larynx",
+   "file": "Lesson No 84 In class The larynx Students.pdf (with Lab 16 / Lesson 105 lab list)",
+   "outcomes": [
+    "VM510. CR7-7.3. Identify the anatomy/parts and integrated medical imaging (endoscopy) of the larynx using the dog and the horse as core species."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+   "file": "Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf",
+   "outcomes": [
+    "Describe the general functions of the respiratory tract.",
+    "Analyze the airflow in the upper respiratory tract associated with noise development.",
+    "Recognize the basic structure of the upper airways that contribute to thermoregulation and brain cooling.",
+    "Describe the clinical applications of the structure and function of the upper airways."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "file": "CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf",
+   "outcomes": [
+    "Describe the general functions of the respiratory tract epithelium.",
+    "Analyze the pathogenesis of the upper airway mucosa inflammation.",
+    "Recognize the pathway of sneezing and compare it with coughing.",
+    "Describe clinical examples of obstructive airway diseases in the dog."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "file": "Lesson 87 In class The Trachea and Bronchial Tree.pdf (with Lab 17 / Lesson 107 lab list)",
+   "outcomes": [
+    "VM510. CR7-7.12. Identify the anatomical features and integrated medical imaging of the trachea and bronchi branching pattern."
+   ]
+  },
+  {
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "file": "Lesson No 88  In class The Lungs and the thoracic wall.pdf (with Lab 17 / Lesson 107 lab list)",
+   "outcomes": [
+    "Discuss the anatomy of the lobation and lobulation patterns of the lungs.",
+    "Describe the diaphragm's clinically relevant structure and function.",
+    "Identify the microscopic structure of the lower airways and lungs.",
+    "Integrate the structure and function of the microscopic structure of the lower airways and lungs."
+   ]
+  }
+ ],
+ "module": [
+  {
+   "id": "M3-W14-01",
+   "exam": "M",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Reduced urine output with weight gain over days means the kidneys are retaining salt and water.",
+    "Retained volume raises atrial pressure (preload), and the higher preload raises output (Frank-Starling).",
+    "Return of normal urine output means the required minimum output was reached, yet early fatigue shows the cardiac reserve is still reduced."
+   ],
+   "stem": "A 7-year-old dog is rechecked 3 weeks after an acute myocardial injury that dropped cardiac output below the resting requirement despite tachycardia. Over the first 10 days the owner noted less urine and a 1.5 kg weight gain; urine output has since returned to normal. Today resting heart rate and mucous membranes are normal, but the dog tires within minutes of play. Which process restored the resting cardiac output?",
+   "options": [
+    "Renal fluid retention",
+    "Sympathetic venoconstriction",
+    "Restored cardiac reserve",
+    "Lowered atrial pressure",
+    "Increased urine production"
+   ],
+   "why": "Less urine plus weight gain over days points to the kidneys retaining water and NaCl, which raises blood volume, atrial pressure, and preload so the recovering heart pumps more. The slides state that once the required minimum output is achieved, water and NaCl retention stops, which fits the return of normal urine output, while the cardiac reserve stays reduced.",
+   "wrong": [
+    "Sympathetic stimulation acts within seconds and raises output, but the slides note a deficiency remains, so it does not explain a recovery tied to days of fluid retention.",
+    "Tiring within minutes of play is the exercise intolerance the slides attribute to a cardiac reserve that remains reduced in compensated failure.",
+    "Compensated failure meets tissue needs at the expense of increased atrial pressure, so pressure rises rather than falls.",
+    "The kidneys respond to low blood pressure by reducing diuresis to conserve fluid, which is the opposite of increased urine production."
+   ],
+   "concept": "renal fluid retention restores resting output in compensated heart failure",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 81 Congestive Heart failure.pdf p13, p16, p18, p19",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-02",
+   "exam": "M",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Crackles, cough at rest, and high resting respiratory rate with confirmed pulmonary edema mean left ventricular filling pressure (LVEDP) is too high, while output is adequate; diuresis lowers filling pressure along the same curve."
+   ],
+   "stem": "A 9-year-old dog with known heart disease returns 1 week after its first visit. Resting respiratory rate is 56 breaths/min, it coughs at rest, and crackles are heard over both lung fields. Radiographs confirm pulmonary edema; pulse quality and blood pressure are adequate. Which drug most directly lowers the filling pressure causing the edema?",
+   "options": [
+    "Furosemide",
+    "Digoxin",
+    "Ivabradine",
+    "Carvedilol",
+    "Dapagliflozin"
+   ],
+   "why": "Pulmonary edema forms when LVEDP rises so that pulmonary hydrostatic pressure exceeds oncotic pressure, and the slides state diuresis reduces filling pressures, moving the patient along the same Frank-Starling curve. Furosemide, a loop diuretic, lowers blood volume and venous return, relieving pulmonary congestion.",
+   "wrong": [
+    "Digoxin is a positive inotrope; inotropes raise stroke volume and shift the curve upward rather than primarily lowering filling pressure, and output here is already adequate.",
+    "Ivabradine slows a fast heart rate through If channel blockade and does not remove fluid.",
+    "Carvedilol is a beta-blocker used to protect the heart long term and slow the rate, not to relieve acute congestion.",
+    "Dapagliflozin reduces heart failure hospitalizations over time, but the slides list diuretics as the class that relieves fluid buildup and congestion."
+   ],
+   "concept": "diuresis lowers LVEDP to relieve pulmonary edema",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 81 Congestive Heart failure.pdf p6, p25; CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p14, p17",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-03",
+   "exam": "M",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A dilated, thin-walled left ventricle with EF 22% is systolic dysfunction (HFrEF), a pumping problem.",
+    "With congestion controlled, the persisting weakness reflects low output from weak contraction, so the added drug must be a positive inotrope.",
+    "A positive inotrope that also lowers afterload is an inodilator; pimobendan is used in canine dilated cardiomyopathy, and no outflow obstruction rules out its contraindication."
+   ],
+   "stem": "A 6-year-old Doberman was treated for cough and pulmonary crackles. Echocardiography showed a dilated, thin-walled left ventricle with an ejection fraction of 22% and no outflow tract obstruction. After 3 days of furosemide the crackles have resolved, but the dog remains weak and tires within minutes; blood pressure is normal. Which drug best adds to the plan while also easing the workload on the ventricle?",
+   "options": [
+    "Pimobendan",
+    "Digoxin",
+    "Lisinopril",
+    "Spironolactone",
+    "Carvedilol"
+   ],
+   "why": "EF under 40% with a dilated, thin-walled ventricle is systolic failure (HFrEF), and once congestion is relieved the remaining low output calls for an inodilator. The slides describe pimobendan as sensitizing troponin to calcium (positive inotrope) and inhibiting PDE3 (balanced vasodilation that lowers afterload and preload), used in dogs with dilated cardiomyopathy; it is avoided only with outflow obstruction or hypertrophic cardiomyopathy.",
+   "wrong": [
+    "Digoxin strengthens contraction by inhibiting the sodium-potassium ATPase, but the slides describe no vasodilating action, so it does not ease ventricular workload.",
+    "Lisinopril relaxes blood vessels and lowers workload, but as an ACE inhibitor it adds no positive inotropic effect.",
+    "Spironolactone blocks aldosterone-driven salt and water retention and heart scarring, but congestion is already controlled and it does not strengthen contraction.",
+    "Carvedilol slows the heart rate and lowers blood pressure for long-term protection, which would not raise output in this weak, low-output dog."
+   ],
+   "concept": "inodilator choice for low-output systolic failure in canine DCM",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p5, p13, p21, p33, p34, p35",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-04",
+   "exam": "M",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Weak contraction needs a positive inotrope and the fast rate needs a negative chronotrope; the only listed drug with both actions is digoxin (inotropy via Na+/K+ ATPase inhibition, rate slowing via vagal action on the SA and AV nodes)."
+   ],
+   "stem": "A 10-year-old dog with systolic heart failure has an ejection fraction of 25% and a persistently fast heart rate of 190 beats/min at rest. The clinician wants to add one drug that addresses both the weak contraction and the fast rate. Which drug fits best?",
+   "options": [
+    "Digoxin",
+    "Pimobendan",
+    "Ivabradine",
+    "Dobutamine",
+    "Carvedilol"
+   ],
+   "why": "The slides describe digoxin as a positive inotrope (Na+/K+ ATPase inhibition raises intracellular calcium) and a negative chronotrope that stimulates the vagus to slow SA and AV nodal conduction. It is the only listed drug with both actions.",
+   "wrong": [
+    "Pimobendan is a positive inotrope and vasodilator, but no parasympathomimetic AV nodal slowing is described for it.",
+    "Ivabradine slows a fast heart rate through If channel blockade, but it does not strengthen contraction.",
+    "Dobutamine is a beta-1 and beta-2 agonist inodilator that raises contractility, but the slides describe no vagal slowing of the nodes for it.",
+    "Carvedilol slows the heart rate as a beta-blocker, but it lowers blood pressure and is not a positive inotrope."
+   ],
+   "concept": "digoxin dual inotropic and vagal AV nodal action",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p14, p21, p23, p24, p32",
+   "flags": [
+    "Heart rate value is a supplied, non-deciding detail."
+   ]
+  },
+  {
+   "id": "M3-W14-05",
+   "exam": "M",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "The upper fourth premolar is the dog's upper sectorial tooth, and its root projects into the maxillary recess.",
+    "A tooth root infection is a cause of secondary sinusitis, giving one-sided nasal discharge and foul breath, so infection spreads from the root into the maxillary recess."
+   ],
+   "stem": "A 9-year-old dog has a 3-week history of right-sided mucopurulent nasal discharge and foul breath. There is no sneezing, and no other dogs in the household are affected. Rectal temperature is 39.4 C. Oral examination shows a fractured upper right fourth premolar with a draining tract at the gum line. Into which space has the infection most likely spread?",
+   "options": [
+    "Maxillary recess",
+    "Frontal sinus",
+    "Ventral nasal meatus",
+    "Nasal vestibule",
+    "Sphenopalatine sinus"
+   ],
+   "why": "In the dog, the root of the upper sectorial tooth (PM4) projects into the maxillary recess, a space between the maxilla and ethmoid that connects to the nasal cavity through the nasomaxillary opening. The slides state that secondary sinusitis can result from tooth root infection and that root abscesses of P4 may spread into the maxillary recess, matching the one-sided discharge and foul breath.",
+   "wrong": [
+    "The dog's frontal sinus is a real paranasal space, but it drains through the nasofrontal openings and does not receive the PM4 root.",
+    "The ventral nasal meatus is an air passage of the nasal cavity, not the space into which the cheek tooth root projects.",
+    "The nasal vestibule is the rostral entrance region with the alar fold, far from the cheek tooth roots.",
+    "The sphenopalatine sinus is described in the horse, connected to the caudal maxillary sinus, not in the dog."
+   ],
+   "concept": "PM4 root abscess spreading into the canine maxillary recess",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf p19, p27, p28",
+   "flags": [
+    "Draining tract at the gum line and the temperature are outside, non-deciding clinical details."
+   ]
+  },
+  {
+   "id": "M3-W14-06",
+   "exam": "M",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Dehorning exposes the frontal sinus, which extends into the cornual process, so the frontal sinus is involved; artificial drainage and washing of a sinus is done by trephination."
+   ],
+   "stem": "Two weeks after dehorning, a 10-month-old heifer has fever, poor appetite, and a foul-smelling nasal discharge on the dehorned side. Which procedure provides artificial drainage and washing of the space most likely involved?",
+   "options": [
+    "Trephination",
+    "Cheek tooth extraction",
+    "Tracheostomy",
+    "Extraluminal ring placement",
+    "Laser fold resection"
+   ],
+   "why": "In cattle the frontal sinus extends into the cornual process of the frontal bone, so frontal sinusitis may follow dehorning. The slides define trephination as drilling a hole and opening the sinus for artificial drainage or washing.",
+   "wrong": [
+    "Extraction of a molar or premolar may be needed to drain a maxillary sinus infected from a tooth root, not a frontal sinus infected after dehorning.",
+    "A tracheostomy bypasses an upper airway obstruction and does not drain a sinus.",
+    "Extraluminal rings support a collapsed trachea and have no role in sinus drainage.",
+    "Laser surgery is described for aryepiglottic fold collapse in horses, not for sinusitis."
+   ],
+   "concept": "trephination for frontal sinusitis after dehorning",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf p26, p27, p28, p29",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-07",
+   "exam": "M",
+   "lec": "W14: Lesson 84 The Larynx",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "The left arytenoid stays near the midline while the right moves outward, so the left side fails to abduct: left laryngeal hemiplegia.",
+    "In the horse the laryngeal branch of the vagus (recurrent laryngeal) is the longest nerve and degenerates, causing neurogenic atrophy of the only arytenoid abductor, the cricoarytenoideus dorsalis.",
+    "The soft palate lying beneath the epiglottis excludes dorsal displacement of the soft palate."
+   ],
+   "stem": "A 5-year-old Thoroughbred racehorse has made a progressively louder inspiratory noise during gallop work over the season, with slower race times. Resting endoscopy shows the right arytenoid cartilage moving fully outward on inspiration while the left arytenoid stays near the midline. The caudal edge of the soft palate lies beneath the epiglottis. Atrophy of which muscle best explains these findings?",
+   "options": [
+    "Cricoarytenoideus dorsalis",
+    "Cricoarytenoideus lateralis",
+    "Thyroarytenoideus",
+    "Cricothyroideus",
+    "Arytenoideus transversus"
+   ],
+   "why": "One arytenoid that fails to move outward on inspiration is left laryngeal hemiplegia, seen most often on the left in horses. The slides state that the laryngeal branch of the vagus is the longest nerve and often degenerates, causing neurogenic atrophy of the cricoarytenoideus dorsalis, the only muscle that abducts the arytenoid cartilages and opens the glottic cleft.",
+   "wrong": [
+    "The cricoarytenoideus lateralis adducts the vocal processes and narrows the glottis, so its weakness would not stop the arytenoid from opening.",
+    "The thyroarytenoideus constricts the glottis and adjusts fold tension, not opening of the glottic cleft.",
+    "The cricothyroideus stretches the vocal folds and is supplied by the cranial laryngeal nerve, not the nerve that degenerates in hemiplegia.",
+    "The arytenoideus transversus constricts the glottis, so its loss would not prevent abduction."
+   ],
+   "concept": "left laryngeal hemiplegia and CAD neurogenic atrophy",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Lesson No 84 In class The larynx Students.pdf p16, p18, p21, p27, p30",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-08",
+   "exam": "M",
+   "lec": "W14: Lesson 84 The Larynx",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis",
+   "level": 2,
+   "steps": [
+    "In the horse the soft palate normally lies beneath the epiglottis; a palate lying over the epiglottis and blocking the laryngeal inlet is dorsal displacement of the soft palate."
+   ],
+   "stem": "A 4-year-old Standardbred makes respiratory noise and slows abruptly late in races. Endoscopy during exercise shows the caudal edge of the soft palate lifted above the epiglottic cartilage, hiding the laryngeal inlet, while both arytenoid cartilages open normally. What is this finding?",
+   "options": [
+    "Dorsally displaced soft palate",
+    "Aryepiglottic fold collapse",
+    "Left laryngeal hemiplegia",
+    "Everted laryngeal saccules",
+    "Elongated thickened soft palate"
+   ],
+   "why": "The horse is an obligatory nasal breather because the soft palate always lies beneath the epiglottic cartilage. The slides describe dorsal displacement as the palate being lifted to lie over the epiglottis, blocking the laryngeal inlet and causing respiratory distress and performance problems.",
+   "wrong": [
+    "Aryepiglottic fold collapse pulls the tissue between epiglottis and larynx into the airway; it does not place the palate over the epiglottis.",
+    "Left laryngeal hemiplegia shows a left arytenoid that fails to abduct, but both arytenoids open normally here.",
+    "Everted laryngeal saccules are described in brachycephalic dogs with BOAS, not as a palate position change in a horse.",
+    "An elongated, thickened soft palate is a BOAS malformation of brachycephalic dogs, not the equine exercise finding described."
+   ],
+   "concept": "dorsal displacement of the soft palate on equine endoscopy",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson No 84 In class The larynx Students.pdf p27, p29, p31, p25; CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf p15, p16",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-09",
+   "exam": "M",
+   "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A mass in the nasal passage reduces its radius, leaving a small cross-sectional area; quiet lung sounds place the noise in the upper airway, not the distal lung.",
+    "A small cross-sectional area gives high resistance and rapid, turbulent flow, and turbulent flow is the noisy pattern."
+   ],
+   "stem": "A 10-year-old eventing horse makes a loud, harsh noise during inspiration at the canter. Endoscopy shows a soft-tissue mass in the left nasal passage. Auscultation at rest and after exercise reveals quiet breath sounds over both lung fields. Which airflow feature at the site of the mass best explains the noise?",
+   "options": [
+    "Turbulent airflow",
+    "Laminar airflow",
+    "Slow airflow",
+    "Low-resistance airflow",
+    "Low-gradient airflow"
+   ],
+   "why": "The mass shrinks the radius of the nasal passage, and the slides state that a small cross-sectional area gives high resistance with rapid, turbulent, noisy flow. The quiet lung fields fit the slide description of the distal lungs, whose large collective radius gives slow, laminar, quiet flow.",
+   "wrong": [
+    "Laminar airflow is the quiet pattern the slides assign to the lower airways with their large total area, not to a narrowed nasal passage.",
+    "Slow airflow belongs to the large cross-sectional area of the lower airways; flow through a narrowed upper airway is rapid.",
+    "Low resistance comes from the large collective radius of the distal lungs; a smaller radius raises resistance (Poiseuille's law).",
+    "The driving pressure difference moves air from high to low pressure, but the slides tie noise to the small radius and high resistance, not to a reduced pressure gradient."
+   ],
+   "concept": "turbulent noisy flow in a narrowed upper airway",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf p8, p9",
+   "flags": [
+    "Nasal mass is an outside, non-deciding clinical detail."
+   ]
+  },
+  {
+   "id": "M3-W14-10",
+   "exam": "M",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Stenotic nares and snoring in a bulldog are primary BOAS abnormalities that raise upper airway resistance.",
+    "Higher resistance requires greater inspiratory effort, and the high negative pressure pulls soft tissues inward over years.",
+    "Chronic pressure changes cause cartilage fatigue and chondromalacia, lowering laryngeal stiffness and producing saccule eversion and laryngeal collapse."
+   ],
+   "stem": "An English bulldog first examined at 1 year for loud snoring and narrow nostrils is re-examined at 6 years. The owner reports worsening inspiratory effort, gagging, retching, and collapse in warm weather. Laryngoscopy now shows everted laryngeal saccules and medial collapse of the laryngeal cartilages. Which process most directly underlies the laryngeal changes?",
+   "options": [
+    "Chondromalacia",
+    "Recurrent laryngeal nerve degeneration",
+    "Primary hypoplastic trachea",
+    "Macroglossia",
+    "Lymphoplasmacytic rhinitis"
+   ],
+   "why": "Primary BOAS malformations raise airway resistance, so the dog increases inspiratory effort and the high negative pressure sucks soft tissue into the lumen. The slides attribute eversion of the laryngeal saccules and laryngeal collapse to cartilage fatigue and chondromalacia, which reduce laryngeal stiffness and worsen obstruction over time.",
+   "wrong": [
+    "Degeneration of the recurrent laryngeal nerve causes laryngeal hemiplegia in horses through atrophy of the cricoarytenoideus dorsalis, not BOAS laryngeal collapse.",
+    "A hypoplastic trachea is a primary BOAS malformation of the trachea and does not explain collapse of the laryngeal cartilages.",
+    "Macroglossia adds to dorsal displacement of the soft palate and nasopharyngeal turbulence, not to softening of laryngeal cartilage.",
+    "Lymphoplasmacytic rhinitis is predisposed by nasal mucosal contact points and affects the nose, not the larynx."
+   ],
+   "concept": "chondromalacia causing laryngeal collapse in BOAS",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf p15, p16, p17",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-11",
+   "exam": "M",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [
+    "No reasoning step: the Flehmen response draws pheromones into the vomeronasal organ."
+   ],
+   "stem": "A stallion sniffs a mare's urine, then raises his head and curls his upper lip upward. Into which structure are pheromones drawn during this behavior?",
+   "options": [
+    "Vomeronasal organ",
+    "Olfactory epithelium",
+    "Guttural pouch",
+    "False nostril",
+    "Ethmoidal conchae"
+   ],
+   "why": "The raised head with an inverted upper lip is the Flehmen response, part of stallion reproductive behavior. The slides state that during Flehmen, pheromones are sucked into the opening of the vomeronasal organ, which influences sexual and maternal behavior.",
+   "wrong": [
+    "The olfactory epithelium in the dorsal nasal cavity detects volatile odorants through receptors on olfactory hairs, but the slides tie pheromone uptake during Flehmen to the vomeronasal organ.",
+    "The guttural pouch is a diverticulum of the auditory tube used for brain cooling, not for detecting pheromones.",
+    "The false nostril is a blind diverticulum in the dorsal nasal vestibule of the horse, important when passing tubes, not a pheromone receptor organ.",
+    "The ethmoidal conchae are scrolls of the ethmoidal labyrinth in the nasal cavity, not the organ that receives pheromones during Flehmen."
+   ],
+   "concept": "vomeronasal organ and the Flehmen response",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf p22; Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf p9, p11, p33",
+   "flags": []
+  },
+  {
+   "id": "M3-W14-12",
+   "exam": "M",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "A tube tip at the fourth thoracic vertebra lies near the tracheal bifurcation (carina at the 4th or 5th thoracic vertebra), so it sits in the distal trachea.",
+    "In pigs and ruminants a tracheal bronchus leaves the trachea before the bifurcation and ventilates the right cranial lobe, so a tube in the distal trachea can cover its origin and collapse only that lobe."
+   ],
+   "stem": "A 4-month-old pig is anesthetized for a research procedure, and the endotracheal tube is advanced until its tip lies at the level of the fourth thoracic vertebra. Oxygenation falls during the procedure. A radiograph shows collapse limited to the right cranial lung lobe, while the right middle, right caudal, and left lobes remain aerated. Which airway is the tube most likely blocking?",
+   "options": [
+    "Tracheal bronchus",
+    "Right principal bronchus",
+    "Left principal bronchus",
+    "Right middle lobar bronchus",
+    "Accessory lobar bronchus"
+   ],
+   "why": "The slides state that in ruminants and the pig a tracheal bronchus arises from the trachea before the tracheal bifurcation and ventilates the right cranial lobe. A tube tip lying just cranial to the carina sits past that origin, so blocking it collapses only the right cranial lobe.",
+   "wrong": [
+    "Blocking the right principal bronchus would cut ventilation to all right lobes, but the right middle and caudal lobes are still aerated.",
+    "Blocking the left principal bronchus would collapse the left lung, which remains aerated here.",
+    "The right middle lobar bronchus supplies the middle lobe, which is still aerated.",
+    "The accessory lobe bronchus would not explain collapse of the right cranial lobe, the lobe supplied by the tracheal bronchus in this species."
+   ],
+   "concept": "pig tracheal bronchus ventilating the right cranial lobe",
+   "disc": "Anatomy",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 87 In class The Trachea and Bronchial Tree.pdf p32, p49; Lesson No 88  In class The Lungs and the thoracic wall.pdf p27; Systems 1 week 14 l Lab 17 Lab List _1_.pdf p1",
+   "flags": [
+    "Carina level (4th or 5th thoracic vertebra) is stated on the slides without species qualification and is applied to a pig.",
+    "Anesthesia, oxygenation, and radiograph are outside, non-deciding details; tube occlusion of the bronchial origin is an applied inference."
+   ]
+  },
+  {
+   "id": "M3-W14-13",
+   "exam": "M",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 1,
+   "steps": [
+    "No reasoning step: the cranial border of the lung field is the tricipital line."
+   ],
+   "stem": "Before auscultating a dog's lungs, you outline the lung field on the left thoracic wall. Which landmark marks the cranial border of this field?",
+   "options": [
+    "Tricipital line",
+    "Iliocostalis muscle line",
+    "Sixth costochondral junction",
+    "Eleventh intercostal space",
+    "Costodiaphragmatic recess"
+   ],
+   "why": "For auscultation and percussion, the slides define the cranial border of the lung field as the tricipital line, the caudal border of the triceps brachii muscle.",
+   "wrong": [
+    "The line of the iliocostalis muscle forms the dorsal border of the lung field.",
+    "The sixth costochondral junction is the ventral point of the caudal (basal) border.",
+    "The eleventh intercostal space marks the dorsal end of the caudal border, not the cranial border.",
+    "The costodiaphragmatic recess lies beyond the basal border of the lung, not at its cranial limit."
+   ],
+   "concept": "lung field borders for auscultation",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson No 88  In class The Lungs and the thoracic wall.pdf p45, p46",
+   "flags": []
+  }
+ ],
+ "final": [
+  {
+   "id": "F-W14-01",
+   "exam": "F",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "Output at 30% of normal is severe damage (25 to 40%), where fluid retention becomes harmful.",
+    "Persistently low urine output and weight gain mean the poorly perfused kidneys keep retaining salt and water, so the required minimum output has not been restored.",
+    "Continued retention with a rising breathing rate and an enlarging ventricle means edema and overstretching, the course of decompensated failure."
+   ],
+   "stem": "An 8-year-old dog had an acute myocardial injury that cut its resting cardiac output to about 30% of normal. Over the next 2 weeks, urine output has stayed low and body weight has risen by 3 kg. Today the resting respiratory rate is increased, and echocardiography shows a left ventricle larger than at the first visit. Which term best describes this course?",
+   "options": [
+    "Decompensated heart failure",
+    "Compensated failure with low reserve",
+    "Diastolic heart failure",
+    "Excessive diuresis",
+    "Moderate myocardial damage"
+   ],
+   "why": "With severe damage (25 to 40% of normal output), the kidneys are too poorly perfused to balance salt and water, so retention continues and causes edema and overstretching of the ventricle. The slides describe this as decompensated failure, a vicious cycle whose final stage is incompatible with life.",
+   "wrong": [
+    "In compensated failure the minimum output is restored and water and NaCl retention stops, but here urine output stays low and weight keeps rising.",
+    "Diastolic failure features a stiff, thick-walled ventricle with a small chamber, not progressive dilatation.",
+    "Excessive diuresis lowers filling pressure and risks poor output, but this dog is making less urine and accumulating fluid.",
+    "Moderate damage (40 to 50% of normal output) is where retention is beneficial and output may return to normal."
+   ],
+   "concept": "decompensated heart failure course and prognosis",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 81 Congestive Heart failure.pdf p7, p21, p22, p23; CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p9",
+   "flags": []
+  },
+  {
+   "id": "F-W14-02",
+   "exam": "F",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Potassium of 2.9 mmol/L is below the reference interval: hypokalemia.",
+    "Loop diuretics such as furosemide increase K+ loss in urine, so another potassium-losing diuretic would worsen it.",
+    "The added diuretic must keep removing fluid while retaining K+, which is the potassium-sparing class: spironolactone."
+   ],
+   "stem": "A 10-year-old dog with congestive heart failure has received furosemide for 3 weeks. Its edema has improved but not resolved, and at recheck it is weak, with serum potassium of 2.9 mmol/L (reference interval 3.6 to 5.5 mmol/L). The clinician plans to keep furosemide and add a second diuretic. Which diuretic is the best addition at this visit?",
+   "options": [
+    "Spironolactone",
+    "Bumetanide",
+    "Hydrochlorothiazide",
+    "Mannitol",
+    "Chlorthalidone"
+   ],
+   "why": "Loop diuretics make the body eliminate more K+ and Cl- in urine, raising the risk of electrolyte disturbances, which explains the low potassium. The slides describe spironolactone as a potassium-sparing diuretic that blocks aldosterone at the distal tubules, causing Na+ and water excretion with K+ retention.",
+   "wrong": [
+    "Bumetanide is another loop diuretic and would add to the potassium loss.",
+    "Hydrochlorothiazide inhibits Na+ and Cl- reabsorption in the distal convoluted tubule, but the slides describe no potassium retention for it.",
+    "Mannitol is an osmotic diuretic that pulls fluid into the vascular space and is not described as sparing potassium.",
+    "Chlorthalidone is a thiazide that increases Na+ and water elimination from the distal convoluted tubule, but the slides describe no potassium retention for it."
+   ],
+   "concept": "potassium-sparing diuretic after loop diuretic hypokalemia",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p13, p18, p19",
+   "flags": [
+    "Potassium reference interval is a supplied value.",
+    "Furosemide potassium loss and the diuretic table are from an image-only slide (L82 p18)."
+   ]
+  },
+  {
+   "id": "F-W14-03",
+   "exam": "F",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "prevention",
+   "level": 1,
+   "steps": [
+    "No reasoning step: the bovine nasal plane has individual-specific patterns, making nose printing a reliable ID method."
+   ],
+   "stem": "A dairy cooperative needs a reliable way to identify individual cows that does not depend on ear tags. Which feature should be recorded for each animal?",
+   "options": [
+    "Nose print",
+    "Os rostri shape",
+    "Alar cartilage shape",
+    "Nostril diameter",
+    "Tracheal ring count"
+   ],
+   "why": "The slides state that the bovine nasal plane is heavily keratinized with individual-specific patterns, and that nose printing is a reliable way of identification in cattle.",
+   "wrong": [
+    "The os rostri is a bone of the pig snout, not a recordable identification feature in cattle.",
+    "The alar cartilage is described in the horse for nostril dilation, not for identification.",
+    "Nostril diameter is not described as individual-specific.",
+    "Tracheal ring number varies between species, not as an individual identification mark, and cannot be recorded externally."
+   ],
+   "concept": "bovine nose printing for identification",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf p4, p6; Lesson 87 In class The Trachea and Bronchial Tree.pdf p5",
+   "flags": []
+  },
+  {
+   "id": "F-W14-04",
+   "exam": "F",
+   "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "An auditory tube diverticulum divided by the stylohyoid bone is the guttural pouch, where countercurrent heat transfer cools the internal carotid artery."
+   ],
+   "stem": "Endoscopy of a horse shows an air-filled diverticulum of the auditory tube, divided into medial and lateral compartments by the stylohyoid bone. During strenuous exercise, cooler air in this space helps protect the brain from overheating. Which vessel's blood is cooled?",
+   "options": [
+    "Internal carotid artery",
+    "External carotid artery",
+    "Maxillary artery",
+    "Common carotid artery",
+    "External jugular vein"
+   ],
+   "why": "The slides describe countercurrent heat transfer between the cooler air in the guttural pouch and the internal carotid artery during exercise, a brain-cooling mechanism of horses and other Perissodactyla. The internal carotid artery is also shown as a neurovascular structure next to the pouch.",
+   "wrong": [
+    "The external carotid artery also lies next to the guttural pouch, but the slides name the internal carotid for brain-cooling heat transfer.",
+    "The maxillary artery is shown near the pouch, but it is not the vessel named for brain cooling.",
+    "The common carotid artery runs in the carotid sheath within the cervical space of the neck, not along the guttural pouch.",
+    "The external jugular vein lies in the jugular groove outside the cervical space and does not supply the brain."
+   ],
+   "concept": "guttural pouch countercurrent brain cooling",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf p15; Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf p35; Lesson 87 In class The Trachea and Bronchial Tree.pdf p7, p15, p16",
+   "flags": []
+  },
+  {
+   "id": "F-W14-05",
+   "exam": "F",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A single, explosive, high-pitched expulsion through the nose with increased tear and nasal secretion is a sneeze, not a cough.",
+    "Sneezing originates from irritation of receptors in the nasal mucosa (upper airway), not the larynx, trachea, or bronchi.",
+    "Afferent signals from the nasal mucosa travel in the trigeminal nerve (cranial nerve V) to the medulla oblongata."
+   ],
+   "stem": "A 3-year-old dog has episodes after running through dry grass. Each episode is a single, explosive, high-pitched expulsion of air, preceded by an inspiration, with air leaving mainly through the nostrils and increased tear and nasal secretion afterward. There is no deep or barking sound, and thoracic auscultation is normal. Which nerve carries the afferent signals that trigger these episodes?",
+   "options": [
+    "Trigeminal nerve",
+    "Vagus nerve",
+    "Olfactory nerve",
+    "Glossopharyngeal nerve",
+    "Hypoglossal nerve"
+   ],
+   "why": "These episodes match sneezing: an inspiratory phase, then air forced through the nose with a parasympathetic increase in nasal and lacrimal secretions. The slides state that irritants stimulate receptors in the nasal mucosa, sending signals via the trigeminal nerve (cranial nerve V) to the medulla oblongata.",
+   "wrong": [
+    "The vagus nerve carries the afferent signals of coughing from the larynx, trachea, and bronchi, which produces a deeper sound with air leaving through the mouth.",
+    "The olfactory nerve carries smell from the olfactory epithelium to the olfactory bulb, not the afferent arm of the sneeze reflex.",
+    "The glossopharyngeal nerve contributes to the pharyngeal plexus that supplies extrinsic laryngeal muscles, a motor role, not the sneeze afferent.",
+    "The hypoglossal nerve supplies muscles that move the hyoid apparatus and larynx, such as the thyrohyoideus, a motor role."
+   ],
+   "concept": "sneeze identification and its afferent pathway",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf p10, p11, p13; Lesson No 84 In class The larynx Students.pdf p14, p15; Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf p20",
+   "flags": []
+  },
+  {
+   "id": "F-W14-06",
+   "exam": "F",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A laryngeal obstruction is bypassed by opening the cervical trachea caudal to the larynx (tracheostomy).",
+    "The tracheostomy incision is made on the ventral midline of the neck, where the paired sternohyoideus muscles lie on both sides of the midline and are separated."
+   ],
+   "stem": "A 7-year-old horse has inspiratory distress that has worsened over 6 hours. Endoscopy shows a large mass blocking most of the laryngeal inlet, and the horse is becoming cyanotic. The clinician must create an emergency airway that bypasses the obstruction. Which paired muscles are separated to reach the airway?",
+   "options": [
+    "Sternohyoideus",
+    "Brachiocephalicus",
+    "Omotransversarius",
+    "Sternothyroideus",
+    "Thyrohyoideus"
+   ],
+   "why": "A laryngeal obstruction is bypassed by tracheostomy in the cervical trachea, which lies in the visceral space of the neck. The slides state that the sternohyoideus muscles, on both sides of the ventral midline, are the muscles separated for tracheostomy tube placement.",
+   "wrong": [
+    "The brachiocephalicus forms the lateral boundary of the cervical space, not the ventral midline layer.",
+    "The omotransversarius is also a lateral boundary muscle between forelimb and neck.",
+    "The sternothyroideus is a ventral strap muscle that draws the larynx caudally, but the slides name the sternohyoideus as the paired muscles at the midline incision.",
+    "The thyrohyoideus runs between the hyoid apparatus and the larynx, cranial to the tracheostomy site."
+   ],
+   "concept": "tracheostomy approach through the sternohyoideus",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Lesson 87 In class The Trachea and Bronchial Tree.pdf p7, p47, p48; Lesson No 84 In class The larynx Students.pdf p15",
+   "flags": [
+    "Laryngeal mass and cyanosis are outside, non-deciding clinical details.",
+    "Sternothyroideus is also a ventral strap muscle; the slides name only the sternohyoideus for the tracheostomy approach."
+   ]
+  },
+  {
+   "id": "F-W14-07",
+   "exam": "F",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Scattered cuboidal granular alveolar cells with microvilli are type II pneumocytes, which produce pulmonary surfactant."
+   ],
+   "stem": "Lung tissue from a calf that died of pneumonia is examined in the diagnostic lab. Most cells lining the alveoli are thin and flat, while scattered cuboidal cells have a granular appearance and surface microvilli. What is the main product of these cuboidal cells?",
+   "options": [
+    "Pulmonary surfactant",
+    "Mucin granules",
+    "Immunoglobulin A",
+    "Collagen and elastic fibers",
+    "Hyaline cartilage matrix"
+   ],
+   "why": "The slides describe the type II pneumocyte (about 5% of alveolar lining cells) as a cuboidal, granular cell with microvilli that produces pulmonary surfactant, while the flat type I pneumocytes (95%) form the air blood barrier.",
+   "wrong": [
+    "Mucin granules are packed in goblet cells of the airway epithelium, not in alveolar cuboidal cells.",
+    "IgA is part of the mucous layer of the upper airway mucosa, not the product of alveolar cuboidal cells.",
+    "Collagen and elastic fibers belong to the interalveolar connective tissue with fibrocytes, not to these epithelial cells.",
+    "Hyaline cartilage is found in the trachea and bronchi and is absent from bronchioles and alveoli."
+   ],
+   "concept": "type II pneumocyte surfactant production",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson No 88  In class The Lungs and the thoracic wall.pdf p30, p32, p36; CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf p6; Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf p25",
+   "flags": [
+    "Calf pneumonia death is an outside, non-deciding frame."
+   ]
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W14: Lesson 81 Heart Failure",
+    "outcomes": [
+     "Describe how the cardiac reserve is affected by heart failure.",
+     "Explain the term \"compensated heart failure\".",
+     "Contrast the difference between compensated and decompensated heart failure and describe the general prognosis in both cases.",
+     "Explain the role of the kidneys in decompensated heart failure.",
+     "Describe how a failing heart can be strengthened immediately after the failure and in the long term.",
+     "Explain how a higher preload could be beneficial in heart failure."
+    ],
+    "questions": [
+     {
+      "q": "Why does a dog with compensated heart failure look normal at rest but tire quickly with exercise?",
+      "followup": "What happens to the cardiac reserve, and how does the flattened curve explain why extra preload no longer raises output?"
+     },
+     {
+      "q": "Why do the kidneys retain salt and water when the heart fails, even though blood volume is not actually low?",
+      "followup": "What signal do the kidneys misread, and when does the retention stop?"
+     },
+     {
+      "q": "Why is fluid retention helpful after moderate damage but harmful after severe damage?",
+      "followup": "What percentage of normal output separates the two, and what happens to the stretched ventricle in each case?"
+     },
+     {
+      "q": "What would you expect immediately after a sudden loss of contractility, within seconds, before the kidneys respond?",
+      "followup": "Which two factors raise output at this stage, and why does a deficiency remain?"
+     },
+     {
+      "q": "If a patient in heart failure develops pulmonary edema, what would you change first: filling pressure or contractility?",
+      "followup": "Which treatment moves the patient along the same curve, and what is the risk of moving too far?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+    "outcomes": [
+     "Define the therapeutic goals in animals with congestive heart failure.",
+     "Define the therapeutic targets in animals with congestive heart failure.",
+     "Compare and contrast the indications and adverse effects of drugs used in the treatment of congestive heart failure."
+    ],
+    "questions": [
+     {
+      "q": "Why are the therapeutic goals different for systolic failure (a pumping problem) and diastolic failure (a filling problem)?",
+      "followup": "How do ejection fraction and chamber size differ between the two?"
+     },
+     {
+      "q": "Why does a loop diuretic relieve pulmonary congestion?",
+      "followup": "Which electrolyte problem might you watch for, and which diuretic class would help with it?"
+     },
+     {
+      "q": "Why does digoxin both strengthen contraction and slow the heart rate?",
+      "followup": "Trace the steps from the sodium-potassium pump to more forceful contraction, and name its dose-dependent adverse effects."
+     },
+     {
+      "q": "Why is pimobendan called an inodilator?",
+      "followup": "Which conditions make pimobendan a poor choice, and why would increasing output be harmful there?"
+     },
+     {
+      "q": "What would you do if a patient on HFrEF therapy needed its heart rate slowed without lowering blood pressure?",
+      "followup": "How does this drug differ from a beta-blocker?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+    "outcomes": [
+     "Describe the clinical anatomy and integrated medical imaging of the nasal plane, nasal cavity, paranasal sinuses, and pharynx using the most common clinical examples."
+    ],
+    "questions": [
+     {
+      "q": "Why can an abscess of an upper cheek tooth cause nasal discharge?",
+      "followup": "How does the maxillary recess of the dog differ from the true maxillary sinus of the horse?"
+     },
+     {
+      "q": "Why is the false nostril of the horse important when passing tubes?",
+      "followup": "Where is it located within the nasal vestibule?"
+     },
+     {
+      "q": "Why might frontal sinusitis follow dehorning in cattle?",
+      "followup": "How would you provide drainage or washing of an infected sinus?"
+     },
+     {
+      "q": "Why do the nasal conchae matter for the air that reaches the lungs?",
+      "followup": "Name the three functions of the nasal cavity the conchae support."
+     },
+     {
+      "q": "What structures could be at risk with disease of the equine guttural pouch?",
+      "followup": "Which bone divides the pouch, and into which compartments?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 84 The Larynx",
+    "outcomes": [
+     "VM510. CR7-7.3. Identify the anatomy/parts and integrated medical imaging (endoscopy) of the larynx using the dog and the horse as core species."
+    ],
+    "questions": [
+     {
+      "q": "Why does loss of a single muscle cause inspiratory noise in a horse with laryngeal hemiplegia?",
+      "followup": "Which nerve supplies that muscle, and why might it degenerate in horses?"
+     },
+     {
+      "q": "Why is the horse an obligatory nasal breather?",
+      "followup": "What happens to the airway when the soft palate displaces dorsally?"
+     },
+     {
+      "q": "What would you expect to see at endoscopy when the glottic cleft opens and closes?",
+      "followup": "Which movements of the arytenoid cartilages open and close it?"
+     },
+     {
+      "q": "Why does the hyoid apparatus matter for laryngeal function?",
+      "followup": "Which hyoid bone passes through the guttural pouch in the horse?"
+     },
+     {
+      "q": "Why can the cranial laryngeal nerve be spared when most intrinsic muscles are paralyzed?",
+      "followup": "Which single muscle does it supply, and what is that muscle's role in phonation?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+    "outcomes": [
+     "Describe the general functions of the respiratory tract.",
+     "Analyze the airflow in the upper respiratory tract associated with noise development.",
+     "Recognize the basic structure of the upper airways that contribute to thermoregulation and brain cooling.",
+     "Describe the clinical applications of the structure and function of the upper airways."
+    ],
+    "questions": [
+     {
+      "q": "Why is airflow noisy in the upper airway but quiet in the distal lung?",
+      "followup": "How does airway radius affect resistance according to Poiseuille's law?"
+     },
+     {
+      "q": "Why does nasal breathing conserve heat and water?",
+      "followup": "Describe what happens to the walls of the nasal passages during inspiration and expiration."
+     },
+     {
+      "q": "Why does panting help a dog lose heat?",
+      "followup": "What role do the moist tissues of the mouth and tongue play?"
+     },
+     {
+      "q": "How does the horse use its guttural pouches during exercise?",
+      "followup": "Which artery exchanges heat with the pouch air?"
+     },
+     {
+      "q": "Why do shortened nasal passages in brachycephalic dogs reduce filtration of inspired air?",
+      "followup": "How do the turbinates normally allow particles to be trapped?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+    "outcomes": [
+     "Describe the general functions of the respiratory tract epithelium.",
+     "Analyze the pathogenesis of the upper airway mucosa inflammation.",
+     "Recognize the pathway of sneezing and compare it with coughing.",
+     "Describe clinical examples of obstructive airway diseases in the dog."
+    ],
+    "questions": [
+     {
+      "q": "Why can excessive activation of airway epithelial cells lead to disease?",
+      "followup": "What are the three major functions of the airway epithelium in health?"
+     },
+     {
+      "q": "How would you tell a sneeze from a cough in a patient's history?",
+      "followup": "Compare the receptor sites, afferent nerves, and airway routes of the two reflexes."
+     },
+     {
+      "q": "Why do BOAS changes tend to worsen as a dog ages?",
+      "followup": "How does high negative inspiratory pressure change the soft tissues and laryngeal cartilages?"
+     },
+     {
+      "q": "Why are brachycephalic dogs so susceptible to heat?",
+      "followup": "Which normal airway function is impaired?"
+     },
+     {
+      "q": "What would you expect if the BOAS obstruction cycle is left uninterrupted?",
+      "followup": "Which cardiovascular consequence links this lesson to heart failure?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+    "outcomes": [
+     "VM510. CR7-7.12. Identify the anatomical features and integrated medical imaging of the trachea and bronchi branching pattern."
+    ],
+    "questions": [
+     {
+      "q": "Why might a ruminant or pig have disease limited to the right cranial lung lobe from a single airway problem?",
+      "followup": "Where does the tracheal bronchus arise?"
+     },
+     {
+      "q": "Where would you incise to place a tracheostomy tube, and why there?",
+      "followup": "Which muscles do you separate along the ventral midline?"
+     },
+     {
+      "q": "Where does the conducting airway end and the respiratory airway begin?",
+      "followup": "Which structures form the respiratory airways?"
+     }
+    ]
+   },
+   {
+    "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+    "outcomes": [
+     "Discuss the anatomy of the lobation and lobulation patterns of the lungs.",
+     "Describe the diaphragm's clinically relevant structure and function.",
+     "Identify the microscopic structure of the lower airways and lungs.",
+     "Integrate the structure and function of the microscopic structure of the lower airways and lungs."
+    ],
+    "questions": [
+     {
+      "q": "Why do the ribs moving cranially also enlarge the thorax?",
+      "followup": "Which muscles produce inspiration, and which produce expiration?"
+     },
+     {
+      "q": "What would you outline on the thoracic wall before auscultating a dog's lungs?",
+      "followup": "Name the cranial, dorsal, and caudal borders of the lung field."
+     },
+     {
+      "q": "Why do the lungs not collapse when the thorax is intact?",
+      "followup": "Which cells in the alveolus produce surfactant, and which form the air blood barrier?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "The Bulldog Who Could Not Keep Up",
+   "intro": "A 5-year-old English bulldog is brought in because the owner says he snores loudly, gags after eating, and now lies down after short walks on warm days. Work through the case as a group, making one decision at each stage.",
+   "stages": [
+    {
+     "prompt": "The dog has narrow nostrils and a loud, harsh noise on inspiration, while lung sounds are quiet. Decide where along the airway the noise is most likely generated, and explain why using airflow and airway size.",
+     "followup": "How would narrowing the radius change resistance, and what flow pattern results?"
+    },
+    {
+     "prompt": "Oral examination suggests the soft palate is long and thick. Decide which primary BOAS malformations you would look for in the nose, palate, and tongue, and how each adds to the obstruction.",
+     "followup": "Why does the obstruction tend to worsen over time?"
+    },
+    {
+     "prompt": "Laryngoscopy shows everted laryngeal saccules and collapsing laryngeal cartilages. Decide which process explains these changes, and contrast it with the cause of inspiratory noise in a horse with laryngeal hemiplegia.",
+     "followup": "Which muscle opens the glottic cleft, and what nerve supplies it?"
+    },
+    {
+     "prompt": "The dog becomes severely distressed and needs an emergency airway below the larynx. Decide where you would make the incision and which muscles you would separate.",
+     "followup": "Which structures lie in the visceral space of the neck near the trachea?"
+    },
+    {
+     "prompt": "Months later the dog has a distended abdomen and enlarged liver. Decide which side of the heart is failing, what links this to the airway disease, and which drug class you would choose first to relieve the fluid buildup.",
+     "followup": "Why might the kidneys keep retaining salt and water, and what electrolyte would you monitor on that drug?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Ejection fraction = (stroke volume / end-diastolic volume) x 100 (L81, p3)",
+  "Heart failure with reduced EF (HFrEF): EF typically under 40%, weak thin muscle, dilated LV (L82, p5)",
+  "Heart failure with preserved EF (HFpEF): EF 50% or higher, stiff thick walls, small chamber (L82, p9)",
+  "Cardiac reserve: how many times a heart can increase output from rest; example 8/5 = 1.6 with minimum about 5 L/min and maximum about 13 L/min (L81, p10)",
+  "Sympathetic stimulation within seconds strengthens the heart and causes venoconstriction that raises venous return (L81, p13)",
+  "Cardiac muscle follows 'the longer the stronger' (Frank-Starling): higher preload, higher output (L81, p8, p16)",
+  "Kidneys read low blood pressure (CO x peripheral resistance) as volume loss and reduce diuresis, retaining water and NaCl (L81, p19)",
+  "Compensated failure: resting dynamics normal, cardiac reserve reduced, exercise intolerance (L81, p16, p18)",
+  "Moderate damage (40 to 50% normal CO): fluid retention beneficial; severe (25 to 40%): detrimental, severe edema including lung (L81, p21)",
+  "Pulmonary edema when LVEDP raises pulmonary hydrostatic pressure above oncotic pressure (L81, p25)",
+  "Most common CHF sign in dogs: persistent cough with difficulty breathing from pulmonary edema; also increased resting respiratory rate (L81, p6)",
+  "Left-sided CHF signs: dyspnea, crackles, cough; right-sided: peripheral edema, jugular distension, hepatomegaly, ascites (L82, p3)",
+  "Renin-angiotensin-aldosterone activation and sympathetic activation drive sodium and water retention in systolic dysfunction (L82, p6; L81, p24)",
+  "Loop diuretics (furosemide, bumetanide) increase K+ and Cl- loss; thiazides act at the distal convoluted tubule; spironolactone blocks aldosterone with K+ retention (L82, p18)",
+  "Digoxin inhibits Na+/K+ ATPase, raising intracellular Ca2+; vagal action slows SA and AV conduction; adverse effects GI upset, neurological signs, arrhythmias (L82, p21, p23 to p25)",
+  "Pimobendan: calcium sensitizer plus PDE3 inhibitor; used in canine DCM and MMVD; avoid in HCM and subaortic stenosis (L82, p33 to p35)",
+  "Dobutamine is a beta1 and beta2 agonist: contractility up, SVR down, heart rate up (L82, p27, p32)",
+  "Nasal cavity functions: warming and moistening air, trapping foreign material, olfaction (L83, p14)",
+  "Atrophic rhinitis in pigs 1 to 8 weeks old: toxigenic Bordetella bronchiseptica and Pasteurella multocida damage turbinates; snout deviation (L83, p15)",
+  "Dog PM4 (upper sectorial tooth) root projects into the maxillary recess; cheek tooth roots project into maxillary sinus or recess in most animals (L83, p19, p46)",
+  "Bovine frontal sinus extends into the cornual process; frontal sinusitis may follow dehorning (L83, p26, p28)",
+  "Oestrus ovis larvae (sheep nasal bot) inhabit nasal passages and sinuses of sheep and goats; cribriform plate penetration gives CNS signs (L83, p28)",
+  "Equine guttural pouch is a diverticulum of the auditory tube; stylohyoid bone divides it into medial and lateral compartments; internal carotid artery, cranial nerves IX and XII adjacent (L83, p33 to p35)",
+  "Cricoarytenoideus dorsalis is the only muscle that abducts the arytenoids and opens the glottic cleft; supplied by the caudal (recurrent) laryngeal nerve (L84, p6, p16, p21)",
+  "Cranial laryngeal nerve supplies only the cricothyroideus (L84, p6, p18)",
+  "Horse: soft palate always beneath the epiglottis, obligatory nasal breather, emesis not possible (L84, p27; L85, p6)",
+  "Upper airway: small cross-sectional area, high resistance, rapid turbulent noisy flow; lower airways: large area, slow laminar quiet flow (L85, p8, p9)",
+  "Nasal countercurrent exchange: inspired air warmed and humidified cools airway walls; expired air gives up heat and water (L85, p13)",
+  "Airway mucus contains IgA attached to proteoglycans (L85, p25)",
+  "Airway epithelium functions: physical barrier, innate immune defense, mucociliary clearance (L86, p4)",
+  "Airway basal cells are stem-like progenitors anchored by hemidesmosomes; club cells are secretory cells of small airways (L86, p6)",
+  "Sneeze: nasal mucosa, trigeminal afferent, medulla integration; cough: larynx, trachea, bronchi, vagal afferent (L86, p10, p11, p13)",
+  "BOAS progression can lead to pulmonary edema, hypoxemia, hypertension and right-sided heart failure; also aspiration pneumonia risk (L86, p16, p17)",
+  "Trachea: about 35 C-shaped hyaline rings in the dog (cat 38 to 43, horse 48 to 60), free ends dorsal, joined by trachealis muscle; rings linked by annular ligaments (L87, p5, p18, p19)",
+  "Ruminants and pig have a tracheal bronchus to the right cranial lobe (L87, p32, p49)",
+  "Esophagus lies left lateral to the trachea in the caudal neck of mammals and right side in birds (L87, p13)",
+  "Respiratory airways = respiratory bronchioles, alveolar ducts, alveoli; conducting airways have no gas exchange (L87, p26, p36)",
+  "Tracheal blood supply: cranial and caudal thyroid arteries (cervical), bronchoesophageal arteries (thoracic); nerve supply mainly right recurrent laryngeal (L87, p39 to p41)",
+  "Bronchioles: no cartilage or glands, complete smooth muscle ring; Clara (club) cells protect lining and produce surfactant (L88, p32, p34)",
+  "Type I pneumocytes (95%) form air blood barrier; type II (5%) make surfactant; dust cells derive from monocytes (L88, p36)"
+ ],
+ "offlimits": [
+  "L81 p4 and p11: ejection fraction and horse cardiac reserve poll questions have no answers shown; the cardiac reserve definition ('how many times' output can increase) conflicts with the worked example 8/5 = 1.6, so CR calculations were avoided (Lesson 81 Congestive Heart failure.pdf).",
+  "L81 p15: poll on blocking alpha1 receptors in heart failure, no answer shown (Lesson 81 Congestive Heart failure.pdf).",
+  "L82 p4, p8, p12: poll questions on causes and therapeutic goals of systolic and diastolic dysfunction, no answers shown (CVR in class Lesson 82 drugs and congestive heart failure (1).pdf).",
+  "L82 p7, p11: dense infographics (systolic and diastolic dysfunction) are too small to read reliably; not used (CVR in class Lesson 82 drugs and congestive heart failure (1).pdf).",
+  "L82 p13: 'four pillars' HFrEF therapy (ARNIs, SGLT2 inhibitors, ivabradine, vericiguat) is presented from human medicine with no veterinary species context; used only as distractor content (CVR in class Lesson 82 drugs and congestive heart failure (1).pdf).",
+  "L83 p15: atrophic rhinitis slide assigns progressive and nonprogressive forms to Bordetella bronchiseptica and Pasteurella multocida 'respectively', which reverses the usual assignment; faculty should check (Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf).",
+  "L83 p32: palatine tonsil statement '(not in pigs)' is garbled and unclear (Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf).",
+  "L83 p38 to p42: CT and radiographic images of nasal cavity and sinuses are unlabeled (Lesson 83 Teaching In class Upper Respiratory Tract Students _3_.pdf).",
+  "L84 p7, p24: equine cuneiform processes are listed on the epiglottic cartilage but also stated 'not present' on the arytenoid and 'absent' at endoscopy; conflicting (Lesson No 84 In class The larynx Students.pdf).",
+  "L84 p18: cricothyroideus listed as both stretching vocal folds and 'constrict glottis'; table layout garbled (Lesson No 84 In class The larynx Students.pdf).",
+  "L85 p4, p16, p17: polls on Poiseuille's law, nasal venous blood temperature, and the carotid rete in wild ruminants have no answers shown; carotid rete not otherwise explained (Student Version Lesson # 85 Structure Function of the Upper Airways (1).pdf).",
+  "L86 p3, p8: pre-work and chronic rhinitis cell-response poll, no answers shown (CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf).",
+  "L86 p12: states sneezing and coughing are controlled by the autonomic nervous system via sensory nerves, which is questionable; also p6 states TH2 response stimulates ciliated cell proliferation without context (CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf).",
+  "L86 p18: BOAS therapeutic targets think-pair-share has no content (CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf).",
+  "L87 p25: transverse section species poll feedback header copies the wrong question text, though answer (cow) is given (Lesson 87 In class The Trachea and Bronchial Tree.pdf).",
+  "L88 p29: poll on which species has a right cranial lobe divided into cranial and caudal parts has no answer shown; the pig slide lists an undivided right cranial lobe while Lab 17 lists a divided bovine right cranial lobe (Lesson No 88  In class The Lungs and the thoracic wall.pdf; Systems 1 week 14 l Lab 17 Lab List _1_.pdf).",
+  "L88 p39: feedback says 'correct answer is D' but describes option A content (cranial and outward rib movement); summary p46 is consistent with A (Lesson No 88  In class The Lungs and the thoracic wall.pdf).",
+  "L88 p11 to p14: thoracic wall nerve, artery, vein slides are image questions ('?') with answers only implied (Lesson No 88  In class The Lungs and the thoracic wall.pdf).",
+  "Lab 17 p2: horse lung listed with cranial, caudal, and accessory lobes while L88 p22 says equine lobation is not clear; avoided equine lobe identification."
+ ]
+}

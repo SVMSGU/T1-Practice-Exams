@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Weeks 12 and 13 Systems 1 CVR: Set 2 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Weeks 12 and 13 Systems 1 CVR: Set 2</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w12s2", "title": "Weeks 12 and 13 Systems 1 CVR: Set 2", "other": "week-12-set-1.html", "otherLabel": "Try Set 1 for Weeks 12 and 13"};
+var QS = [{"lec": "Lesson 74 Arrhythmias and Therapeutic Targets", "stem": "A 6-year-old dog with no clinical signs has an irregular rhythm at a vaccination visit. The ECG shows normal sinus complexes with occasional single QRS complexes that are wide and bizarre and not preceded by P waves. Thoracic radiographs show normal heart size, and femoral pulses are strong. What is the most appropriate next step?", "options": ["No further evaluation", "Lidocaine infusion", "Pacemaker implantation", "Atropine response test", "Echocardiography"], "correct": 4, "why": "Single wide, bizarre QRS complexes without preceding P waves are ventricular premature complexes. The lecture's take-home message is to decide first whether an arrhythmia is hemodynamically important. An arrhythmia that has not caused cardiac enlargement is likely not affecting the patient hemodynamically, but it might indicate underlying heart disease, which demands echocardiographic evaluation. Normal heart size and strong pulses therefore point to echocardiography rather than drug treatment.", "wrong": {"0": "This is tempting because normal heart size suggests the beats are not hemodynamically important. The lecture warns that such an arrhythmia might still signal underlying heart disease that needs echocardiographic evaluation.", "1": "Lidocaine is tempting because it suppresses ventricular ectopic activity. Isolated premature complexes with normal heart size and strong pulses are not hemodynamically important, and the cause has not yet been evaluated.", "2": "A pacemaker is tempting as a definitive rhythm therapy. The lecture reserves it for high-grade and third-degree AV block, while this dog has extra ventricular beats, not failed AV conduction.", "3": "An atropine test is tempting as a quick bedside step. Atropine targets vagally mediated slow rhythms and does not assess the heart disease that these ventricular beats may signal."}}, {"lec": "Lesson 79 Hypotension and Hypertension", "stem": "A 13-year-old cat with persistent systemic hypertension was started on one arteriodilator. At the 1-week recheck, systolic pressure has fallen from 180 to 140 mmHg, but heart rate has risen from 190 to 250 beats per minute with a sinus rhythm. Which drug was most likely started?", "options": ["Amlodipine", "Hydralazine", "Prazosin", "Benazepril", "Telmisartan"], "correct": 1, "why": "Hydralazine is an arteriodilator, with an unknown mechanism that may involve calcium regulation, and the lecture lists its adverse effects as tachycardia and hypotension. A lower pressure with a heart rate that has climbed to 250 beats per minute fits that profile. The other arteriodilator, amlodipine, is expected to slow the heart instead.", "wrong": {"0": "Amlodipine is tempting because it is the other arteriodilator listed for hypertension. Its adverse effects are a negative inotropic effect, sinus bradycardia, and heart block, the opposite of this rising heart rate.", "2": "Prazosin is tempting because it lowers vascular resistance. It is an alpha-1 receptor antagonist grouped with the mixed or balanced vasodilators, has limited use as a vasodilator, and is not the arteriodilator linked to tachycardia.", "3": "Benazepril is tempting because ACE inhibitors are common antihypertensives. It is a mixed or balanced vasodilator that blocks angiotensin II formation, not an arteriodilator with tachycardia as its listed adverse effect.", "4": "Telmisartan is tempting as a common treatment for hypertensive cats. It is an angiotensin receptor blocker grouped with the balanced vasodilators, not the arteriodilator whose listed adverse effect is tachycardia."}}, {"lec": "Lesson 78 Blood Pressure and Venous Return", "stem": "A horse with healthy kidneys mistakenly received a large excess of IV fluids overnight, and its arterial pressure rose. The fluids were stopped. Over the next 2 days, without drugs, the horse urinated large volumes, its body weight fell, and arterial pressure gradually returned to normal. Which mechanism produced this correction?", "options": ["Baroreceptor reflex", "Chemoreceptor reflex", "Renin-angiotensin-aldosterone activation", "Pressure natriuresis", "VEGF-driven angiogenesis"], "correct": 3, "why": "The correction took days and worked through the kidneys, which matches long-term regulation of arterial pressure. The lecture explains pressure natriuresis and diuresis: increased blood pressure increases renal sodium and water excretion, lowering blood volume, cardiac output, and finally blood pressure. Because the kidney controls body water mainly by controlling sodium, and wherever sodium goes water follows, the large urine volumes carried the excess fluid away.", "wrong": {"0": "The baroreceptor reflex is tempting because it responds to raised arterial pressure. It is a rapid neural mechanism acting in seconds to minutes through heart rate and vascular tone, not a multi-day correction of blood volume.", "1": "The chemoreceptor reflex is tempting as another neural reflex. It responds to low PaO2, high PCO2, and low pH, and it raises rather than lowers arterial pressure.", "2": "The RAAS is tempting because it acts through the kidney. It is activated by low pressure and renal hypoperfusion, retains sodium and water, and would raise pressure.", "4": "Angiogenesis is tempting as a long-term mechanism. It is local control of blood flow driven by chronic tissue hypoxia and does not change blood volume."}}, {"lec": "Lesson 80 Edema", "stem": "Several grower pigs on a farm have fever, reduced appetite, and warm, painful, swollen skin patches. Erysipelothrix rhusiopathiae is isolated from an affected pig. Serum albumin is within the reference interval, and heart sounds are normal. Which change at the vessel wall best explains the swelling?", "options": ["Passive venous congestion", "Lymphatic vessel compression", "Reduced albumin production", "Tumor neovascularization", "Endothelial junction opening"], "correct": 4, "why": "Fever with warm, painful swelling and a bacterium the lecture lists among infectious causes of increased vascular permeability point to inflammatory edema, an active process in which the vessel wall changes and fluid leaves the vessels. The lecture explains that stimuli such as platelet-activating factor, thrombin, histamine, and bradykinin make endothelial cells contract and dissociate their zipper-like junctional complexes. The resulting gaps let fluid and protein escape. Normal albumin and normal heart sounds exclude the oncotic and congestive mechanisms.", "wrong": {"0": "Congestion is tempting because it also raises fluid filtration. It is a passive, non-inflammatory process from decreased outflow, as in heart failure, and does not explain fever with warm, painful swelling.", "1": "Lymphatic compression is tempting as a cause of localized swelling. The lecture links it to inflammatory or neoplastic masses, while these pigs have an acute bacterial infection without a mass.", "2": "Low albumin is tempting as a cause of edema, but serum albumin is normal. Decreased production follows malnutrition, debilitating disease, or severe hepatic disease.", "3": "Neovascularization is tempting because the lecture lists it under increased permeability. It is associated with cancer, not with an acute bacterial infection."}}, {"lec": "Lesson 79 Hypotension and Hypertension", "stem": "A 10-year-old dog with poor myocardial contractility is prescribed a non-sympathomimetic inodilator so that afterload falls while contractility improves. The owner asks how the drug widens the vessels. Which molecular target explains the vasodilation?", "options": ["Angiotensin-converting enzyme", "Alpha-1 receptor", "Aldosterone receptor", "Phosphodiesterase III", "Angiotensin II receptor"], "correct": 3, "why": "The non-sympathomimetic inodilator in the lecture is pimobendan, a mixed or balanced vasodilator. It inhibits phosphodiesterase III, raising cAMP and causing vasodilation that decreases afterload, with a mild decrease in preload. Separately, it increases the calcium sensitivity of troponin C to increase contractility.", "wrong": {"0": "ACE is tempting because ACE inhibitors are also balanced vasodilators. Benazepril and enalapril block it; pimobendan does not.", "1": "The alpha-1 receptor is tempting because prazosin blocks it to cause vasodilation. Prazosin is a different drug with limited use as a vasodilator.", "2": "The aldosterone receptor is tempting as a RAAS target. It is blocked by spironolactone, a mineralocorticoid receptor antagonist.", "4": "The angiotensin II receptor is tempting because blocking it lowers vascular resistance. It is the target of ARBs such as telmisartan, not pimobendan."}}, {"lec": "Lesson 80 Edema", "stem": "A 9-year-old dog has a firm mass in the left axilla. The left forelimb has become swollen with pitting edema, while the right forelimb is normal. The dog is afebrile, the swelling is cool and painless, and serum albumin and heart sounds are normal. Which mechanism best explains the swelling?", "options": ["Increased capillary permeability", "Reduced lymphatic drainage", "Reduced plasma oncotic pressure", "Right heart congestion", "Water intoxication"], "correct": 1, "why": "One-sided limb edema beside a firm mass, with no signs of inflammation, normal albumin, and a normal heart, fits decreased lymphatic drainage. The lecture lists lymphatic obstruction or compression by inflammatory or neoplastic masses as one of the four basic causes of edema. The lymphatics normally return interstitial fluid and proteins to the blood, so compressing them lets fluid accumulate in the tissue they drain.", "wrong": {"0": "Increased permeability is tempting because it is the main inflammatory cause of edema. This swelling is cool and painless in an afebrile dog, with no sign of inflammation.", "2": "Low oncotic pressure is tempting as a cause of pitting edema. Serum albumin is normal, and the edema is limited to one limb.", "3": "Right heart congestion is tempting because it raises hydrostatic pressure. It causes ascites and peripheral edema rather than swelling of one limb, and heart sounds are normal.", "4": "Water intoxication is tempting as a cause of lowered oncotic pressure. It is rare and would not confine edema to one limb."}}, {"lec": "Lesson 74 Arrhythmias and Therapeutic Targets", "stem": "While interpreting a dog's ECG, a resident reviews why reentry is the most common mechanism of tachyarrhythmia. Besides multiple parallel pathways, which condition must be present for a reentrant circuit to form?", "options": ["Unidirectional block", "Bidirectional conduction block", "Shortened conduction time", "Intracellular calcium overload", "Depressed sinus automaticity"], "correct": 0, "why": "The lecture lists three requirements for reentry: multiple parallel pathways, a unidirectional block, and a conduction time in the circuit longer than the effective or absolute refractory period. When a premature beat meets a unidirectional block in the fast pathway, the impulse travels down the slow pathway and returns retrogradely up the recovered fast pathway. This sets up a self-sustaining circuit.", "wrong": {"1": "This is tempting because a block is required. If conduction failed in both directions, the impulse could not travel back up the blocked pathway to re-enter the circuit.", "2": "This is tempting because timing matters in reentry. The conduction time in the circuit must be longer, not shorter, than the refractory period so the tissue has recovered when the impulse returns.", "3": "Calcium overload is tempting as an arrhythmia mechanism. It causes delayed afterdepolarizations, which can supply the premature beat but are not a requirement of the circuit itself.", "4": "Depressed automaticity is tempting as an abnormal impulse mechanism. It causes bradyarrhythmia and is not one of the three requirements for reentry."}}, {"lec": "Lesson 79 Hypotension and Hypertension", "stem": "A 7-year-old dog with peritonitis from a ruptured intestine has received adequate crystalloids and a norepinephrine infusion at increasing rates for 3 hours. Mean arterial pressure remains 52 mmHg, heart rate is 150 beats per minute, and echocardiography shows normal contractility with a well-filled ventricle. Which drug should be added next?", "options": ["Dobutamine", "Vasopressin", "Ephedrine", "Atropine", "Lactated Ringer's solution"], "correct": 1, "why": "Hypotension with normal contractility and adequate filling after fluids is a container problem: distributive hypotension from vasodilation, as expected with sepsis from peritonitis. The pressure has not responded to norepinephrine. The lecture lists vasopressin, a non-adrenergic vasopressor that constricts vascular smooth muscle through V1 receptors independent of adrenergic receptors, for vasodilatory shock and septic shock refractory to norepinephrine.", "wrong": {"0": "Dobutamine is tempting for shock because it raises cardiac output. The lecture matches it to hypotension from low cardiac output, and contractility here is normal.", "2": "Ephedrine is tempting because it raises pressure through cardiac output and vasoconstriction. Its effect is not profound and the lecture calls it ideal for mild hypotension, not refractory septic shock.", "3": "Atropine is tempting as a fast hemodynamic drug. It treats vagally mediated bradycardia, and the heart rate is already 150 beats per minute.", "4": "More crystalloid is tempting because fluid therapy is first-line for hypovolemia. The ventricle is already well filled; the problem is the dilated container, not the fluid content."}}, {"lec": "Lesson 77 Hemodynamics and Biophysics", "stem": "During a treadmill test at moderate speed, a horse's cardiac output rises several-fold. Blood flow to the working skeletal muscles increases sharply, while blood flow to the intestines and other splanchnic organs falls. Systemic blood pressure stays relatively constant. Which mechanism reduces splanchnic flow during this exercise?", "options": ["Local metabolic vasodilation", "Myogenic arteriolar constriction", "Sympathetic vasoconstriction", "Baroreceptor-mediated vasodilation", "Endothelial nitric oxide release"], "correct": 2, "why": "During exercise the lecture describes blood flow redistribution: splanchnic vasoconstriction, a sympathetic effect, combined with local vasodilation in skeletal muscle. Norepinephrine acting on alpha1 receptors of vascular smooth muscle constricts splanchnic vessels, diverting cardiac output toward working muscle. Venoconstriction in the same region also mobilizes splanchnic blood volume to support venous return and stroke volume.", "wrong": {"0": "Local metabolic vasodilation is tempting because it is the key local change during exercise. It explains the rise in muscle flow, not the fall in splanchnic flow.", "1": "Myogenic constriction is tempting because it narrows arterioles. It is a local response to stretch, while the lecture attributes the splanchnic reduction in exercise to sympathetic activity.", "3": "This is tempting because the baroreceptor reflex keeps systemic pressure relatively constant during submaximal exercise. Vasodilation would increase splanchnic flow, not reduce it.", "4": "Endothelial nitric oxide is tempting as a regulator of local flow. It produces vasodilation, so it cannot explain falling splanchnic flow."}}, {"lec": "Lesson 74 Arrhythmias and Therapeutic Targets", "stem": "A 6-year-old dog has had recurrent episodes of sudden weakness over several weeks. During one episode, the ECG shows runs of more than ten premature complexes at a very rapid rate. Each premature QRS complex is narrow and has the same shape as the dog's normal sinus complexes. Which drug best targets the most likely mechanism of these runs?", "options": ["Diltiazem", "Lidocaine", "Atropine", "Isoproterenol", "Mexiletine"], "correct": 0, "why": "Runs of four or more premature complexes with normal QRS morphology are supraventricular tachycardia, because activation still passes through the AV node, and the lecture names re-entry as the most common mechanism of tachyarrhythmia. For supraventricular re-entry, the therapeutic goal is to slow or interrupt AV nodal conduction and increase AV nodal refractoriness. Group IV calcium channel blockers such as diltiazem act on cells of the AV and sinus nodes, slowing AV conduction and increasing the PR and RR intervals.", "wrong": {"1": "Lidocaine is tempting because sodium channel blockers treat reentry. The lecture places them against ventricular tachycardia, where they slow conduction in rapidly conducting tissue, not at the AV node.", "2": "Atropine is tempting because it acts on the AV node. It blocks M2 receptors and increases AV nodal conduction, which would speed the circuit rather than interrupt it.", "3": "Isoproterenol is tempting as a potent cardiac drug. It is a beta-agonist for acute management of bradyarrhythmias and increases AV node conduction and heart rate.", "4": "Mexiletine is tempting as another antiarrhythmic. It is a sodium channel blocker used to suppress ventricular ectopic activity from delayed afterdepolarizations, while these narrow complexes arise above the ventricles."}}, {"lec": "Lab 14 Blood Vessels, Venipuncture and Pulse Sites", "stem": "A 10-year-old cat needs a blood sample, but both cephalic veins are in use for an IV catheter and a bandage. The veterinarian decides to sample from a hindlimb vein rather than the jugular. Which vessel is the usual choice in the cat?", "options": ["Lateral saphenous vein", "Coccygeal vein", "Medial saphenous vein", "Cutaneous ulnar vein", "Transverse facial vein"], "correct": 2, "why": "The cephalic vein is the primary venipuncture choice in cats, and with both unavailable the next listed feline site is the medial saphenous vein. The lecture contrasts the species: the saphenous vein used is lateral in the dog and medial in the cat. The lab notes that the lateral saphenous and femoral veins can be poor choices in cats, used only if the primary choices are unavailable.", "wrong": {"0": "The lateral saphenous vein is tempting because it is a hindlimb vein and the secondary choice in dogs. In cats the medial saphenous is the listed site, and the lateral saphenous is considered a poor choice.", "1": "The tail vein is tempting because it is easy to reach. The lecture lists it for cattle and laboratory mice and rats, not cats.", "3": "The cutaneous ulnar vein is tempting as a named limb vein. It is the wing vein used in birds.", "4": "The transverse facial vein is tempting as an alternative site to the jugular. It is listed for horses, not cats."}}, {"lec": "Lesson 80 Edema", "stem": "A 10-year-old dog with mitral valve disease develops cough and tachypnea. Radiographs show an interstitial lung pattern with perivascular and peribronchial expansion. Twenty-four hours later the dog has severe respiratory distress, and radiographs now show alveolar flooding. Which change best explains this progression?", "options": ["Increased capillary permeability", "Reduced plasma oncotic pressure", "Right heart failure", "Lymphatic capacity exceeded", "Lymphatic vessel obstruction"], "correct": 3, "why": "Mitral valve disease leads to left heart failure, which raises pulmonary venous and capillary hydrostatic pressure and produces high-pressure (cardiogenic) pulmonary edema. The lecture explains that fluid first collects in the interstitium, with perivascular and peribronchial expansion and increased lymphatic flow. When the filtered volume exceeds the lymphatic vessels' capacity to drain it, fluid is filtered into the alveolar lumen, which fills with liquid instead of air. Alveolar edema may become life-threatening, matching this dog's decline.", "wrong": {"0": "Increased permeability is tempting because it also causes pulmonary edema. It defines low-pressure, noncardiogenic edema, while this dog's mitral disease points to high-pressure edema.", "1": "Low oncotic pressure is tempting as one of the four basic causes of edema. Nothing suggests albumin loss or failed production; the driving force is rising hydrostatic pressure from the left heart.", "2": "Right heart failure is tempting because heart failure can involve both sides. Right failure causes peripheral edema such as ascites, not alveolar flooding.", "4": "Lymphatic obstruction is tempting because lymphatic drainage is central to this progression. Here the lymphatics are working but overwhelmed, not blocked by a mass, lymphangiectasia, or lymphangitis."}}, {"lec": "Lesson 74 Arrhythmias and Therapeutic Targets", "stem": "A 9-year-old dog has a slow heart rate and a prolonged QT interval on its ECG. Over the next hour, runs of rapid, wide QRS complexes appear whose shape and height change from beat to beat. The dog has received no digoxin or catecholamines, and there is no history of ischemia. Which mechanism best explains these runs?", "options": ["Early afterdepolarizations", "Delayed afterdepolarizations", "Atrial dilation with reentry", "Enhanced sinus automaticity", "Sodium channel inactivation"], "correct": 0, "why": "Runs of wide QRS complexes whose shape varies from beat to beat describe polymorphic ventricular tachycardia. The lecture states that early afterdepolarizations arise when slow repolarization allows abnormal depolarizations in phases 2 to 3 through reactivation of L-type calcium channels. They develop more easily at slow heart rates and with long QT syndrome, and they can lead to polymorphic ventricular tachycardia (torsades de pointes). The absence of digoxin, catecholamines, and ischemia removes the listed causes of delayed afterdepolarizations.", "wrong": {"1": "Delayed afterdepolarizations are tempting because they also cause ventricular tachyarrhythmias. They come from intracellular calcium overload with digoxin toxicity, excess catecholamines, or ischemia-reperfusion, none of which applies here.", "2": "Atrial dilation with reentry is tempting because reentry is the most common tachyarrhythmia mechanism. It produces atrial fibrillation with normal-shaped QRS complexes, not wide, changing ventricular complexes.", "3": "Enhanced sinus automaticity is tempting for any rapid rhythm. It produces sinus tachycardia with a P wave before each normal QRS, while this dog's baseline rate is slow and the runs are ventricular.", "4": "Sodium channel inactivation is tempting as a membrane-level mechanism. The lecture links it to hyperkalemia, which slows depolarization and causes bradyarrhythmia, not runs of rapid ectopic beats."}}, {"lec": "Lesson 76 Blood Vessels and Lymphatics", "stem": "A 9-year-old dog has bilateral destruction of the adrenal cortex, while the adrenal medulla appears histologically normal. Measured catecholamines show less epinephrine relative to norepinephrine than expected. Loss of which normal process best explains this change?", "options": ["Releasing hormone delivery to the pituitary", "Hepatic screening of absorbed nutrients", "Renal bypass under autonomic control", "Aldosterone delivery to the kidney", "Cortisol-enhanced epinephrine synthesis"], "correct": 4, "why": "The adrenal gland has a corticomedullary portal system in which blood flows from the cortex to the medulla. The lecture's example is cortisol-enriched blood reaching the medulla, where cortisol enhances the conversion of norepinephrine to epinephrine. With the cortex destroyed, that cortisol supply is lost, so relatively less epinephrine is made.", "wrong": {"0": "This is tempting because it describes another portal system. The hypothalamo-hypophyseal system delivers releasing and inhibiting hormones to the anterior pituitary, not cortisol to the adrenal medulla.", "1": "This is tempting because the hepatic portal system is the best-known portal system. It carries gut blood to the liver for quality assurance and is unrelated to the adrenal gland.", "2": "This is tempting because the renal portal system has valves under autonomic control. It exists in birds and reptiles and concerns the kidney, not the adrenal gland.", "3": "This is tempting because the adrenal cortex is part of the RAAS story. Corticomedullary flow carries cortical blood inward to the medulla, not out to the kidney."}}, {"lec": "CBL Ivy, the Wellness Check", "stem": "An 8-year-old small-breed dog with myxomatous mitral valve disease had a soft murmur, a normal vertebral heart score and vertebral left atrial size, and no clinical signs last year. Now the murmur is louder and both radiographic measurements are above normal. Breathing at rest and exercise tolerance are normal. Which ACVIM stage applies now?", "options": ["Stage B1", "Stage A", "Stage B2", "Stage C", "Stage D"], "correct": 2, "why": "The vertebral heart score and vertebral left atrial size are radiographic methods for measuring heart size and left atrial size, so values that have risen above normal show left-sided enlargement. The ACVIM consensus table separates stage B1 from B2 by heart enlargement: B2 has a louder murmur with enlargement on radiographs or echocardiography. This dog has no difficulty breathing at rest and no exercise intolerance, so it has not reached stage C heart failure.", "wrong": {"0": "Stage B1 is tempting because it was last year's stage and the dog still has no clinical signs. B1 requires no heart enlargement, and both radiographic heart measurements are now above normal.", "1": "Stage A is tempting for a dog without clinical signs. It describes dogs at risk from breed predisposition, while this dog already has a murmur and structural change.", "3": "Stage C is tempting because the murmur is louder and the heart is enlarged. It requires heart failure with difficulty breathing at rest and exercise intolerance, which this dog does not have.", "4": "Stage D is tempting because the chambers are enlarged. It is end-stage disease with fluid accumulation, collapse, and organ deterioration, while this dog breathes and exercises normally."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-04-09";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

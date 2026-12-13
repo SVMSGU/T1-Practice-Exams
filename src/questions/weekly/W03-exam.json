@@ -1,0 +1,1700 @@
+{
+ "exam": [
+  {
+   "id": "EX-W03-01",
+   "exam": "EX",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Simple cuboidal epithelium in kidney tubules",
+   "steps": [
+    "Capillaries lined by simple squamous epithelium are present in both blocks, so a squamous lining cannot identify the kidney",
+    "Kidney tubules are lined by simple cuboidal epithelium, so cuboidal-lined tubules confirm the renal cortex"
+   ],
+   "stem": "A swine diagnostic laboratory receives two unlabeled tissue blocks from one necropsied pig: one from the renal cortex and one from the spleen. Both blocks contain many capillaries. The pathologist must identify the renal block from a lining that would be found in tubules rather than in vessels. Which epithelium, when found lining tubules, confirms that a block is the renal cortex?",
+   "options": [
+    "Simple cuboidal epithelium",
+    "Simple squamous epithelium",
+    "Transitional epithelium",
+    "Pseudostratified columnar epithelium",
+    "Simple columnar epithelium"
+   ],
+   "why": "Simple cuboidal epithelium, with cells about as tall as they are wide, lines the tubules of the kidney. Simple squamous epithelium lines capillary walls in both blocks, so only the cuboidal tubular lining identifies the renal cortex.",
+   "wrong": [
+    "Simple squamous epithelium lines Bowman's capsule but also every capillary wall, so it is present in both blocks and cannot confirm the kidney.",
+    "Transitional epithelium is a urinary lining, but the slides place it in the lower urinary tract, not in tubules of the renal cortex.",
+    "Pseudostratified columnar epithelium is respiratory epithelium of the nasal cavity, trachea, and bronchi, not a renal tubular lining.",
+    "Simple columnar epithelium is found where secretory or absorptive activity is extremely high, such as the small intestine, not in kidney tubules."
+   ],
+   "concept": "simple cuboidal epithelium location in kidney tubules",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "VM510 In Class Lesson 13 Epithelium p10, p11, p14, p15, p19",
+   "flags": [
+    "Spleen as the comparison block is a non-deciding detail; the deciding fact (kidney tubules are simple cuboidal) is on the slide."
+   ]
+  },
+  {
+   "id": "EX-W03-02",
+   "exam": "EX",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Microvilli and absorption",
+   "steps": [
+    "A band running across the apical aspect of absorptive cells by light microscopy is how microvilli appear",
+    "Microvilli increase cell surface area for absorption, so their loss reduces nutrient uptake"
+   ],
+   "stem": "A 3-week-old dairy calf has had diarrhea and weight loss for 10 days despite drinking well. A small intestinal biopsy shows a single layer of tall lining cells with nuclei at one level and goblet cells present, but the thin band normally seen running across the tops of the absorptive cells is missing. Loss of which structure best explains the poor nutrient uptake?",
+   "options": [
+    "Microvilli",
+    "Motile cilia",
+    "Goblet cells",
+    "Tight junctions",
+    "Hemidesmosomes"
+   ],
+   "why": "Individual microvilli are hard to see by light microscopy and appear as a band across the apical aspect of the cell layer, so a missing band means missing microvilli. Microvilli increase the surface area of a cell without enlarging it and are found where the epithelium absorbs molecules, so their loss cuts absorption.",
+   "wrong": [
+    "Motile cilia also sit on the apical surface, but they move material along the epithelial surface rather than increase absorptive area.",
+    "Goblet cells are present in this biopsy, and as unicellular glands they secrete rather than absorb.",
+    "Tight junctions seal neighboring cells to block passage of water-soluble molecules between them, which would not reduce uptake through the cells.",
+    "Hemidesmosomes anchor basal cells to the basement membrane and play no role at the absorptive apical surface."
+   ],
+   "concept": "microvilli as absorptive surface specialization",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "VM510 In Class Lesson 13 Epithelium p16, p23, p27; VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p44, p46",
+   "flags": [
+    "Calf diarrhea history is a non-deciding clinical frame."
+   ]
+  },
+  {
+   "id": "EX-W03-03",
+   "exam": "EX",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Stratified squamous epithelium",
+   "steps": [
+    "In a stratified lining only the surface cell shape is used for classification, so flat surface cells make it squamous despite cuboidal deep cells",
+    "A lining whose abraded surface layers are lost without exposing deeper tissue fits stratified squamous epithelium"
+   ],
+   "stem": "A 2-year-old steer fed coarse, stemmy hay has been drooling. Endoscopy shows scuffed areas of a mucosal lining in the upper digestive tract, and at a recheck 5 days later the tissue beneath the lining has still never been exposed. A biopsy shows many cell layers: the deepest cells are cuboidal, while the cells at the free surface are flat and wider than they are tall. Which epithelium is this?",
+   "options": [
+    "Stratified squamous epithelium",
+    "Stratified cuboidal epithelium",
+    "Transitional epithelium",
+    "Pseudostratified columnar epithelium",
+    "Stratified columnar epithelium"
+   ],
+   "why": "Only the shape of the surface layer is used to classify a stratified epithelium, so flat surface cells over several layers make this stratified squamous even though the deepest cells are cuboidal. The slides place it where linings must withstand mechanical insult, such as the oral cavity and esophagus, so surface layers can be lost without exposing the subepithelial tissue.",
+   "wrong": [
+    "Stratified cuboidal epithelium is tempting because the deepest cells are cuboidal, but classification uses the surface cells and this type lines excretory ducts of glands.",
+    "Transitional epithelium is also stratified and changes shape, but the slides restrict it to the urinary system.",
+    "Pseudostratified columnar epithelium only appears layered because every cell rests on the basement membrane, and it lines larger airways, not the esophagus.",
+    "Stratified columnar epithelium has columnar surface cells and lines large ducts of exocrine glands."
+   ],
+   "concept": "stratified squamous epithelium classification and abrasion resistance",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "VM510 In Class Lesson 13 Epithelium p9, p16, p19, p20",
+   "flags": [
+    "Coarse hay, drooling, and the exact digestive site are non-deciding clinical details."
+   ]
+  },
+  {
+   "id": "EX-W03-04",
+   "exam": "EX",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Holocrine secretion",
+   "steps": [
+    "Release of product by death and sloughing of the whole cell defines holocrine secretion"
+   ],
+   "stem": "A skin gland biopsy from a ewe shows secretory cells that gradually fill with product, then die, and the entire dead cell breaks free into the gland lumen, where its contents are released. Which mode of secretion does this gland use?",
+   "options": [
+    "Holocrine",
+    "Merocrine",
+    "Apocrine",
+    "Cytocrine",
+    "Endocrine"
+   ],
+   "why": "Holocrine secretion involves the death of an entire cell, which sloughs off and releases its content into the gland lumen. The sloughing of whole dead cells in this biopsy is that pattern.",
+   "wrong": [
+    "Merocrine secretion releases product by exocytosis of secretory vesicles while the cell survives.",
+    "Apocrine secretion releases budding vesicles that carry only the apical cytoplasm, not the whole cell.",
+    "Cytocrine secretion transfers material from one cell to another, such as melanin granules into keratinocytes, rather than into a lumen.",
+    "Endocrine glands are ductless and release hormones into surrounding tissue fluid, not a lumen of sloughed cells."
+   ],
+   "concept": "holocrine secretion mode",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 In Class Lesson 13 Epithelium p24, p28",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-05",
+   "exam": "EX",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Goblet cells as unicellular glands",
+   "steps": [
+    "Single mucus-secreting cells scattered through an epithelial lining are goblet cells, the slide example of unicellular exocrine glands"
+   ],
+   "stem": "Colonic mucosa from a finishing pig shows single mucus-secreting cells scattered among the absorptive lining cells. They release mucus onto the free surface of the lining. Which gland classification fits these cells?",
+   "options": [
+    "Unicellular exocrine",
+    "Multicellular exocrine",
+    "Ductless endocrine",
+    "Multicellular serous",
+    "Holocrine"
+   ],
+   "why": "Unicellular exocrine glands are individual cells scattered throughout an epithelial lining, and the slides give goblet cells in the mucous membranes of the small and large intestine as the example. These single mucus cells in colonic mucosa are goblet cells.",
+   "wrong": [
+    "Multicellular exocrine glands are composed of two or more cells, not single cells scattered in the lining.",
+    "Endocrine glands are ductless and release hormones into interstitial fluid, whereas these cells release mucus onto the surface.",
+    "Serous glands are the slide example of multicellular glands that secrete into a body cavity, not single cells in an epithelium.",
+    "Holocrine secretion is a mode in which the whole cell dies and sloughs, which is not how these cells are classified as glands."
+   ],
+   "concept": "goblet cells as unicellular exocrine glands",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM510 In Class Lesson 13 Epithelium p24, p27; In Class Lesson 14 Connective Tissue p13, p15",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-06",
+   "exam": "EX",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Mesothelium",
+   "steps": [],
+   "stem": "During abdominal surgery on a horse, the surgeon handles the thin simple squamous layer covering the outer surface of the intestines. What is this layer called?",
+   "options": [
+    "Mesothelium",
+    "Endothelium",
+    "Urothelium",
+    "Endosteum",
+    "Periosteum"
+   ],
+   "why": "Mesothelium is the simple squamous epithelium that lines body cavities and the outside surface of many abdominal and thoracic organs. Endothelium is the term reserved for the lining of vessels.",
+   "wrong": [
+    "Endothelium is also simple squamous, but it lines blood and lymphatic vessels rather than organ surfaces.",
+    "Urothelium is transitional epithelium of the urinary system, not a simple squamous covering.",
+    "Endosteum is connective tissue lining bone cavities.",
+    "Periosteum is dense fibrous connective tissue covering bones."
+   ],
+   "concept": "mesothelium definition and location",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM510 In Class Lesson 13 Epithelium p11, p13, p20; In Class Lesson 15 Cartilage & Bone p24",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-07",
+   "exam": "EX",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Smooth ER and detoxification",
+   "steps": [
+    "Short anastomosing membrane tubules lacking ribosomes are smooth endoplasmic reticulum",
+    "Smooth ER is the principal organelle of detoxification, which fits expansion during long-term drug exposure"
+   ],
+   "stem": "A 5-year-old dog has received a daily oral drug for seizures for 6 months. A liver biopsy taken during an unrelated surgery is compared with one taken before treatment. Electron microscopy now shows hepatocytes crowded with short, anastomosing membrane tubules that lack ribosomes, far more than before. Which cellular function best explains the expansion of this organelle?",
+   "options": [
+    "Detoxification",
+    "Secretory protein synthesis",
+    "Glycoprotein packaging",
+    "ATP production",
+    "Macromolecule digestion"
+   ],
+   "why": "Short anastomosing tubules without ribosomes are smooth endoplasmic reticulum, which the slides call the principal organelle involved in detoxification. Months of drug exposure fit an expansion of this detoxifying organelle in hepatocytes.",
+   "wrong": [
+    "Secretory and membrane protein synthesis is the job of rough ER, whose cisternae are studded with ribosomes, unlike these tubules.",
+    "Glycoprotein packaging happens in the Golgi apparatus, which is made of parallel flattened cisternae, not anastomosing tubules.",
+    "ATP production occurs in mitochondria, which have two membranes with an inner folded cristae layer.",
+    "Macromolecule digestion is carried out by lysosomes, which are spherical membrane-bound sacs of hydrolytic enzymes."
+   ],
+   "concept": "smooth ER detoxification function",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p25, p26, p27, p28, p31",
+   "flags": [
+    "Smooth ER expansion with long-term drug therapy is an outside framing detail; the deciding fact (smooth ER is the principal detoxification organelle) is on the slide."
+   ]
+  },
+  {
+   "id": "EX-W03-08",
+   "exam": "EX",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Golgi packaging of lysosomal enzymes",
+   "steps": [
+    "Normal protein synthesis on rough ER with failure of sugar attachment and granule packaging places the defect in the Golgi apparatus",
+    "Lysosomal enzymes are synthesized in the ER and packaged in the Golgi, so lysosomes would also lack their enzymes"
+   ],
+   "stem": "Pancreatic secretory cells from a calf with an inherited digestive disorder are studied by electron microscopy. Proteins are made normally on ribosome-studded membrane sacs and leave them on schedule. However, the proteins then accumulate without any sugars attached and are never condensed into membrane-bound secretory granules. Which other organelle is most likely to lack its normal enzyme content in these cells?",
+   "options": [
+    "Lysosomes",
+    "Peroxisomes",
+    "Mitochondria",
+    "Smooth ER",
+    "Nucleolus"
+   ],
+   "why": "Failure to attach sugars and condense proteins into secretory granules, with normal synthesis on rough ER, places the defect in the Golgi apparatus. The slides state that lysosomal enzymes are synthesized in the ER and packaged in the Golgi apparatus, so lysosomes would also lack their hydrolytic enzymes.",
+   "wrong": [
+    "Peroxisomes closely resemble lysosomes, but the slides describe their catalases and oxidases without any Golgi packaging step.",
+    "Mitochondria contain their own DNA and ribosomes in the matrix and do not receive enzymes packaged by the Golgi.",
+    "Smooth ER is a tubular network for lipid and steroid metabolism and detoxification, not a Golgi-packaged enzyme sac.",
+    "The nucleolus synthesizes ribosomal RNA within the nucleus and does not depend on Golgi packaging."
+   ],
+   "concept": "Golgi packaging of lysosomal enzymes",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 Cytology p14, p24, p25, p26, p27, p28, p30",
+   "flags": [
+    "Inherited calf disorder is a hypothetical research frame not on the slides."
+   ]
+  },
+  {
+   "id": "EX-W03-09",
+   "exam": "EX",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Keratin intermediate filaments",
+   "steps": [
+    "Filaments thicker than microfilaments but thinner than microtubules and attached to desmosome plaques are intermediate filaments",
+    "In epithelial cells the protective intermediate filament is keratin, while desmin is in muscle and lamin is in the nuclear lamina"
+   ],
+   "stem": "A poultry research group is studying how the surface epidermis of a rooster's comb resists rubbing. They want to label the cytoskeletal filaments that protect these epithelial cells and attach to the dense plaques of the junctions holding neighboring cells together. The filaments are thicker than microfilaments but thinner than microtubules. Which protein should the label target?",
+   "options": [
+    "Keratin",
+    "Desmin",
+    "Lamin",
+    "Actin",
+    "Tubulin"
+   ],
+   "why": "Filaments of intermediate diameter that anchor to the desmosome plaque are intermediate filaments, which protect epithelial cells and are abundant in cells under mechanical stress. Among the intermediate filament proteins listed on the slides (keratin, desmin, lamin), keratin is the one linked to epithelial cells, as on the hemidesmosome slide.",
+   "wrong": [
+    "Desmin is an intermediate filament, but the slides place it in the cytoskeleton of smooth muscle cells, not epidermis.",
+    "Lamin is an intermediate filament protein of the fibrous lamina lining the nucleus, not the cell junctions.",
+    "Actin forms microfilaments, the smallest cytoskeletal filaments, which are thinner than the filaments described.",
+    "Tubulin forms microtubules, the largest cytoskeletal component, which are thicker than these filaments."
+   ],
+   "concept": "keratin intermediate filaments in epithelium",
+   "disc": "Histology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p20, p31, p32, p33, p44; VM510 In Class Lesson 13 Epithelium p5; VM 510 Foundations In Class Lesson 16 p20",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-10",
+   "exam": "EX",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Membrane permeability to lipid-soluble molecules",
+   "steps": [
+    "Small lipid-soluble molecules such as cortisol cross the lipid bilayer quickly without transport proteins"
+   ],
+   "stem": "A dog needs a drug that must cross cell membranes by itself, with no help from transport proteins, to reach receptors inside its target cells. Of these candidate molecules, which best meets that requirement?",
+   "options": [
+    "Cortisol",
+    "Glucose",
+    "Sodium ions",
+    "Amino acids",
+    "Calcium ions"
+   ],
+   "why": "Small hydrophobic (lipid-soluble) molecules such as steroids, including cortisol, cross the lipid bilayer quickly. Highly charged ions and large molecules such as sugars and amino acids need specific transport proteins.",
+   "wrong": [
+    "Glucose is a sugar, a large molecule whose diffusion the membrane restricts unless transport proteins carry it.",
+    "Sodium ions are highly charged and need membrane transport proteins to cross.",
+    "Amino acids are large molecules whose passage requires specific transport proteins.",
+    "Calcium ions are highly charged, so the lipid bilayer restricts them without transport proteins."
+   ],
+   "concept": "lipid solubility and membrane permeability",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p6, p11, p12",
+   "flags": [
+    "Drug-selection framing is a non-deciding clinical frame; no drug names or doses beyond cortisol from the slide."
+   ]
+  },
+  {
+   "id": "EX-W03-11",
+   "exam": "EX",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Microtubules in cilia",
+   "steps": [
+    "A central pair plus nine outer doublets is the microtubule core of cilia"
+   ],
+   "stem": "Several gilts in a breeding herd are infertile. Biopsy of the ciliated lining of the female reproductive tract shows cilia that cannot beat because their core of a central pair plus nine outer doublets is malformed. Which cytoskeletal component forms this core?",
+   "options": [
+    "Microtubules",
+    "Microfilaments",
+    "Intermediate filaments",
+    "Reticular fibers",
+    "Myofibrils"
+   ],
+   "why": "The slides state that a central pair plus nine outer doublet microtubules are the main structural units of cilia and flagella. Microtubules also function in the movement of cilia, so a malformed core stops ciliary beating.",
+   "wrong": [
+    "Microfilaments are actin filaments that support microvilli and drive endocytosis and migration, not the ciliary core.",
+    "Intermediate filaments such as keratin protect cells and maintain shape but do not form the ciliary core.",
+    "Reticular fibers are type III collagen fibers of connective tissue, outside the cell.",
+    "Myofibrils are chains of sarcomeres in muscle fibers, not components of epithelial cilia."
+   ],
+   "concept": "microtubule structure of cilia",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p32, p33, p34, p36, p37; VM510 In Class Lesson 13 Epithelium p16; In Class Lesson 14 Connective Tissue p23",
+   "flags": [
+    "Infertility in gilts is a non-deciding clinical frame."
+   ]
+  },
+  {
+   "id": "EX-W03-12",
+   "exam": "EX",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Melanin pigment",
+   "steps": [],
+   "stem": "A farmer asks why white-skinned pigs kept outdoors burn more easily than dark-skinned pigs. Which brown pigment, held in granules in skin and hair, absorbs ultraviolet radiation?",
+   "options": [
+    "Melanin",
+    "Lipofuscin",
+    "Hemosiderin",
+    "Glycogen",
+    "Keratin"
+   ],
+   "why": "Melanin is the brown pigment of skin, hair, and retinal epithelium that absorbs UV radiation and protects the skin. It is contained in melanosomes produced by melanocytes.",
+   "wrong": [
+    "Lipofuscin is a brown-yellow age pigment that accumulates over time, not a UV shield.",
+    "Hemosiderin is an iron-storage residue of hemoglobin from phagocytosed red cells.",
+    "Glycogen is a glucose storage inclusion and is not a pigment.",
+    "Keratin is an intermediate filament protein, not a brown UV-absorbing pigment."
+   ],
+   "concept": "melanin UV protection",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p41, p42",
+   "flags": [
+    "Sunburn in white-skinned pigs is a non-deciding framing detail."
+   ]
+  },
+  {
+   "id": "EX-W03-13",
+   "exam": "EX",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Procollagen processing outside the fibroblast",
+   "steps": [
+    "Elongated cells with pale flattened processes among wavy pink fibers are fibroblasts making collagen",
+    "Collagen leaves the cell as procollagen, and its end residues are cleaved outside the cell before fibers aggregate, preventing large fibers inside the cell"
+   ],
+   "stem": "A skin biopsy from a 3-year-old cat shows elongated cells with pale-staining, flattened processes lying among wavy, eosin-stained fibers. Labeling studies show these cells release the fiber protein as a larger precursor molecule, and large fibers never assemble inside them. Which step limits fiber assembly to the space outside the cell?",
+   "options": [
+    "Procollagen cleavage",
+    "Crosslinking of collagen molecules",
+    "Golgi glycosylation",
+    "Lysosomal degradation",
+    "Triple helix winding"
+   ],
+   "why": "The cells are fibroblasts and the wavy eosinophilic fibers are collagen. Fibroblasts secrete collagen as procollagen, and amino acid residues at its ends are cleaved off outside the cell before the molecules aggregate into fibers, which prevents large fibers from forming inside the cell.",
+   "wrong": [
+    "Crosslinking adds tensile strength to collagen molecules but is not the step the slides give for keeping fiber formation outside the cell.",
+    "The Golgi attaches sugars and packages proteins, but the slides do not tie it to where collagen fibers form.",
+    "Lysosomes degrade macromolecules; they do not control where secreted collagen assembles.",
+    "The three-chain helical winding is the shape of each collagen molecule, not the trigger that lets fibers form only outside the cell."
+   ],
+   "concept": "procollagen cleavage and extracellular fiber assembly",
+   "disc": "Histology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 14 Connective Tissue p9, p18, p20; VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p27, p28",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-14",
+   "exam": "EX",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Dense regular connective tissue in tendon",
+   "steps": [
+    "Tightly bundled parallel collagen with aligned cells and little matrix is dense regular connective tissue",
+    "Dense regular connective tissue is the main component of tendons, ligaments, and aponeuroses"
+   ],
+   "stem": "At necropsy of a 10-year-old horse, a teaching lab wants a connective tissue in which tightly packed collagen bundles run in parallel arrays, with fiber-producing cells packed in rows between the bundles and little extracellular matrix, giving great strength in a single direction. Which structure from the limb should be sampled?",
+   "options": [
+    "Tendon",
+    "Deep dermis",
+    "Kidney capsule",
+    "Intervertebral disc",
+    "Lymph node"
+   ],
+   "why": "Collagen bundled in parallel arrays with aligned cells and little matrix is dense regular connective tissue, which gives tensile strength in one direction. The slides name it the main functional component of tendons, ligaments, and aponeuroses.",
+   "wrong": [
+    "The deep dermis is dense irregular connective tissue, whose collagen bundles run in different directions.",
+    "Organ capsules are also dense irregular connective tissue rather than parallel arrays.",
+    "The intervertebral disc is fibrocartilage, which contains cartilage cells within its collagen.",
+    "Lymph node stroma is reticular connective tissue made of a thin network of reticular fibers."
+   ],
+   "concept": "dense regular connective tissue location",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "In Class Lesson 14 Connective Tissue p26, p29, p31, p32; In Class Lesson 15 Cartilage & Bone p10",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-15",
+   "exam": "EX",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Ground substance as diffusion medium",
+   "steps": [
+    "The aqueous gel of glycoproteins and proteoglycans between cells and fibers is ground substance",
+    "Ground substance is the medium through which oxygen and nutrients diffuse from vessels to cells, so removing it starves the fibroblasts"
+   ],
+   "stem": "In a research model using dermis from a ewe, an enzyme removes the aqueous gel of glycoproteins and proteoglycans that fills the space between cells and fibers. Collagen, elastic, and reticular fibers remain intact, and the capillaries stay perfused, yet fibroblasts far from the capillaries die within days. Loss of which component explains their death?",
+   "options": [
+    "Ground substance",
+    "Collagen fibers",
+    "Reticular fibers",
+    "Elastic fibers",
+    "Basement membrane"
+   ],
+   "why": "The gel of glycoproteins and proteoglycans is ground substance, which acts as a reservoir for interstitial fluid. It is the medium through which oxygen, nutrients, and metabolic by-products diffuse between cells and the vascular system, so cells distant from capillaries starve without it.",
+   "wrong": [
+    "Collagen fibers resist tensile forces and are stated to be intact.",
+    "Reticular fibers form a supportive network and remain intact in this tissue.",
+    "Elastic fibers allow stretch and are also intact here.",
+    "The basement membrane allows metabolic exchange beneath epithelia, but fibroblasts in the dermis rely on ground substance, not a basement membrane."
+   ],
+   "concept": "ground substance as diffusion medium",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Lesson 14 Connective Tissue p3, p8, p18, p22, p23; VM510 In Class Lesson 13 Epithelium p6",
+   "flags": [
+    "Enzyme-removal research model is a non-deciding framing device."
+   ]
+  },
+  {
+   "id": "EX-W03-16",
+   "exam": "EX",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Neutrophils as an inflammation marker in connective tissue",
+   "steps": [
+    "Neutrophils are rarely seen in normal connective tissue and are common in inflammatory states, so their number tracks inflammation"
+   ],
+   "stem": "A 7-year-old mare had a subcutaneous infection treated 2 weeks ago. A recheck biopsy of the connective tissue at the site is taken to judge whether inflammation has resolved. Which cell type, if still present in large numbers, would indicate ongoing inflammation?",
+   "options": [
+    "Neutrophils",
+    "Lymphocytes",
+    "Mast cells",
+    "Fibroblasts",
+    "Adipocytes"
+   ],
+   "why": "The slides state that neutrophils are rarely seen in connective tissue and are more commonly observed in inflammatory states. Many neutrophils on the recheck biopsy would mean inflammation has not resolved.",
+   "wrong": [
+    "Lymphocytes are frequently present in small numbers in normal connective tissue, so they are a less specific marker.",
+    "Mast cells are resident connective tissue cells, so their presence alone does not mark ongoing inflammation.",
+    "Fibroblasts are the most numerous native cells of connective tissue proper, expected in normal tissue.",
+    "Adipocytes are normal residents of loose connective tissue that store lipid."
+   ],
+   "concept": "neutrophils indicate inflammation in connective tissue",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 14 Connective Tissue p9, p13, p14, p15",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-17",
+   "exam": "EX",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Type IV collagen in basal laminae",
+   "steps": [],
+   "stem": "A pathologist wants to label the basal laminae beneath the epithelium of a dog's kidney tubules. Which collagen type, found in basal laminae of epithelia, should be targeted?",
+   "options": [
+    "Type IV collagen",
+    "Type I collagen",
+    "Type II collagen",
+    "Type III collagen",
+    "Type V collagen"
+   ],
+   "why": "The slides list type IV collagen as the type found in basal laminae of epithelia. Labeling it outlines the basal lamina beneath the tubular epithelium.",
+   "wrong": [
+    "Type I collagen is the most common type and is found in every connective tissue, not specific to basal laminae.",
+    "Type II collagen is found in hyaline and elastic cartilage and the vitreous body.",
+    "Type III collagen forms reticular fibers and appears in healing wounds and fetal skin.",
+    "Type V collagen is found in placental basal laminae, tendons, and muscle sheaths, not epithelial basal laminae of the kidney."
+   ],
+   "concept": "type IV collagen in basal laminae",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 14 Connective Tissue p19",
+   "flags": [
+    "Immunolabeling technique is an outside framing detail; the deciding fact (type IV in basal laminae) is on the slide."
+   ]
+  },
+  {
+   "id": "EX-W03-18",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Hyaline cartilage in tracheal rings",
+   "steps": [
+    "A homogeneous glassy matrix with chondrocytes in lacunae, no visible fiber network, and bluish-white fresh color is hyaline cartilage",
+    "Absence of a branching elastic fiber network excludes the elastic cartilage of the epiglottis, and absence of orderly collagen bundles excludes fibrocartilage"
+   ],
+   "stem": "A 4-month-old calf dies with a narrowed upper airway, and a cartilage from the airway wall is examined. Fresh, it was bluish white. Histology shows a homogeneous, glassy matrix with no visible fiber network, chondrocytes sitting singly or in small clusters within lacunae, and a dense irregular fibrous layer wrapping the tissue. Which tissue is this?",
+   "options": [
+    "Hyaline cartilage",
+    "Elastic cartilage",
+    "Fibrocartilage",
+    "Calcified cartilage",
+    "Woven bone"
+   ],
+   "why": "A homogeneous, amorphous, glassy matrix with chondrocytes in lacunae and a bluish-white fresh color is hyaline cartilage, wrapped by its perichondrium. The slides list the rings of the trachea and plates in the larynx as post-neonatal sites of hyaline cartilage, while the epiglottis is elastic cartilage with a branching fiber network.",
+   "wrong": [
+    "Elastic cartilage also occurs in the airway (epiglottis) but contains a dense network of branching elastic fibers, which is absent here.",
+    "Fibrocartilage shows a high content of orderly arranged collagen fibers and occurs in intervertebral discs and the pubic symphysis.",
+    "Calcified cartilage is a zone of the growth plate where chondrocytes die and matrix calcification begins, not an airway support.",
+    "Woven bone is immature bone with interlacing collagen and a mineralized matrix, not a glassy cartilage matrix."
+   ],
+   "concept": "hyaline cartilage histology and tracheal location",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 15 Cartilage & Bone p4, p5, p7, p8, p10, p11, p32",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-19",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Fibrocartilage histology",
+   "steps": [
+    "Material from between two vertebrae is intervertebral disc, which the slides classify as fibrocartilage",
+    "Fibrocartilage is distinguished by a high content of orderly arranged collagen fibers, a blend of hyaline cartilage and dense connective tissue"
+   ],
+   "stem": "A 6-year-old dog has back pain, and material removed at surgery from the space between two vertebrae is sent for histology. The pathologist knows that more than one cartilage type can show chondrocytes in lacunae within a firm matrix, and must classify this sample correctly. Which microscopic finding should the pathologist expect in this tissue?",
+   "options": [
+    "Orderly collagen fiber bundles",
+    "Glassy homogeneous matrix",
+    "Branching elastic fiber network",
+    "Large multinucleated cells",
+    "Thin anastomosing trabeculae"
+   ],
+   "why": "The tissue between vertebrae is the intervertebral disc, which the slides list as fibrocartilage. Fibrocartilage is distinguished by a high content and orderly arrangement of collagen fibers, a combination of hyaline cartilage and dense connective tissue.",
+   "wrong": [
+    "A glassy, homogeneous matrix is the mark of hyaline cartilage, not disc fibrocartilage.",
+    "A branching elastic fiber network identifies elastic cartilage of the ear and epiglottis.",
+    "Large multinucleated cells are osteoclasts that resorb bone, not cells of cartilage.",
+    "Thin anastomosing trabeculae make up spongy bone, not cartilage."
+   ],
+   "concept": "fibrocartilage histology and intervertebral disc location",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 15 Cartilage & Bone p6, p7, p10, p11, p20, p21",
+   "flags": [
+    "Back pain and disc surgery are non-deciding clinical details; collagen type of fibrocartilage is not tested (offlimits)."
+   ]
+  },
+  {
+   "id": "EX-W03-20",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Volkmann (perforating) canals",
+   "steps": [
+    "Cylindrical units of concentric lamellae around central canals are osteons with Haversian canals, which the dye reached only later",
+    "Channels carrying vessels from the periosteal surface to the osteonal canals are Volkmann (perforating) canals"
+   ],
+   "stem": "Cortical bone from the metacarpus of an adult llama is examined after a vascular dye study. Cylindrical units of concentric lamellae surround central canals. Dye injected into periosteal vessels did not enter the central canals directly; it first traveled through a second set of vessel channels in the lamellar bone and only then reached the central canals. Which channels carried the dye first?",
+   "options": [
+    "Volkmann canals",
+    "Haversian canals",
+    "Canaliculi",
+    "Lacunae",
+    "Medullary cavity"
+   ],
+   "why": "Osteons consist of concentric lamellae around a central Haversian canal that holds the blood and nerve supply. Perforating (Volkmann) canals are the channels through which vessels travel from the periosteal and endosteal surfaces to reach the osteonal canal.",
+   "wrong": [
+    "Haversian canals are the central canals of each osteon that the dye ultimately reached, not the connecting channels from the surfaces.",
+    "Canaliculi are tiny channels for osteocyte processes, not vessel routes from the bone surfaces.",
+    "Lacunae are the spaces holding individual osteocytes.",
+    "The medullary cavity is the marrow space inside the bone, not a channel system within cortical lamellae."
+   ],
+   "concept": "Volkmann canal vascular route",
+   "disc": "Histology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 15 Cartilage & Bone p20, p21, p24, p25",
+   "flags": [
+    "Vascular dye study is a non-deciding framing device."
+   ]
+  },
+  {
+   "id": "EX-W03-21",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Intramembranous ossification",
+   "steps": [
+    "Mesenchymal cells forming bone directly with no cartilage model is intramembranous ossification",
+    "Intramembranous ossification occurs primarily in flat bones such as the skull and mandible, while long bones begin as hyaline cartilage models"
+   ],
+   "stem": "In a study of fetal calves, one developing bone is examined at several ages. Clusters of mesenchymal cells differentiate directly into osteoblasts that secrete osteoid, which calcifies within days and traps the cells. Compact bone then forms superficial to the trabeculae. At no stage is a cartilage model present. Which bone is most likely being examined?",
+   "options": [
+    "Mandible",
+    "Tibia",
+    "Metacarpal",
+    "Femur",
+    "Digit bones"
+   ],
+   "why": "Bone formed directly from mesenchymal cells with no cartilage intermediate is intramembranous ossification. The slides state that it occurs primarily in flat bones such as the bones of the skull and the mandible, whereas the precursors of long bones begin as cartilage models.",
+   "wrong": [
+    "The tibia is a long bone, and the slides state that long bone precursors begin as cartilage models replaced by endochondral ossification.",
+    "Metacarpals are the slide example of long bones, which develop from a hyaline cartilage template.",
+    "The femur is a long bone with epiphyses and a diaphysis, which forms by replacing a cartilage model.",
+    "The digits begin as a hyaline cartilage model, as shown in the slide of the developing foal hoof."
+   ],
+   "concept": "intramembranous ossification of flat bones",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 15 Cartilage and Bone p7, p21, p27, p28, p29",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-22",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Perichondrium as a source of chondroblasts",
+   "steps": [
+    "New cartilage-forming cells are chondroblasts, which arise from the inner layers of the perichondrium"
+   ],
+   "stem": "A young pig needs surgery to remove a damaged segment of laryngeal cartilage. The surgeon wants to spare the tissue that can supply new cartilage-forming cells to the remaining cartilage. Which tissue should be preserved?",
+   "options": [
+    "Perichondrium",
+    "Periosteum",
+    "Endosteum",
+    "Epimysium",
+    "Lamina propria"
+   ],
+   "why": "Cartilage is encapsulated by a dense irregular connective tissue layer, the perichondrium, and its inner layers can generate new chondroblasts. Sparing it preserves the source of new cartilage-forming cells.",
+   "wrong": [
+    "Periosteum also holds progenitor cells, but it covers bone and contains osteoprogenitor cells, not chondroblast precursors.",
+    "Endosteum lines bone cavities and contains osteoprogenitor cells.",
+    "Epimysium is the dense irregular connective tissue wrapping a skeletal muscle.",
+    "Lamina propria is loose connective tissue under mucous membranes, not the covering of cartilage."
+   ],
+   "concept": "perichondrium generates chondroblasts",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 15 Cartilage & Bone p4, p8, p9, p24; In Class Lesson 14 Connective Tissue p27; VM 510 Foundations In Class Lesson 16 p9",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-23",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Osteoblasts and matrix deposition",
+   "steps": [
+    "New bone matrix deposition is carried out by osteoblasts on bone surfaces"
+   ],
+   "stem": "After a goat's tibial fracture is stabilized, a researcher takes biopsies at 2, 4, and 6 weeks to track new bone matrix deposition. Which bone surface cells should she count to follow this process?",
+   "options": [
+    "Osteoblasts",
+    "Osteocytes",
+    "Osteoclasts",
+    "Chondrocytes",
+    "Fibroblasts"
+   ],
+   "why": "Osteoblasts are basophilic cells on the bone surface that deposit the organic components (ground substance and fibers) of bone matrix. Their numbers on serial biopsies track new osteoid deposition.",
+   "wrong": [
+    "Osteocytes are osteoblasts already trapped in lacunae within the matrix, not the surface cells laying it down.",
+    "Osteoclasts are large multinucleated cells that resorb bone matrix rather than deposit it.",
+    "Chondrocytes maintain cartilage matrix within lacunae, not bone matrix.",
+    "Fibroblasts synthesize connective tissue fibers but are not the bone-surface cells that deposit osteoid."
+   ],
+   "concept": "osteoblasts deposit organic bone matrix",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 15 Cartilage & Bone p19, p20; In Class Lesson 14 Connective Tissue p9",
+   "flags": [
+    "Fracture context is a non-deciding frame; fracture callus composition is not tested (offlimits)."
+   ]
+  },
+  {
+   "id": "EX-W03-24",
+   "exam": "EX",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Appositional growth of bone",
+   "steps": [
+    "Growth in circumference of a long bone is appositional growth from periosteal osteoprogenitor cells"
+   ],
+   "stem": "Over its first year, a healthy foal's metacarpal shaft grows steadily thicker while its growth plates remain open. Which growth process is responsible for the increase in shaft width?",
+   "options": [
+    "Appositional growth",
+    "Interstitial growth",
+    "Endochondral ossification",
+    "Bone resorption",
+    "Cartilage hypertrophy"
+   ],
+   "why": "Growth in the circumference of long bones occurs through appositional growth, in which osteoblasts develop from osteoprogenitor cells in the periosteum. The slides stress that this width growth does not involve endochondral ossification, which drives growth in length at the growth plates.",
+   "wrong": [
+    "Interstitial growth is lengthening through epiphyseal cartilage, not thickening of the shaft.",
+    "Endochondral ossification drives growth in length, and the slides say width growth does not involve it.",
+    "Bone resorption by osteoclasts removes matrix rather than adding to the outer surface.",
+    "Cartilage hypertrophy describes swollen, dying chondrocytes in the growth plate, not periosteal bone addition."
+   ],
+   "concept": "appositional growth in bone width",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Lesson 15 Cartilage & Bone p20, p24, p32, p33, p34",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-25",
+   "exam": "EX",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Myosin thick filaments and striations",
+   "steps": [
+    "Cross-striations come from the overlap of thick and thin filaments in the sarcomere",
+    "Thin filament proteins (actin, troponin, tropomyosin) are normal, so the deficient protein is the thick filament protein myosin"
+   ],
+   "stem": "A 2-year-old Quarter Horse has had progressive muscle weakness for 3 months. A limb muscle biopsy shows long fibers with many peripheral nuclei and normal Z lines, but the cross-striations are faint. Immunolabeling shows normal amounts of actin, troponin, and tropomyosin. Deficiency of which protein best explains these findings?",
+   "options": [
+    "Myosin",
+    "Actin",
+    "Troponin",
+    "Tropomyosin",
+    "Desmin"
+   ],
+   "why": "Striations arise where thick and thin filaments overlap, creating density differences in the sarcomere. Thin filaments are composed of actin, troponin, and tropomyosin, which are normal, and thick filaments are composed of myosin, so a myosin deficiency explains the faint striations and weakness.",
+   "wrong": [
+    "Actin is a thin filament protein, and the stem reports it as normal.",
+    "Troponin is part of the thin filament, which is normal here.",
+    "Tropomyosin is also a thin filament component reported as normal, so it does not explain the faint striations.",
+    "Desmin is an intermediate filament of the smooth muscle cytoskeleton, not a contractile filament of skeletal muscle."
+   ],
+   "concept": "myosin thick filaments and striations",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "VM 510 Foundations In Class Lesson 16 p11, p12, p14, p20",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-26",
+   "exam": "EX",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Endomysium",
+   "steps": [
+    "Long cross-striated cells with many peripheral nuclei are skeletal muscle fibers, which excludes nerve sheaths",
+    "The thin layer of collagen and reticular fibers with capillaries around each individual muscle fiber is the endomysium"
+   ],
+   "stem": "A meat science lab studies capillary supply in beef. On cross section, the tissue is made of long cells with cross-striations and many nuclei at the cell periphery, grouped into bundles. The team wants to measure the fine capillaries in the thin sheath of collagen and reticular fibers that surrounds each single cell inside the bundles. Which layer should be examined?",
+   "options": [
+    "Endomysium",
+    "Endoneurium",
+    "Perimysium",
+    "Epimysium",
+    "Perineurium"
+   ],
+   "why": "Long cross-striated cells with many peripheral nuclei are skeletal muscle fibers. The slides state that each muscle fiber is encased in a thin connective tissue layer of collagen and reticular fibers with numerous capillaries, the endomysium.",
+   "wrong": [
+    "Endoneurium is the slender sheath around each nerve fiber, but these striated multinucleated cells are muscle fibers, not nerve fibers.",
+    "Perimysium is the middle layer that surrounds whole bundles (fascicles), not each single fiber.",
+    "Epimysium is the dense irregular connective tissue wrapping the entire muscle.",
+    "Perineurium surrounds nerve fascicles and has an inner layer of flattened epithelial cells, which does not fit muscle fibers."
+   ],
+   "concept": "endomysium surrounds individual fibers with capillaries",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "VM 510 Foundations In Class Lesson 16 p5, p9, p11; Veterinary foundation In Class Nervous Tissue Lesson 17 p30",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-27",
+   "exam": "EX",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Dense bodies of smooth muscle",
+   "steps": [
+    "Non-striated spindle-shaped cells are smooth muscle, whose thin filaments attach to dense bodies"
+   ],
+   "stem": "Electron microscopy of the intestinal wall of a pig shows non-striated, spindle-shaped muscle cells, each with a single central nucleus. Which structures anchor the thin filaments within these cells?",
+   "options": [
+    "Dense bodies",
+    "Z lines",
+    "Intercalated discs",
+    "Hemidesmosomes",
+    "Sarcomeres"
+   ],
+   "why": "Non-striated spindle cells with a central nucleus are smooth muscle, which lacks sarcomeres and Z lines. In smooth muscle, dense bodies provide an attachment site for thin filaments and intermediate filaments.",
+   "wrong": [
+    "Z lines bound sarcomeres in striated muscle, which these non-striated cells lack.",
+    "Intercalated discs join cardiac muscle cells end to end and are found only in the heart.",
+    "Hemidesmosomes attach epithelial cells to the basement membrane, not filaments inside muscle cells.",
+    "Sarcomeres are the contractile units of striated muscle, absent from smooth muscle."
+   ],
+   "concept": "smooth muscle dense bodies",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM 510 Foundations In Class Lesson 16 p14, p19, p20, p23, p24; VM510 Veterinary Foundation In Class Lesson 14 FinalCytology p45",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-28",
+   "exam": "EX",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Skeletal muscle histology",
+   "steps": [
+    "Cross-striated fibers with many peripheral nuclei identify skeletal muscle"
+   ],
+   "stem": "A limb muscle biopsy from a goat with a gait abnormality shows long, cylindrical fibers with cross-striations. Each fiber contains many nuclei located at the periphery just under the plasma membrane, and no intercalated discs are seen. Which tissue is this?",
+   "options": [
+    "Skeletal muscle",
+    "Cardiac muscle",
+    "Smooth muscle",
+    "Dense regular connective tissue",
+    "Fibrocartilage"
+   ],
+   "why": "Skeletal muscle fibers are cross-striated and multinucleated, with nuclei located peripherally under the plasma membrane. Cardiac muscle has one central nucleus and intercalated discs, and smooth muscle lacks striations.",
+   "wrong": [
+    "Cardiac muscle is striated but has a single, centrally placed nucleus and intercalated discs.",
+    "Smooth muscle has no striations and a single central nucleus.",
+    "Dense regular connective tissue has parallel collagen bundles with fibroblasts, not striated multinucleated fibers.",
+    "Fibrocartilage has chondrocytes in lacunae among collagen fibers, not contractile fibers."
+   ],
+   "concept": "skeletal muscle multinucleated peripheral nuclei",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM 510 Foundations In Class Lesson 16 p11, p15, p19, p23, p24; In Class Lesson 14 Connective Tissue p32; In Class Lesson 15 Cartilage & Bone p10",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-29",
+   "exam": "EX",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Bipolar neuron locations",
+   "steps": [
+    "One axon and one dendrite define a bipolar neuron, distinct from pseudounipolar and multipolar neurons",
+    "Bipolar neurons are found in the retina, olfactory epithelium, and inner ear"
+   ],
+   "stem": "A neuroscience lab collecting tissue from a dog at necropsy needs neurons that have exactly one axon and one separate dendrite. It does not want neurons whose two processes have fused into a single stalk, nor neurons with many dendrites. Which tissue should be sampled to obtain the needed neurons?",
+   "options": [
+    "Olfactory epithelium",
+    "Dorsal root ganglion",
+    "Ventral horn gray matter",
+    "Cerebellar cortex",
+    "Cranial sensory ganglion"
+   ],
+   "why": "A neuron with one axon and one dendrite is bipolar, and the slides place bipolar neurons in the retina, olfactory epithelium, and inner ear. Fused processes describe pseudounipolar neurons and many dendrites describe multipolar neurons, both excluded by the stem.",
+   "wrong": [
+    "Dorsal root ganglia contain pseudounipolar neurons, whose dendrite and axon fuse.",
+    "The ventral horn of the spinal cord holds multipolar motor neurons with several dendrites.",
+    "The cerebellar cortex contains multipolar neurons, the most common type.",
+    "Sensory ganglia of cranial nerves contain pseudounipolar neurons, not bipolar ones."
+   ],
+   "concept": "bipolar neuron location",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p12, p17",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-30",
+   "exam": "EX",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Nissl substance composition",
+   "steps": [
+    "Large cortical cells with large euchromatic nuclei and a prominent nucleolus are neurons, and basophilic cytoplasmic clumps in them are Nissl substance",
+    "Nissl substance consists of numerous free ribosomes and RER, indicating active protein production"
+   ],
+   "stem": "A pathologist examines the cerebral cortex of a 9-year-old horse with progressive weakness. Large cells have large, pale nuclei with loosely packed chromatin and a prominent nucleolus. Their cytoplasm contains coarse basophilic clumps that are distinct from any pigment. Which components make up these cytoplasmic clumps?",
+   "options": [
+    "Ribosomes and rough ER",
+    "Heterochromatin fragments",
+    "Lipofuscin granules",
+    "Hemosiderin granules",
+    "Glycogen deposits"
+   ],
+   "why": "Large cortical cells with euchromatic nuclei and a prominent nucleolus are neurons, and their basophilic cytoplasmic areas are Nissl substance. The slides state that the perikaryon contains numerous free ribosomes and RER, indicating active production of proteins, and that these areas are basophilic.",
+   "wrong": [
+    "Heterochromatin is basophilic on H&E but is densely packed DNA inside the nucleus, not cytoplasmic clumps.",
+    "Lipofuscin is a brown-yellow age pigment, and the clumps are distinct from any pigment.",
+    "Hemosiderin forms dark brown iron-storage granules from phagocytosed red cells, not basophilic clumps.",
+    "Glycogen is not stained with routine H&E, so it would not appear as basophilic clumps."
+   ],
+   "concept": "Nissl substance composition",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p13, p16, p17; Cytology p17, p41, p42",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-31",
+   "exam": "EX",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Astrocytes and the blood-brain barrier",
+   "steps": [
+    "Leakage of an intravascular dye into brain tissue indicates failure of the blood-brain barrier",
+    "Astrocytes form the blood-brain barrier, and the other glial types are reported intact"
+   ],
+   "stem": "A 3-year-old alpaca is given an intravenous dye that normally stays inside brain blood vessels, two days after a suspected toxin exposure. The dye leaks into brain tissue, and the alpaca dies. Histology shows intact myelin in the white matter tracts, an intact lining of the ventricles, and normal macrophage-type glia, but another glial population unique to the CNS is lost. Which cells' loss explains the leak?",
+   "options": [
+    "Astrocytes",
+    "Ependymal cells",
+    "Microglia",
+    "Oligodendrocytes",
+    "Schwann cells"
+   ],
+   "why": "Dye escaping from brain vessels means the blood-brain barrier has failed, and the slides state astrocytes are unique to the CNS and form that barrier. The intact myelin, ventricular lining, and macrophage-type glia rule out the other glial cells.",
+   "wrong": [
+    "Ependymal cells line the ventricles and central canal, and the stem says that lining is intact.",
+    "Microglia are the macrophage-type glia derived from monocytes, reported as normal.",
+    "Oligodendrocytes form CNS myelin, which is intact here.",
+    "Schwann cells form myelin in the peripheral nervous system, not in the brain."
+   ],
+   "concept": "astrocytes form the blood-brain barrier",
+   "disc": "Histology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p12, p27, p28",
+   "flags": [
+    "Intravenous dye study is a non-deciding framing device."
+   ]
+  },
+  {
+   "id": "EX-W03-32",
+   "exam": "EX",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Perineurium",
+   "steps": [
+    "The layer enclosing each bundle (fascicle) of nerve fibers, between the outer nerve sheath and the sheath of each fiber, is the perineurium",
+    "The perineurium has an outer connective tissue layer and an inner layer of flattened epithelial cells"
+   ],
+   "stem": "A peripheral nerve from a sow with hind limb weakness is examined. Inflammation is confined to the layer that encloses each bundle of nerve fibers. The thick outer connective tissue covering of the whole nerve and the slender covering of each individual fiber are spared. Which cells form the inner part of the inflamed layer?",
+   "options": [
+    "Flat epithelial cells",
+    "Myelinating Schwann cells",
+    "Ependymal lining cells",
+    "Perivascular astrocytes",
+    "Resident microglia"
+   ],
+   "why": "The layer around each fascicle inside the epineurium is the perineurium. The slides state that it consists of an outer connective tissue layer and an inner layer of flattened epithelial cells.",
+   "wrong": [
+    "Schwann cells form myelin around individual peripheral nerve fibers within the endoneurium, not the layer around each bundle.",
+    "Ependymal cells line the brain ventricles and central canal of the spinal cord, not peripheral nerve bundles.",
+    "Astrocytes are unique to the CNS and form the blood-brain barrier, so they are absent from peripheral nerves.",
+    "Microglia are CNS macrophages derived from monocytes, not part of a peripheral nerve sheath."
+   ],
+   "concept": "perineurium structure",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p30; VM 510 Foundations In Class Lesson 16 p9",
+   "flags": [
+    "Hind limb weakness is a non-deciding clinical detail."
+   ]
+  },
+  {
+   "id": "EX-W03-33",
+   "exam": "EX",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Parasympathetic secretomotor innervation",
+   "steps": [
+    "Heavy salivation and tearing reflect overactive exocrine gland secretion, which is driven by the parasympathetic system"
+   ],
+   "stem": "A dog is salivating heavily and has excessive tearing after exposure to a compound that overstimulates one component of the autonomic nervous system. The veterinarian wants a drug that reduces activity in the responsible component. Which component should the drug target?",
+   "options": [
+    "Parasympathetic",
+    "Sympathetic",
+    "Enteric",
+    "Somatic",
+    "Afferent sensory"
+   ],
+   "why": "The slides state the parasympathetic system calms the body and provides secretomotor innervation to most exocrine glands, which include salivary and tear glands. Overstimulating it drives the excess secretion.",
+   "wrong": [
+    "The sympathetic system prepares the body for fight or flight and is not the secretomotor supply to most exocrine glands.",
+    "The enteric nervous system governs digestion within the gut and is modulated by the other autonomic components.",
+    "The somatic nervous system controls voluntary functions, not gland secretion.",
+    "Afferent sensory fibers carry information toward the CNS, not commands to glands."
+   ],
+   "concept": "parasympathetic secretomotor innervation of exocrine glands",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p6, p7, p31",
+   "flags": [
+    "Tear glands as exocrine glands, the toxic exposure, and the counteracting-drug framing are non-deciding details; no drug or dose is tested."
+   ]
+  },
+  {
+   "id": "EX-W03-34",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Coagulative necrosis histology",
+   "steps": [
+    "Pale, wedge-shaped, depressed areas supplied by an occluded artery are infarcts caused by loss of blood supply",
+    "Loss of blood supply causes coagulative necrosis, whose histology preserves the tissue outline"
+   ],
+   "stem": "A 3-year-old steer was treated for a severe hoof infection and was slaughtered 5 days later. At inspection, one kidney has several pale gray, wedge-shaped areas that are depressed below the surrounding surface, and a clot occludes the artery branch supplying them. Which histologic finding would confirm the expected type of cell death in these areas?",
+   "options": [
+    "Preserved tissue outline",
+    "Clear fluid-filled spaces",
+    "Granular purple debris",
+    "Shadowy saponified adipocytes",
+    "Small apoptotic bodies"
+   ],
+   "why": "Pale, depressed, wedge-shaped areas behind an occluded artery are infarcts, and loss of blood supply is the classic cause of coagulative necrosis. Histologically the outline of the necrotic tissue is preserved, with strongly eosinophilic cytoplasm and nuclear changes, as in the slide's kidney infarction.",
+   "wrong": [
+    "Clear spaces with or without proteinaceous precipitate mark liquefactive necrosis of the CNS and abscesses.",
+    "Granular purple material with loss of tissue architecture marks caseous necrosis.",
+    "Shadowy outlines with saponification describe fat necrosis of adipose tissue, not renal tubules.",
+    "Apoptotic bodies come from single-cell programmed death without inflammation, not from an infarct."
+   ],
+   "concept": "coagulative necrosis histology in infarction",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p7, p8, p16, p20, p21, p22, p28, p33, p37",
+   "flags": [
+    "Hoof infection history is a non-deciding clinical detail."
+   ]
+  },
+  {
+   "id": "EX-W03-35",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Why CNS tissue liquefies",
+   "steps": [
+    "A brain cavity filled with yellowish fluid and clear spaces is liquefactive necrosis",
+    "With negative cultures and few leukocytes, the abscess mechanisms are excluded, leaving the high lipid content of CNS tissue"
+   ],
+   "stem": "A 5-year-old goat developed sudden circling and blindness 2 weeks before death. At necropsy, part of the brain contains a cavity filled with yellowish fluid, and histology shows clear spaces in the necrotic area. Bacterial cultures of the lesion are negative, and few leukocytes are present. What best explains why the dead tissue became liquid?",
+   "options": [
+    "High lipid content",
+    "Bacterial toxins",
+    "Leukocyte hydrolytic enzymes",
+    "Abundant connective tissue",
+    "Fat saponification"
+   ],
+   "why": "A cavity with yellowish fluid and clear spaces is liquefactive necrosis, and the slides explain that brain and spinal cord liquefy as soon as they die because of their high lipid content and poor connective tissue content. Negative cultures and few leukocytes rule out the abscess mechanisms.",
+   "wrong": [
+    "Bacterial toxins cause liquefaction in abscesses, but cultures here are negative.",
+    "Hydrolytic enzymes from leukocytes liquefy abscess contents, but few leukocytes are present.",
+    "The slides cite poor, not abundant, connective tissue content as a reason CNS tissue liquefies.",
+    "Saponification is a feature of fat necrosis in adipose tissue, not brain liquefaction."
+   ],
+   "concept": "mechanism of CNS liquefactive necrosis",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p33, p34, p36, p37",
+   "flags": [
+    "Circling and blindness are non-deciding clinical signs."
+   ]
+  },
+  {
+   "id": "EX-W03-36",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Dry gangrene and coagulative necrosis",
+   "steps": [
+    "A cold, dark, shrunken, dry, leathery distal tail after loss of circulation with no moisture or signs of infection is dry gangrene",
+    "Dry gangrene is coagulation necrosis of an extremity from loss of blood supply, followed by mummification"
+   ],
+   "stem": "A 2-month-old beef calf had a loop of fencing wire wound tightly around the end of its tail, cutting off circulation. Over the next 10 days the distal tail became cold, dark, shrunken, and dry, with a leathery texture. There is no swelling, moisture, or discharge, and the calf has no fever. Which pattern of necrosis underlies this lesion?",
+   "options": [
+    "Coagulative",
+    "Liquefactive",
+    "Caseous",
+    "Enzymatic fat",
+    "Coagulative plus liquefactive"
+   ],
+   "why": "A dry, leathery extremity after loss of blood supply with no sign of infection is dry gangrene. The slides state that dry gangrene is caused by loss of blood supply resulting in coagulative necrosis, followed by mummification, with no bacterial involvement.",
+   "wrong": [
+    "Liquefactive necrosis forms fluid-filled cavities in the CNS or abscesses, not a dry, mummified extremity.",
+    "Caseous necrosis looks like milk curd or cheese and is caused by toxins of certain microorganisms.",
+    "Enzymatic fat necrosis produces white, opaque, firm, granular adipose tissue, as in pancreatitis.",
+    "Combined coagulation and liquefactive necrosis is wet gangrene, which follows bacterial infection and is red-black and wet."
+   ],
+   "concept": "dry gangrene as coagulative necrosis",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p28, p33, p37, p39, p40, p41",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-37",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Hypertrophy",
+   "steps": [
+    "An unchanged fiber count rules out hyperplasia, and an unchanged cell type rules out metaplasia",
+    "Increased tissue mass from larger individual cells is hypertrophy"
+   ],
+   "stem": "A 6-year-old draft mare began heavy pulling work 8 months ago. A limb muscle biopsy is compared with one taken before training. Mean fiber diameter has risen from 60 to 85 micrometers, while the count of fibers per bundle is 118 both before and now. The fibers are still normal skeletal muscle. Which cellular adaptation has occurred?",
+   "options": [
+    "Hypertrophy",
+    "Hyperplasia",
+    "Atrophy",
+    "Metaplasia",
+    "Apoptosis"
+   ],
+   "why": "Hypertrophy is an increase in tissue mass due to an increase in individual cell size. The unchanged fiber number with larger fibers fits hypertrophy, and the unchanged cell type excludes metaplasia.",
+   "wrong": [
+    "Hyperplasia increases tissue mass through more cells, but fiber number is unchanged here.",
+    "Atrophy is a decrease in tissue mass, the opposite of these findings.",
+    "Metaplasia is a change from one adult cell type to another, and the cell type is unchanged.",
+    "Apoptosis is programmed cell death with shrinkage and fragmentation, not cell enlargement."
+   ],
+   "concept": "hypertrophy as cell size adaptation",
+   "disc": "General pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p4, p5, p8",
+   "flags": [
+    "Fiber diameters and counts are supplied values; the deciding definitions are on the slide."
+   ]
+  },
+  {
+   "id": "EX-W03-38",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Glial scar in CNS healing",
+   "steps": [
+    "Neurons of the CNS are permanent cells with little to no regenerative capacity, so the lesion must heal by repair",
+    "The CNS has no fibroblasts, so astrocytes and microglia form a glial scar, which can inhibit neurologic function"
+   ],
+   "stem": "A 4-year-old llama survived a toxic insult that caused necrosis in part of the brain. Six months later it still has incoordination and is euthanized. The old lesion is not a cavity; instead it is a hypercellular area of CNS support cells and resident macrophage-like glia, with no fibroblasts or collagen. Which healing outcome explains the persistent deficits?",
+   "options": [
+    "Glial scar",
+    "Fibrous scar",
+    "Neuronal regeneration",
+    "Fluid-filled cavity",
+    "Satellite cell repair"
+   ],
+   "why": "CNS neurons are permanent cells, so the lesion healed by repair, and because the CNS has no fibroblasts, astrocytes and microglia produce a glial scar. The slides note that this scar formation can inhibit neurologic function, which explains the lasting incoordination.",
+   "wrong": [
+    "A fibrous scar requires fibroblasts, which the slides state are absent from the CNS.",
+    "Neuronal regeneration is not expected because CNS cells are permanent cells with little to no regenerative capacity.",
+    "A fluid-filled cavity is the earlier liquefactive lesion, and the stem says this lesion is solid and hypercellular.",
+    "Satellite cells are mesenchymal cells lying within the external lamina of skeletal muscle fibers, not repair cells of the brain."
+   ],
+   "concept": "glial scar healing in the CNS",
+   "disc": "General pathology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p33, p67, p74; Veterinary foundation In Class Nervous Tissue Lesson 17 p27; VM 510 Foundations In Class Lesson 16 p28",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-39",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Necrosis versus apoptosis",
+   "steps": [
+    "Membrane rupture, protein denaturation, and inflammation define necrosis"
+   ],
+   "stem": "A liver section from a lamb that died suddenly shows clusters of dead hepatocytes with ruptured plasma membranes and denatured cytoplasmic proteins. Many inflammatory cells surround the dead cells. Which type of cell death is this?",
+   "options": [
+    "Necrosis",
+    "Apoptosis",
+    "Atrophy",
+    "Metaplasia",
+    "Hypertrophy"
+   ],
+   "why": "Necrosis is characterized by membrane rupture, protein denaturation, and inflammation. Apoptosis, by contrast, shows cell shrinkage and fragmentation with no inflammation.",
+   "wrong": [
+    "Apoptosis causes shrinkage and fragmentation into apoptotic bodies without inflammation, unlike this lesion.",
+    "Atrophy is a reduction in tissue mass from smaller or fewer cells, not death with membrane rupture.",
+    "Metaplasia is a change from one adult cell type to another, not cell death.",
+    "Hypertrophy is an increase in cell size, not cell death."
+   ],
+   "concept": "necrosis defining features",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p4, p5, p7, p8",
+   "flags": []
+  },
+  {
+   "id": "EX-W03-40",
+   "exam": "EX",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "Free radical definition",
+   "steps": [],
+   "stem": "A toxicology report states that a herbicide swallowed by a dog injured its cells by generating free radicals. Which feature defines a molecule as a free radical?",
+   "options": [
+    "Unpaired electron",
+    "Net positive charge",
+    "Metal cation",
+    "Peroxide bond",
+    "Lipid solubility"
+   ],
+   "why": "The slides define a free radical as any molecule with an unpaired electron. Reactive oxygen species such as superoxide and the hydroxyl radical are examples.",
+   "wrong": [
+    "A net positive charge is not what defines a free radical; the slides define it by an unpaired electron.",
+    "Metal cations such as Cu+ and Fe++ are listed as sources of free radicals, not the definition.",
+    "Hydrogen peroxide is a reactive oxygen species, but a peroxide bond is not the defining feature of a free radical.",
+    "Lipid solubility governs crossing of cell membranes, not radical status."
+   ],
+   "concept": "free radical definition",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p9",
+   "flags": [
+    "Herbicide exposure is a non-deciding framing detail."
+   ]
+  }
+ ]
+}

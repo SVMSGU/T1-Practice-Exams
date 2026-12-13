@@ -1,0 +1,1717 @@
+{
+ "exam": [
+  {
+   "id": "EX-W14-01",
+   "exam": "EX",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Renal trigger for fluid retention",
+   "steps": [
+    "No bleeding and an unchanged PCV rule out true blood loss, so the kidney is reacting to another signal.",
+    "With resistance unchanged, falling cardiac output lowers blood pressure (cardiac output x peripheral resistance).",
+    "The slides state the kidney reads a fall in blood pressure (cardiac output x peripheral resistance) as a volume loss and retains water and NaCl."
+   ],
+   "stem": "A 12-year-old pony mare suffers an acute myocardial injury, and within minutes her cardiac output falls while peripheral resistance is unchanged. There has been no bleeding, and packed cell volume and total protein are unchanged. Over the next hour her urine output drops sharply, and over several days her blood volume and atrial pressure rise. Which signal is the kidney responding to when it begins retaining water and NaCl?",
+   "options": [
+    "Low arterial pressure",
+    "Raised atrial pressure",
+    "Expanded plasma volume",
+    "Hemorrhagic red cell loss",
+    "Overstretched ventricular wall"
+   ],
+   "why": "The slides state that the kidneys interpret a decrease in blood pressure (cardiac output x peripheral resistance) as a blood volume reduction, as in a hemorrhage, and reduce diuresis to minimize fluid loss. This mare has not bled, so the trigger is the low pressure from low cardiac output, and retention begins a few minutes after acute failure and lasts until normal pressure returns.",
+   "wrong": [
+    "Raised atrial pressure is a result of the retention, as the added volume backs up into the atria, not the signal that starts it.",
+    "Expanded plasma volume is the consequence of retaining water and NaCl, and a larger volume would not prompt the kidney to save more fluid.",
+    "The kidney reacts as if a hemorrhage had occurred, but this mare has not bled and her packed cell volume is unchanged.",
+    "Overstretching of the ventricle is a late harmful effect of excess preload after severe damage, not the signal the kidney senses."
+   ],
+   "concept": "renal trigger for fluid retention in heart failure",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L81 p19, p16",
+   "flags": [
+    "Packed cell volume and total protein are non-deciding outside details; heart failure physiology on the slides is general and applied here to a pony."
+   ]
+  },
+  {
+   "id": "EX-W14-02",
+   "exam": "EX",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "Frank-Starling law",
+   "steps": [
+    "Stronger contraction with greater stretch from a higher preload is the Frank-Starling law."
+   ],
+   "stem": "In a horse recovering from heart failure, fluid retention raises end-diastolic volume, and each contraction becomes stronger as the ventricular muscle is stretched further. Which principle describes this response?",
+   "options": [
+    "Frank-Starling law",
+    "Poiseuille's law",
+    "Ohm's law of airflow",
+    "Countercurrent exchange",
+    "Positive lusitropy"
+   ],
+   "why": "The slides describe cardiac muscle as \"the longer, the stronger\": a higher preload stretches the ventricle and increases contractility, which they name the Frank-Starling law. After moderate damage, fluid retention raises venous return, atrial pressure, end-diastolic volume, and contractility through this law, so output may return to normal.",
+   "wrong": [
+    "Poiseuille's law links airway radius to resistance to flow and does not describe stretch and contraction force in muscle.",
+    "Ohm's law of airflow relates flow to driving pressure and resistance, not to the strength of a stretched heart muscle.",
+    "Countercurrent exchange moves heat between fluids flowing in opposite directions, as in the nasal passages, not force in the myocardium.",
+    "Positive lusitropy is a faster rate of myocardial relaxation, not stronger contraction from greater stretch."
+   ],
+   "concept": "Frank-Starling law and preload",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L81 p8, p21",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-03",
+   "exam": "EX",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Ejection fraction and heart failure type",
+   "steps": [
+    "Ejection fraction = stroke volume / end-diastolic volume x 100 = 30/120 x 100 = 25%.",
+    "An ejection fraction under 40% defines systolic heart failure (HFrEF), not failure with preserved ejection fraction (50% or higher)."
+   ],
+   "stem": "A 7-year-old Great Dane has exercise intolerance, a cough, and crackles over both lung fields. On echocardiography, left ventricular end-diastolic volume is 120 mL and stroke volume is 30 mL. A colleague suggests the main problem is impaired ventricular relaxation and filling. Based on the ejection fraction, which form of heart failure best fits this dog?",
+   "options": [
+    "Systolic heart failure",
+    "Diastolic heart failure",
+    "Compensated heart failure",
+    "Right-sided heart failure",
+    "Preserved ejection fraction failure"
+   ],
+   "why": "Ejection fraction is stroke volume divided by end-diastolic volume, multiplied by 100, so 30/120 x 100 = 25%. The slides define systolic heart failure (HFrEF) as a pumping problem with an ejection fraction typically under 40%, while diastolic failure keeps an ejection fraction of 50% or higher.",
+   "wrong": [
+    "Diastolic heart failure is the relaxation and filling problem the colleague suggests, but it keeps the ejection fraction at 50% or higher, not 25%.",
+    "Compensated heart failure describes whether resting output has been restored, not the type of pump defect, and a 25% ejection fraction points to a contraction problem.",
+    "Right-sided failure causes systemic fluid overload such as jugular distension and ascites, while cough, crackles, and these left ventricular values point to the left side.",
+    "Failure with preserved ejection fraction requires an ejection fraction of 50% or higher, double this dog's value."
+   ],
+   "concept": "ejection fraction calculation and heart failure type",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L81 p3; L82 p3, p5, p9",
+   "flags": [
+    "Volumes supplied in the stem; the unanswered ejection fraction poll (L81 p4) was not used."
+   ]
+  },
+  {
+   "id": "EX-W14-04",
+   "exam": "EX",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Maximum cardiac output",
+   "steps": [
+    "The upper limit is the maximum cardiac output, which the slides tie to the heart's own limits: maximal heart rate and related maximum stroke volume."
+   ],
+   "stem": "A healthy 5-year-old Thoroughbred gallops at full effort, and its cardiac output rises from the resting level to the highest output it can achieve. Its tissues at rest need far less than this. Which factors set this upper limit of cardiac output?",
+   "options": [
+    "Heart rate and stroke volume limits",
+    "Peripheral tissue metabolic needs",
+    "Renal salt and water retention",
+    "Alveolar ventilation and gas exchange",
+    "Atrial pressure and venoconstriction"
+   ],
+   "why": "The slides state that maximum cardiac output is determined by the limitations of the heart itself, that is, the maximal achievable heart rate and the related maximum stroke volume. Minimum output, in contrast, is set by all peripheral tissues and the blood volume they need to maintain their metabolism.",
+   "wrong": [
+    "Peripheral tissue needs determine the required minimum output, not the maximum the heart can reach.",
+    "Renal retention of salt and water is a compensatory response in heart failure and does not set the healthy heart's ceiling.",
+    "Alveolar ventilation concerns gas exchange in the lungs, while the slides tie the ceiling of cardiac output to limits of the heart itself.",
+    "Higher atrial pressure and venoconstriction raise output toward the ceiling, but the ceiling itself is set by heart rate and stroke volume."
+   ],
+   "concept": "determinants of maximum versus minimum cardiac output",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L81 p9",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-05",
+   "exam": "EX",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Pulmonary edema formation",
+   "steps": [
+    "Elevated LVEDP raises hydrostatic pressure in the pulmonary vessels above oncotic pressure, so fluid leaves the vessels."
+   ],
+   "stem": "A 10-year-old dog with left ventricular failure that had been compensated for months now has crackles and a rising resting respiratory rate, and radiographs show fluid in the lungs. Left ventricular end-diastolic pressure is markedly elevated. Which change in pulmonary capillary forces lets fluid leave the vessels?",
+   "options": [
+    "Hydrostatic exceeding oncotic pressure",
+    "Lost pleural negative pressure",
+    "Raised capillary oncotic pressure",
+    "Reduced driving pressure in the airways",
+    "Lowered left atrial pressure"
+   ],
+   "why": "The slides state that pulmonary edema occurs when left ventricular end-diastolic pressure is elevated such that hydrostatic pressures in the pulmonary vasculature exceed oncotic pressures. Diuresis or venodilation lowers these filling pressures, which is why they relieve the edema.",
+   "wrong": [
+    "Loss of pleural negative pressure lets the lung collapse but does not drive fluid out of the capillaries.",
+    "A higher capillary oncotic pressure would hold fluid inside the vessels rather than push it out.",
+    "Driving pressure governs airflow through the airways, not fluid movement across the pulmonary capillaries.",
+    "Atrial pressure rises, not falls, when blood dams behind a failing left ventricle."
+   ],
+   "concept": "pulmonary edema mechanism from elevated LVEDP",
+   "disc": "Cardiovascular",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L81 p25, p5, p7",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-06",
+   "exam": "EX",
+   "lec": "W14: Lesson 81 Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Frank-Starling curve and inotropy",
+   "steps": [
+    "Low output with no crackles and a normal end-diastolic pressure means the dog needs more stroke volume, not lower filling pressure.",
+    "The slides state that inotropic agents shift the curve upward and to the left (A to B), while diuresis or venodilation only moves the patient down the same curve and, if excessive, impairs stroke volume."
+   ],
+   "stem": "A 9-year-old dog with systolic heart failure has weakness, pale gums, and weak pulses, but no crackles. On a plot of stroke volume against left ventricular end-diastolic pressure, its point lies low on a flattened curve, with end-diastolic pressure in the normal range. Which drug class is most likely to move this dog onto a higher curve?",
+   "options": [
+    "Positive inotrope",
+    "Loop diuretic",
+    "Venodilator",
+    "Potassium-sparing diuretic",
+    "Beta-blocker"
+   ],
+   "why": "The slides state that inotropic agents or afterload reduction improve cardiac output and stroke volume, shifting the curve upward and to the left (point A to point B). Diuresis or venodilation only lowers filling pressure along the same curve, and excessive diuresis (point D) can impair stroke volume in a dog whose filling pressure is already normal.",
+   "wrong": [
+    "A loop diuretic lowers end-diastolic pressure along the same curve, and in a dog without edema it risks reducing stroke volume further.",
+    "Venodilation, like diuresis, moves the patient down the same curve toward lower filling pressure rather than onto a higher curve.",
+    "A potassium-sparing diuretic still acts by promoting sodium and water excretion, which lowers preload along the same curve.",
+    "Beta-blockers slow the heart rate and lower blood pressure for long-term protection, not to raise stroke volume onto a higher curve."
+   ],
+   "concept": "Frank-Starling curve position guiding inotrope versus diuretic",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "L81 p25; L82 p13, p17, p19, p20",
+   "flags": [
+    "Clinical signs of low output (pale gums, weak pulses) are added detail; the deciding facts are the curve shifts on L81 p25."
+   ]
+  },
+  {
+   "id": "EX-W14-07",
+   "exam": "EX",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Digoxin adverse effects",
+   "steps": [
+    "The new signs began after a digoxin dose increase and there is no sign of worsening congestion, so a drug effect is likely.",
+    "Vomiting, diarrhea, neurological signs, and arrhythmias are the dose-dependent adverse effects listed for digoxin."
+   ],
+   "stem": "A 10-year-old dog with systolic heart failure has been stable on digoxin alone for 2 months. One week ago the dose was increased. The dog now has vomiting, diarrhea, and incoordination, and auscultation reveals a new irregular rhythm. There is no cough, no crackles, and no abdominal distension. Which problem best explains the new clinical signs?",
+   "options": [
+    "Digoxin toxicity",
+    "Decompensated heart failure",
+    "Pimobendan side effects",
+    "Right-sided congestion",
+    "Loop diuretic overuse"
+   ],
+   "why": "The signs appeared after a dose increase, and the slides list digoxin adverse effects as dose-dependent: GI upsets (vomiting and diarrhea), neurological signs, and arrhythmias that can lead to death. The absence of cough, crackles, or ascites argues against worsening congestion.",
+   "wrong": [
+    "Decompensated heart failure would bring worsening edema, such as cough and crackles, which this dog does not have.",
+    "Pimobendan can cause vomiting and diarrhea, but this dog receives digoxin alone and the recent change was a digoxin dose increase.",
+    "Right-sided congestion causes ascites, peripheral edema, and jugular distension, and this dog's abdomen is not distended.",
+    "Excessive diuresis can reduce stroke volume, but this dog is not receiving any diuretic."
+   ],
+   "concept": "recognizing dose-dependent digoxin adverse effects",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L82 p25, p21",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-08",
+   "exam": "EX",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Digoxin molecular target",
+   "steps": [
+    "A drug that is a positive inotrope and also slows AV nodal conduction through a parasympathetic action is digoxin, not pimobendan or dobutamine.",
+    "Digoxin first inhibits the sodium-potassium ATPase, which raises intracellular sodium and then calcium through reduced sodium-calcium exchange."
+   ],
+   "stem": "A 14-year-old horse with heart failure and a persistently fast heart rate is started on a drug that both strengthens contraction and slows conduction through the AV node by a parasympathetic action on the nodes. The positive inotropic effect depends on a rise in intracellular calcium in the cardiac muscle cells. Which membrane transporter does the drug inhibit first to start this chain?",
+   "options": [
+    "Sodium-potassium ATPase",
+    "Sodium-calcium exchanger",
+    "Phosphodiesterase 3",
+    "Beta-1 adrenoceptor",
+    "Funny current channel"
+   ],
+   "why": "Strengthening contraction while slowing AV nodal conduction through a parasympathetic action identifies digoxin. Digoxin reversibly inhibits the sodium-potassium ATPase pump, which raises intracellular sodium. The higher sodium inhibits the sodium-calcium exchanger, intracellular calcium rises, and contraction force increases, the five steps shown on the slides.",
+   "wrong": [
+    "The sodium-calcium exchanger is slowed only as a consequence of the rise in intracellular sodium, so it is the second step, not the first target.",
+    "Phosphodiesterase 3 inhibition is the action of milrinone and pimobendan, which do not slow AV nodal conduction through a parasympathetic action.",
+    "The beta-1 adrenoceptor is stimulated by dobutamine, which would not slow the heart, and digoxin does not act on adrenoceptors.",
+    "The funny current channel is blocked by ivabradine, which slows a fast heart rate rather than strengthening contraction."
+   ],
+   "concept": "digoxin molecular target and calcium chain",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L82 p21, p23",
+   "flags": [
+    "Slides describe digoxin without species context; applied to a horse."
+   ]
+  },
+  {
+   "id": "EX-W14-09",
+   "exam": "EX",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Pimobendan inotropic mechanism",
+   "steps": [
+    "Pimobendan's inotropy comes from sensitizing cardiac troponin to calcium, while PDE3 inhibition gives the vasodilation."
+   ],
+   "stem": "A 6-year-old dog with dilated cardiomyopathy is started on an inodilator licensed for dogs. Its vasodilating effect comes from phosphodiesterase-3 inhibition. By which mechanism does the same drug strengthen contraction without greatly increasing myocardial oxygen demand?",
+   "options": [
+    "Troponin calcium sensitization",
+    "Sodium-potassium pump inhibition",
+    "Beta-1 receptor stimulation",
+    "Vagal AV nodal slowing",
+    "Aldosterone receptor blockade"
+   ],
+   "why": "Pimobendan sensitizes cardiac troponin to calcium ions, increasing the strength of contraction without significantly increasing oxygen demand in the way older drugs do. Its PDE3 inhibition relaxes arteries and veins, so the slides describe a dual mechanism: positive inotrope plus balanced vasodilator.",
+   "wrong": [
+    "Sodium-potassium pump inhibition is how digoxin raises intracellular calcium, not how pimobendan acts.",
+    "Beta-1 stimulation is the mechanism of dobutamine, a sympathomimetic amine, not of a calcium sensitizer.",
+    "Vagal slowing of AV conduction is digoxin's negative chronotropic action and does not strengthen contraction.",
+    "Aldosterone receptor blockers such as spironolactone reduce salt and water retention and heart scarring, not contraction strength."
+   ],
+   "concept": "pimobendan dual mechanism: calcium sensitization",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L82 p33, p27, p21",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-10",
+   "exam": "EX",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Pimobendan drug interaction",
+   "steps": [
+    "The signs returned after a heart rate drug was added, so a drug interaction reducing pimobendan's effect is suspected.",
+    "The slides list calcium channel blockers and certain beta-blockers such as atenolol as decreasing pimobendan efficacy."
+   ],
+   "stem": "A 9-year-old dog with myxomatous mitral valve disease and congestive heart failure improved on pimobendan and furosemide. At a recheck 6 weeks later, the owner reports that another clinic added a drug to slow a fast heart rate, and the cough and exercise intolerance have returned. Blood pressure is normal. Which added drug most likely reduced the efficacy of the inodilator?",
+   "options": [
+    "Atenolol",
+    "Spironolactone",
+    "Hydrochlorothiazide",
+    "Ivabradine",
+    "Digoxin"
+   ],
+   "why": "The slides state that pimobendan can interact with calcium channel blockers or certain beta-blockers like atenolol, which may decrease its efficacy. Atenolol fits a drug added to slow a fast heart rate shortly before the signs returned.",
+   "wrong": [
+    "Spironolactone is an aldosterone antagonist that blocks salt and water retention, not a drug for a fast heart rate, and it is not listed as reducing pimobendan's effect.",
+    "Hydrochlorothiazide is a thiazide diuretic that relieves fluid overload rather than slowing the heart, and it is not a listed pimobendan interaction.",
+    "Ivabradine does slow a fast heart rate, but as an If channel blocker it is not among the drug classes listed as reducing pimobendan efficacy.",
+    "Digoxin slows AV nodal conduction and strengthens contraction, and it is not listed among the drugs that reduce pimobendan efficacy."
+   ],
+   "concept": "pimobendan interaction with beta-blockers",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L82 p35, p13, p14, p18",
+   "flags": [
+    "Ivabradine and digoxin fail only because they are absent from the slide's interaction list (p35); faculty may confirm."
+   ]
+  },
+  {
+   "id": "EX-W14-11",
+   "exam": "EX",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Therapeutic goals: neurohormonal modulation",
+   "steps": [
+    "Neurohormonal modulation is the third general goal, and the slides list ACE inhibitors among its drug classes."
+   ],
+   "stem": "A 9-year-old dog with systolic heart failure has been stable for 3 months on a diuretic to reduce preload and pimobendan to optimize cardiac performance. The cardiologist now adds a drug for the third general therapeutic goal: modulating neurohormonal effects on the kidney and heart. Which drug class fits this goal?",
+   "options": [
+    "ACE inhibitor",
+    "Loop diuretic",
+    "Arterial vasodilator",
+    "Antiarrhythmic",
+    "Positive inotrope"
+   ],
+   "why": "The slides group the general therapeutic goals as reducing preload and/or afterload (diuretics, vasodilators), optimizing cardiac performance (antiarrhythmics, inotropes, lusitropes), and using neurohormonal modulators. ACE inhibitors are listed with angiotensin receptor antagonists, beta-blockers, and aldosterone receptor antagonists as the neurohormonal modulators acting on the kidney and heart.",
+   "wrong": [
+    "A loop diuretic serves the preload reduction goal that this dog's current diuretic already covers.",
+    "Arterial vasodilators reduce afterload, part of the first goal rather than neurohormonal modulation.",
+    "Antiarrhythmics belong to the goal of optimizing cardiac performance, not neurohormonal modulation.",
+    "Positive inotropes optimize cardiac performance, the goal that pimobendan already serves."
+   ],
+   "concept": "general therapeutic goals of CHF: neurohormonal modulation",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L82 p15, p17",
+   "flags": [
+    "The goals slide (p15) lists neurohormonal modulator classes without veterinary drug examples."
+   ]
+  },
+  {
+   "id": "EX-W14-12",
+   "exam": "EX",
+   "lec": "W14: Lesson 82 Drugs for Congestive Heart Failure",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Left-sided heart failure signs",
+   "steps": [
+    "Cough, dyspnea, crackles, and a gallop rhythm point to pulmonary congestion.",
+    "No jugular distension, edema, or hepatomegaly excludes systemic (right-sided) fluid overload, leaving left-sided failure."
+   ],
+   "stem": "A 14-year-old Warmblood gelding had a loud heart murmur noted 2 years ago. He now has a persistent cough, dyspnea at rest, and crackles over both lung fields, and a gallop rhythm is heard. The jugular veins are not distended, there is no ventral or limb edema, and liver size is normal on ultrasound. Which pattern of heart failure best explains these findings?",
+   "options": [
+    "Left-sided heart failure",
+    "Right-sided heart failure",
+    "Bilateral heart failure",
+    "Compensated heart failure",
+    "Systemic venous congestion"
+   ],
+   "why": "The slides list dyspnea, crackles, persistent cough or wheezing, and a gallop rhythm as left-sided signs caused by pulmonary congestion. Right-sided signs (peripheral edema, jugular venous distension, hepatomegaly, and ascites) reflect systemic fluid overload and are all absent here.",
+   "wrong": [
+    "Right-sided failure causes jugular venous distension, peripheral edema, and hepatomegaly, none of which this horse has.",
+    "Failure of both sides would add systemic signs such as edema and jugular distension to the pulmonary signs.",
+    "In compensated failure the resting cardiac dynamic is normal, so dyspnea at rest and crackles argue against it.",
+    "Systemic venous congestion produces the right-sided signs of edema, ascites, and jugular distension rather than isolated pulmonary signs."
+   ],
+   "concept": "left-sided versus right-sided CHF sign patterns",
+   "disc": "Cardiovascular",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L82 p3; L81 p7, p16",
+   "flags": [
+    "The CHF sign lists on L82 p3 are general (human-style); applied here to a horse."
+   ]
+  },
+  {
+   "id": "EX-W14-13",
+   "exam": "EX",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Stylohyoid bone in the guttural pouch",
+   "steps": [
+    "Paired air-filled pouches beside the midline at the level of the inner ear, separated by a septum, are the guttural pouches (diverticula of the auditory tube).",
+    "The bone that passes through each pouch and divides it into medial and lateral compartments is the stylohyoid bone."
+   ],
+   "stem": "A 12-year-old Arabian mare has a swelling behind the mandible and intermittent nasal discharge. A transverse CT image at the level of the inner ear shows two air-filled pouches, one on each side of the midline, separated by a thin septum. A slender bony rod crosses each pouch and divides it into a medial and a lateral compartment. Which structure is this rod?",
+   "options": [
+    "Stylohyoid bone",
+    "Thyrohyoid bone",
+    "Epihyoid bone",
+    "Ceratohyoid bone",
+    "Basihyoid bone"
+   ],
+   "why": "Paired air-filled pouches separated by a septum at the level of the inner ear are the guttural pouches, diverticula of the auditory tube. The slides state that the stylohyoid bone, which is very large in the horse, passes through the pouch and divides it into lateral and medial compartments, as labeled on the equine CT image.",
+   "wrong": [
+    "The thyrohyoid is a paired hyoid bone, but the slides name only the stylohyoid as passing through the guttural pouch.",
+    "The epihyoid bone is rudimentary in the horse, so it could not form a rod crossing each pouch.",
+    "The ceratohyoid is a paired hyoid bone, but the slides name only the stylohyoid as traversing the guttural pouch.",
+    "The basihyoid is a single transverse bone with a lingual process in the horse, so it cannot appear as a rod within each of two pouches."
+   ],
+   "concept": "stylohyoid bone dividing the guttural pouch",
+   "disc": "Imaging",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L83 p33, p45; L84 p8",
+   "flags": [
+    "Swelling and discharge are non-deciding clinical details."
+   ]
+  },
+  {
+   "id": "EX-W14-14",
+   "exam": "EX",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Frontal sinus in brachycephalic breeds",
+   "steps": [
+    "A compressed skull with a flattened, pushed-in face describes a brachycephalic dog.",
+    "The slides state the frontal sinus of brachycephalic breeds is much smaller or completely absent, so this is expected anatomy, which matters before trephination."
+   ],
+   "stem": "A 4-year-old dog with a compressed skull and a flattened, pushed-in face has chronic nasal discharge, and frontal sinus trephination is being considered. Skull CT shows an aerated nasal cavity, but the frontal bone over the eyes contains no sinus cavity at all, either air-filled or fluid-filled. A Labrador scanned the same day has large air-filled frontal sinuses. How should the first dog's frontal finding be interpreted?",
+   "options": [
+    "Normal conformational variant",
+    "Fluid-filled frontal sinus",
+    "Primary frontal sinusitis",
+    "Collapse after trephination",
+    "Obstructed nasofrontal openings"
+   ],
+   "why": "The slides note that the frontal sinus in brachycephalic breeds is much smaller or even completely absent, so a brachycephalic dog, recognized by its compressed skull and pushed-in face, with no frontal cavity is showing its breed anatomy rather than disease. This matters before trephination, the drilling of a hole to open a sinus for drainage or washing, because there may be no sinus to open.",
+   "wrong": [
+    "A fluid-filled sinus would still show a cavity, and this dog has no frontal cavity of any kind.",
+    "Primary sinusitis is inflammation of an existing sinus after an upper respiratory infection, but there is no frontal cavity here to inflame.",
+    "Collapse after trephination cannot apply because no trephination has yet been performed.",
+    "Blocked nasofrontal openings would leave a frontal cavity without drainage, not remove the cavity itself."
+   ],
+   "concept": "small or absent frontal sinus in brachycephalic breeds",
+   "disc": "Imaging",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L83 p29, p19, p28",
+   "flags": [
+    "CT description is constructed; the slides give the anatomical fact, not an image."
+   ]
+  },
+  {
+   "id": "EX-W14-15",
+   "exam": "EX",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Pharyngeal diverticulum in the pig",
+   "steps": [
+    "The pocket opens from the pharynx above the laryngeal inlet, so structures inside or beyond the larynx are excluded.",
+    "In pigs the pharyngeal diverticulum is the pharyngeal pocket noted to make intubation difficult; the auditory tube diverticulum (guttural pouch) is described in the horse, not the pig."
+   ],
+   "stem": "A 2-year-old sow is anesthetized for surgery. During orotracheal intubation the tube repeatedly lodges in a blind pocket and will not advance. On laryngoscopy, the epiglottis and laryngeal inlet are visible ventral to the tube, which has entered an opening in the dorsal wall of the pharynx. There is no swelling or mass in the throat. Which structure should the anesthetist steer the tube tip away from?",
+   "options": [
+    "Pharyngeal diverticulum",
+    "Tracheal bronchus",
+    "Auditory tube diverticulum",
+    "Laryngeal ventricle",
+    "Nasal diverticulum"
+   ],
+   "why": "The tube has entered a pocket of the pharynx above the laryngeal inlet, so structures inside or below the larynx are excluded. The slides note that the pharyngeal diverticulum in pigs may present difficulties in intubation.",
+   "wrong": [
+    "The tracheal bronchus of pigs arises from the trachea before the bifurcation, so the tube would have to pass the larynx to reach it.",
+    "The auditory tube diverticulum is the guttural pouch, which the slides describe in the horse and other Perissodactyla, not the pig.",
+    "The laryngeal ventricle is a blind sac within the larynx, which this tube never entered.",
+    "The nasal diverticulum (false nostril) lies in the horse's nasal vestibule and matters when passing nasal tubes, not orotracheal ones."
+   ],
+   "concept": "pharyngeal diverticulum hindering intubation in pigs",
+   "disc": "Anatomy",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L83 p32; L87 p27; L86 p8",
+   "flags": [
+    "The dorsal pharyngeal position of the pocket is a constructed detail; the slide shows the diverticulum and states only that it may hinder intubation."
+   ]
+  },
+  {
+   "id": "EX-W14-16",
+   "exam": "EX",
+   "lec": "W14: Lesson 83 Upper Respiratory Tract Anatomy",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Imaging the guttural pouches",
+   "steps": [
+    "CT avoids the bony superimposition that hides the guttural pouches on the ventrodorsal radiograph."
+   ],
+   "stem": "A 9-year-old Thoroughbred has a swelling behind the jaw, and a guttural pouch problem is suspected. On ventrodorsal radiographs the pouches are hard to see because several bony structures overlap them. Which imaging method would let the pouches and their compartments be evaluated without this superimposition?",
+   "options": [
+    "Computed tomography",
+    "Latero-lateral radiograph",
+    "Repeat ventrodorsal radiograph",
+    "Lateral thoracic radiograph",
+    "Electrocardiography"
+   ],
+   "why": "The slides note that the guttural pouches are less visible on the ventrodorsal view because of superimposition with several bony structures. On a CT transverse image the guttural pouches and related structures, including the medial and lateral compartments, can be clearly identified and evaluated without superimposition.",
+   "wrong": [
+    "The latero-lateral view does outline the pouches, but only CT is described as showing them without superimposition.",
+    "Repeating the ventrodorsal view would not remove the overlying bony structures that hid the pouches.",
+    "A lateral thoracic radiograph images the chest, not the guttural pouches behind the jaw.",
+    "Electrocardiography records the heart's electrical activity and does not image the pouches at all."
+   ],
+   "concept": "CT avoids superimposition in guttural pouch imaging",
+   "disc": "Imaging",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L83 p43, p45",
+   "flags": [
+    "Clinical presentation is a non-deciding detail."
+   ]
+  },
+  {
+   "id": "EX-W14-17",
+   "exam": "EX",
+   "lec": "W14: Lesson 84 The Larynx",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Cranial laryngeal nerve and phonation",
+   "steps": [
+    "Normal arytenoid abduction and adduction show the muscles supplied by the caudal (recurrent) laryngeal nerve are intact.",
+    "A voice change with a normal glottic cleft points to the cricothyroideus, which stretches the vocal folds and is the only muscle supplied by the cranial laryngeal nerve."
+   ],
+   "stem": "A 6-year-old Beagle had surgery on the ventral neck over the larynx. Two weeks later the owner reports that its bark has become weak and altered. Breathing at exercise is normal. Laryngoscopy under light anesthesia shows both arytenoid cartilages abduct fully on inspiration and adduct normally. Damage to which nerve best explains these findings?",
+   "options": [
+    "Cranial laryngeal nerve",
+    "Recurrent laryngeal nerve",
+    "Caudal laryngeal nerve",
+    "Glossopharyngeal nerve",
+    "Hypoglossal nerve"
+   ],
+   "why": "Normal abduction and adduction show that the muscles supplied by the caudal (recurrent) laryngeal nerve, including the cricoarytenoideus dorsalis, are working. The slides state that the cranial laryngeal nerve innervates only the cricothyroideus, which stretches the vocal folds for phonation, so its loss changes the voice without affecting the glottic cleft.",
+   "wrong": [
+    "Recurrent laryngeal nerve damage would weaken the cricoarytenoideus dorsalis and arytenoid abduction, which are normal here.",
+    "The caudal laryngeal nerve is the terminal part of the recurrent laryngeal nerve and supplies the muscles that are moving normally.",
+    "The glossopharyngeal nerve reaches the extrinsic laryngeal muscles through the pharyngeal plexus, not the muscle that stretches the vocal folds.",
+    "The hypoglossal nerve supplies extrinsic muscles such as the thyrohyoideus that move the larynx forward, not the vocal fold tensor."
+   ],
+   "concept": "cranial laryngeal nerve and cricothyroideus in phonation",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L84 p6, p18, p16",
+   "flags": [
+    "L84 p18 table is partly garbled; the item uses only the cricothyroideus vocal fold stretch (p18) and its sole cranial laryngeal innervation (p6)."
+   ]
+  },
+  {
+   "id": "EX-W14-18",
+   "exam": "EX",
+   "lec": "W14: Lesson 84 The Larynx",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "Protecting the recurrent laryngeal nerve",
+   "steps": [
+    "Loss of arytenoid abduction means loss of the cricoarytenoideus dorsalis, the only muscle that opens the glottic cleft.",
+    "That muscle is supplied by the caudal laryngeal nerve, the terminal part of the recurrent laryngeal nerve, which runs beside the trachea and thyroid gland in the cervical space."
+   ],
+   "stem": "A 10-year-old horse is scheduled for surgery on the left side of the cervical trachea, close to the thyroid gland. The surgeon warns that one nerve running in this region, if damaged, would leave the left arytenoid cartilage unable to abduct and cause inspiratory noise at exercise. Which nerve must be identified and protected during the approach?",
+   "options": [
+    "Recurrent laryngeal nerve",
+    "Cranial laryngeal nerve",
+    "Hypoglossal nerve",
+    "Pharyngeal plexus branches",
+    "Mandibular nerve"
+   ],
+   "why": "Failure of an arytenoid to abduct reflects loss of the cricoarytenoideus dorsalis, the only muscle that opens the glottic cleft. It is supplied by the caudal laryngeal nerve, the terminal part of the recurrent laryngeal nerve, which the slides list with the thyroid gland as a relation of the trachea in the cervical space.",
+   "wrong": [
+    "The cranial laryngeal nerve supplies only the cricothyroideus, so its loss would not stop arytenoid abduction.",
+    "The hypoglossal nerve moves the larynx forward through extrinsic muscles, not the arytenoid cartilage.",
+    "The pharyngeal plexus (vagus and glossopharyngeal) supplies constrictors such as the cricopharyngeus, not the arytenoid abductor.",
+    "The mandibular nerve supplies the mylohyoideus in the floor of the mouth, not any muscle of the glottis."
+   ],
+   "concept": "protecting the recurrent laryngeal nerve in cervical tracheal surgery",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L84 p6, p16, p18, p30; L87 p16",
+   "flags": [
+    "Surgical scenario is constructed; cross-lecture item (L84 larynx and L87 cervical relations)."
+   ]
+  },
+  {
+   "id": "EX-W14-19",
+   "exam": "EX",
+   "lec": "W14: Lesson 84 The Larynx",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Extrinsic laryngeal muscle action",
+   "steps": [
+    "A strap muscle from the sternum to the thyroid cartilage is the sternothyroideus, which draws the larynx caudally."
+   ],
+   "stem": "A 5-year-old horse has a deep laceration on the ventral neck that severs, on both sides, the strap muscle running from the sternum to the thyroid cartilage of the larynx. Which movement of the larynx is most directly lost?",
+   "options": [
+    "Caudal displacement",
+    "Rostral displacement",
+    "Arytenoid abduction",
+    "Vocal fold tensing",
+    "Laryngopharynx constriction"
+   ],
+   "why": "A muscle running from the sternum to the thyroid cartilage is the sternothyroideus, an extrinsic laryngeal muscle that draws the larynx caudally. Extrinsic muscles move the larynx as a whole, while the thyrohyoideus and geniohyoideus draw it rostrally.",
+   "wrong": [
+    "Rostral movement is produced by the thyrohyoideus and geniohyoideus, which attach to the hyoid apparatus rather than the sternum.",
+    "Arytenoid abduction is the job of the intrinsic cricoarytenoideus dorsalis, not of an extrinsic strap muscle.",
+    "Tensing of the vocal folds is done by the intrinsic cricothyroideus, not by a muscle arising from the sternum.",
+    "Constriction of the laryngopharynx is done by the cricopharyngeus and thyropharyngeus, which connect the larynx to the pharynx."
+   ],
+   "concept": "sternothyroideus action as an extrinsic laryngeal muscle",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L84 p14, p15, p18",
+   "flags": [
+    "Innervation of the sternothyroideus differs between p14 and p15, so innervation was not tested."
+   ]
+  },
+  {
+   "id": "EX-W14-20",
+   "exam": "EX",
+   "lec": "W14: Lesson 84 The Larynx",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Equine soft palate and epiglottis",
+   "steps": [
+    "The horse, unlike the dog, neither vomits nor breathes through the mouth, pointing to a species difference at the soft palate.",
+    "In the horse the soft palate always lies beneath the epiglottic cartilage, making it an obligatory nasal breather in which emesis is not possible."
+   ],
+   "stem": "A 7-year-old gelding with colic has marked gastric distension but does not vomit, and even while distressed it breathes only through its nostrils, never through the mouth. A dog examined the same day for gastric distension vomited and panted with its mouth open. Endoscopy shows no lesion of the horse's larynx or pharynx. Which normal feature of the horse explains both observations?",
+   "options": [
+    "Soft palate beneath the epiglottis",
+    "Dorsally displaced soft palate",
+    "Paralyzed cricoarytenoideus dorsalis",
+    "Long false nostril diverticulum",
+    "Elongated thickened soft palate"
+   ],
+   "why": "The slides state that in the horse the soft palate always lies beneath the epiglottic cartilage, making the horse an obligatory nasal breather in which emesis is not possible. In the dog the caudal margin of the soft palate only just makes contact with the epiglottic cartilage, so mouth breathing and vomiting can occur.",
+   "wrong": [
+    "Dorsal displacement lifts the soft palate over the epiglottis, an abnormal position that blocks the laryngeal inlet, not the normal arrangement in this horse.",
+    "Paralysis of the cricoarytenoideus dorsalis prevents arytenoid abduction, and endoscopy found no laryngeal lesion.",
+    "The false nostril is a blind diverticulum of the nasal vestibule that matters when passing tubes, not for the breathing route or vomiting.",
+    "An elongated, thickened soft palate is a BOAS abnormality of brachycephalic dogs, not a normal equine feature."
+   ],
+   "concept": "equine soft palate position: obligate nasal breathing and no emesis",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L84 p26, p27, p29; L85 p6; L86 p15",
+   "flags": [
+    "Colic and gastric distension are non-deciding clinical details."
+   ]
+  },
+  {
+   "id": "EX-W14-21",
+   "exam": "EX",
+   "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Airflow pattern in the distal lung",
+   "steps": [
+    "The distal lung has a large total cross-sectional area, so resistance is low and flow is slow, laminar, and quiet."
+   ],
+   "stem": "While auscultating a healthy 3-month-old calf, you hear loud, harsh airflow sounds over the larynx and trachea but much quieter sounds over the peripheral lung fields. Which airflow pattern in the distal airways, with their large total cross-sectional area, accounts for the quieter sounds?",
+   "options": [
+    "Slow laminar flow",
+    "Rapid turbulent flow",
+    "Rapid laminar flow",
+    "Countercurrent flow",
+    "High-resistance flow"
+   ],
+   "why": "The slides state that the upper airway has a small cross-sectional area, giving high resistance and rapid, turbulent, noisy flow. The distal lungs have a large collective cross-sectional area, so resistance is low and flow is slow, laminar, and quiet.",
+   "wrong": [
+    "Rapid turbulent flow is the pattern of the upper airway, with its small cross-sectional area, which is why the sounds there are loud.",
+    "Flow slows rather than speeds up as the total cross-sectional area increases toward the alveoli.",
+    "Countercurrent flow describes heat exchange between fluids moving in opposite directions, not airflow in small airways.",
+    "High resistance belongs to the narrow upper airway, while the distal lung has low resistance."
+   ],
+   "concept": "laminar quiet flow in the distal airways",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L85 p8, p9",
+   "flags": [
+    "Auscultation framing is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "EX-W14-22",
+   "exam": "EX",
+   "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Olfactory receptor adaptation",
+   "steps": [
+    "Normal responses to food and to a new scent show the receptors and pathway work, so the loss is specific to the constant odor.",
+    "The slides state olfactory receptors adapt very quickly, explaining a fading response to a persistent odor."
+   ],
+   "stem": "A 4-year-old detection dog is sent into a warehouse with a strong, constant chemical smell and alerts to it at first. After a few minutes in the room it stops responding to that odor, yet when moved outside it immediately tracks a new scent. Its nasal passages are clear, and its behavioral response to food is normal. Which feature of olfaction best explains the lost response to the persistent odor?",
+   "options": [
+    "Rapid receptor adaptation",
+    "Olfactory basal cell loss",
+    "Mucus layer obstruction",
+    "Vomeronasal organ saturation",
+    "Trigeminal sneeze reflex"
+   ],
+   "why": "The slides state that there are probably about 1000 primary smell sensations and that olfactory receptors adapt very quickly, so a constant odor soon stops being signaled while a new one is still detected. The dog's normal response to food and to a new scent shows the olfactory pathway itself is intact.",
+   "wrong": [
+    "Basal cells are precursors of olfactory cells, and their loss would impair smell in general, not just for one persistent odor.",
+    "A mucus layer obstruction would stop odorants from reaching the receptors for every scent, including the new one outside.",
+    "The vomeronasal organ takes in pheromones, as during Flehmen, and is not the main route for tracking environmental odors.",
+    "The trigeminal nerve carries sneeze afferents from irritated nasal mucosa, not the olfactory signal that faded."
+   ],
+   "concept": "rapid olfactory receptor adaptation",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L85 p20",
+   "flags": [
+    "Detection-dog scenario is constructed; the deciding fact (rapid adaptation) is on L85 p20."
+   ]
+  },
+  {
+   "id": "EX-W14-23",
+   "exam": "EX",
+   "lec": "W14: Lesson 85 Upper Airways Structure and Function",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "Olfactory membrane area",
+   "steps": [
+    "The dog's olfactory membrane (about 150 cm2) is far larger than a human's (about 10 cm2)."
+   ],
+   "stem": "A police service uses dogs rather than human searchers to find the source of an odor among competing odors. Which anatomical difference in the nose most supports this choice?",
+   "options": [
+    "Larger olfactory membrane",
+    "Thicker keratinized nasal plane",
+    "Larger frontal sinus compartments",
+    "Longer cartilaginous nasal septum",
+    "Wider ventral nasal meatus"
+   ],
+   "why": "The slides state that the olfactory membrane lies in the dorsal part of the nose and measures about 150 cm2 in the dog versus about 10 cm2 in man. This, with the ability to find an odor source among competing odors, makes tracking dogs key partners in police and search work.",
+   "wrong": [
+    "The keratinized nasal plane is the outer skin of the nose and has no olfactory function.",
+    "Frontal sinus compartments are diverticula of the nasal cavity, not the site of the olfactory membrane.",
+    "The cartilaginous septum divides the nasal cavity and is not where the olfactory membrane is measured.",
+    "The ventral nasal meatus is an air passage, while the olfactory membrane lies dorsally."
+   ],
+   "concept": "canine versus human olfactory membrane area",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L85 p19",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-24",
+   "exam": "EX",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Cough afferent pathway",
+   "steps": [
+    "Cough receptors in the larynx, trachea, and bronchi send afferent signals to the brainstem via the vagus nerve."
+   ],
+   "stem": "A 4-year-old goat inhales dust in a feed shed and begins coughing repeatedly, expelling air forcefully through the mouth. The irritated receptors lie in the trachea and bronchi. Which nerve carries the afferent signals for this reflex to the brainstem?",
+   "options": [
+    "Vagus nerve",
+    "Trigeminal nerve",
+    "Glossopharyngeal nerve",
+    "Hypoglossal nerve",
+    "Mandibular nerve"
+   ],
+   "why": "The slides state that in coughing, irritants stimulate receptors in the larynx, trachea, or bronchi, which send signals via the vagus nerve (cranial nerve 10) to the brainstem. Sneezing, by contrast, begins in the nasal mucosa with afferents in the trigeminal nerve.",
+   "wrong": [
+    "The trigeminal nerve carries sneeze afferents from the nasal mucosa, not cough afferents from the trachea and bronchi.",
+    "The glossopharyngeal nerve contributes to the pharyngeal plexus that supplies laryngopharyngeal constrictors, not tracheal cough afferents.",
+    "The hypoglossal nerve supplies extrinsic muscles that move the larynx forward and carries no cough afferents.",
+    "The mandibular nerve supplies the mylohyoideus in the floor of the mouth and has no role in the cough reflex."
+   ],
+   "concept": "cough reflex afferent pathway",
+   "disc": "Physiology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L86 p11, p13; L84 p14, p15",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-25",
+   "exam": "EX",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Glottic closure during coughing",
+   "steps": [
+    "A brief rise in lower airway pressure before release means the glottis is closed at the start of the cough.",
+    "The glottic cleft is formed by the arytenoid cartilages, and their adduction closes it."
+   ],
+   "stem": "A 5-month-old grower pig in a dusty barn coughs repeatedly. Airway pressure recordings show that at the start of each cough, pressure in the lower airways rises sharply for a moment and is then released suddenly as air rushes out through the mouth. Which laryngeal action allows this brief build-up of pressure?",
+   "options": [
+    "Arytenoid adduction",
+    "Arytenoid abduction",
+    "Soft palate depression",
+    "Laryngeal saccule eversion",
+    "Vocal fold relaxation"
+   ],
+   "why": "The slides state that in coughing the glottis briefly closes, building pressure, and then suddenly opens, releasing air through the mouth at high speed. The glottic cleft is formed by the side-by-side arytenoid cartilages, and their adduction closes it.",
+   "wrong": [
+    "Abduction of the arytenoids by the cricoarytenoideus dorsalis opens the glottic cleft, which is the release phase, not the build-up.",
+    "Depression of the soft palate directs air through the nose during a sneeze, not the pressure build-up of a cough.",
+    "Eversion of the laryngeal saccules is a secondary BOAS change from cartilage fatigue, not a normal step in coughing.",
+    "The vocalis part relaxes the vocal folds to adjust tension and does not close the glottic cleft."
+   ],
+   "concept": "glottic closure by arytenoid adduction during cough",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L86 p11; L84 p18, p21",
+   "flags": [
+    "Airway pressure recording is a constructed detail; cross-lecture item (L86 cough, L84 glottic cleft)."
+   ]
+  },
+  {
+   "id": "EX-W14-26",
+   "exam": "EX",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Negative pressure in BOAS",
+   "steps": [
+    "Increasing inspiratory effort against a narrowed upper airway creates high negative pressure in the lumen.",
+    "That negative pressure sucks soft tissues into the airway, where they become hyperplastic and cause pharyngeal collapse."
+   ],
+   "stem": "A 5-year-old Boston terrier with stenotic nares and an elongated soft palate is examined for marked inspiratory effort. Endoscopy shows the dorsal pharyngeal wall drawn ventrally into the lumen on each inspiration, and the pharyngeal soft tissue is thickened and hyperplastic. The laryngeal cartilages are firm and keep their shape. Which force most directly pulls these tissues into the airway?",
+   "options": [
+    "Negative airway pressure",
+    "Forced active expiratory effort",
+    "Laminar nasopharyngeal airflow",
+    "Chondromalacia of cartilages",
+    "Macroglossia pushing the palate"
+   ],
+   "why": "The slides explain that dogs with BOAS increase inspiratory effort to overcome upper airway resistance, and the high negative pressure sucks the soft tissues into the airway lumen, where they become hyperplastic. Long-term negative pressure gradients cause pharyngeal collapse, including ventral displacement of the dorsal pharyngeal wall.",
+   "wrong": [
+    "Forced active expiration follows the inspiratory pressure gradient and leads to bronchial collapse, not inspiratory suction of pharyngeal tissue.",
+    "Flow in the narrowed upper airway is turbulent, not laminar, and laminar flow does not pull tissue inward.",
+    "Chondromalacia explains laryngeal collapse and saccule eversion, not the ventral pull of the dorsal pharyngeal wall.",
+    "Macroglossia contributes to dorsal displacement of the soft palate, not to the dorsal pharyngeal wall being drawn ventrally."
+   ],
+   "concept": "negative inspiratory pressure drives pharyngeal collapse in BOAS",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L86 p16, p17, p15; L85 p8",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-27",
+   "exam": "EX",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "topic": "BOAS and heat susceptibility",
+   "steps": [
+    "Stenotic nares and loud inspiratory noise in a Pekingese indicate BOAS.",
+    "BOAS impairs the thermoregulatory role of the canine airway, giving severe heat susceptibility, so exertion in heat is the exposure to avoid."
+   ],
+   "stem": "A 3-year-old Pekingese with stenotic nares and loud inspiratory noise collapsed last summer after a short walk on a warm day, and today it collapses again with a rectal temperature of 41.5 C. Two Beagles on the same walk are panting but alert. There is no history of heart disease, and the lungs sound normal. To prevent further episodes, which exposure should the owner avoid most?",
+   "options": [
+    "Exertion in hot weather",
+    "Exposure to dusty bedding",
+    "Cold dry air",
+    "Strong odors from cleaning products",
+    "High-sodium diet"
+   ],
+   "why": "Stenotic nares and inspiratory noise point to BOAS, and the slides state that BOAS also affects the crucial thermoregulatory role of the canine airway, shown by the severe heat susceptibility of affected brachycephalic dogs. Repeated collapse with hyperthermia after warm-weather walks, while normal dogs simply pant, fits this, so exertion in heat is what to avoid.",
+   "wrong": [
+    "Dusty bedding supplies irritants that trigger sneezing or coughing, not collapse with a high body temperature.",
+    "Cold dry air is warmed and humidified by the nasal passages and does not cause hyperthermia.",
+    "Strong odors are a trigger for sneezing, not for heat collapse.",
+    "Sodium and water retention matter in heart failure, which this dog does not have."
+   ],
+   "concept": "BOAS heat susceptibility",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L86 p17, p13; L85 p13, p18",
+   "flags": [
+    "Owner-advice framing and the temperature value go beyond the slides; the deciding fact is BOAS heat susceptibility (L86 p17)."
+   ]
+  },
+  {
+   "id": "EX-W14-28",
+   "exam": "EX",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Elongated soft palate in BOAS",
+   "steps": [
+    "A thick flap of tissue extending caudally from the roof of the oropharynx and overlapping the epiglottis is an elongated, thickened soft palate.",
+    "Normal nostrils and tongue exclude stenotic nares and macroglossia, and the slides state the elongated soft palate causes the gagging and retching."
+   ],
+   "stem": "A 2-year-old shih tzu has had noisy breathing since puppyhood, and over the last 6 months it has begun gagging and retching, especially when excited. The nostrils are of normal width and the tongue is of normal size. Under sedation, a long, thick flap of tissue extends caudally from the roof of the oropharynx and overlaps the epiglottis. Which abnormality is responsible for the gagging and retching?",
+   "options": [
+    "Elongated soft palate",
+    "Stenotic nares",
+    "Macroglossia",
+    "Everted laryngeal saccules",
+    "Aberrant nasopharyngeal turbinates"
+   ],
+   "why": "The slides state that in BOAS an elongated and thickened soft palate frequently overlaps the epiglottis and is responsible for the distinctive gagging and retching. Normal nostrils and tongue size rule out stenotic nares and macroglossia as the main problem here.",
+   "wrong": [
+    "Stenotic nares are narrowed nostrils that raise airflow resistance, and this dog's nostrils are normal.",
+    "Macroglossia is an enlarged tongue that pushes the soft palate dorsally, and this dog's tongue is of normal size.",
+    "Everted laryngeal saccules are a secondary change from cartilage fatigue, not the flap described overlapping the epiglottis.",
+    "Aberrant nasopharyngeal turbinates obstruct nasal airflow and form mucosal contact points, not a flap overlapping the epiglottis."
+   ],
+   "concept": "elongated soft palate as the cause of gagging in BOAS",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "L86 p15, p16",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-29",
+   "exam": "EX",
+   "lec": "W14: Lesson 86 Upper Airway Obstruction Pathogenesis",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Mucosal contact points in BOAS",
+   "steps": [
+    "Opposing nasal mucosal surfaces touching each other over thickened turbinates are mucosal contact points from turbinate mucosal hypertrophy.",
+    "The slides state mucosal contact points reduce the sense of smell and predispose to chronic lymphoplasmacytic rhinitis."
+   ],
+   "stem": "A Lhasa apso examined at 2 years for snoring is re-examined at 6 years for chronic bilateral nasal discharge and reduced interest in food smells. Rhinoscopy shows thickened turbinate mucosa, with many places where opposing surfaces of the swollen turbinate lining press against each other inside the nasal cavity, and biopsy shows lymphoplasmacytic inflammation. The soft palate and larynx are unremarkable. Which abnormality best accounts for both the reduced smell and the chronic rhinitis?",
+   "options": [
+    "Mucosal contact points",
+    "Stenotic nares",
+    "Elongated soft palate",
+    "Olfactory basal cell depletion",
+    "Hypoplastic trachea"
+   ],
+   "why": "In BOAS, mucosal hypertrophy of the turbinates creates mucosal contact points within the nasal cavity. The slides state that these lead to reduced ventilation of the sinuses, airflow resistance, nasal blockage, a reduced sense of smell, and predisposition to chronic lymphoplasmacytic rhinitis.",
+   "wrong": [
+    "Stenotic nares narrow the nostril openings, while the slides tie reduced smell and lymphoplasmacytic rhinitis to the contact points inside the nasal cavity.",
+    "An elongated soft palate causes gagging and retching, and this dog's soft palate is unremarkable.",
+    "Basal cells are precursors of olfactory cells, but their loss would not explain touching mucosal surfaces and chronic rhinitis.",
+    "A hypoplastic trachea is a lower airway abnormality and does not affect the sense of smell or the nasal mucosa."
+   ],
+   "concept": "mucosal contact points causing reduced olfaction and rhinitis",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "L86 p15; L85 p20",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-30",
+   "exam": "EX",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Level of the tracheal bifurcation",
+   "steps": [
+    "The carina (tracheal bifurcation) lies at the 4th or 5th thoracic vertebra, at the base of the heart."
+   ],
+   "stem": "Before a bronchoscopy in a dog, you need to know how far to advance the scope to reach the tracheal bifurcation at the base of the heart. At which vertebral level should it lie?",
+   "options": [
+    "Fourth to fifth thoracic vertebrae",
+    "Seventh cervical vertebra",
+    "First thoracic vertebra",
+    "Eighth to ninth thoracic vertebrae",
+    "Second cervical vertebra (axis)"
+   ],
+   "why": "The slides place the carina (tracheal bifurcation) at the level of the 4th or 5th thoracic vertebra, at the base of the heart. The trachea begins at the cricoid cartilage near the axis and passes through the thoracic inlet at C7 and T1 before reaching it.",
+   "wrong": [
+    "The seventh cervical vertebra forms part of the thoracic inlet, which the trachea passes well before it divides.",
+    "The first thoracic vertebra is also part of the thoracic inlet, cranial to the bifurcation.",
+    "The eighth to ninth thoracic vertebrae lie caudal to the stated 4th to 5th thoracic level at the heart base.",
+    "The axis is where the trachea starts at the cricoid cartilage of the larynx, not where it divides."
+   ],
+   "concept": "vertebral level of the tracheal bifurcation",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L87 p5, p17",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-31",
+   "exam": "EX",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Trachealis muscle",
+   "steps": [
+    "The band bridging the dorsal free ends of a C-shaped tracheal cartilage is smooth muscle, the trachealis."
+   ],
+   "stem": "A transverse section of a dog's trachea in the diagnostic lab shows C-shaped hyaline cartilage lined by ciliated pseudostratified epithelium with goblet cells. The free ends of the cartilage point dorsally, and the gap between them is bridged by a band of smooth muscle and connective tissue. Which structure forms this band?",
+   "options": [
+    "Trachealis muscle",
+    "Annular ligament",
+    "Longitudinal elastic fibers",
+    "Cricothyroid membrane",
+    "Adventitia"
+   ],
+   "why": "The slides state that the free ends of the C-shaped tracheal cartilages are directed dorsally and connected by smooth muscle (trachealis) and connective tissue. Annular ligaments, in contrast, join one tracheal ring to the next.",
+   "wrong": [
+    "Annular ligaments connect adjacent tracheal rings along the length of the trachea, not the two free ends of the same ring.",
+    "Longitudinal elastic fibers lie in the lamina propria beneath the epithelium and aid recoil, rather than bridging the cartilage ends.",
+    "The cricothyroid membrane belongs to the larynx, not to the gap in a tracheal ring.",
+    "The adventitia is the thin outer fibrovascular layer surrounding the whole trachea, not a muscle band between cartilage ends."
+   ],
+   "concept": "trachealis bridging the dorsal gap of tracheal rings",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L87 p18, p19, p38",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-32",
+   "exam": "EX",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Narrowest point of the trachea",
+   "steps": [
+    "The trachea is usually narrowest at the thoracic inlet.",
+    "The thoracic inlet is a bony ring whose dilation is restricted, so a mass at the base of the neck compresses the trachea most there."
+   ],
+   "stem": "A 12-year-old small-breed dog has a firm mass at the base of the neck, just cranial to the first ribs. Before radiographs, you want to know where along its course the trachea is most likely to be compressed by this mass. The cervical trachea elsewhere is surrounded by soft tissue. Which site should be examined most closely?",
+   "options": [
+    "Thoracic inlet",
+    "Tracheal bifurcation",
+    "Cricoid cartilage junction",
+    "Mid-cervical trachea",
+    "Principal bronchi"
+   ],
+   "why": "The slides state that tracheal diameter varies along its length and is usually narrowest at the thoracic inlet. The inlet is formed by the first ribs, the 7th cervical and 1st thoracic vertebrae, and the manubrium, and its dilation is restricted, so a mass at the base of the neck compresses the trachea most there.",
+   "wrong": [
+    "The tracheal bifurcation lies at the 4th or 5th thoracic vertebra at the heart base, well away from a mass at the base of the neck.",
+    "The cricoid cartilage junction is where the trachea begins at the larynx, far cranial to the base of the neck.",
+    "The mid-cervical trachea lies in the cervical space surrounded by soft tissue, not within a bony ring that restricts dilation.",
+    "The principal bronchi arise after the bifurcation inside the thorax, beyond the site of this mass."
+   ],
+   "concept": "thoracic inlet as the narrowest, rigid part of the trachea",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L87 p17, p18, p5",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-33",
+   "exam": "EX",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Equine esophageal course in the neck",
+   "steps": [
+    "In the horse the esophagus begins dorsal to the trachea, then shifts to the left (left lateral, left lateroventral, left lateral) and is never ventral, so in the caudal neck it lies on the left."
+   ],
+   "stem": "A 9-year-old Quarter Horse with colic needs a nasogastric tube. To confirm the tube is in the esophagus, you palpate the caudal half of the neck as it advances. Where, relative to the trachea, should the tube be sought?",
+   "options": [
+    "Left lateral",
+    "Right lateral",
+    "Dorsal",
+    "Ventral",
+    "Right dorsolateral"
+   ],
+   "why": "The slides trace the equine esophagus from dorsal to the trachea to left lateral, left lateroventral, and back to left lateral, and it keeps a left position through the thoracic inlet. It is dorsal only at the beginning and is never ventral, so in the caudal neck the tube is sought on the left.",
+   "wrong": [
+    "The esophagus lies on the right side in birds, not in mammals such as the horse.",
+    "The esophagus is dorsal to the trachea only at the start of the neck, not in the caudal cervical region.",
+    "The slides state the equine esophagus may be slightly ventrolateral but is never ventral to the trachea.",
+    "No part of the equine course places the esophagus on the right; after its dorsal start it shifts to the left."
+   ],
+   "concept": "equine esophageal course in the neck for tube placement",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L87 p11, p13, p16",
+   "flags": [
+    "Visual and palpation checks for tube placement are an outside clinical detail; the deciding fact is the esophageal position (L87 p13, p16)."
+   ]
+  },
+  {
+   "id": "EX-W14-34",
+   "exam": "EX",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Bovine tracheal cross-section",
+   "steps": [
+    "A vertically oval tracheal cross-section is the shape the slides attribute to the cow."
+   ],
+   "stem": "At a mixed-species necropsy laboratory, a transverse section of trachea has lost its label. The cross-section is vertically oval, clearly taller than it is wide, unlike the other tracheas on the bench. From which species did it most likely come?",
+   "options": [
+    "Bovine",
+    "Canine",
+    "Porcine",
+    "Equine",
+    "Ovine"
+   ],
+   "why": "In the slides' comparison of dog, pig, cow, and horse tracheal sections, the vertically oval shape is identified as the bovine pattern. The slides also caution that this shape is not a general feature of all ruminants.",
+   "wrong": [
+    "The canine section in the species comparison is not the one identified as vertically oval.",
+    "The porcine section in the species comparison is not the one identified as vertically oval.",
+    "The equine section in the species comparison is not the one identified as vertically oval.",
+    "The slides warn that the vertically oval shape cannot be taken as a feature of all ruminants, and they attribute it to cattle."
+   ],
+   "concept": "vertically oval bovine tracheal cross-section",
+   "disc": "Anatomy",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L87 p24, p25",
+   "flags": [
+    "L87 p25 feedback header copies the wrong question text, though the answer (cow) is clearly given."
+   ]
+  },
+  {
+   "id": "EX-W14-35",
+   "exam": "EX",
+   "lec": "W14: Lesson 87 Trachea and Bronchial Tree",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Last conducting airway",
+   "steps": [
+    "Conducting airways carry air with no gas exchange, from the principal bronchi to the terminal bronchioles.",
+    "Respiratory airways begin with the respiratory bronchiole, marked by a few alveoli in its wall, so the segment just before it is the terminal bronchiole."
+   ],
+   "stem": "A research team gives an aerosolized tracer to anesthetized calves. They want to sample the most distal airway segment that only conducts air, with no gas exchange in its wall. Histology confirms that the segment immediately beyond their chosen site has a few alveoli opening from its wall. Which airway segment should be sampled?",
+   "options": [
+    "Terminal bronchiole",
+    "Respiratory bronchiole",
+    "Segmental bronchus",
+    "Alveolar duct",
+    "Subsegmental bronchus"
+   ],
+   "why": "The slides list the conducting airways, which carry air without gas exchange, from the principal bronchi down to the terminal bronchioles. The terminal bronchiole progresses into the respiratory bronchiole, marked by a few alveoli along its wall, which begins the respiratory airways.",
+   "wrong": [
+    "The respiratory bronchiole has a few alveoli in its wall and is the first respiratory airway, so gas exchange occurs there.",
+    "Segmental bronchi are conducting, but many further branches lie between them and the respiratory airways, so they are not the most distal.",
+    "Alveolar ducts arise from respiratory bronchioles and are made of alveoli, so they take part in gas exchange.",
+    "Subsegmental bronchi are conducting airways but lie proximal to the bronchioles and terminal bronchioles."
+   ],
+   "concept": "terminal bronchiole as the last conducting airway",
+   "disc": "Anatomy",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L87 p26, p27, p35",
+   "flags": [
+    "Research sampling frame is constructed."
+   ]
+  },
+  {
+   "id": "EX-W14-36",
+   "exam": "EX",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Inspiratory intercostal muscle",
+   "steps": [
+    "Fibers running caudoventrally that pull the ribs cranially and outward belong to the muscles of inspiration.",
+    "Of the inspiratory muscles, the one spanning from one rib to the next is the external intercostal."
+   ],
+   "stem": "A 3-year-old ewe has a deep wound over the lateral thorax that exposes the superficial muscle layer between two ribs. Its fibers run caudoventrally from one rib to the next, and they contract as the ribs move cranially and outward with each breath in. A deeper layer has fibers running cranioventrally. Which muscle is the superficial layer?",
+   "options": [
+    "External intercostal",
+    "Internal intercostal",
+    "Serratus dorsalis caudalis",
+    "Serratus dorsalis cranialis",
+    "Scalenus"
+   ],
+   "why": "The slides group the muscles of inspiration as those whose fibers run caudoventrally (scalenus, serratus dorsalis cranialis, external intercostal), pulling the ribs cranially and outward to expand the thorax. Of these, the external intercostal is the one lying between adjacent ribs.",
+   "wrong": [
+    "The internal intercostal runs cranioventrally and is a muscle of expiration that pulls the ribs caudally and inward.",
+    "The serratus dorsalis caudalis has cranioventral fibers and acts in expiration.",
+    "The serratus dorsalis cranialis is inspiratory with caudoventral fibers, but it is not an intercostal layer between two ribs.",
+    "The scalenus is an inspiratory muscle, but it is not an intercostal layer between two ribs."
+   ],
+   "concept": "external intercostal as an inspiratory muscle by fiber direction",
+   "disc": "Anatomy",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L88 p5, p6, p7, p47",
+   "flags": [
+    "L88 p39 feedback letter conflicts with its content; the item relies on the summary (p47): cranial and outward rib movement in inspiration."
+   ]
+  },
+  {
+   "id": "EX-W14-37",
+   "exam": "EX",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Rib number in the horse",
+   "steps": [
+    "The horse has 18 ribs, compared with 13 in most domestic animals."
+   ],
+   "stem": "Before counting intercostal spaces to locate an auscultation site on a 6-year-old horse, you need the total number of ribs on each side. How many ribs does the horse have?",
+   "options": [
+    "Eighteen",
+    "Thirteen",
+    "Fourteen",
+    "Twelve",
+    "Sixteen"
+   ],
+   "why": "The slides state that domestic animals generally have 13 ribs, while the horse has 18. Counting from the correct total helps locate landmarks such as the cardiac notch.",
+   "wrong": [
+    "Thirteen ribs is the general number for domestic animals such as the dog, not the horse.",
+    "Fourteen is not a rib count on the slides, which give 13 in general and 18 in the horse.",
+    "Twelve is not a rib count on the slides, which give 13 in general and 18 in the horse.",
+    "Sixteen is not a rib count on the slides, which give 13 in general and 18 in the horse."
+   ],
+   "concept": "number of ribs in the horse",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L88 p5, p47",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-38",
+   "exam": "EX",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Canine cardiac notch",
+   "steps": [
+    "The heart contacts the thoracic wall without overlying lung through the cardiac notch.",
+    "In the dog's right lung the cardiac notch lies at the 4th and 5th intercostal spaces."
+   ],
+   "stem": "A 10-year-old dog with a soft heart murmur needs its heart examined from the right side, at the place where the heart touches the thoracic wall with no lung in between. You count ribs caudally from the first rib. A colleague suggests the area just behind the triceps, which marks the cranial border of the lung field. Which site should you use?",
+   "options": [
+    "Fourth and fifth intercostal spaces",
+    "Third to fifth intercostal spaces",
+    "Sixth costochondral junction area",
+    "Eighth and ninth intercostal spaces",
+    "Eleventh intercostal space"
+   ],
+   "why": "The cardiac notch is a notch in the lung through which the heart makes contact with the thoracic wall, and in the dog's right lung the slides place it at the 4th and 5th intercostal spaces. The triceps line marks only the cranial border of the lung field, not where the lung is absent over the heart.",
+   "wrong": [
+    "The 3rd to 5th intercostal spaces describe the cardiac notch of the horse, not the dog.",
+    "The 6th costochondral junction marks the basal border of the lung field, not the cardiac notch.",
+    "The 8th and 9th intercostal spaces lie toward the basal border of the lung, well caudal to the cardiac notch.",
+    "The 11th intercostal space marks the dorsal and caudal limits of the lung field, far from the heart."
+   ],
+   "concept": "canine cardiac notch location",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L88 p18, p22, p45",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-39",
+   "exam": "EX",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Canine left lung lobation",
+   "steps": [
+    "In the dog's left lung, the cranial lobe is divided into two parts (cranial and caudal) and lies cranial to the undivided caudal lobe."
+   ],
+   "stem": "A 10-year-old dog has a mass confined to one lung lobe in the left hemithorax. At thoracotomy, the affected lobe is divided into two parts and lies cranial to a large undivided lobe. Which lobe should be removed?",
+   "options": [
+    "Left cranial lobe",
+    "Left middle lobe",
+    "Accessory lobe",
+    "Right cranial lobe",
+    "Left caudal lobe"
+   ],
+   "why": "The slides describe the dog's left lung as a cranial lobe, with cranial and caudal parts, and a caudal lobe. The right lung instead has cranial, middle, caudal, and accessory lobes.",
+   "wrong": [
+    "The dog's left lung has no middle lobe; the middle lobe belongs to the right lung.",
+    "The accessory lobe belongs to the right lung, not the left.",
+    "The right cranial lobe is part of the right lung, while this lobe lies in the left hemithorax.",
+    "The left caudal lobe is the large undivided lobe itself, not the divided lobe cranial to it."
+   ],
+   "concept": "lobation of the canine left lung",
+   "disc": "Anatomy",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L88 p18, p19; Lab 17 p3",
+   "flags": []
+  },
+  {
+   "id": "EX-W14-40",
+   "exam": "EX",
+   "lec": "W14: Lesson 88 Lungs, Diaphragm, and Thoracic Wall",
+   "weeks": [
+    14
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Equine lung pattern",
+   "steps": [
+    "Lungs with lobulation but no fissures and no clear lobes fit the horse, unlike cattle, pigs, and dogs.",
+    "A cardiac notch on both sides at about the 3rd to 5th intercostal spaces also matches the horse."
+   ],
+   "stem": "At a teaching necropsy, an unlabeled pair of lungs from a large herbivore is examined. The surface shows a faint pattern of small lobules, but no fissures divide the lungs into distinct lobes. A cardiac notch is present on both sides at about the 3rd to 5th intercostal spaces. From which species did these lungs most likely come?",
+   "options": [
+    "Horse",
+    "Cow",
+    "Pig",
+    "Sheep",
+    "Dog"
+   ],
+   "why": "The slides state that in the horse lobation is not clear, lobulation can be seen, and no fissures exist, with a cardiac notch on both sides at about the 3rd to 5th intercostal spaces. Cattle and pigs have very clear lobation and lobulation, and dogs are well lobated but not lobulated.",
+   "wrong": [
+    "Bovine lungs show very clear lobation and lobulation, with distinct lobes rather than no fissures.",
+    "Pig lungs are clearly lobated into cranial, middle, and caudal lobes as well as lobulated.",
+    "Small ruminant lungs have less obvious lobulation, while these lungs show lobulation but lack lobes.",
+    "Dog lungs are well lobated but not lobulated, the opposite of these lungs."
+   ],
+   "concept": "equine lung lobation and lobulation pattern",
+   "disc": "Anatomy",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L88 p20, p22, p24, p27, p47",
+   "flags": [
+    "Lab 17 lists equine lobes while L88 p22 says equine lobation is not clear; the item relies on L88 (no fissures, lobation not clear)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,951 @@
+{
+ "week": 5,
+ "lectures": [
+  {
+   "lec": "W5: Introduction to Veterinary Bacteriology",
+   "file": "VM510 Infection and Immunity Week 5 Introduction to Bacteriology Inclass Student.pdf",
+   "outcomes": [
+    "Describe the various classifications which can be used to aid in the identification of bacteria",
+    "Describe the functions of bacterial structures and membrane proteins.",
+    "Distinguish between commensal bacteria, opportunistic bacteria, and primary pathogens.",
+    "Explain the steps in bacterial pathogenesis",
+    "Describe the factors that influence the growth of bacteria",
+    "Identify important virulence factors",
+    "Describe important virulence factors",
+    "Describe intrinsic and extrinsic mechanisms of resistance to antimicrobial agents"
+   ]
+  },
+  {
+   "lec": "W5: Sample Collection, Culture and Diagnosis",
+   "file": "VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT.pdf (with Agar plates.pdf and Agar plates activity.docx)",
+   "outcomes": [
+    "Describe the procedures for sample collection, transportation and submission of samples to the Bacteriology Laboratory.",
+    "Describe the techniques used in the direct examination of clinical specimens.",
+    "Describe molecular techniques used to diagnose bacterial infections.",
+    "Describe the laboratory procedures used to isolate and identify bacterial pathogens.",
+    "Identify the phases of growth of bacteria in liquid media.",
+    "Describe the basic types of culture media used for bacterial isolation and identification of bacteria."
+   ]
+  },
+  {
+   "lec": "W5: PK Principles, Administration and Absorption",
+   "file": "Week 5 Pharmacokinetics - Principles, Drug Administration & Absorption In-Class.pdf",
+   "outcomes": [
+    "Introduce the basic concepts of drug pharmacokinetics",
+    "Compare the different routes of administration, including time to effect, advantages, adverse effects, and compliance.",
+    "Explain the factors influencing drug absorption.",
+    "Describe the bioavailability of drugs.",
+    "Interpret the concept of drug ionization."
+   ]
+  },
+  {
+   "lec": "W5: PK Distribution and Biotransformation",
+   "file": "Week 5 - Pharmacokinetics Drug Distribution & Biotransformation In-Class.pdf",
+   "outcomes": [
+    "Describe the distribution and re-distribution of drugs.",
+    "Recognize the importance of plasma protein binding for the distribution of drugs.",
+    "Integrate the role of pathophysiological factors in the distribution of drugs.",
+    "Explain the various processes of drug biotransformation.",
+    "Compare and contrast the first-pass effect and enterohepatic circulation and reflect on their clinical relevance.",
+    "Associate the clinical significance of genetic polymorphisms to the metabolism of drugs."
+   ]
+  },
+  {
+   "lec": "W5: PK Excretion and Quantitative PK",
+   "file": "Week 5 - Pharmacokinetics - Excretion & Quantitative Pharmacokinetics In-Class.pdf",
+   "outcomes": [
+    "Classify the different routes of elimination of drugs.",
+    "Relate the clinical relevance of elimination to the species variation.",
+    "Correlate the pathophysiological factors to the elimination of drugs.",
+    "Compare the different pharmacokinetic models to their clinical relevance",
+    "Interpret the significance of the quantitative pharmacokinetic parameters.",
+    "Analyze the importance of the therapeutic index of the drug."
+   ]
+  }
+ ],
+ "module": [
+  {
+   "id": "M2-W05-01",
+   "exam": "M",
+   "lec": "W5: Introduction to Veterinary Bacteriology",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "An isolate that grows without oxygen and is killed by exposure to air is an obligate anaerobe (grows only in the absence of oxygen and dies if oxygen is present).",
+    "In semisolid medium an obligate anaerobe grows only at the bottom of the tube, farthest from the oxygen at the surface."
+   ],
+   "stem": "A 4-year-old beef bull is lame 10 days after stepping on a nail. A deep sole puncture drains foul-smelling gray exudate, and gas is palpable in the surrounding tissue. An aseptic deep aspirate grows a bacterium in anaerobic culture, and the laboratory reports that brief exposure of the isolate to air kills it. Which growth pattern will this isolate show in a tube of semisolid medium?",
+   "options": [
+    "Dense band at the bottom",
+    "Throughout, densest near the top",
+    "Evenly scattered throughout",
+    "Narrow band just below the surface",
+    "Cluster at the very top"
+   ],
+   "why": "Growth in anaerobic culture plus death on exposure to air identifies an obligate anaerobe, which the slides define as growing only in the absence of oxygen and dying if oxygen is present. The slide tube for obligate anaerobes shows growth confined to the bottom, and the deep puncture with foul discharge and gas in tissue is listed among conditions suggestive of anaerobic infection.",
+   "wrong": [
+    "Growth throughout the tube, heaviest near the top, is the pattern shown for facultative anaerobes, which grow with or without free oxygen, whereas this isolate is killed by air.",
+    "Even growth throughout the tube is the pattern shown for aerotolerant anaerobes, which grow in the oxygen-exposed upper layer too, whereas this isolate is killed by air.",
+    "A narrow band just below the surface is the microaerophile pattern, for organisms that grow best with oxygen below atmospheric levels rather than being killed by it.",
+    "Growth only at the top is the obligate aerobe pattern, for organisms that grow only in the presence of oxygen, the opposite of this isolate."
+   ],
+   "concept": "obligate anaerobe growth pattern in semisolid medium",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 Infection and Immunity Week 5 Introduction to Bacteriology Inclass Student pp. 33-34; VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT pp. 21-22",
+   "flags": [
+    "Tube growth patterns come from the illustrated tubes on Bacteriology p. 34 (image only).",
+    "Nail puncture in a bull is an added non-deciding clinical detail; the anaerobic culture and air-exposure report are scenario details that restate the slide definition."
+   ]
+  },
+  {
+   "id": "M2-W05-02",
+   "exam": "M",
+   "lec": "W5: Introduction to Veterinary Bacteriology",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "A heat-stable toxin from the cell wall of a Gram-negative bacillus is endotoxin (LPS), whose toxicity is associated with the lipid portion."
+   ],
+   "stem": "A diagnostic laboratory isolates a Gram-negative bacillus from a broiler chicken that died suddenly. A broth culture of the isolate is boiled, and the boiled extract, which contains cell wall material, keeps its toxic activity. Which part of this toxin molecule accounts for its toxicity?",
+   "options": [
+    "Lipid A",
+    "O antigen",
+    "Core polysaccharide",
+    "Teichoic acid",
+    "Subunit B"
+   ],
+   "why": "A toxin that survives boiling and comes from a Gram-negative bacillus is endotoxin, the lipopolysaccharide of the Gram-negative cell wall. The slides state that LPS is made of lipid A, core polysaccharide and O antigen, with toxicity associated with the lipid and antigenicity with the polysaccharide.",
+   "wrong": [
+    "The O antigen is part of the same LPS molecule, but it is a polysaccharide and the slides tie the polysaccharide to antigenicity, not toxicity.",
+    "The core polysaccharide is also part of LPS, but as polysaccharide it relates to antigenicity rather than the toxic effect.",
+    "Teichoic acids are listed as adherence factors, and they do not form the heat-stable cell wall toxin of a Gram-negative bacillus.",
+    "Subunits A and B belong to protein exotoxins released by bacteria, not to the heat-stable LPS of the Gram-negative cell wall."
+   ],
+   "concept": "endotoxin structure and toxicity",
+   "disc": "Bacteriology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM510 Infection and Immunity Week 5 Introduction to Bacteriology Inclass Student pp. 71-74",
+   "flags": [
+    "Sudden death in a broiler is an added non-deciding frame."
+   ]
+  },
+  {
+   "id": "M2-W05-03",
+   "exam": "M",
+   "lec": "W5: Sample Collection, Culture and Diagnosis",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Foul-smelling pus and gas in tissue suggest anaerobes, so the specimen must suit anaerobic culture; superficial or skin swabs are unsuitable.",
+    "Pus in the center of an abscess may be sterile, so pus should come from the abscess wall."
+   ],
+   "stem": "A 3-year-old Boer goat has a firm, warm swelling under the jaw that appeared 4 days ago. The overlying skin has a small opening draining thick, foul-smelling pus, and gas crackles on palpation. The veterinarian wants to identify all bacteria involved, including those that grow only without oxygen, before starting treatment. Which sample should be submitted for culture?",
+   "options": [
+    "Aspirate from abscess wall",
+    "Aspirate from abscess center",
+    "Superficial wound swab",
+    "Dry swab of lesion edge",
+    "Skin scraping of lesion margin"
+   ],
+   "why": "Foul odor and gas in tissue suggest anaerobic infection, and anaerobes are commonly present in abscesses, so an aseptically collected deep specimen is needed. The slides direct collection of pus from the abscess wall because central pus may be sterile, and fresh abscesses yield the best results.",
+   "wrong": [
+    "Aspirating the center is tempting because that is where pus collects, but central pus may be sterile, so relying on it alone can miss the causative bacteria.",
+    "A superficial swab of the opening is easy to collect, but skin or superficial wound swabs are listed as unsuitable for anaerobic culture.",
+    "Sampling the lesion edge follows a sound principle, but bacteria are damaged by drying and a superficial swab is unsuitable for anaerobic culture.",
+    "Skin scrapings at the lesion edge are the specimen for suspected dermatophytosis, not for a deep abscess with suspected anaerobes."
+   ],
+   "concept": "sample selection for suspected anaerobic abscess",
+   "disc": "Bacteriology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT pp. 16, 19-21, 41, 49-50",
+   "flags": [
+    "Abscess location under the jaw is a non-deciding detail."
+   ]
+  },
+  {
+   "id": "M2-W05-04",
+   "exam": "M",
+   "lec": "W5: Sample Collection, Culture and Diagnosis",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Pale colonies on MacConkey mark a non-lactose fermenter, and pink colonies with black centers on XLD match Salmonella."
+   ],
+   "stem": "Feces from a 6-week-old pig with diarrhea grew pale, non-lactose-fermenting colonies on MacConkey agar. The next day, these colonies are subcultured onto xylose lysine deoxycholate (XLD) agar, where they grow as pink colonies with black centers. Which organism is most likely?",
+   "options": [
+    "Salmonella",
+    "Shigella",
+    "Escherichia coli",
+    "Proteus",
+    "Klebsiella"
+   ],
+   "why": "Salmonella is a non-lactose fermenter on MacConkey agar, which fits the pale colonies. On XLD agar the slides show Salmonella as pink colonies with black centers, the black coming from hydrogen sulfide forming iron sulfide in the colonies.",
+   "wrong": [
+    "Shigella is a close neighbor on XLD, but it forms red, translucent colonies without black centers.",
+    "Escherichia coli is a lactose fermenter on MacConkey agar, so it would not have produced pale colonies on the first plate.",
+    "Proteus is also a non-lactose fermenter, but on XLD it forms yellow, opaque colonies on yellow medium with only a weak black center.",
+    "Klebsiella is listed as a lactose fermenter on MacConkey agar, so the pale first-plate colonies rule it out."
+   ],
+   "concept": "XLD and MacConkey colony interpretation",
+   "disc": "Bacteriology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT pp. 54, 74, 76; Agar plates pp. 1-3",
+   "flags": [
+    "Diarrhea in a weaned pig is an added non-deciding frame."
+   ]
+  },
+  {
+   "id": "M2-W05-05",
+   "exam": "M",
+   "lec": "W5: PK Principles, Administration and Absorption",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Sunken eyes, tacky gums, cold limbs and a weak pulse indicate dehydration or shock, when the subcutaneous route is not preferred (explaining the poor response).",
+    "The need for the fastest, complete systemic availability points to IV, which has 100% bioavailability and ranks above IM."
+   ],
+   "stem": "A 2-day-old foal is weak and has not nursed well. Yesterday the farm manager gave an antimicrobial by subcutaneous injection, but the foal is worse today, with sunken eyes, tacky gums, cold limbs, and a weak pulse. The veterinarian needs the antimicrobial to reach full systemic concentration as quickly as possible. By which route should the next dose be given?",
+   "options": [
+    "Intravenous",
+    "Subcutaneous",
+    "Intramuscular",
+    "Oral",
+    "Rectal"
+   ],
+   "why": "The foal's findings indicate dehydration and poor perfusion, and the slides warn that the subcutaneous route is not preferred in dehydration or shock. Intravenous injection places the drug directly in the vein with 100% bioavailability, and absorption and bioavailability rank IV above IM, SC, oral and rectal.",
+   "wrong": [
+    "Repeating the subcutaneous dose is tempting because it was already started, but this route is not preferred in dehydration or shock and absorbs less than IM.",
+    "Intramuscular injection has rapid onset and high bioavailability compared with oral and SC routes, but it still ranks below IV, which delivers 100% of the dose.",
+    "An oral suspension is convenient, but the oral route has a relatively slow onset and lower bioavailability than parenteral routes.",
+    "A rectal suppository helps in vomiting or unconscious patients, but rectal bioavailability is the lowest in the ranking given on the slides."
+   ],
+   "concept": "route selection in dehydration or shock",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 5 Pharmacokinetics - Principles, Drug Administration & Absorption In-Class pp. 11-13, 19-20",
+   "flags": [
+    "Clinical signs of dehydration and poor perfusion are general clinical detail; the slides state only that SC is not preferred in dehydration/shock."
+   ]
+  },
+  {
+   "id": "M2-W05-06",
+   "exam": "M",
+   "lec": "W5: PK Distribution and Biotransformation",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Neurologic signs after ivermectin mean the drug reached the CNS across the blood-brain barrier.",
+    "A breed-specific reaction with normal albumin, normal liver values and no other drugs points to the MDR gene mutation that causes defective P-glycoprotein efflux."
+   ],
+   "stem": "A 3-year-old rough Collie received a routine dose of ivermectin yesterday. Today it is ataxic and disoriented. Serum albumin is within the reference interval, liver values are normal, and it is receiving no other medications. A Labrador retriever given the same dose on the same day remains normal. Which underlying factor best explains this reaction?",
+   "options": [
+    "Defective P-glycoprotein",
+    "Low plasma albumin",
+    "Hepatic enzyme inhibition",
+    "Deficient acetylation",
+    "Fat drug reservoir"
+   ],
+   "why": "P-glycoprotein actively pumps drugs out of protected tissues such as the brain, and a mutation of the multidrug resistance gene gives defective P-glycoprotein and a compromised blood-brain barrier. The slides give Collie breeds as the example of sensitivity to ivermectin toxicity, which fits a reaction seen in the Collie but not the Labrador.",
+   "wrong": [
+    "Low albumin can raise free drug of highly bound drugs, but this dog's albumin is within the reference interval.",
+    "Enzyme inhibition by drugs such as erythromycin or ketoconazole raises drug levels, but this dog is receiving no other medications.",
+    "Dogs as a species are deficient in acetylation, but that would affect the Labrador equally and cannot explain a breed-specific reaction.",
+    "Release from a fat reservoir can prolong the effect of lipophilic drugs, but it does not explain why only the Collie shows CNS signs."
+   ],
+   "concept": "MDR1 P-glycoprotein defect and ivermectin",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 5 - Pharmacokinetics Drug Distribution & Biotransformation In-Class pp. 15, 17, 19-21, 43-44",
+   "flags": []
+  },
+  {
+   "id": "M2-W05-07",
+   "exam": "M",
+   "lec": "W5: PK Excretion and Quantitative PK",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "A weak base moving from plasma (pH 7.4) into more acidic milk (pH 6.7) becomes more ionized there and is trapped, concentrating in milk."
+   ],
+   "stem": "A lactating dairy cow with a hoof infection is treated systemically with an antimicrobial that is a weak base. Her milk is normal, with a pH of 6.7, and her plasma pH is 7.4. Testing shows the drug at a higher concentration in milk than in plasma. Which process explains this accumulation?",
+   "options": [
+    "Ion trapping",
+    "Plasma protein binding",
+    "Enterohepatic recycling",
+    "Glomerular filtration",
+    "Zero-order elimination"
+   ],
+   "why": "Normal milk (pH 6.6 to 6.8) is more acidic than plasma (pH 7.4), so a weak base becomes more ionized after it crosses into milk and cannot diffuse back. The slides state that basic drugs are more ionized and accumulate in milk by ion trapping, giving macrolide antibiotics as the example.",
+   "wrong": [
+    "Plasma protein binding is listed among blood-milk barrier factors, but it does not explain why a weak base becomes more concentrated in milk than in plasma.",
+    "Enterohepatic recycling returns conjugated drug from bile to plasma and extends half-life, but it does not move drug into milk.",
+    "Glomerular filtration removes drug into urine, not into milk.",
+    "Zero-order elimination describes a constant amount removed per unit time, not how a drug is distributed between plasma and milk."
+   ],
+   "concept": "ion trapping of weak bases in milk",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 5 - Pharmacokinetics - Excretion & Quantitative Pharmacokinetics In-Class p. 26; Week 5 Pharmacokinetics - Principles, Drug Administration & Absorption In-Class p. 47",
+   "flags": [
+    "Hoof infection is an added non-deciding reason for treatment."
+   ]
+  },
+  {
+   "id": "M2-W05-08",
+   "exam": "M",
+   "lec": "W5: PK Excretion and Quantitative PK",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 1,
+   "steps": [
+    "No reasoning step: recall that steady state is reached after about 4 to 5 half-lives."
+   ],
+   "stem": "A horse starts a constant-rate intravenous infusion of a drug with first-order elimination. The plan is to check plasma concentration once steady state is reached. About how many half-lives after starting should blood be drawn?",
+   "options": [
+    "4 to 5 half-lives",
+    "1 to 2 half-lives",
+    "2 to 3 half-lives",
+    "7 to 8 half-lives",
+    "10 to 12 half-lives"
+   ],
+   "why": "The time to reach steady state depends on half-life, and the slides state that about 97% of the predicted steady-state concentration is reached after approximately four to five half-lives. Sampling at that point measures the plateau of the infusion.",
+   "wrong": [
+    "After 1 to 2 half-lives the concentration is still rising, so a sample then would underestimate the steady-state level.",
+    "After 2 to 3 half-lives the drug is closer but has not yet reached the plateau described on the slides.",
+    "Steady state is already reached at 4 to 5 half-lives, so waiting 7 to 8 half-lives only delays the check.",
+    "Waiting 10 to 12 half-lives is far beyond the 4 to 5 half-lives needed and wastes time before any dose adjustment."
+   ],
+   "concept": "time to steady state",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 5 - Pharmacokinetics - Excretion & Quantitative Pharmacokinetics In-Class pp. 45-47",
+   "flags": []
+  }
+ ],
+ "final": [
+  {
+   "id": "F-W05-01",
+   "exam": "F",
+   "lec": "W5: Introduction to Veterinary Bacteriology",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Faint short rods that do not take up the Gram stain, plus very slow growth, suggest an organism with a waxy mycolic acid coat (Mycobacterium-like) rather than a thin spirochete.",
+    "Cells that resist Gram staining because of mycolic acid need an acid-fast stain, the Ziehl-Neelsen stain."
+   ],
+   "stem": "Several cows in a dairy herd have chronic weight loss. At necropsy of one cow, an enlarged lymph node is submitted. A Gram-stained smear shows faint outlines of short rods that did not take up the stain, and blood agar shows no growth after 48 hours. The laboratory notes that some pathogens double only every 24 hours. Which stain should the laboratory request next on the smear?",
+   "options": [
+    "Ziehl-Neelsen stain",
+    "Repeat Gram stain",
+    "Giemsa stain",
+    "Warthin-Starry silver stain",
+    "Dilute carbol fuchsin stain"
+   ],
+   "why": "Short rods that resist Gram staining and grow very slowly fit an acid-fast organism such as Mycobacterium, whose waxy mycolic acid coat resists Gram staining; the slides give a 24-hour doubling time for Mycobacterium tuberculosis. Acid-fast bacteria must be stained with Ziehl-Neelsen stain, which shows them as pink rods.",
+   "wrong": [
+    "Repeating the Gram stain is tempting after a weak result, but cells with a waxy mycolic acid coat resist Gram staining, so a repeat gives the same result.",
+    "Giemsa stain is listed for organisms such as spirochetes that are too thin to see, but these organisms are short rods, not coiled cells.",
+    "Warthin-Starry silver stain is used for thin spirochetes such as Leptospira, but the smear shows short rods, not a coiled shape.",
+    "Dilute carbol fuchsin is listed as a separate direct-examination stain, but the slides name Ziehl-Neelsen as the acid-fast stain that must be used for cells with a mycolic acid coat."
+   ],
+   "concept": "acid-fast stain selection",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "VM510 Infection and Immunity Week 5 Introduction to Bacteriology Inclass Student pp. 12, 17, 21; VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT pp. 25-26, 59",
+   "flags": [
+    "Chronic weight loss and lymph node enlargement are added non-deciding details.",
+    "Dilute carbol fuchsin is only listed on Sample Collection p. 25 with no stated use; its exclusion rests on Bacteriology p. 21 naming Ziehl-Neelsen."
+   ]
+  },
+  {
+   "id": "F-W05-02",
+   "exam": "F",
+   "lec": "W5: Sample Collection, Culture and Diagnosis",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A correctly collected, promptly delivered rectal fecal sample from untreated pigs is still negative, so death in transit, drying and treatment are unlikely; the remaining slide reason is that the animals were not shedding when sampled.",
+    "Organisms that are shed intermittently are detected by collecting serial fecal samples."
+   ],
+   "stem": "Several 10-week-old pigs in a grower barn have diarrhea and are untreated. A dry rectal swab sent last week grew no pathogen. Three days ago, a thumb-sized amount of feces was taken directly from the rectum into a leak-proof container and delivered the same day, and culture is again negative while the diarrhea continues. Which sampling plan should be used next?",
+   "options": [
+    "Serial fecal samples",
+    "Repeat dry swab",
+    "Pooled pen floor feces",
+    "Another single fecal sample",
+    "Blood culture"
+   ],
+   "why": "The slides list reasons for a negative report, including death on the way to the laboratory and the animal not shedding at the time of sampling; the second sample was collected and delivered correctly, which leaves shedding as the explanation. Because some organisms are shed intermittently, the slides direct collection of serial fecal samples.",
+   "wrong": [
+    "Repeating the dry swab repeats the first error: bacteria are damaged by drying, and rectal swabs are often inadequate unless placed in transport medium.",
+    "Feces from the pen floor are easy to gather, but the slides direct collection from the rectum to avoid contamination, and contaminants can overgrow the pathogen.",
+    "Another single sample is collected correctly, but one sample has already failed and a single collection can miss an organism that is shed intermittently.",
+    "A blood culture does not follow the principle of sampling directly from the affected site in pigs with diarrhea."
+   ],
+   "concept": "fecal sampling for intermittent shedding",
+   "disc": "Bacteriology",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT pp. 13, 16, 41, 43",
+   "flags": [
+    "Age and housing of the pigs are non-deciding details."
+   ]
+  },
+  {
+   "id": "F-W05-03",
+   "exam": "F",
+   "lec": "W5: Sample Collection, Culture and Diagnosis",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "identification",
+   "level": 2,
+   "steps": [
+    "Growth on mannitol salt agar with the medium turning yellow means a salt-tolerant staphylococcus that ferments mannitol, which is Staphylococcus aureus."
+   ],
+   "stem": "Milk from a dairy goat with mastitis in one udder half is cultured on mannitol salt agar. After incubation, colonies grow and the medium around them has changed from red to yellow. Which organism is most consistent with this result?",
+   "options": [
+    "Staphylococcus aureus",
+    "Staphylococcus epidermidis",
+    "Streptococcus agalactiae",
+    "Escherichia coli",
+    "Pseudomonas aeruginosa"
+   ],
+   "why": "Mannitol salt agar contains 7.5% NaCl, which inhibits most other bacteria, and phenol red, which turns yellow when mannitol fermentation makes the medium acidic. The slides show Staphylococcus aureus as yellow on this agar.",
+   "wrong": [
+    "Staphylococcus epidermidis also grows on mannitol salt agar, but it does not turn the medium yellow; it appears red.",
+    "Streptococcus agalactiae is another mastitis pathogen, but mannitol salt agar is used to isolate pathogenic staphylococci and its 7.5% NaCl inhibits other bacteria.",
+    "Escherichia coli is a Gram-negative organism whose growth is inhibited by the 7.5% NaCl, so it would not grow and acidify this plate.",
+    "Pseudomonas aeruginosa is likewise inhibited by the high salt content of mannitol salt agar."
+   ],
+   "concept": "mannitol salt agar interpretation",
+   "disc": "Bacteriology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 Week 5 Sample Collection, Transportation, Submission, Culture STUDENT pp. 52, 79; Agar plates pp. 4-5",
+   "flags": [
+    "Mastitis in a goat is an added non-deciding frame; Streptococcus agalactiae appears on the slide flowchart but its growth on MSA is not stated, so its exclusion rests on the 7.5% NaCl inhibition statement."
+   ]
+  },
+  {
+   "id": "F-W05-04",
+   "exam": "F",
+   "lec": "W5: PK Principles, Administration and Absorption",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A drug that is 50% ionized and 50% unionized at pH 4.4 has a pKa of 4.4.",
+    "For a weak base, pH minus pKa equals log [B]/[BH+]; 1.4 minus 4.4 gives -3, so [B]/[BH+] is 1/1000.",
+    "BH+ is the charged (ionized) form, so the ionized form is 1000-fold greater and the drug is trapped rather than absorbed."
+   ],
+   "stem": "A dog is given an oral drug that is a weak base. In laboratory testing, the drug is half ionized and half unionized at pH 4.4. The veterinarian wonders whether it will be absorbed from the stomach, where the pH of the gastric contents is 1.4. What ratio of drug forms is expected in the gastric fluid?",
+   "options": [
+    "Ionized form 1000-fold greater",
+    "Unionized form 1000-fold greater",
+    "Ionized form 3-fold greater",
+    "Unionized form 100-fold greater",
+    "Equal ionized and unionized forms"
+   ],
+   "why": "When pH equals pKa a drug is 50% ionized, so this drug's pKa is 4.4. For a base, pH minus pKa equals the log of [B] over [BH+], so 1.4 minus 4.4 gives -3 and the protonated, ionized BH+ form is 1000 times the unionized form, consistent with the slides' point that the stomach pH gradient favors trapping of weak bases.",
+   "wrong": [
+    "A 1000-fold excess of the unionized form is what a weak acid would show with these numbers, but for a base the protonated form is the ionized one.",
+    "A 3-fold difference treats the 3-unit pH gap as linear, but the equation is logarithmic, so each unit is a 10-fold change.",
+    "A 100-fold excess of the unionized form matches the aspirin example of a weak acid with pKa 3.4, not a weak base with pKa 4.4.",
+    "Equal amounts of both forms occur only when the pH equals the pKa, and here the pH is 3 units lower."
+   ],
+   "concept": "Henderson-Hasselbalch for a weak base",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 5 Pharmacokinetics - Principles, Drug Administration & Absorption In-Class pp. 38-40, 47",
+   "flags": [
+    "The 50% ionization point (pH 4.4) and gastric pH of 1.4 are supplied values."
+   ]
+  },
+  {
+   "id": "F-W05-05",
+   "exam": "F",
+   "lec": "W5: PK Principles, Administration and Absorption",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "A drug absorbed intact from the small intestine and then extensively metabolized by the liver has a hepatic first-pass effect, which sublingual or buccal dosing bypasses."
+   ],
+   "stem": "A dog with a chronic painful condition needs a drug that, when given as a swallowed tablet, reaches the systemic circulation as only a small fraction of the dose because the liver inactivates most of it right after intestinal uptake. The owner cannot give injections. Which dosage form best avoids this problem?",
+   "options": [
+    "Sublingual spray",
+    "Oral tablet",
+    "Enteric-coated tablet",
+    "Medicated feed",
+    "Sustained-release capsule"
+   ],
+   "why": "Extensive liver metabolism of an orally absorbed drug before it reaches the systemic circulation is the hepatic first-pass effect, which leaves only a small proportion of active drug. The slides state that this can be bypassed by sublingual or buccal dosing, and sublingual dosage forms include tablets and sprays with rapid absorption.",
+   "wrong": [
+    "An oral tablet is convenient and often preferred, but it sends the drug through the portal system to the liver, which is the problem here.",
+    "Enteric coating protects a drug from degradation by acidic gastric pH, but the drug is still absorbed into the portal circulation and meets the liver first.",
+    "Medicated feed is still an oral route and adds possible interactions with stomach contents, so the first-pass effect remains.",
+    "A sustained-release capsule changes how fast the drug is released but it is still swallowed, so it still undergoes first-pass metabolism."
+   ],
+   "concept": "bypassing hepatic first-pass effect",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 5 Pharmacokinetics - Principles, Drug Administration & Absorption In-Class pp. 8, 10, 33-34, 43",
+   "flags": []
+  },
+  {
+   "id": "F-W05-06",
+   "exam": "F",
+   "lec": "W5: PK Distribution and Biotransformation",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Salicylate is biotransformed mainly by glucuronide conjugation (a phase II reaction).",
+    "Cats are deficient in glucuronidation, so the half-life is longer and a dog dosing interval leads to accumulation."
+   ],
+   "stem": "A 6-year-old cat is given a salicylate drug at the dosing interval used for dogs. Plasma concentration on day 1 is in the expected range, but by day 3 it is rising and the cat is lethargic. Liver values and serum albumin are within reference intervals, and no other drugs are given. Which factor best explains the accumulation?",
+   "options": [
+    "Glucuronidation deficiency",
+    "Sulfation deficiency",
+    "Acetylation deficiency",
+    "Glutathione conjugation deficiency",
+    "Albumin deficiency"
+   ],
+   "why": "The slides use salicylic acid as the example of glucuronidation and state that when glucuronide conjugation is the major pathway, as for salicylate, the half-life is longer in cats. Cats are deficient in glucuronidation enzymes, so dosing at the dog interval lets the drug accumulate.",
+   "wrong": [
+    "Sulfation is another phase II conjugation, but the slides identify pigs, not cats, as deficient in sulfation, and salicylate relies on glucuronide conjugation.",
+    "Acetylation deficiency is the phase II gap described in dogs, not cats, and it is not the major pathway for salicylate.",
+    "Glutathione conjugation deficiency is described in guinea pigs, not cats, and it is not the major pathway for salicylate.",
+    "Low albumin changes protein binding and free drug, but this cat's serum albumin is within the reference interval."
+   ],
+   "concept": "cat glucuronidation deficiency and salicylate accumulation",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 5 - Pharmacokinetics Drug Distribution & Biotransformation In-Class pp. 35, 41-43; Week 5 - Pharmacokinetics - Excretion & Quantitative Pharmacokinetics In-Class p. 22",
+   "flags": [
+    "Lethargy is an added non-deciding clinical sign."
+   ]
+  },
+  {
+   "id": "F-W05-07",
+   "exam": "F",
+   "lec": "W5: PK Excretion and Quantitative PK",
+   "weeks": [
+    5
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "identification",
+   "level": 1,
+   "steps": [
+    "No reasoning step: recall that phenylbutazone in horses has a dose-dependent half-life and zero-order elimination."
+   ],
+   "stem": "A horse receives phenylbutazone at a therapeutic dosage, and its half-life changes with the size of the dose given. Which elimination pattern does this drug follow in horses?",
+   "options": [
+    "Zero-order kinetics",
+    "First-order kinetics",
+    "Enterohepatic recycling",
+    "Redistribution",
+    "Biliary excretion"
+   ],
+   "why": "The slides state that some drugs have dose-dependent half-lives and follow zero-order kinetics because major metabolic pathways become saturated at therapeutic dosage. Phenylbutazone in dogs and horses is the example given.",
+   "wrong": [
+    "First-order kinetics applies to most drugs at therapeutic dosage, but its half-life is constant rather than dose-dependent.",
+    "Enterohepatic recycling extends half-life by returning drug from bile to plasma, but it does not describe a dose-dependent half-life.",
+    "Redistribution moves lipophilic drug from well-perfused organs to less vascular tissue; it is a distribution process, not an elimination pattern.",
+    "Biliary excretion is a route of elimination for larger polar molecules, not a description of how elimination rate varies with dose."
+   ],
+   "concept": "zero-order kinetics example",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 5 - Pharmacokinetics - Excretion & Quantitative Pharmacokinetics In-Class pp. 20, 22, 42-43",
+   "flags": []
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W5: Introduction to Veterinary Bacteriology",
+    "outcomes": [
+     "Describe the various classifications which can be used to aid in the identification of bacteria",
+     "Describe the functions of bacterial structures and membrane proteins.",
+     "Distinguish between commensal bacteria, opportunistic bacteria, and primary pathogens.",
+     "Explain the steps in bacterial pathogenesis",
+     "Describe the factors that influence the growth of bacteria",
+     "Identify important virulence factors",
+     "Describe important virulence factors",
+     "Describe intrinsic and extrinsic mechanisms of resistance to antimicrobial agents"
+    ],
+    "questions": [
+     {
+      "q": "Why does a Gram stain separate Staphylococcus from Escherichia coli, yet fail to show Mycobacterium or Mycoplasma at all?",
+      "followup": "What feature of each cell wall would you point to on the cell wall comparison diagram to explain your answer?"
+     },
+     {
+      "q": "A tube of semisolid medium shows growth only in a band just below the surface. What does that tell you about the organism, and how would the picture differ for a facultative anaerobe?",
+      "followup": "Which clinical specimens would you then handle differently because of this oxygen requirement?"
+     },
+     {
+      "q": "Why does the position of an endospore in a rod matter, and how should old Clostridium cultures be made safe?",
+      "followup": "What host barriers or defenses would have to be compromised first?"
+     },
+     {
+      "q": "How would you classify a new isolate by its temperature, pH and salt requirements, and which group do most mammalian pathogens fall into?",
+      "followup": "How would a bacterium that survives inside the phagolysosome get around the same host defense?"
+     },
+     {
+      "q": "Before any culture is set up, what can shape and arrangement on a stained smear tell you about the organism?",
+      "followup": "Which part of the LPS molecule carries the toxicity and which part carries the antigenicity?"
+     }
+    ]
+   },
+   {
+    "lec": "W5: Sample Collection, Culture and Diagnosis",
+    "outcomes": [
+     "Describe the procedures for sample collection, transportation and submission of samples to the Bacteriology Laboratory.",
+     "Describe the techniques used in the direct examination of clinical specimens.",
+     "Describe molecular techniques used to diagnose bacterial infections.",
+     "Describe the laboratory procedures used to isolate and identify bacterial pathogens.",
+     "Identify the phases of growth of bacteria in liquid media.",
+     "Describe the basic types of culture media used for bacterial isolation and identification of bacteria."
+    ],
+    "questions": [
+     {
+      "q": "A culture report comes back negative for an animal with obvious clinical signs. Why might the causative organism still be present?",
+      "followup": "What would you change about how the next sample is collected, stored or timed?"
+     },
+     {
+      "q": "Why do the slides insist on sampling the lesion edge with some normal tissue, and the abscess wall rather than its center?",
+      "followup": "Which specimens are unsuitable for anaerobic culture, and what makes them unsuitable?"
+     },
+     {
+      "q": "When would you choose PCR over culture for a suspected bacterial pathogen, and what would you give up by not culturing?",
+      "followup": "How would an organism with a 24-hour doubling time change your choice?"
+     },
+     {
+      "q": "Why would a laboratory plate the same fecal sample on both a selective and a differential medium?",
+      "followup": "On MacConkey agar, what colony and agar colors separate a lactose fermenter from a non-lactose fermenter?"
+     }
+    ]
+   },
+   {
+    "lec": "W5: PK Principles, Administration and Absorption",
+    "outcomes": [
+     "Introduce the basic concepts of drug pharmacokinetics",
+     "Compare the different routes of administration, including time to effect, advantages, adverse effects, and compliance.",
+     "Explain the factors influencing drug absorption.",
+     "Describe the bioavailability of drugs.",
+     "Interpret the concept of drug ionization."
+    ],
+    "questions": [
+     {
+      "q": "Why is the subcutaneous route a poor choice for a dehydrated or shocked patient?",
+      "followup": "Which route would you choose instead, and what does its bioavailability ranking tell you?"
+     },
+     {
+      "q": "Why does a weak acid tend to be absorbed from the stomach while a weak base tends to be trapped there?",
+      "followup": "Use the Henderson-Hasselbalch equation to show what happens to a drug when pH equals pKa."
+     },
+     {
+      "q": "Why might the same oral drug have very different bioavailability in a ruminant and in a dog?",
+      "followup": "Which physiological factors affecting oral absorption would you check first?"
+     },
+     {
+      "q": "What would you do next if an oral drug you need undergoes an extensive hepatic first-pass effect?",
+      "followup": "How would enterohepatic recycling change the duration of effect of that same drug?"
+     },
+     {
+      "q": "Why is intravenous bioavailability always 100%, and how is absolute bioavailability of an oral form calculated from that?",
+      "followup": "What does relative bioavailability compare instead?"
+     }
+    ]
+   },
+   {
+    "lec": "W5: PK Distribution and Biotransformation",
+    "outcomes": [
+     "Describe the distribution and re-distribution of drugs.",
+     "Recognize the importance of plasma protein binding for the distribution of drugs.",
+     "Integrate the role of pathophysiological factors in the distribution of drugs.",
+     "Explain the various processes of drug biotransformation.",
+     "Compare and contrast the first-pass effect and enterohepatic circulation and reflect on their clinical relevance.",
+     "Associate the clinical significance of genetic polymorphisms to the metabolism of drugs."
+    ],
+    "questions": [
+     {
+      "q": "Why does a drug with a volume of distribution under 0.3 L/kg behave differently from one above 0.7 L/kg?",
+      "followup": "Where would you expect most of each drug to be found in the body?"
+     },
+     {
+      "q": "How does hypoalbuminemia change the handling of a highly protein-bound drug, and what do the slides advise?",
+      "followup": "How do competing drugs for the same plasma protein site produce a similar problem?"
+     },
+     {
+      "q": "Why are Collies sensitive to ivermectin, and what does this tell you about the role of the blood-brain barrier?",
+      "followup": "Where else in the body do efflux transporters protect tissues, and why are neonates less protected?"
+     },
+     {
+      "q": "Why might a cat, a pig and a dog each handle the same drug differently in phase II metabolism?",
+      "followup": "Which conjugation pathway is deficient in each of these species?"
+     },
+     {
+      "q": "What would you expect to happen to a drug's plasma levels if the animal is also given an enzyme inducer such as phenytoin, and why?",
+      "followup": "How would that change if the second drug were an enzyme inhibitor such as ketoconazole instead?"
+     }
+    ]
+   },
+   {
+    "lec": "W5: PK Excretion and Quantitative PK",
+    "outcomes": [
+     "Classify the different routes of elimination of drugs.",
+     "Relate the clinical relevance of elimination to the species variation.",
+     "Correlate the pathophysiological factors to the elimination of drugs.",
+     "Compare the different pharmacokinetic models to their clinical relevance",
+     "Interpret the significance of the quantitative pharmacokinetic parameters.",
+     "Analyze the importance of the therapeutic index of the drug."
+    ],
+    "questions": [
+     {
+      "q": "Why are protein-bound drugs not removed by glomerular filtration, and how can the kidney still eliminate some of them?",
+      "followup": "Which tubular transporters carry drugs such as penicillin into the tubular fluid?"
+     },
+     {
+      "q": "Why might an acidic drug stay longer in a dog than in a horse?",
+      "followup": "How does urine pH in carnivores and herbivores change passive tubular reabsorption?"
+     },
+     {
+      "q": "Why does a weak basic drug accumulate in normal milk, and what changes in mastitis milk?",
+      "followup": "What residue concern would this raise for a lactating dairy animal?"
+     },
+     {
+      "q": "What would you do next if a drug with a long half-life must reach a target steady-state concentration quickly?",
+      "followup": "About how many half-lives would it take without that step?"
+     },
+     {
+      "q": "Why is a drug with a large therapeutic index considered safer than one with a small index?",
+      "followup": "How are the ED50 and LD50 combined to calculate the therapeutic index?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "The Mastitis Quarter",
+   "intro": "A 5-year-old Holstein cow on a dairy farm has a hard, swollen rear quarter and clots in her milk this morning. She has not been treated yet. Your group will work from the sample to the treatment plan.",
+   "stages": [
+    {
+     "prompt": "Before anyone reaches for a tube of intramammary antibiotic, the farmer asks what to do first. How will you collect the milk sample, in what order, and why does timing matter?",
+     "followup": "What should the laboratory be told if treatment has already started on another cow sampled the same day?"
+    },
+    {
+     "prompt": "The laboratory isolates Gram-positive cocci in bunches that are catalase-positive. Which plate and which additional test would you ask for to decide whether this is Staphylococcus aureus?",
+     "followup": "What would the mannitol salt agar look like if the isolate were Staphylococcus epidermidis instead?"
+    },
+    {
+     "prompt": "Two weeks later the same quarter flares again. This time the farmer sends a milk sample collected the day after he started an intramammary antibiotic, and the culture report is negative. How do you interpret this report, and what would you do differently?",
+     "followup": "Which other virulence factor on the slides is specific to staphylococci and helps with invasion?"
+    },
+    {
+     "prompt": "The herd veterinarian considers giving a weak basic drug systemically. Decide whether the drug will concentrate in milk from this quarter, given that normal milk pH is 6.6 to 6.8 and mastitis milk pH is 7.2 to 7.4.",
+     "followup": "Would an acidic drug behave differently in the mastitis milk, and why?"
+    },
+    {
+     "prompt": "The chosen drug follows first-order elimination. The farmer wants to know how long until plasma levels are stable on repeated dosing and why the milk cannot simply go into the tank. What will you tell him?",
+     "followup": "How would you explain tissue residues and maximum residue levels for this food-producing animal?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Bacteria are classified mainly by shape and cell wall composition (Introduction to Bacteriology, p. 7)",
+  "Acid-fast bacteria (Mycobacterium spp.) have a waxy mycolic acid coat, resist Gram staining and need Ziehl-Neelsen stain, appearing pink (Introduction to Bacteriology, p. 21)",
+  "Mycoplasma and Ureaplasma lack a rigid cell wall, do not Gram stain and are flexible in shape (Introduction to Bacteriology, p. 20)",
+  "Spirochetes (Leptospira, Borrelia burgdorferi) are too thin for light microscopy; silver (Warthin-Starry) or Giemsa stains are used (Introduction to Bacteriology, p. 17)",
+  "Pasteurella multocida shows bipolar staining on Giemsa-stained blood smears; Trueperella pyogenes is a Gram-positive coccobacillus (Introduction to Bacteriology, p. 16)",
+  "Obligate aerobes, facultative anaerobes, microaerophiles, obligate anaerobes and capnophiles are defined by oxygen or CO2 needs (Introduction to Bacteriology, pp. 33-34)",
+  "Most mammalian pathogens are mesophiles with an optimum of 37 C (Introduction to Bacteriology, p. 28)",
+  "Endospores are heat resistant and autoclaving is the method of choice to kill them; C. tetani has terminal (drumstick) and C. botulinum subterminal (tennis racquet) spores (Introduction to Bacteriology, pp. 39-41)",
+  "Primary pathogens cause disease regardless of host microbiota or immunity; opportunists need compromised defenses (Introduction to Bacteriology, p. 47)",
+  "Adherence needs a bacterial ligand and a host receptor; fimbriae, pili, capsule and LPS are adherence factors (Introduction to Bacteriology, pp. 59-60)",
+  "Spreading factors include hyaluronidase, collagenase, neuraminidase, streptokinase and staphylokinase (Introduction to Bacteriology, p. 62)",
+  "Capsule of Klebsiella, M protein of group A streptococci and Protein A of Staphylococcus aureus inhibit phagocytic engulfment (Introduction to Bacteriology, p. 66)",
+  "Endotoxin is heat-stable Gram-negative LPS: toxicity from lipid A, antigenicity from polysaccharide (Introduction to Bacteriology, pp. 72-73)",
+  "Exotoxins are soluble proteins, often with A and B subunits, entering cells directly or by receptor-mediated endocytosis (Introduction to Bacteriology, pp. 74-75)",
+  "Iron is often limiting; bacteria use receptors or siderophores to obtain it (Introduction to Bacteriology, p. 83)",
+  "Intrinsic resistance: efflux pumps and the impermeable Gram-negative outer membrane; acquired resistance includes target mutation and beta-lactamase (Introduction to Bacteriology, pp. 91-93)",
+  "A negative culture does not rule out the agent; a positive culture must be read against clinical signs, vaccination, history and normal flora (Sample Collection and Culture, pp. 13-14)",
+  "Sample early after onset of clinical signs, from the lesion edge, aseptically, and tell the lab if treatment has started (Sample Collection and Culture, p. 16)",
+  "Skin or superficial wound swabs, feces (except clostridial work), tracheal swabs and voided urine are unsuitable for anaerobic culture (Sample Collection and Culture, p. 20)",
+  "Foul-smelling discharge, gas in tissue, bite wounds, deep abscesses, aspiration pneumonia and pyometra suggest anaerobic infection (Sample Collection and Culture, pp. 21-23)",
+  "For abortion investigation submit whole fetus, placenta and, in ruminants, abomasal contents (Sample Collection and Culture, p. 40)",
+  "Mastitis milk: collect before treatment, disinfect teat ends with 70% alcohol, far teats first, discard first stream (Sample Collection and Culture, p. 45)",
+  "For suspected dermatophytosis submit plucked hair, scrapings from the lesion edge and scabs (Sample Collection and Culture, p. 50)",
+  "Doubling time: E. coli 20 minutes, Mycobacterium tuberculosis 24 hours (Sample Collection and Culture, p. 59)",
+  "Bacterial growth curve in broth: lag, log, stationary and decline phases (Sample Collection and Culture, p. 58)",
+  "PCR is rapid, needs little sample and detects fastidious, slow-growing or dangerous pathogens (Sample Collection and Culture, p. 33)",
+  "MacConkey agar is selective and differential: lactose fermenters pink/red, non-fermenters pale (Sample Collection and Culture, p. 74; Agar plates, p. 1)",
+  "Mannitol salt agar (7.5% NaCl): S. aureus yellow, S. epidermidis red; Sabouraud agar grows fungi (Agar plates, pp. 4-5)",
+  "Subcutaneous route is not preferred in dehydration or shock (PK Principles and Absorption, p. 11)",
+  "Bioavailability ranks IV > IM > SC > oral > rectal; IV is 100% (PK Principles and Absorption, pp. 13, 20)",
+  "Hepatic first-pass effect lowers oral bioavailability and is bypassed by sublingual or buccal dosing (PK Principles and Absorption, p. 43)",
+  "Weak acids ionize more in basic fluids and weak bases in acidic fluids; ionized drug is trapped (PK Principles and Absorption, p. 47)",
+  "Vd under 0.3 L/kg means limited extravascular distribution; over 0.7 L/kg means wide distribution (PK Distribution and Biotransformation, p. 11)",
+  "Albumin binds acidic drugs and alpha-1 acid glycoprotein binds weak bases; neonates and hypoalbuminemic patients may need dose adjustment (PK Distribution and Biotransformation, pp. 13, 15)",
+  "MDR gene mutation gives defective P-glycoprotein and ivermectin sensitivity in Collies (PK Distribution and Biotransformation, pp. 19-20)",
+  "Cats are deficient in glucuronidation, pigs in sulfation, dogs in acetylation, guinea pigs in glutathione conjugation (PK Distribution and Biotransformation, p. 43)",
+  "Fever down-regulates phase I enzymes; barbiturates and phenytoin induce, chloramphenicol, macrolides and ketoconazole inhibit liver enzymes (PK Distribution and Biotransformation, pp. 29, 43)",
+  "Kidney receives 25% of cardiac output; protein-bound drugs are not filtered at the glomerulus (PK Excretion and Quantitative PK, pp. 8, 11)",
+  "Weak bases accumulate in normal milk (pH 6.6 to 6.8) by ion trapping, e.g. macrolides; mastitis milk pH 7.2 to 7.4 favors acidic compounds (PK Excretion and Quantitative PK, p. 26)",
+  "Steady state is reached after about 4 to 5 half-lives; a loading dose shortens the wait (PK Excretion and Quantitative PK, p. 46)"
+ ],
+ "offlimits": [
+  "Poll and quiz questions with no answer shown: Bacteriology pp. 4, 5, 22, 50; Sample Collection pp. 6 to 8 (cat abscess activity), 56; PK Principles pp. 3, 7, 14, 18, 24, 26, 32, 37, 48, 49; PK Distribution pp. 3, 4, 14, 18, 31, 40, 50; PK Excretion pp. 3, 4, 14, 19, 29, 36, 44, 51, 52",
+  "Sample Collection p. 37: Leptospira diagnosis timeline chart is an activity with no answers given; not tested",
+  "Sample Collection p. 3: Specimen Rejection Criteria slide is an image with no criteria listed",
+  "Sample Collection p. 28: ELISA slide is image only with a sample-plate answer key; not used",
+  "Bacteriology p. 24: mode of nutrition table text is garbled in extraction",
+  "Bacteriology pp. 50 to 53: virulence vs pathogenicity poll answer not shown and the definitions overlap; avoided",
+  "Bacteriology p. 63: heading 'Enzymes that cause haemolysis and/or Leukocytosis' is unclear (leukocytosis vs leukocidal effect); avoided",
+  "Agar plates p. 3 to 4: Brilliant Green Agar row lists Salmonella Typhi, Shigella and E. coli among inhibited organisms while also describing Salmonella colonies; confusing, avoided",
+  "PK Excretion p. 17: weak acid/weak base urinary pH table arrows are ambiguous in the slide; only the carnivore/herbivore statements are usable",
+  "PK Excretion p. 24: dose reduction figures (renal 25%, liver 50%) given without context of drug or severity; not tested",
+  "PK Distribution p. 11: Vd cutoffs leave 0.3 to 0.7 L/kg undefined; only the stated cutoffs used",
+  "PK Principles p. 45: absolute bioavailability formula is garbled in the slide text (clear version on PK Excretion p. 38)"
+ ]
+}

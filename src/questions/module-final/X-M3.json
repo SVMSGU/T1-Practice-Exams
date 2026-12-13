@@ -1,0 +1,364 @@
+[
+ {
+  "id": "M3-X-01",
+  "exam": "M",
+  "lec": "Integration: W12 + W14",
+  "weeks": [
+   12,
+   14
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Stenotic nares, an elongated soft palate, snoring and gagging, then an obstructive crisis with stridor identify brachycephalic upper airway obstruction, which can progress to pulmonary edema; no murmur, gallop, or jugular distension argues against heart failure.",
+   "Upper airway obstruction is a listed cause of noncardiogenic (low-pressure) pulmonary edema, which is defined by a normal pulmonary capillary wedge pressure (below 18 mmHg) and high-protein fluid."
+  ],
+  "stem": "A 4-year-old pug with stenotic nares, an elongated soft palate, and lifelong snoring and gagging is rushed in after 30 minutes of extreme inspiratory effort and stridor on a hot afternoon. Once the airway is relieved, the dog stays tachypneic, with crackles over both lung fields. No murmur or gallop is heard, and the jugular veins are not distended. Which additional finding would best confirm the most likely type of lung fluid?",
+  "options": [
+   "Normal wedge pressure",
+   "Low-protein edema fluid",
+   "Ejection fraction over 50%",
+   "Increased lymph flow",
+   "Alveolar flooding"
+  ],
+  "why": "Stenotic nares, an elongated soft palate, and a crisis of inspiratory effort point to brachycephalic upper airway obstruction, which can progress to pulmonary edema, while the absent murmur, gallop, and jugular distension argue against heart failure. Upper airway obstruction is a listed cause of noncardiogenic pulmonary edema, which by definition occurs with a normal pulmonary capillary wedge pressure (below 18 mmHg).",
+  "wrong": [
+   "Tempting because protein content helps separate the two types, but noncardiogenic edema fluid has a higher, not lower, protein concentration.",
+   "Tempting as evidence of a normal heart, but heart failure with preserved ejection fraction also has an ejection fraction of 50% or higher, so this value cannot exclude a cardiac cause.",
+   "Tempting because lymphatic flow rises in lung edema, but both cardiogenic and noncardiogenic edema expand the interstitium and increase lymphatic flow, so it does not identify the type.",
+   "Tempting because it shows the edema is severe, but interstitial edema from either cardiogenic or noncardiogenic causes can progress to alveolar flooding."
+  ],
+  "concept": "noncardiogenic edema after brachycephalic airway obstruction: confirming finding",
+  "disc": "Respiratory",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": true,
+  "described": false,
+  "source": "CVR in class Lesson 86 Upper Airways Pathogenesis Fall 2026 (2).pdf p15, p17; CVR in class Lesson 80 EDEMA.pdf p21, p22, p23; CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p3, p9",
+  "flags": [
+   "Pug breed and hot-weather timing are non-deciding context (heat susceptibility is on L86 p17).",
+   "Wedge pressure is the slide's defining criterion for noncardiogenic edema (PCWP below 18 mmHg, L80 p23); faculty may judge whether it is practical to cite in a clinical item.",
+   "Concept neighbor of F-W12-04 (noncardiogenic edema after seizures, mechanism); this item uses a different trigger and asks for the confirming finding"
+  ]
+ },
+ {
+  "id": "M3-X-02",
+  "exam": "M",
+  "lec": "Integration: W12 + W16",
+  "weeks": [
+   12,
+   16
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Terbutaline is an adrenergic bronchodilator of the beta2 agonist group, whose listed adverse effects include increased heart rate and a drop in blood pressure (W16).",
+   "In the autonomic receptor table, beta2 receptors in vascular smooth muscle of skeletal muscle, coronary, and some visceral vessels cause vasodilation and lower peripheral vascular resistance, whereas beta1 raises heart rate and contractility, alpha1 constricts vessels, and M2 slows the heart (W12).",
+   "So the fall in pressure comes from beta2-mediated vasodilation; the faster heart rate cannot lower pressure and fits a compensatory response (W12)."
+  ],
+  "stem": "A 5-year-old cat with a history of recurrent coughing and expiratory wheezes arrives in respiratory distress and is given terbutaline intravenously. Twenty minutes later its breathing is easier, but heart rate has risen from 190 to 240 beats/min and systolic blood pressure has fallen from 135 to 100 mmHg. There is no bleeding, and no other drug has been given. Stimulation of which receptor most directly explains the fall in blood pressure?",
+  "options": [
+   "Beta2 receptor",
+   "Beta1 receptor",
+   "Alpha1 receptor",
+   "Alpha2 receptor",
+   "M2 receptor"
+  ],
+  "why": "Terbutaline is one of the beta2 agonist bronchodilators, and the slides list increased heart rate and a blood pressure drop among their adverse effects. The autonomic receptor table explains the pressure drop: beta2 receptors in the vascular smooth muscle of skeletal muscle and coronary vessels cause vasodilation, lowering peripheral vascular resistance.",
+  "wrong": [
+   "Beta1 stimulation is tempting because the heart rate rose, but beta1 receptors increase heart rate and contractility, which raise cardiac output and pressure rather than lower it.",
+   "Alpha1 receptors on arterioles and veins cause vasoconstriction, which raises systemic vascular resistance and arterial pressure, the opposite of this change.",
+   "Presynaptic alpha2 stimulation inhibits further norepinephrine release, which is tempting as a way to lower pressure, but terbutaline is a beta2 agonist and does not act there.",
+   "M2 stimulation would lower pressure by slowing the heart, but this cat's heart rate rose, so vagal M2 effects do not explain the drop."
+  ],
+  "concept": "beta2 vascular vasodilation explains bronchodilator-induced hypotension",
+  "disc": "Pharmacology",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p32, p33 (beta2 agonists: increased heart rate, blood pressure drop; terbutaline IV); CVR in class Lesson 78 Blood pressure and venous return.pdf p21 (ANS receptor and cardiovascular effects table: beta1, beta2, alpha1, alpha2, M2)",
+  "flags": [
+   "Replacement item. Heart rate and blood pressure values are invented within plausible feline ranges; the asthma diagnosis is implied, not named",
+   "Lesson 96 p32 groups terbutaline among 'beta2 specific and non-specific' agonists; the item asks only about the pressure drop, which the W12 table assigns to beta2 vasodilation"
+  ]
+ },
+ {
+  "id": "M3-X-03",
+  "exam": "M",
+  "lec": "Integration: W12 + W15",
+  "weeks": [
+   12,
+   15
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "cause",
+  "level": 3,
+  "steps": [
+   "Normal arterial PO2 with an oxygen capacity of about half normal means too little hemoglobin, because oxygen capacity changes with hemoglobin concentration; with pallor, lethargy, weakness, and exercise intolerance this is anemia (W15).",
+   "Anemia is listed as a cause of benign murmurs; because the murmur vanished once oxygen capacity normalized, a fixed valve lesion or abnormal opening is excluded (W12)."
+  ],
+  "stem": "A 7-year-old cat has had lethargy and weakness for 2 weeks and no longer jumps onto furniture. Mucous membranes are pale, and a soft murmur is heard between S1 and S2. Arterial PO2 is 96 mmHg, but the blood's oxygen capacity is about half the expected value. Six weeks after the underlying problem is treated, oxygen capacity is normal, the cat is active, and the murmur is gone. Which best explains the original murmur?",
+  "options": [
+   "Benign turbulent flow",
+   "Mitral insufficiency",
+   "Aortic stenosis",
+   "Pathological S4 sound",
+   "Patent ductus arteriosus"
+  ],
+  "why": "A normal arterial PO2 with roughly half the expected oxygen capacity means too little hemoglobin, since oxygen capacity changes with hemoglobin concentration, and pallor, lethargy, weakness, and exercise intolerance are listed features of anemia. The slides list anemia among the causes of benign murmurs, and a murmur that disappears once the anemia is corrected cannot come from a fixed valve lesion or abnormal opening.",
+  "wrong": [
+   "Tempting because AV valve insufficiency gives a murmur in systole, but a leaking valve is a structural lesion and would not vanish when the anemia was corrected.",
+   "Tempting because semilunar valve stenosis is also heard in systole, but an undersized valve would not resolve after the anemia was corrected.",
+   "Tempting because S4 is pathological in small animals, but S4 is a low-frequency diastolic sound of atrial contraction, not a murmur between S1 and S2.",
+   "Tempting as a common congenital murmur, but PDA gives a continuous machinery murmur in systole and diastole, and it would not resolve with treatment of anemia."
+  ],
+  "concept": "anemia-associated benign murmur resolving with hemoglobin recovery",
+  "disc": "Cardiovascular",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": true,
+  "source": "Student Version Lesson 75 Cardiac Cycle and Heart murmurs.pdf p19, p20, p21, p26; CVR in class Lesson 91 Transport of Gases Week 15.pdf p3",
+  "flags": [
+   "Oxygen capacity is given as a fraction of expected rather than a number; the cause of the anemia is deliberately left unspecified"
+  ]
+ },
+ {
+  "id": "M3-X-04",
+  "exam": "M",
+  "lec": "Integration: W12 + W16",
+  "weeks": [
+   12,
+   16
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "A P wave before every QRS with the rate slowing on expiration and rising on inspiration is sinus arrhythmia, which is physiological in horses and associated with vagal tone (W13 block, labeled Week 12).",
+   "The drug listed for supporting the diagnosis of equine asthma is N-butylscopolammonium, a muscarinic antagonist; blocking M2 receptors removes vagal influence on the SA node, raising heart rate and abolishing the vagally driven sinus arrhythmia (W16, W12 block)."
+  ],
+  "stem": "A 13-year-old Thoroughbred gelding has a chronic cough and increased expiratory effort at rest. Its resting ECG shows a P wave before every QRS complex, with the heart rate slowing during expiration and rising during inspiration. As part of the diagnostic workup for this airway disease, the clinician gives the drug listed for supporting that diagnosis. Within minutes the heart rate rises and the rhythm becomes regular. Which mechanism explains the rhythm change?",
+  "options": [
+   "M2 receptor blockade",
+   "M2 receptor stimulation",
+   "Beta1 receptor stimulation",
+   "Beta2 receptor stimulation",
+   "Beta1 receptor blockade"
+  ],
+  "why": "Slowing on expiration and speeding on inspiration with a P wave for every QRS is sinus arrhythmia, a vagally associated rhythm that is physiological in horses. The drug listed for supporting the diagnosis of equine asthma is N-butylscopolammonium, a muscarinic antagonist; blocking M2 receptors reduces vagal influence on the SA node, so heart rate rises and the vagal sinus arrhythmia disappears.",
+  "wrong": [
+   "Tempting because vagal effects act through M2 receptors, but stimulating them would increase parasympathetic influence and slow the heart, whereas this horse's rate rose.",
+   "Beta1 stimulation does raise sinus rate, but the drug listed for diagnosing equine asthma is a muscarinic antagonist, not an adrenergic agonist, and loss of a vagal rhythm points to vagal blockade.",
+   "Beta2 agonists are bronchodilators for equine asthma and can raise heart rate, but they are not the drug the slides list for supporting the diagnosis; that drug is a muscarinic antagonist.",
+   "Beta1 blockade lowers automaticity and heart rate, the opposite of this change."
+  ],
+  "concept": "muscarinic antagonist abolishing equine sinus arrhythmia",
+  "disc": "Pharmacology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": true,
+  "source": "CVR in class Lesson 74 -Arrhytmias.pdf p11, p12, p25, p26, p27; Respiratory drugs Lesson 96 In Class Presentation.pdf p31, p32, p34; Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p21",
+  "flags": [
+   "The ECG pattern is described in words; the asthma diagnosis is implied by chronic cough with expiratory effort.",
+   "Lesson 74 states M2 blockade for atropine and glycopyrrolate; extending it to N-butylscopolammonium relies on Lesson 96 p34 classing it as a muscarinic antagonist.",
+   "Pupil-dilation and no-sweating clues removed to limit cueing of M3-W16-07 (atropine adverse effects in a horse with asthma); the item still relies on the fact tested in F-W16-06 (final exam)"
+  ]
+ },
+ {
+  "id": "M3-X-05",
+  "exam": "M",
+  "lec": "Integration: W12 + W16",
+  "weeks": [
+   12,
+   16
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "interpretation",
+  "level": 3,
+  "steps": [
+   "A MAP of 62 mmHg is above the 60 mmHg small animal cutoff but below the 70 mmHg cutoff for horses, so this mare is hypotensive.",
+   "Hypotension causes low perfusion at the probe site, giving a small, poorly defined pleth and an unreliable SpO2; the stem excludes the other listed low-perfusion and interference causes."
+  ],
+  "stem": "A 10-year-old Warmblood mare is maintained on inhalant anesthesia for arthroscopy after premedication without an alpha-2 agonist. At 50 minutes, mean arterial pressure is 62 mmHg and systolic pressure is 95 mmHg. Rectal temperature is normal, the tongue is moist, and electrosurgery is not in use. The tongue probe shows a small, poorly defined plethysmography waveform, and SpO2 fluctuates between 82% and 95%. Which factor most likely explains the unreliable SpO2?",
+  "options": [
+   "Hypotension",
+   "Hypothermia",
+   "Alpha-2 agonist vasoconstriction",
+   "Drying of the tongue",
+   "Electrosurgical interference"
+  ],
+  "why": "In horses hypotension is defined as MAP below 70 mmHg, not the 60 mmHg used for small animals, so a MAP of 62 mmHg is hypotension in this mare. Hypotension is a listed cause of low perfusion, and in low perfusion states the pleth becomes small and poorly defined and the SpO2 reading unreliable.",
+  "wrong": [
+   "Tempting because hypothermia also lowers peripheral perfusion, but this mare's rectal temperature is normal.",
+   "Tempting because peripheral vasoconstriction from dexmedetomidine is a listed cause of low perfusion, but this mare received no alpha-2 agonist.",
+   "Tempting because drying of the tongue is a listed cause of erroneous readings, but the tongue is moist.",
+   "Tempting because electrosurgical equipment can interfere with pulse oximetry, but none is in use."
+  ],
+  "concept": "species hypotension cutoff explaining unreliable pulse oximetry",
+  "disc": "Cardiovascular",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "L79- CVR T1 hypo-Hypertension.pdf p4; In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p35, p40",
+  "flags": [
+   "Inhalant anesthesia, arthroscopy, and premedication details are non-deciding context.",
+   "Distractors fail on explicit stem facts; the near-neighbor trap is the 60 versus 70 mmHg MAP cutoff.",
+   "Same theme as M3-W16-02 (unreliable SpO2 with hypotension, cat), which asks for the confirming test; this item asks for the cause via the horse MAP cutoff"
+  ]
+ },
+ {
+  "id": "M3-X-06",
+  "exam": "M",
+  "lec": "Integration: W14 + W15",
+  "weeks": [
+   14,
+   15
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Thick, stiff left ventricular walls with a small chamber and a large left atrium describe diastolic heart failure; the raised filling pressure is transmitted to the atrium, veins, and pulmonary capillary beds, causing transudation of fluid and pulmonary edema (W14).",
+   "Alveolar edema dilutes surfactant, so alveolar surface tension rises and alveoli tend to collapse (W15)."
+  ],
+  "stem": "A 9-year-old domestic shorthair cat has had several days of lethargy and now breathes with open mouth and marked effort. Crackles are heard over both lung fields with a gallop rhythm. Echocardiography shows thick left ventricular walls, a small chamber, and an enlarged left atrium. Radiographs show an alveolar pattern without free pleural air. There is no pain or neuromuscular disease. Which change most directly raises surface tension in the affected alveoli?",
+  "options": [
+   "Dilution by edema fluid",
+   "Decreased type II cell output",
+   "Loss of transpulmonary pressure",
+   "Lack of cortisol-driven maturation",
+   "Increased tissue elastic recoil"
+  ],
+  "why": "Thick left ventricular walls with a small chamber describe diastolic (preserved ejection fraction) heart failure, in which raised diastolic pressure is transmitted back to the atrium, veins, and lung capillaries, so fluid transudes into the alveoli. The slides state that surfactant is diluted by alveolar edema, so surface tension in the flooded alveoli rises.",
+  "wrong": [
+   "Tempting because type II pneumocytes produce surfactant and production can fall, but the listed causes of decreased production are pain and neuromuscular disease, which this dog does not have.",
+   "Tempting because the lung collapses when transpulmonary pressure falls to zero, but that happens with pneumothorax, and the radiographs show no free pleural air.",
+   "Tempting because surfactant production is stimulated by cortisol late in gestation, but that deficiency affects premature newborns, not an adult dog.",
+   "Tempting because tissue elastic forces also oppose inflation, but they account for only about one third of respiratory work and do not set alveolar surface tension, which depends on surfactant."
+  ],
+  "concept": "surfactant dilution by cardiogenic alveolar edema",
+  "disc": "Respiratory",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "CVR in class Lesson 82 drugs and congestive heart failure (1).pdf p9, p10 (diastolic heart failure, transudation); Lesson 89 Mechanic of Ventilation-1.pdf p16, p20, p21, p23",
+  "flags": [
+   "Patient changed from a Doberman with a dilated left ventricle to a cat with diastolic failure to avoid duplicating the M3-W14-03 DCM case; HCM is not named"
+  ]
+ },
+ {
+  "id": "M3-X-07",
+  "exam": "M",
+  "lec": "Integration: W14 + W16",
+  "weeks": [
+   14,
+   16
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "In a dog with a murmur, coughing at rest and during sleep, panting at rest, reduced stamina, muscle wasting, and bluish gums are listed signs of congestive heart failure, whose cough is due mainly to pulmonary edema (W14).",
+   "A cough caused by pulmonary edema is a warning cough, which calls for emergency treatment of the underlying problem rather than cough suppression (W16)."
+  ],
+  "stem": "An 11-year-old Cavalier King Charles spaniel with a heart murmur first noted 3 years ago now coughs mostly while resting and sleeping, pants excessively at rest, tires after short walks, and has lost muscle along the back. The gums look slightly bluish. The owner, losing sleep, asks for something to stop the cough. Which approach to this cough is most appropriate?",
+  "options": [
+   "Urgent treatment of the cause",
+   "Opioid cough suppression",
+   "NK-1 receptor antagonist",
+   "Inhaled glucocorticoid therapy",
+   "Nebulized mucolytic therapy"
+  ],
+  "why": "Coughing at rest and during sleep, panting at rest, poor stamina, muscle wasting, and bluish gums in a dog with a murmur are the listed signs of congestive heart failure, whose cough comes mainly from pulmonary edema. Pulmonary edema is listed as a cause of a warning cough, and the treatment for a warning cough is emergency treatment of the underlying problem, not suppression.",
+  "wrong": [
+   "Tempting because opioid agonists such as butorphanol suppress the cough reflex, but suppression is indicated for nuisance coughs, not a warning cough from pulmonary edema.",
+   "Tempting because maropitant targets the cough reflex, but silencing a warning cough leaves the underlying pulmonary edema untreated.",
+   "Inhaled glucocorticoids manage airway inflammation such as feline asthma, but this cough comes from edema fluid, and the slides warn that glucocorticoids carry a risk of exacerbating CHF.",
+   "Tempting because acetylcysteine breaks down mucin, but the problem is edema fluid from heart disease, not thick mucus."
+  ],
+  "concept": "warning cough from cardiogenic pulmonary edema",
+  "disc": "Pharmacology",
+  "species": "Dog",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Lesson 81 Congestive Heart failure.pdf p6; Respiratory drugs Lesson 96 In Class Presentation.pdf p19, p20 (cough classification), p23 (cough reflex targets), p28 (glucocorticoids, CHF exacerbation), p40",
+  "flags": [
+   "Crackles and radiographic edema removed so the stem does not repeat the M3-W14-02 case (dog with heart disease, cough at rest, crackles); pulmonary edema must be inferred from the CHF sign list"
+  ]
+ },
+ {
+  "id": "M3-X-08",
+  "exam": "M",
+  "lec": "Integration: W15 + W16",
+  "weeks": [
+   15,
+   16
+  ],
+  "mods": [
+   3
+  ],
+  "construct": "monitoring",
+  "level": 3,
+  "steps": [
+   "Propofol potentiates GABA-A receptors in the medullary respiratory centers, lowering tidal volume and rate and causing hypoventilation or apnea with hypercapnia.",
+   "PaCO2 is inversely proportional to alveolar ventilation, and capnography gives a continuous EtCO2 estimate of PaCO2; on 100% oxygen SpO2 stays high until PaO2 falls below 60 mmHg, so pulse oximetry warns late."
+  ],
+  "stem": "A 4-month-old pig is intubated for an abdominal procedure, breathes 100% oxygen spontaneously, and will receive repeated intravenous propofol boluses to maintain anesthesia. The anesthetist wants the monitor that gives the earliest continuous warning of the main respiratory adverse effect of these boluses, before oxygenation deteriorates. Which monitor best meets this goal?",
+  "options": [
+   "Capnography",
+   "Pulse oximetry",
+   "Arterial PaO2 sampling",
+   "Electrocardiography",
+   "Oscillometric blood pressure"
+  ],
+  "why": "Propofol potentiates GABA-A receptors in the medullary respiratory centers, reducing tidal volume and respiratory rate and causing hypoventilation or apnea with rising CO2. PaCO2 is inversely proportional to alveolar ventilation, and capnography provides continuous, real-time EtCO2 as an estimate of PaCO2, so it detects hypoventilation and apnea directly.",
+  "wrong": [
+   "Tempting because hypoventilation can cause hypoxemia, but on 100% oxygen PaO2 can approach 500 mmHg and SpO2 stays high until PaO2 falls below 60 mmHg, so it warns late.",
+   "Tempting because it measures oxygenation directly, but it is not a continuous monitor, and on 100% oxygen PaO2 starts near 500 mmHg, so oxygen values lag behind the rise in CO2 that marks hypoventilation.",
+   "Tempting because propofol toxicity can cause bradycardia, but the ECG tracks heart rhythm, not ventilation.",
+   "Tempting because propofol can cause hypotension, but blood pressure reflects the cardiovascular effect, not respiratory depression."
+  ],
+  "concept": "capnography to detect propofol hypoventilation on 100% oxygen",
+  "disc": "Pharmacology",
+  "species": "Pig",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "CVR in class Lesson 92 Regulation of the Respiratory function Week 15 F26.pdf p20; In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p8, p10, p26, p30, p32",
+  "flags": [
+   "Pig species, age, and procedure are non-deciding details; propofol use in pigs is not discussed on the slides.",
+   "That arterial blood gas sampling is intermittent is implied by contrast with capnography being continuous and real-time (Assessment p8), not stated outright.",
+   "Same-module item M3-W16-03 shows EtCO2 rising while SpO2 stays 98%, which may cue this answer"
+  ]
+ }
+]

@@ -1,0 +1,1013 @@
+{
+ "week": 9,
+ "lectures": [
+  {
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "file": "B-cells and antibodies Student copy.pdf",
+   "outcomes": [
+    "Recognize the basic structure and relationship between the B-cell receptor and antibody",
+    "Identify the Fab and Fc parts of antibody and their functions",
+    "Distinguish between B cell antibody responses to non-protein and protein antigens",
+    "Explain clonal expansion of B lymphocytes, production of memory B cells and antibody",
+    "Explain how one can assess a humoral immune response to a particular antigen of interest in an animal",
+    "Distinguish among the different classes of antibody and their biological functions",
+    "Distinguish between polyclonal and monoclonal antibody",
+    "Interpret the terminology of antibodies made against other antibodies and their use as reagents in diagnostic tests",
+    "Interpret protein electrophoresis in terms of total protein, albumin/globulin fractions and what fraction contains most of the antibody"
+   ]
+  },
+  {
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "file": "Lesson 51 B & T in-class Student.pdf",
+   "outcomes": [
+    "Distinguish between primary and secondary lymphoid tissues",
+    "Recognize where B- and T-lymphocytes undergo development and what characterizes mature, but naive B- and T-lymphocytes",
+    "Identify lymphoid tissue anatomy/locations",
+    "Describe lymphatic circulation and lymphoid tissue function",
+    "Describe the adaptive (antigen-specific) cell-mediated response of Delayed-Type Hypersensitivity (DTH)",
+    "Interpret tests based on the DTH response: TB skin testing and the TB Interferon-Gamma Release Assay in cattle"
+   ]
+  },
+  {
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "file": "Fall2026_Inclass_Mucosal Neonatal Immunity_Student Copy .pdf",
+   "outcomes": [
+    "Recognize the main mucosal surfaces",
+    "Recognize the innate and adaptive mucosal immune mechanisms",
+    "Recognize the primary role of IgA in adaptive immune mucosal protection",
+    "Explain the differences between colostrum and milk",
+    "Describe neonatal passive immunity for systemic and gut protection",
+    "Describe failure of passive transfer and gut closure, diagnostics and basic approaches to treatment",
+    "Explain maternal antibody interference of vaccination in young animals"
+   ]
+  },
+  {
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "file": "Immune responses to Microbes Student copy.pdf",
+   "outcomes": [
+    "Identify the key components for generating an adaptive immune response to intracellular and extracellular microbes",
+    "Differentiate the innate and adaptive immune responses generated to extracellular and intracellular microbes",
+    "Predict the expected immune response to different types of pathogens (intracellular vs extracellular)",
+    "Discover key mechanisms of microbial evasion of the adaptive immune responses"
+   ]
+  },
+  {
+   "lec": "W9: Serology",
+   "file": "Serology in-class Student copy.pdf",
+   "outcomes": [
+    "Distinguish between a primary and a memory humoral (antibody) immune response",
+    "Describe serology and the concept of serovars",
+    "Distinguish among exposure, infection, incubation period, seroconversion and disease and how timelines impact diagnostic options",
+    "Interpret antibody titers and timelines that reflect seroconversion, association with different incubation periods, primary and memory antibody responses and cross-reacting antibodies",
+    "Interpret acute vs convalescent antibody titers and its impact on ruling in and ruling out a suspected disease"
+   ]
+  },
+  {
+   "lec": "W9: Abortions at Happy Heel Farm CBL",
+   "file": "In-class sheep abortion for students Fall 2026.pdf",
+   "outcomes": [
+    "Further develop your knowledge on how to approach a case (gather information from a farmer, create a problem list, select a top differential diagnosis)",
+    "Discover specificities of the management of a flock/herd case (clinical examinations in a flock; protect both animals and humans from an infectious disease)",
+    "Highlight specific Infection and Immunity concepts such as the benefits of serology and vaccination"
+   ]
+  },
+  {
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "file": "Inflammatory Mediators and Immunomodulators Lesson 56 LN (3)reduced numbers of slides-for students (1).pdf",
+   "outcomes": [
+    "Classify inflammatory mediators by source and timing",
+    "Explain the major actions of histamine, kinins, complement, eicosanoids, cytokines, chemokines, nitric oxide, and reactive oxygen species",
+    "Connect mediator actions to the cardinal vascular and cellular events of acute inflammation",
+    "Explain how mediator systems are regulated and why dysregulation causes tissue injury",
+    "Identify major pharmacologic points of intervention"
+   ]
+  },
+  {
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "file": "Lesson 69_anti-inflammatory drugs KK student copy (1).pdf",
+   "outcomes": [
+    "Describe the major cellular and plasma-derived inflammatory mediators",
+    "Compare the pharmacokinetics and pharmacodynamics of different categories of NSAIDs and corticosteroids",
+    "Discuss the clinical indications, adverse effects and drug-drug interactions of anti-inflammatory drugs",
+    "Design a treatment protocol for common inflammatory diseases"
+   ]
+  }
+ ],
+ "module": [
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "flags": [
+    "Clinical history and the total protein value are supplied, non-deciding details; reference intervals for TP and albumin are taken from the healthy dog SPE slide (p33)."
+   ],
+   "id": "M2-W09-01",
+   "exam": "M",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Recognize that the tall narrow spike sits in the band nearest the cathode, which is the gamma fraction where most antibody is found",
+    "Recognize that a single narrow spike means a large amount of one type of antibody, the product of one B-cell clone (monoclonal), rather than the broad mix made by many clones",
+    "Conclude that the pattern suggests a plasma cell tumor making one antibody from one clone"
+   ],
+   "stem": "A 10-year-old Labrador retriever is presented for weight loss and lethargy of 6 weeks' duration. Serum total protein is 10.2 g/dL (reference 5.7 to 8.5) and albumin is 2.6 g/dL (reference 2.3 to 4.0). Serum protein electrophoresis shows a normal albumin peak and low, rounded alpha and beta humps, but one tall, very narrow spike rising from the band closest to the cathode. Which process best explains this pattern?",
+   "options": [
+    "Single plasma cell clone",
+    "Polyclonal B-cell activation",
+    "Acute-phase protein increase",
+    "Secondary memory response",
+    "Hepatic albumin overproduction"
+   ],
+   "why": "The band nearest the cathode is the gamma fraction, which contains most of the antibody, and a single narrow spike there means a large amount of one antibody. The slides label this pattern a monoclonal gammopathy, suggestive of a plasma cell tumor making lots of one type of antibody from one B-cell clone.",
+   "wrong": [
+    "Polyclonal activation is tempting because globulins are high, but a polyclonal response comes from many B-cell clones making antibodies to many epitopes, not one narrow spike of a single antibody.",
+    "Acute-phase proteins do rise with inflammation, but the slides place them in the alpha fractions, and the alpha humps here are low and rounded rather than spiked.",
+    "A memory response does raise antibody, but it is still polyclonal (the antibody response to a microbe is always polyclonal), so it would not form one narrow spike.",
+    "Albumin is produced by the liver, but albumin here is within the reference interval and the abnormal peak is in the gamma region, not the albumin peak."
+   ],
+   "concept": "monoclonal gammopathy on serum protein electrophoresis",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "source": "B-cells and antibodies Student copy.pdf p33-35 (SPE healthy dog, gamma fraction contains IgA, IgM, IgG; monoclonal gammopathy suggestive of plasma cell tumor from one B-cell clone); p29 (polyclonal); Immune responses to Microbes Student copy.pdf p4 (antibody response always polyclonal)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "flags": [],
+   "id": "M2-W09-02",
+   "exam": "M",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Recognize that a positive caudal fold test only identifies the cow as a suspect for exposure to Mycobacterium, because PPD contains antigens common to all Mycobacterium species; the next step is the Comparative Cervical test"
+   ],
+   "stem": "During routine tuberculosis testing of a dairy herd, purified protein derivative (PPD) is injected intradermally into the caudal fold of each cow. At the 72-hour reading, one clinically normal 4-year-old cow has a firm, localized swelling at the injection site. Which next step best follows this result?",
+   "options": [
+    "Comparative cervical test",
+    "Acid-fast tissue stain",
+    "Serum antibody titer",
+    "M. bovis vaccination",
+    "Slaughter as a confirmed case"
+   ],
+   "why": "The caudal fold test uses antigens common to all Mycobacterium species, so a positive result only marks the cow as a suspect for exposure to M. bovis. The slides state that federal or state veterinarians then perform the Comparative Cervical test, which injects M. bovis antigens at one neck site and M. avium complex antigens at another to rule M. bovis exposure in or out.",
+   "wrong": [
+    "An acid-fast stain is tempting because mycobacteria stain acid-fast, but all Mycobacteria are acid-fast positive, so the stain cannot separate M. bovis from other species.",
+    "Serology is the usual way to assess exposure for many agents, but TB testing in cattle is designed to detect a cell-mediated (DTH) response, not antibody.",
+    "Vaccination may seem protective for the herd, but the slides state there is no vaccine to protect cattle against M. bovis.",
+    "Slaughter treats the result as disease, but a positive skin test means exposure only, not current infection or disease, and the cow is a suspect pending comparative testing."
+   ],
+   "concept": "positive caudal fold test follow-up",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Lesson 51 B & T in-class Student.pdf p43-46 (caudal fold PPD, positive = exposure, suspect, Comparative Cervical test; peak swelling ~72 h); p36 (all Mycobacteria AF+); p38 (TB testing in cattle detects CMI); p42 (no vaccine for cattle)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "flags": [
+    "Similar in theme to the Mucosal Neonatal p41 poll (1-day-old foal, answer not shown); this item uses a foal before gut closure and relies only on p23 to p24 text."
+   ],
+   "id": "M2-W09-03",
+   "exam": "M",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Interpret a serum IgG below 400 mg/dL as failure of passive transfer",
+    "Work out from the 10 p.m. and 7 a.m. checks that the foal is at most 9 hours old, so it is still within the first 12 hours of optimal absorption and before gut closure at 24 hours",
+    "Recognize that the thick yellow udder secretion is colostrum, so the dam's colostrum given orally is the best same-species antibody source"
+   ],
+   "stem": "A Thoroughbred mare was checked at 10 p.m. and had not foaled. At 7 a.m. her foal is found standing weakly beside her, with no sign of having nursed, and her udder is full of thick yellow secretion. A foal IgG SNAP test run against its 400 and 800 mg/dL standards shows the foal's serum IgG is below 400 mg/dL. Which intervention is best now?",
+   "options": [
+    "Oral colostrum from the mare",
+    "Retest serum IgG at 24 hours",
+    "Oral plasma from a cow",
+    "Oral milk from another mare",
+    "Observation without treatment"
+   ],
+   "why": "A foal IgG below 400 mg/dL is failure of passive transfer, and a foal born after 10 p.m. is at most 9 hours old at 7 a.m., inside the optimal 12-hour absorption window and well before gut closure at 24 hours. The slides state that FPT identified before gut closure is treated by giving antibody orally, with the same species (from the dam) being best, and colostrum is the secretion richest in antibody.",
+   "wrong": [
+    "Retesting seems reasonable because foals absorb IgG by 4 to 8 hours after suckling, but waiting until 24 hours misses the window, since by then there is little to no absorption of maternal antibody.",
+    "Oral plasma is an accepted FPT treatment, but the slides specify plasma from the same species, so bovine plasma does not fit a foal.",
+    "Mare's milk is a natural feed, but milk contains much less antibody than colostrum, so it will not correct FPT.",
+    "Observation would suit adequate transfer, but the slides consider foal IgG below 400 mg/dL to be FPT, which needs treatment."
+   ],
+   "concept": "treatment of FPT before gut closure",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "source": "Fall2026_Inclass_Mucosal Neonatal Immunity_Student Copy .pdf p23 (gut closure by 24 h, optimal absorption first 12 h); p24 (FPT treatment orally before closure, same species, dam best); p34 (foal IgG <400 = FPT); p36 (foals absorb by 4 to 8 h); p38-39 (ELISA/SNAP foal IgG standards); p14, p19 (colostrum vs milk antibody)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "flags": [
+    "Leishmania is the slide example but is not named in the stem; kennel setting is a non-deciding detail."
+   ],
+   "id": "M2-W09-04",
+   "exam": "M",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Recognize that the protozoan lives inside macrophages, so it is an intracellular pathogen where antibody is of little help",
+    "Recognize that high antibody with progressive disease fits a Th2 (susceptible) pattern",
+    "Conclude that recovery reflects a strong Th1 response with IFN-gamma activation of macrophages that then kill the pathogen"
+   ],
+   "stem": "Two adult dogs housed in the same kennel are infected with the same protozoan, which is phagocytosed by macrophages and replicates inside them. Over 3 months, Dog A develops high serum antibody titers to the parasite, progressive weight loss, and enlarged lymph nodes. Dog B develops only low antibody titers, and its clinical signs resolve. Which response best explains the recovery of Dog B?",
+   "options": [
+    "IFN-gamma activation of macrophages",
+    "IL-4 driven antibody production",
+    "Neutralizing antibody to the parasite",
+    "IgE-mediated mast cell degranulation",
+    "Complement membrane attack complex"
+   ],
+   "why": "Once a protozoan is inside host cells, a Th1 cytokine response with good cell-mediated immunity is most effective. The slides describe resistant dogs as having a strong Th1 response with IFN-gamma activation of the macrophages where the pathogen resides, while susceptible dogs mount a Th2 response with lots of antibody that is not very helpful, matching Dog A.",
+   "wrong": [
+    "IL-4 is a Th2 cytokine that drives antibody, which is the pattern of susceptible Dog A, and the slides state that this antibody is not very helpful against intracellular protozoa.",
+    "Neutralizing antibody protects against agents outside cells, but this parasite replicates inside macrophages, and Dog B recovered with low titers while high-titer Dog A did not.",
+    "IgE and mast cells drive the Th2 response to helminths, not the defense against a protozoan living inside macrophages.",
+    "The membrane attack complex lyses microbes on their surface in the extracellular space, so it cannot reach a parasite sheltered inside macrophages."
+   ],
+   "concept": "Th1 versus Th2 outcome in intracellular protozoal infection",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Immune responses to Microbes Student copy.pdf p40-41 (protozoa with intracellular stages: resistant dogs strong Th1, IFN-gamma activated macrophages; susceptible dogs Th2, lots of antibody not helpful); p39 (Th1 IFN-gamma, Th2 IL-4/IL-5); p42 (helminths IgE, mast cells); p32-34 (complement MAC and phagocytes against extracellular microbes)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "flags": [
+    "Slide p47 equates 'four-fold' with 'four dilutions'; the 1:4 to 1:64 rise is both 16-fold and four doubling dilutions, so it satisfies either reading. Viruses renamed from the slide's Virus X/Y kid goat case."
+   ],
+   "id": "M2-W09-05",
+   "exam": "M",
+   "lec": "W9: Serology",
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Calculate that the Virus P titer rose 16-fold (four doubling dilutions), meeting the four-fold or greater rise compatible with active infection in parallel-tested paired samples",
+    "Recognize that the falling Virus Q titer indicates past infection, past vaccination, or background antibody, highly unlikely to be the cause",
+    "Explain the higher acute Virus Q titer by the herd's Virus Q vaccination rather than current infection"
+   ],
+   "stem": "Several alpacas in a 40-head herd develop fever and lethargy over 1 week. The herd was vaccinated against Virus Q 8 months ago and has never been vaccinated against Virus P; both viruses cause similar clinical signs. Serum from an affected female on day 2 of illness and again 3 weeks later is tested in parallel. Virus P: 1:4, then 1:64. Virus Q: 1:32, then 1:16. What is the best interpretation?",
+   "options": [
+    "Current Virus P infection",
+    "Current Virus Q infection",
+    "Infection with both viruses",
+    "Prior Virus P vaccination",
+    "Neither virus as the cause"
+   ],
+   "why": "Paired acute and convalescent samples 2 to 3 weeks apart, tested in parallel, show a 16-fold rise for Virus P, meeting the four-fold or greater rise the slides call compatible with an active (current) infection. The Virus Q titer fell, which the slides attribute to past infection, past vaccination, or background or cross-reacting antibody, fitting this herd's Virus Q vaccination.",
+   "wrong": [
+    "Virus Q has the higher acute titer, which is tempting, but a titer that stays level or falls points to past vaccination or background antibody, not current disease.",
+    "Both viruses were detected, but only Virus P shows a rising titer; a falling Virus Q titer is highly unlikely to reflect the cause of the current illness.",
+    "Vaccination does produce antibody, but this herd was never vaccinated against Virus P, and antibody from past vaccination would stay level or fall rather than rise 16-fold.",
+    "Ruling out both would require no seroconversion or four-fold rise to either agent, but Virus P rose 16-fold."
+   ],
+   "concept": "acute and convalescent paired titers",
+   "disc": "Immunology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Serology in-class Student copy.pdf p47 (acute vs convalescent 14 to 21 days, four-fold or greater rise, test in parallel); p48-50 (level or falling titers = past infection, vaccination, background or cross-reaction)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "flags": [
+    "Goat pneumonia frame is an outside, non-deciding detail."
+   ],
+   "id": "M2-W09-06",
+   "exam": "M",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Recognize rising fibrinogen and serum amyloid A with falling albumin as the hepatic acute-phase response, whose major cytokine driver is IL-6"
+   ],
+   "stem": "A 3-year-old Boer goat with bacterial pneumonia has plasma fibrinogen and serum amyloid A concentrations that have risen sharply over 4 days, while serum albumin has decreased. Which cytokine is the major driver of these changes?",
+   "options": [
+    "IL-6",
+    "IL-10",
+    "IL-8",
+    "IL-4",
+    "IL-5"
+   ],
+   "why": "Fibrinogen and serum amyloid A are positive acute-phase proteins and albumin is a negative one, so this pattern is the liver's acute-phase response to inflammation. The slides state that acute-phase proteins are produced mainly by the liver in response to inflammatory cytokines, especially IL-6 (also IL-1 and TNF).",
+   "wrong": [
+    "IL-10 is tempting as a cytokine produced during inflammation, but it is anti-inflammatory and suppresses production of pro-inflammatory cytokines rather than driving the acute-phase response.",
+    "IL-8 (CXCL8) is an inflammatory chemokine, but its role on the slides is strong neutrophil recruitment, not hepatic protein synthesis.",
+    "IL-4 is a Th2 cytokine that promotes antibody (humoral) immunity, not liver acute-phase protein production.",
+    "IL-5 is a Th2 cytokine listed with IL-4 as promoting antibody responses, not the hepatic acute-phase response."
+   ],
+   "concept": "IL-6 and the hepatic acute-phase response",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Inflammatory Mediators and Immunomodulators Lesson 56 LN (3)reduced numbers of slides-for students (1).pdf p24-25 (IL-6 major driver of hepatic acute-phase protein synthesis; IL-8/CXCL8 neutrophil chemotaxis); p26 (CXCL8 neutrophil recruitment); p27 (IFN-gamma macrophage activation); p33 (acute-phase proteins: CRP, SAA, haptoglobin, fibrinogen up; albumin down; especially IL-6); p34 (IL-10 anti-inflammatory); Lesson 51 B & T in-class Student.pdf p22-23 (Th2: IL-4, IL-5 promote antibody)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "flags": [],
+   "id": "M2-W09-07",
+   "exam": "M",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "construct": "management",
+   "level": 1,
+   "steps": [],
+   "stem": "A 7-year-old Boxer has received oral prednisolone daily for 8 weeks for severe inflammatory disease and is now in remission. Which approach to stopping the drug is recommended?",
+   "options": [
+    "Gradual dose tapering",
+    "Abrupt discontinuation",
+    "Switch to dexamethasone",
+    "Concurrent NSAID bridge",
+    "Single long-acting injection"
+   ],
+   "why": "Glucocorticoid administration suppresses pituitary ACTH by feedback inhibition, so abrupt withdrawal causes iatrogenic Addison's disease. The slides state this is prevented by tapering the dose during withdrawal, which gives the HPA axis time to return to normal function.",
+   "wrong": [
+    "Stopping abruptly is the exact situation in which iatrogenic Addison's disease occurs, because ACTH secretion is still suppressed.",
+    "Dexamethasone is a more potent glucocorticoid, so switching keeps suppressing ACTH and does not let the HPA axis recover.",
+    "An NSAID might seem to cover inflammation, but the slides list patients receiving corticosteroids as a contraindication for NSAIDs.",
+    "A long-acting depot (released for days or weeks) is still a glucocorticoid that continues to suppress ACTH and then ends without a taper."
+   ],
+   "concept": "glucocorticoid withdrawal and iatrogenic Addison's disease",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "source": "Lesson 69_anti-inflammatory drugs KK student copy (1).pdf p34 (iatrogenic Addison's when abruptly stopped; feedback inhibition of ACTH; prevented by tapering); p27 (potency); p28 (formulations released for days or weeks); p22 (NSAID contraindication: patients receiving corticosteroids)"
+  }
+ ],
+ "final": [
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "flags": [
+    "Experimental LPS-only vaccine is a constructed scenario."
+   ],
+   "id": "F-W09-01",
+   "exam": "F",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Recognize that purified LPS is a non-protein antigen, so the B cells cannot process and present peptide to T-helper cells",
+    "Recognize that without T-helper cytokine help there is no class switching (IgM only) and no memory cells, so each exposure gives the same response"
+   ],
+   "stem": "A swine research unit immunizes ten 6-month-old finishing pigs twice, 3 weeks apart, with an experimental vaccine containing only purified lipopolysaccharide (LPS) from a Gram-negative pathogen. Antigen-specific serology after each dose shows the same modest titer, made up entirely of IgM; no IgG appears after the second dose. All assay controls performed as expected. Which feature of this response best explains these results?",
+   "options": [
+    "No T-helper cytokine help",
+    "Lack of antigen specificity",
+    "Maternal antibody interference",
+    "Absent MHC-I presentation",
+    "Too little time for switching"
+   ],
+   "why": "LPS is a non-protein antigen, and B cells responding to non-protein antigens do not receive cytokine help from T-helper cells. The slides state this limited response produces no memory cells (the same response each time the antigen returns) and no class switching, so only IgM is made.",
+   "wrong": [
+    "A weak IgM-only response might suggest poor specificity, but the slides stress that antibody made to non-protein antigens is still specific to the antigen the BCR recognized.",
+    "Maternal antibody can block vaccine responses in neonates, but it is short-lived (a few months at most) and these are 6-month-old pigs.",
+    "MHC-I presentation activates CTLs against infected host cells; class switching and memory depend on MHC-II presentation of peptide to T-helper cells, which LPS cannot provide.",
+    "Class switching does need time, but a second dose 3 weeks after the first is well past the 7 to 10 day primary lag, and a protein antigen would have produced IgG by then."
+   ],
+   "concept": "T-independent B-cell response to non-protein antigen",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "source": "B-cells and antibodies Student copy.pdf p14-15 (B-cell response to non-protein antigens: no Th help, no memory, no class switch, only IgM, still specific); p13 (B cells present peptide from protein antigens to Th cells); p24 (primary response 7 to 10 days); Fall2026_Inclass_Mucosal Neonatal Immunity_Student Copy .pdf p15 (passive immunity short-lived, a few months at most); Immune responses to Microbes Student copy.pdf p18-19 (MHC-II to Th, MHC-I to CTL)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "flags": [
+    "Necropsy lymph node description is built from the slide description of lymph node zones; SCID mutation detail not tested. Selective IgA deficiency wrong-answer reasoning uses a poll stem whose answer is not shown (only the GI infection premise is used)."
+   ],
+   "id": "F-W09-02",
+   "exam": "F",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "construct": "diagnosis",
+   "level": 3,
+   "steps": [
+    "Use the adequate foal IgG at 12 hours to exclude failure of passive transfer and to explain why the foal stayed healthy for several weeks",
+    "Interpret absent cortical follicles (B-cell areas) and absent paracortical lymphocyte zones (T-cell areas) as a lack of both B and T lymphocytes",
+    "Combine an Arabian foal, onset at 2 to 8 weeks, and overwhelming infections with absent B and T cells to reach severe combined immunodeficiency"
+   ],
+   "stem": "A 6-week-old Arabian colt was clinically normal at birth and had a serum IgG above 800 mg/dL at 12 hours of age. Over the past week he has developed fever, respiratory distress, and diarrhea that did not respond to antimicrobials, and he died. At necropsy, lymph node sections show no lymphoid follicles in the cortex and no dense lymphocyte zones in the paracortex. Which condition best explains these findings?",
+   "options": [
+    "Severe combined immunodeficiency",
+    "Failure of passive transfer of IgG",
+    "Congenital athymia",
+    "Selective IgA deficiency",
+    "Bursal developmental failure"
+   ],
+   "why": "Lymph node cortex normally holds B-cell aggregates and the paracortex holds T-cell zones, so losing both means the foal lacked functional B and T lymphocytes. The slides describe SCID in Arabian foals as normal at birth (protected by maternal antibody and innate immunity) but presenting at 2 to 8 weeks with fever, respiratory stress and diarrhea and dying of overwhelming infection.",
+   "wrong": [
+    "Failure of passive transfer also leaves foals prone to infection, but this colt had IgG above 800 mg/dL, which meets the foal passive transfer requirement.",
+    "Congenital athymia removes T-helper cells and CTLs, but it would not explain the missing B-cell follicles in the lymph node cortex.",
+    "Selective IgA deficiency causes gastrointestinal infections, but it would not remove lymphoid follicles and paracortical T-cell zones or cause fatal respiratory and systemic infection.",
+    "A defect in B-cell development fits missing follicles, but the bursa is found only in birds, and a B-cell-only defect would not empty the T-cell paracortex."
+   ],
+   "concept": "SCID in Arabian foals with absent B and T zones",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Lesson 51 B & T in-class Student.pdf p7-8 (SCID Arabian foals, normal at birth, 2 to 8 weeks, maternal antibody); p19 (LN cortex B-cell aggregates, paracortical T-cell zones); p12 (congenitally athymic lack CMI); p13 (bursa only in birds); Fall2026_Inclass_Mucosal Neonatal Immunity_Student Copy .pdf p34 (foal IgG 800 mg/dL requirement); p56 (selective IgA deficiency foal GI infections)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "flags": [
+    "The DA2PPV poll (p49) answer is not shown; this item relies only on the window of susceptibility slides."
+   ],
+   "id": "F-W09-03",
+   "exam": "F",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "construct": "prevention",
+   "level": 2,
+   "steps": [
+    "Recognize that some individuals still have interfering maternally derived antibody at 12 weeks, so a further dose at 14 to 16 weeks is recommended to ensure one dose triggers active immunity after MDA wanes"
+   ],
+   "stem": "A kitten that received its first core vaccine at 8 weeks of age returns at 12 weeks for its second dose. The owner says the kitten nursed well from a vaccinated queen and asks whether today's dose can be the last. Which plan is most appropriate?",
+   "options": [
+    "Third dose at 14 to 16 weeks",
+    "Series complete at 12 weeks",
+    "Next dose at 1 year only",
+    "Delay vaccination until 6 months",
+    "Repeat today's dose and stop"
+   ],
+   "why": "Maternally derived antibody can neutralize vaccine antigen, and the window of susceptibility varies among individuals. The slides recommend three doses at 8, 12 and 14 to 16 weeks because some individuals may still have interfering MDA at 12 weeks of age.",
+   "wrong": [
+    "Stopping at 12 weeks is tempting because the window is usually 8 to 12 weeks, but some individuals still have interfering MDA at 12 weeks, so that dose may not stimulate active immunity.",
+    "Waiting until 1 year skips the dose meant to land after MDA wanes, so a kitten that still has interfering MDA at 12 weeks may stay in the immunity gap; the slides place the final dose at 14 to 16 weeks.",
+    "Waiting until MDA is certainly gone avoids interference, but it leaves the kitten in the window of susceptibility, when MDA is too low to protect it from infection.",
+    "Doubling up today does not help, because interfering MDA present now would neutralize both doses; the series is designed so a later dose lands after MDA wanes."
+   ],
+   "concept": "maternally derived antibody interference and kitten vaccine series",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "source": "Fall2026_Inclass_Mucosal Neonatal Immunity_Student Copy .pdf p45-48 (MDA interference, window of susceptibility 8 to 12 weeks in most puppies and kittens, three doses at 8, 12, 14 to 16 weeks)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "flags": [
+    "Sheep frame is an outside, non-deciding detail; the slide example is tapeworms in general."
+   ],
+   "id": "F-W09-04",
+   "exam": "F",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Recognize that eosinophil recruitment in helminth infection comes from mast cell mediators, released when parasite antigen binds parasite-specific IgE on intestinal mast cells"
+   ],
+   "stem": "A flock of yearling ewes has a heavy intestinal tapeworm burden confirmed by fecal examination, and complete blood counts from several ewes show eosinophilia. Which antibody class is most responsible for recruiting these eosinophils?",
+   "options": [
+    "IgE",
+    "IgG",
+    "IgM",
+    "IgA",
+    "IgD"
+   ],
+   "why": "Helminth antigens drive a predominant Th2 response with IgE production, and parasite-specific IgE binds intestinal mast cells through their Fc receptor for IgE. The slides state that antigen binding triggers degranulation, and mast cell mediators cause inflammation with eosinophil recruitment, which is why eosinophilia is common in helminth infections.",
+   "wrong": [
+    "IgG does coat helminths so eosinophils can bind them, but that acts after eosinophils arrive; recruitment comes from mast cell mediators, and mast cells are armed by IgE, not IgG.",
+    "IgM is the first class made in a primary response, but mast cells carry Fc receptors for IgE, and the large IgM molecule stays mainly in blood and lymph.",
+    "IgA is the dominant antibody on mucosal surfaces, but it acts by immune exclusion (blocking adherence), not by arming mast cells.",
+    "IgD serves as a B-cell receptor on naive B cells, not as an antibody bound to mast cells."
+   ],
+   "concept": "IgE and mast cells in helminth immunity",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Immune responses to Microbes Student copy.pdf p42-43 (helminths: Th2, IgE, mast cells, eosinophilia; IgE and IgG opsonize); B-cells and antibodies Student copy.pdf p13 (BCR membrane IgD or IgM); p44 (IgM, blood and lymph); p46 (IgA); p47 (IgE, FcepsilonR on mast cells); Fall2026_Inclass_Mucosal Neonatal Immunity_Student Copy .pdf p9 (IgA immune exclusion)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "flags": [
+    "Bacterium Z is a constructed agent with a supplied incubation period. Concept parallels the Serology p28 and p53 polls (answers not shown); deciding facts come from p4, p27 and p47 to p48 text."
+   ],
+   "id": "F-W09-05",
+   "exam": "F",
+   "lec": "W9: Serology",
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Calculate that at most 4 days have passed since first possible exposure, short of the 7 to 10 days needed for a primary antibody response, so the negative result does not rule out the agent",
+    "Choose paired acute and convalescent serology 2 to 3 weeks apart, looking for seroconversion or a four-fold or greater rise"
+   ],
+   "stem": "A 5-year-old mare was moved 4 days ago from an island where Bacterium Z has never been reported to a stable where it is endemic. Bacterium Z disease has a 2 to 3 day incubation period. The mare has had fever and lethargy for 1 day, and serum collected today is negative for antibody to Bacterium Z; all test controls performed as expected. Which serologic plan best determines whether Bacterium Z is the cause?",
+   "options": [
+    "Paired titer 2 to 3 weeks later",
+    "Repeat titer in 2 days",
+    "Exclusion of Bacterium Z now",
+    "IgA titer on today's serum",
+    "Single follow-up titer at 6 months"
+   ],
+   "why": "First exposure was at most 4 days ago, and a primary antibody response takes about 7 to 10 days to become detectable, so a negative result now may simply be too early. The slides recommend a convalescent sample 14 to 21 days after the acute sample, tested in parallel, where seroconversion or a four-fold or greater rise supports active infection.",
+   "wrong": [
+    "Retesting soon is tempting, but 2 more days still falls short of the 7 to 10 day lag of a primary response, so another negative would remain uninterpretable.",
+    "A negative single sample cannot rule out exposure, because it may be too early for antibody to be detected.",
+    "IgA is the mucosal antibody class, and the early serum response to a first exposure is IgM followed by IgG, so an IgA titer adds nothing here.",
+    "A distant single sample may be positive, but without a paired acute sample it cannot show seroconversion linked to this illness, and the slides time the convalescent sample at 2 to 3 weeks."
+   ],
+   "concept": "timing of seroconversion and paired serology after first exposure",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Serology in-class Student copy.pdf p4 (primary response lag 7 to 10 days, IgM > IgG); p27 (too early for a primary antibody response); p21 (seroconversion); p47-48 (acute vs convalescent 14 to 21 days, single negative cannot rule out exposure); B-cells and antibodies Student copy.pdf p46 (IgA mucosal)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "flags": [
+    "Calf septicemia clinical details are outside, non-deciding framing. TLR9 (bacterial/viral CpG DNA) is a near neighbor; p40 explicitly traces Gram-negative sepsis to LPS and TLR4, keeping TLR4 the single best answer."
+   ],
+   "id": "F-W09-06",
+   "exam": "F",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Recognize hypotension and widespread edema in a calf with Gram-negative bacteremia as Gram-negative sepsis with systemic vasodilation and increased permeability",
+    "Identify LPS (endotoxin), released from the Gram-negative outer membrane during growth and lysis, as the bacterial trigger",
+    "Recall that LPS is detected by the cell-surface receptor TLR4, which activates NF-kB and release of TNF, IL-1 and IL-6"
+   ],
+   "stem": "A 3-day-old Holstein calf is depressed and febrile, with cold extremities and weak pulses. Blood culture grows Gram-negative rods. Over the next 12 hours, despite antimicrobial therapy, the calf becomes hypotensive and develops widespread edema. Which host receptor first recognizes the bacterial product that initiates this systemic response?",
+   "options": [
+    "TLR4",
+    "TLR2",
+    "TLR3",
+    "TLR7/8",
+    "TLR9"
+   ],
+   "why": "Hypotension and edema in a calf with Gram-negative bacteremia fit Gram-negative sepsis, which the slides trace to LPS released during bacterial growth and lysis. LPS binds TLR4 on macrophages, dendritic cells and endothelial cells, activating NF-kB, TNF, IL-1, IL-6, complement and kinins, which cause systemic vasodilation, increased permeability and shock.",
+   "wrong": [
+    "TLR2 is also a cell-surface TLR, but the slides link it to bacterial lipoproteins of Gram-positive bacteria, not LPS.",
+    "TLR3 is a pattern-recognition receptor, but it sits in endosomes and detects viral double-stranded RNA.",
+    "TLR7/8 are endosomal receptors that detect viral single-stranded RNA, not a bacterial outer-membrane product.",
+    "TLR9 is endosomal and detects unmethylated CpG DNA, but the slides trace Gram-negative sepsis to LPS binding TLR4, not to bacterial DNA."
+   ],
+   "concept": "LPS recognition by TLR4 in Gram-negative sepsis",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "source": "Inflammatory Mediators and Immunomodulators Lesson 56 ... pdf p31-32 (PAMPs incl. LPS; TLR4 LPS, TLR2 Gram-positive lipoproteins, TLR3 dsRNA, TLR7/8 ssRNA, TLR9 CpG DNA endosomal); p40 (Gram-negative sepsis: LPS released during growth and lysis, TLR4, NF-kB, TNF/IL-1/IL-6, vasodilation, permeability, shock)"
+  },
+  {
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "flags": [],
+   "id": "F-W09-07",
+   "exam": "F",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Recognize that the poor response reflects the cat's reduced liver conversion of prednisone to active prednisolone, so giving prednisolone directly is the fix"
+   ],
+   "stem": "A 9-year-old domestic shorthair cat with a chronic inflammatory condition was started on daily oral prednisone tablets at a dose that controls the same condition in dogs. After 3 weeks the inflammation is still poorly controlled. Which drug is the best replacement for continued daily oral therapy?",
+   "options": [
+    "Prednisolone",
+    "Hydrocortisone",
+    "Fludrocortisone",
+    "Cortisone",
+    "Triamcinolone acetonide"
+   ],
+   "why": "Prednisone must be converted in the liver to active prednisolone, and the slides note reduced conversion in cats and horses, which explains the poor response in this cat. Giving prednisolone directly avoids that conversion step, and the slides list oral prednisolone for longer treatment courses.",
+   "wrong": [
+    "Hydrocortisone is a glucocorticoid, but its anti-inflammatory potency on the slide table is 1.0 compared with 4.0 for prednisolone, so it is a weaker choice for poorly controlled inflammation.",
+    "Fludrocortisone has very high mineralocorticoid potency (100) on the potency table, so it is not chosen as an anti-inflammatory agent.",
+    "Cortisone has the lowest anti-inflammatory potency on the slide table (0.8), so it would not improve control.",
+    "Triamcinolone acetonide is poorly soluble and released over weeks, which suits a depot effect, not daily oral dosing."
+   ],
+   "concept": "prednisone conversion to prednisolone in cats",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "source": "Lesson 69_anti-inflammatory drugs KK student copy (1).pdf p26 (prednisone converted to prednisolone, reduced conversion in cats and horse); p27 (potency table, fludrocortisone mineralocorticoid 100); p28 (formulations: succinate minutes, acetonide weeks); p33 (treatment length table)"
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W9: B-Lymphocytes and Antibody Production",
+    "outcomes": [
+     "Recognize the basic structure and relationship between the B-cell receptor and antibody",
+     "Identify the Fab and Fc parts of antibody and their functions",
+     "Distinguish between B cell antibody responses to non-protein and protein antigens",
+     "Explain clonal expansion of B lymphocytes, production of memory B cells and antibody",
+     "Explain how one can assess a humoral immune response to a particular antigen of interest in an animal",
+     "Distinguish among the different classes of antibody and their biological functions",
+     "Distinguish between polyclonal and monoclonal antibody",
+     "Interpret the terminology of antibodies made against other antibodies and their use as reagents in diagnostic tests",
+     "Interpret protein electrophoresis in terms of total protein, albumin/globulin fractions and what fraction contains most of the antibody"
+    ],
+    "questions": [
+     {
+      "q": "Why can B cells responding to a protein antigen make IgG and memory cells, while B cells responding to LPS make only IgM each time?",
+      "followup": "What would you expect to see in the serum after a second exposure to each kind of antigen?"
+     },
+     {
+      "q": "Why does class switching change what an antibody does without changing what it binds?",
+      "followup": "Which part of the molecule changes, and which part stays the same?"
+     },
+     {
+      "q": "A reagent is labeled 'rabbit anti-cat IgM.' Which animal made it, what was injected, and which part of the cat antibody does it bind?",
+      "followup": "How would this reagent let a lab show that a cat had made IgM to a specific pathogen?"
+     },
+     {
+      "q": "Why would a single narrow spike in the gamma region of a serum protein electrophoresis worry you more than a broad rise in that region?",
+      "followup": "How do the terms polyclonal and monoclonal explain the difference in shape?"
+     },
+     {
+      "q": "Why is IgA, rather than IgM, the antibody best suited to protecting mucosal surfaces?",
+      "followup": "What structural feature protects secreted IgA in the intestine?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 51 B- and T-Cell Development",
+    "outcomes": [
+     "Distinguish between primary and secondary lymphoid tissues",
+     "Recognize where B- and T-lymphocytes undergo development and what characterizes mature, but naive B- and T-lymphocytes",
+     "Identify lymphoid tissue anatomy/locations",
+     "Describe lymphatic circulation and lymphoid tissue function",
+     "Describe the adaptive (antigen-specific) cell-mediated response of Delayed-Type Hypersensitivity (DTH)",
+     "Interpret tests based on the DTH response: TB skin testing and the TB Interferon-Gamma Release Assay in cattle"
+    ],
+    "questions": [
+     {
+      "q": "Why do SCID foals stay healthy for the first few weeks of life even though they have no functional B or T cells?",
+      "followup": "What would you expect to happen if one of these foals also had failure of passive transfer?"
+     },
+     {
+      "q": "Where do B cells develop in a chicken, a calf, and a mouse, and why does that matter when you read about the 'primary' lymphoid tissues of a species?",
+      "followup": "Why are Peyer's patches called primary lymphoid tissue in some species and secondary in others?"
+     },
+     {
+      "q": "Why does a positive tuberculin skin test take about 72 hours to reach peak swelling?",
+      "followup": "Which cells and which cytokine are responsible for the swelling?"
+     },
+     {
+      "q": "A cow has a positive caudal fold test. What would you do next, and why is the caudal fold result not enough on its own?",
+      "followup": "How does the Comparative Cervical test separate exposure to M. bovis from exposure to M. avium complex organisms?"
+     },
+     {
+      "q": "Why might a cow exposed to M. bovis earlier today test negative on a skin test?",
+      "followup": "What advantages does the interferon-gamma release assay offer over the skin test?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Mucosal and Neonatal Immunity",
+    "outcomes": [
+     "Recognize the main mucosal surfaces",
+     "Recognize the innate and adaptive mucosal immune mechanisms",
+     "Recognize the primary role of IgA in adaptive immune mucosal protection",
+     "Explain the differences between colostrum and milk",
+     "Describe neonatal passive immunity for systemic and gut protection",
+     "Describe failure of passive transfer and gut closure, diagnostics and basic approaches to treatment",
+     "Explain maternal antibody interference of vaccination in young animals"
+    ],
+    "questions": [
+     {
+      "q": "Why are newborn foals and calves totally dependent on colostrum for maternal antibody, while puppies receive a little before birth?",
+      "followup": "How does the number of placental cell layers explain this?"
+     },
+     {
+      "q": "Why does the timing of the first colostrum feeding matter so much in a newborn foal or calf?",
+      "followup": "What happens to the enterocytes and FcRn by 24 hours after birth?"
+     },
+     {
+      "q": "A 6-hour-old foal has a serum IgG below 400 mg/dL. What would you do next, and why?",
+      "followup": "How would your sample choice and your interpretation change if the foal's IgG were above 800 mg/dL?"
+     },
+     {
+      "q": "Why does maternal IgA in milk protect the neonatal gut even after gut closure?",
+      "followup": "What is immune exclusion?"
+     },
+     {
+      "q": "Why are puppies and kittens given a series of core vaccine doses rather than a single dose at 8 weeks?",
+      "followup": "What is the window of susceptibility, and why is its timing hard to predict for an individual?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+    "outcomes": [
+     "Identify the key components for generating an adaptive immune response to intracellular and extracellular microbes",
+     "Differentiate the innate and adaptive immune responses generated to extracellular and intracellular microbes",
+     "Predict the expected immune response to different types of pathogens (intracellular vs extracellular)",
+     "Discover key mechanisms of microbial evasion of the adaptive immune responses"
+    ],
+    "questions": [
+     {
+      "q": "Why does an extracellular bacterial infection usually generate mainly antibody, while a viral infection generates mainly CTLs?",
+      "followup": "What role do MHC-I and MHC-II play in steering the response?"
+     },
+     {
+      "q": "How can antigens from a virus growing inside host cells end up helping B cells make antibody?",
+      "followup": "What role does killing of the infected cell play?"
+     },
+     {
+      "q": "Why can a dog with a high antibody titer to an intracellular protozoan still have progressive disease?",
+      "followup": "What kind of T-helper response would you expect in a dog that clears the infection?"
+     },
+     {
+      "q": "Why is eosinophilia commonly seen with helminth infection?",
+      "followup": "What is the sequence from parasite antigen to mast cell degranulation and eosinophil recruitment?"
+     },
+     {
+      "q": "Why is antibody given soon after a rabies exposure useful before the virus reaches nerve cells?",
+      "followup": "Why is antibody much less useful against highly cell-associated viruses?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Serology",
+    "outcomes": [
+     "Distinguish between a primary and a memory humoral (antibody) immune response",
+     "Describe serology and the concept of serovars",
+     "Distinguish among exposure, infection, incubation period, seroconversion and disease and how timelines impact diagnostic options",
+     "Interpret antibody titers and timelines that reflect seroconversion, association with different incubation periods, primary and memory antibody responses and cross-reacting antibodies",
+     "Interpret acute vs convalescent antibody titers and its impact on ruling in and ruling out a suspected disease"
+    ],
+    "questions": [
+     {
+      "q": "Why can a single negative antibody test early in an illness fail to rule out a pathogen?",
+      "followup": "How would you use the incubation period and the 7 to 10 day primary lag to decide?"
+     },
+     {
+      "q": "Why do acute and convalescent samples need to be tested in parallel?",
+      "followup": "What change between the two samples would you call diagnostic, and what would a level titer suggest?"
+     },
+     {
+      "q": "Why do veterinarians not use serum antibody to diagnose clinical rabies in animals?",
+      "followup": "What do they use serology for instead with rabies?"
+     },
+     {
+      "q": "Why is a positive antibody test for bovine leukemia virus not the same as a diagnosis of disease?",
+      "followup": "What does the result tell you about the herd?"
+     },
+     {
+      "q": "In a flock with abortions, why might paired serology still be useful when PCR or culture is available?",
+      "followup": "What would two negative serology tests 2 to 4 weeks apart tell you about newly purchased animals?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+    "outcomes": [
+     "Classify inflammatory mediators by source and timing",
+     "Explain the major actions of histamine, kinins, complement, eicosanoids, cytokines, chemokines, nitric oxide, and reactive oxygen species",
+     "Connect mediator actions to the cardinal vascular and cellular events of acute inflammation",
+     "Explain how mediator systems are regulated and why dysregulation causes tissue injury",
+     "Identify major pharmacologic points of intervention"
+    ],
+    "questions": [
+     {
+      "q": "Why does histamine act within seconds while prostaglandins and cytokines take minutes to hours?",
+      "followup": "What does this timing mean for a drug that only blocks H1 receptors?"
+     },
+     {
+      "q": "Why does anaphylaxis look different in a dog, a cat, and a cow?",
+      "followup": "Which shock organ would you expect in each of these species?"
+     },
+     {
+      "q": "Why can complement both protect the host and injure it?",
+      "followup": "Which complement products cause opsonization, chemotaxis, and lysis?"
+     },
+     {
+      "q": "Why is resolution of inflammation described as an active process rather than simply the fading of signals?",
+      "followup": "What do lipoxins do to neutrophils and to macrophage clearance of apoptotic cells?"
+     },
+     {
+      "q": "In Gram-negative sepsis, why does local inflammation become a whole-body problem?",
+      "followup": "Which receptor recognizes LPS, and which cytokines follow?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+    "outcomes": [
+     "Describe the major cellular and plasma-derived inflammatory mediators",
+     "Compare the pharmacokinetics and pharmacodynamics of different categories of NSAIDs and corticosteroids",
+     "Discuss the clinical indications, adverse effects and drug-drug interactions of anti-inflammatory drugs",
+     "Design a treatment protocol for common inflammatory diseases"
+    ],
+    "questions": [
+     {
+      "q": "Why does inhibiting COX-1 cause stomach and kidney adverse effects while inhibiting COX-2 mainly reduces inflammation?",
+      "followup": "Which NSAIDs on the slides are selective COX-2 inhibitors?"
+     },
+     {
+      "q": "A dehydrated horse is in pain. Why would you hesitate to give an NSAID right away?",
+      "followup": "Which other patient conditions are listed as NSAID contraindications?"
+     },
+     {
+      "q": "Why is prednisolone, rather than prednisone, preferred in cats and horses?",
+      "followup": "Where does the conversion of prednisone happen?"
+     },
+     {
+      "q": "Why must a glucocorticoid be tapered after a long course rather than stopped abruptly?",
+      "followup": "What happens to ACTH secretion during glucocorticoid therapy?"
+     },
+     {
+      "q": "Why would you choose a sodium succinate glucocorticoid for shock but an acetonide for a long local effect?",
+      "followup": "How does solubility relate to duration of release?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "The Heifer Calf, the Herd, and the New Cow",
+   "intro": "You are the herd veterinarian for a 120-cow dairy. Work through each stage as a group, make one decision per stage, and justify it using what you learned this week.",
+   "stages": [
+    {
+     "prompt": "A heifer calf is born unobserved during the night. At about 8 hours of age she is weak and has not been seen nursing. The dam has colostrum. What sample would you collect, what would you measure, and what would you do if the result shows failure of passive transfer?",
+     "followup": "Why would oral colostrum no longer be absorbed if the calf were 36 hours old instead of 8 hours?"
+    },
+    {
+     "prompt": "At 3 days of age the calf is depressed, febrile, and has cold extremities. Blood culture grows Gram-negative rods. Which bacterial component and which host receptor would you expect to drive her systemic signs, and which mediators follow?",
+     "followup": "Why might her blood pressure fall even as antimicrobials begin killing the bacteria?"
+    },
+    {
+     "prompt": "The calf is dehydrated and painful. A colleague suggests giving an NSAID immediately. What would you decide, and why?",
+     "followup": "Which COX isoform protects renal perfusion, and why does that matter in a dehydrated patient?"
+    },
+    {
+     "prompt": "Over the next two weeks several adult cows develop fever and a drop in milk yield. You suspect one of two viral agents with similar signs. Design a serologic plan that could rule each agent in or out.",
+     "followup": "What titer change would you call diagnostic, and how would you interpret a titer that stays level?"
+    },
+    {
+     "prompt": "The owner wants to buy a cow from another state and add her to the herd. Her caudal fold tuberculin test is positive at 72 hours. What would you advise as the next step before she joins the herd?",
+     "followup": "Does the positive test mean she has tuberculosis? Explain what it does and does not tell you."
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Fab binds antigen and is identical to the BCR of the B cell that made it; Fc determines class and biological activity (B-cells and antibodies, p36-41)",
+  "Class switching changes the Fc region, not antigen specificity; IgM appears first, class-switched IgG predominates later (B-cells and antibodies, p22-23)",
+  "Non-protein antigens (e.g., LPS) give a T-independent response: no Th help, no class switching, no memory, only IgM (B-cells and antibodies, p14-15)",
+  "Primary response takes about 7 to 10 days to become detectable; memory response about 1 to 3 days (B-cells and antibodies, p24); serology slides use 1 to 2 days for exams (Serology, p4)",
+  "Affinity maturation requires cytokine help from T-helper cells (B-cells and antibodies, p25)",
+  "IgG: main memory antibody, crosses placenta in dog and primates, highest concentration in colostrum in most mammals (B-cells and antibodies, p43)",
+  "IgM: pentameric, good agglutinator and neutralizer, short half-life so high levels suggest recent exposure, no Fc receptor on phagocytes (B-cells and antibodies, p44)",
+  "IgA: dimeric secretory form resists intestinal proteases, prevents adherence to epithelium (immune exclusion) (B-cells and antibodies, p46; Mucosal Neonatal, p9)",
+  "IgE binds mast cells via FcepsilonR; allergen re-exposure causes degranulation (type I hypersensitivity) (B-cells and antibodies, p47)",
+  "Most antibody is in the gamma globulin fraction on serum protein electrophoresis; a narrow gamma spike is a monoclonal gammopathy suggesting plasma cell tumor (B-cells and antibodies, p32-34)",
+  "'Goat anti-dog IgG' means goat antibody whose Fab binds the Fc of dog IgG; used as reagents in ELISA and to detect IgG on RBCs in immune-mediated hemolytic anemia (B-cells and antibodies, p52-56)",
+  "B-cell development: bone marrow (primates, rodents), Peyer's patches (ruminants), bursa (birds only) (Lesson 51, p13)",
+  "Thymus is in the cranial mediastinum, largest in the first months after birth, involutes at puberty (Lesson 51, p11)",
+  "Lymph node cortex holds B-cell aggregates and the paracortex T-cell zones; nodes enlarge with antigenic stimulation (Lesson 51, p19-20)",
+  "In the dog the spleen and stomach share vasculature, important in gastric dilatation and torsion (Lesson 51, p16)",
+  "SCID in Arabian foals: autosomal recessive, no functional B or T cells, normal at birth, ill at 2 to 8 weeks (Lesson 51, p7-8)",
+  "DTH is a Th1, IFN-gamma, macrophage-activation response; weak DTH to M. bovis leads to granulomas (Lesson 51, p28-35)",
+  "Positive caudal fold test means exposure to Mycobacterium (suspect), not infection or disease; peak swelling at about 72 h; follow with Comparative Cervical test (Lesson 51, p43-46)",
+  "All Mycobacteria are acid-fast positive, so AF staining is not specific for M. bovis (Lesson 51, p36)",
+  "Humans mainly acquire M. bovis by drinking unpasteurized milk from infected cattle (Lesson 51, p30)",
+  "Horses and ruminants receive no maternal antibody before birth; all maternal antibody comes via colostrum (Mucosal Neonatal, p17-18)",
+  "Gut absorption of IgG via FcRn declines after 8 to 12 h; gut closure by 24 h (Mucosal Neonatal, p22-23)",
+  "Foal passive transfer: 800 mg/dL or greater adequate; below 400 mg/dL is FPT (Mucosal Neonatal, p34)",
+  "FPT before gut closure: give colostrum or same-species plasma orally, from the dam is best (Mucosal Neonatal, p24)",
+  "Core vaccine series at 8, 12, and 14 to 16 weeks because MDA may still interfere at 12 weeks (Mucosal Neonatal, p46-47)",
+  "Extracellular pathogens: humoral immunity dominates; intracellular pathogens: CTLs and CMI dominate; MHC-II to CD4, MHC-I to CD8 (Immune responses to Microbes, p18-22)",
+  "Helminths drive Th2, IgE, mast cells, and eosinophilia (Immune responses to Microbes, p42-43)",
+  "Chlamydia secretes CPAF that degrades transcription factors for MHC-I and MHC-II expression (Immune responses to Microbes, p54)",
+  "A four-fold or greater rise between acute and convalescent sera (14 to 21 days apart, tested in parallel) is compatible with active infection (Serology, p47)",
+  "Many animals with clinical rabies never seroconvert; rabies is confirmed by testing the brain (Serology, p24)",
+  "Rabies-vaccinated animals seroconvert in about 10 to 14 days but are considered protected at day 28 (Serology, p22)",
+  "BLV antibody indicates infection, not disease; herd BLV status is determined by antibody (Serology, p23)",
+  "Chlamydia abortus: Gram-negative, intracellular, zoonotic, causes placentitis and abortion storms; treated with tetracyclines (Sheep abortion CBL, p29, p36, p43)",
+  "Pregnant women should avoid lambing ewes, newborn lambs, and birthing materials because of zoonotic risk (Sheep abortion CBL, p57)",
+  "Anaphylaxis shock organ varies by species: dog liver/GI, cat respiratory, horse respiratory plus CV, cattle and pig pulmonary (Lesson 56, p12)",
+  "LPS is recognized by TLR4; TLR2 Gram-positive lipoproteins; TLR5 flagellin; TLR3 dsRNA (Lesson 56, p32)",
+  "IL-6 is the major driver of hepatic acute-phase proteins (CRP, SAA, haptoglobin, fibrinogen); albumin decreases (Lesson 56, p25, p33)",
+  "C3b opsonizes, C5a is a potent neutrophil chemoattractant, C5b to C9 forms the MAC (Lesson 56, p16-18)",
+  "COX-1 is constitutive (gastric mucosa, kidney, platelets); COX-2 is inducible in inflammation (Lesson 69, p7, p13)",
+  "Prednisone must be converted to prednisolone in the liver; conversion is reduced in cats and horses (Lesson 69, p26)"
+ ],
+ "offlimits": [
+  "Mucosal Neonatal p21: 'Key: Complete the Table' (colostrum and milk antibody class for horse, cow, dog; prenatal transfer) is blank in the student copy; p18 prenatal transfer cells for horses and ruminants also blank. Only the text statements on p17 and p19 were used.",
+  "Mucosal Neonatal p41-42: 1-day-old foal with IgG 200 mg/dL treatment poll; answer not shown and the IV plasma route is never stated on the slides. IV plasma was not tested or used as a distractor.",
+  "Mucosal Neonatal polls with answers not shown: calf mucus layer (p3-4), foal secretory IgA source (p5-6), puppy enteric pathogen (p31-32), DA2PPV client question (p49-50), selective IgA deficiency foal (p56-57), donkey FPT case feedback (p52-53).",
+  "Serology p47: 'A four-fold rise (four dilutions)' conflates four-fold with four doubling dilutions; items use a rise that satisfies either reading.",
+  "Serology p15-16: rabies slide says variants are 'the same serotype (genotype)' while also stating variant is based on genotype; conflicting wording, avoided.",
+  "Serology polls with blank feedback: Disease A IgM/IgG dog (p9-10), imported dog Disease A (p28-29), shared epitopes Virus A/B (p32-33), Leptospira scenarios 2 and 3 (p43-46), kid goat acute/convalescent series (p51-56). Not tested as written.",
+  "Memory response timing differs: 1 to 3 days (B-cells and antibodies p24) vs 1 to 2 days (Serology p4). Avoided testing the exact number.",
+  "IgG placental transfer: 'dog and primates' (B-cells and antibodies p43) vs dogs and cats 'slight' (Mucosal Neonatal p18). Avoided.",
+  "B-cells and antibodies p22: Th2 cytokines listed as producing 'neutralizing antibodies (IgA, IgE and some IgG)'; IgE as neutralizing is unclear. Avoided. Matching exercise feedback (p49-50) blank.",
+  "Lesson 51: caudal fold negative cow poll feedback has blanks (p47-49) and CCT interpretation poll answer not shown (p50); TB vaccine discussion (p39) unanswered. 'Allergic contact dermatitis ... (CTLs)' under DTH (p25) is ambiguous. Avoided.",
+  "Immune responses to Microbes p14-15: extracellular/intracellular table text is scrambled (e.g., 'Obligate intracellular pathogens Ex: Candida, Malassezia'). Eosinophilia poll (p46-47) feedback blank. Avoided.",
+  "Lesson 69 p15-16: aspirin listed under 'Preferential COX-1 inhibitors' yet labeled non-selective; acetaminophen as 'COX-3 inhibitor'. Conflicting classification, avoided.",
+  "Lesson 69 p33 treatment-length table (side effects 'occasional low Probable') and p35 tapering Methods A, B, C have no explanatory context. Avoided dose and schedule specifics.",
+  "Lesson 69 Buddy (p21) and Zorro (p31) are slide cases; not copied. Grapiprant safety vs NSAID contraindications in renal disease not addressed on slides; avoided.",
+  "Sheep abortion CBL polls with answers not shown: month of year (p4), accredited flocks not vaccinated (p58), pregnant wife advice (p54), clothes decontamination (p56), phenomenon after antibiotic treatment (p44), serology interpretation polls (p38-40). CBL case itself not copied.",
+  "Lesson 56: anaphylaxis species table and mediator infographics are image-only; used only clearly legible statements (TLRs, IL-6, acute-phase proteins, HMGB1, Gram-negative sepsis)."
+ ]
+}

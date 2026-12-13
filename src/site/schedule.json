@@ -1,0 +1,26 @@
+{
+ "_note": "Open dates in America/Grenada time (YYYY-MM-DD). Weekly sets and Socratic open the Friday of their week (term starts Mon Jan 11, 2027). The Weeks 12-13 block opens the Friday of Week 13. Module exams open the week before that module's exam; the Final Mock Exam about three weeks before finals. null = not scheduled yet (stays hidden).",
+ "weeks": {
+  "1": "2027-01-15",
+  "2": "2027-01-22",
+  "3": "2027-01-29",
+  "4": "2027-02-05",
+  "5": "2027-02-12",
+  "6": "2027-02-19",
+  "7": "2027-02-26",
+  "8": "2027-03-05",
+  "9": "2027-03-12",
+  "10": "2027-03-19",
+  "11": "2027-03-26",
+  "14": "2027-04-16",
+  "15": "2027-04-23",
+  "16": "2027-04-30",
+  "12": "2027-04-09"
+ },
+ "modules": {
+  "1": null,
+  "2": null,
+  "3": null
+ },
+ "final": null
+}

@@ -1,0 +1,601 @@
+[
+ {
+  "id": "F-X-01",
+  "exam": "F",
+  "lec": "Integration: W1 + W10",
+  "weeks": [
+   1,
+   10
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Fever and vomiting in a dog after swimming in floodwater near rat nests in a warm, rainy tropical area points to leptospirosis: a spirochete prevalent in warm tropical areas with high rainfall and flooding, with rodents as the key reservoir and urine exposure.",
+   "Agglutination tests are the serologic format listed for leptospirosis; the other formats are tied to other agents or uses (AGID for equine infectious anemia, Ascoli for anthrax antigen, radial immunodiffusion for neonatal IgG, Western blot for glanders and FIV)."
+  ],
+  "stem": "A 3-year-old unvaccinated dog on a tropical island is examined in the rainy season for fever, vomiting, and lethargy. Eight days earlier it swam in floodwater beside a feed shed where rats nest. The owner has found no ticks, and fecal flotation is negative. The clinician submits serum to detect antibodies against the most likely agent. Which test format is used for this agent?",
+  "options": [
+   "Agglutination test",
+   "Agar gel immunodiffusion",
+   "Ascoli ring precipitation",
+   "Radial immunodiffusion",
+   "Western blot"
+  ],
+  "why": "Floodwater, a rodent source, and a warm, rainy tropical setting point to Leptospira, a spirochete spread when urine contacts mucosa or abraded skin. The immunodiagnostics slides list agglutination tests, which produce visible clumping, as critical for diagnosing leptospirosis (along with brucellosis and salmonellosis).",
+  "wrong": [
+   "Tempting because AGID is an official gold standard antibody test, but on the slides it is the Coggins test for equine infectious anemia, not leptospirosis.",
+   "Tempting because it is a precipitation test, but the Ascoli test detects heat-stable Bacillus anthracis antigen in skin or muscle, not antibodies to Leptospira.",
+   "Tempting because it is an immunodiffusion test that measures antibody, but the slides use it as the gold standard for IgG in calves and foals with suspected failure of passive transfer.",
+   "Tempting because it is a confirmatory antibody format, but the slides use Western blot to confirm glanders in horses and detect FIV proteins."
+  ],
+  "concept": "agglutination serology for leptospirosis",
+  "disc": "Immunology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class, pages 34 to 35, 41; One Health_Instructor version, page 5; Immunodiagnostics II STUDENT copy, pages 13 to 14, 26, 28, 30, 34",
+  "flags": [
+   "Fever, vomiting and lethargy are outside, non-deciding clinical details",
+   "Slides say only 'agglutination' for leptospirosis; MAT not named, so option kept generic",
+   "Immunodiagnostics I p10 notes dog Leptospira antibody can reflect cleared exposure; item asks only test format"
+  ]
+ },
+ {
+  "id": "F-X-02",
+  "exam": "F",
+  "lec": "Integration: W1 + W9",
+  "weeks": [
+   1,
+   9
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "A raccoon bite followed weeks later by progressive neurologic signs in an unvaccinated horse points to rabies; raccoons carry a raccoon rabies virus variant, while their other agents (Giardia, Leptospira, Baylisascaris) are not spread by bite.",
+   "Many animals with clinical rabies never seroconvert, so negative or repeated serology cannot rule it out; rabies is confirmed by testing the brain."
+  ],
+  "stem": "A 6-year-old unvaccinated mare was bitten on the muzzle by a raccoon that wandered into the barn 5 weeks ago. She now has progressive hind limb ataxia, drooling, and increasing agitation. A serum antibody test for the most likely agent is negative. Two days later she becomes recumbent and is euthanized. Which test should be used to confirm the diagnosis?",
+  "options": [
+   "Brain tissue testing",
+   "Paired serum titers",
+   "Virus neutralization titer",
+   "Cerebrospinal fluid antibody",
+   "Fecal flotation"
+  ],
+  "why": "A raccoon bite plus progressive neurologic signs in an unvaccinated horse points to rabies, since raccoons carry a raccoon rabies virus variant. The serology slides state that many animals with clinical rabies never seroconvert, that serum antibody is not used to diagnose clinical rabies in animals, and that the brain must be tested to confirm it.",
+  "wrong": [
+   "Tempting because a four-fold rise in paired sera usually indicates active infection, but animals with clinical rabies often never seroconvert, so a second sample adds nothing.",
+   "Tempting because neutralizing antibody is the rabies serotype measure and virus neutralization is a gold standard serologic test, but it still measures antibody, which is not used to diagnose clinical rabies.",
+   "Tempting because CSF is a listed sample for antibody detection in neurologic cases, but any antibody test is unreliable here because rabid animals often do not seroconvert.",
+   "Tempting because raccoons also shed Baylisascaris eggs that cause larva migrans, but infection comes from ingesting embryonated eggs, not a bite, and the raccoon is the host that passes eggs."
+  ],
+  "concept": "confirming rabies by brain testing despite seronegativity",
+  "disc": "Virology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": true,
+  "described": false,
+  "source": "Week 1 Zoonoses Prevention Humans Lesson 4 In Class, pages 13, 19 to 20; Serology in-class Student copy, pages 15, 22, 24, 27, 47; Immunodiagnostics I page 29; Immunodiagnostics II page 39; Lesson 44 Immune System Overview, page 34 (bite by rabid animal)",
+  "flags": [
+   "Ataxia, drooling and agitation are outside clinical details (rabies signs in horses not listed on slides)",
+   "Species changed from cattle to horse to keep the case distinct from M2-W10-04 (steer brain DFA interpretation); F-W07-05 also uses a raccoon bite but in a person (passive immunity)"
+  ]
+ },
+ {
+  "id": "F-X-03",
+  "exam": "F",
+  "lec": "Integration: W3 + W6",
+  "weeks": [
+   3,
+   6
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Poor growth, deaths and liver necrosis in a flock eating moldy maize point to aflatoxicosis: aflatoxins from Aspergillus contaminating feed cause poor growth and liver necrosis (W3), and maize and poultry are listed for aflatoxins (W6).",
+   "Normal lungs and air sacs and no respiratory signs exclude brooder pneumonia; mycotoxins are toxic metabolites, not infections, so the diagnosis is confirmed by detecting the mycotoxin in the feed (W6)."
+  ],
+  "stem": "A broiler farm reports that 4-week-old chicks in two houses are eating poorly and growing slowly, and several have died. No birds are coughing or breathing with effort. At necropsy the livers are pale with areas of necrosis, while the lungs and air sacs are normal. The ground maize ration has been stored in a damp shed and looks moldy. Which sample should be submitted to confirm the diagnosis?",
+  "options": [
+   "Feed mycotoxin assay",
+   "Liver tissue culture",
+   "Air sac culture",
+   "Litter culture",
+   "Serum antibody titer"
+  ],
+  "why": "Poor growth with liver necrosis in birds eating moldy maize points to aflatoxicosis: the cell injury slides state that Aspergillus aflatoxins contaminating feed cause poor growth and liver necrosis, and the mycology slides list maize and poultry for aflatoxins. Mycotoxins are toxic fungal metabolites rather than infections, and the slides give detection of mycotoxins in feed samples (HPLC or ELISA) as the laboratory diagnosis.",
+  "wrong": [
+   "Tempting because Aspergillus makes the toxin and the liver is the damaged organ, but mycotoxicosis occurs without fungal invasion, so liver culture does not confirm it.",
+   "Tempting because Aspergillus causes brooder pneumonia in chicks, but that infection produces caseous nodules in the lungs and air sacs, which are normal here.",
+   "Tempting because brooder pneumonia spores come from contaminated litter, but that is a respiratory infection by inhalation, while this disease comes from eating contaminated feed.",
+   "Tempting as a routine flock test, but mycotoxins are toxic fungal metabolites, not infections, and the slides confirm mycotoxicosis by testing the feed."
+  ],
+  "concept": "confirming aflatoxicosis by feed mycotoxin testing",
+  "disc": "Mycology",
+  "species": "Bird",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "In-class Cell injury, Adaptation, Healing and Repair p58 to p59; Mycology Lesson 38 p16, p17, p46, p47, p49",
+  "flags": [
+   "Broiler setting, pale livers and damp storage are outside, non-deciding framing; the W3 slide case (pigs) is not copied",
+   "Mycology p47 table is partly garbled; only the aflatoxin, maize and poultry row is used, and W3 p59 independently states poor growth and liver necrosis",
+   "Replaces original W1 + W6 doxycycline/Lyme item (near duplicate of M2-X-01 tetracycline answer; Lyme step duplicated M1-W01-06)"
+  ]
+ },
+ {
+  "id": "F-X-04",
+  "exam": "F",
+  "lec": "Integration: W2 + W11",
+  "weeks": [
+   2,
+   11
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Small irregular kidneys, high creatinine, and dilute urine with a worsening nonregenerative, normocytic normochromic anemia indicate chronic kidney disease with anemia of renal failure.",
+   "The kidney's endocrine role includes erythropoietin production, so tubular damage lowers Epo and red cell production."
+  ],
+  "stem": "A 15-year-old cat is rechecked for weight loss. The kidneys are small and irregular, creatinine is 4.6 mg/dL (0.8 to 2.0), and urine specific gravity is 1.011. Hematocrit has fallen from 31% to 21% (30 to 45) over 6 months; red cells are normocytic and normochromic, reticulocytes are not increased, there is no icterus, and the leukogram and serum T4 are within reference intervals. Which mechanism best explains the anemia?",
+  "options": [
+   "Reduced erythropoietin production",
+   "Cytokine-driven iron sequestration",
+   "Chronic external iron loss",
+   "Macrophage removal of red cells",
+   "Reduced thyroid metabolic stimulation"
+  ],
+  "why": "Small irregular kidneys, azotemia, and dilute urine point to chronic kidney disease, and the anemia is normocytic, normochromic, and nonregenerative. The kidney's endocrine functions include erythropoietin production, and the anemia slides state that chronic kidney disease causes nonregenerative anemia through decreased Epo from tubular damage.",
+  "wrong": [
+   "Tempting because anemia of inflammation is the most common nonregenerative anemia, but nothing suggests inflammatory disease here, and the leukogram is normal while the kidney findings explain the anemia.",
+   "Tempting because chronic blood loss can become nonregenerative, but iron deficiency gives microcytic, hypochromic cells, and these cells are normocytic and normochromic.",
+   "Tempting because macrophages remove damaged red cells in extravascular hemolysis, but that anemia is regenerative and causes icterus, and this cat has neither.",
+   "Tempting because endocrine disease can cause mild nonregenerative anemia, but serum T4 is normal, and the anemia is tied to kidney failure."
+  ],
+  "concept": "anemia of chronic kidney disease from decreased erythropoietin",
+  "disc": "Clinical pathology",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "Hormones and GI Renal In-Class, page 19; Lesson 78 Classifying Anemias, pages 16, 20, 39 to 42, 45, 49",
+  "flags": [
+   "Creatinine, urine specific gravity and hematocrit values with reference intervals are supplied, not from slides"
+  ]
+ },
+ {
+  "id": "F-X-05",
+  "exam": "F",
+  "lec": "Integration: W2 + W5",
+  "weeks": [
+   2,
+   5
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "The liver makes albumin, so severe chronic liver failure with low total protein, normal globulin, ascites and edema means hypoalbuminemia.",
+   "Albumin is the main binding protein for acidic drugs (weak bases bind alpha-1 acid glycoprotein), so a highly albumin-bound weak acid is the drug whose binding, and dose, will change."
+  ],
+  "stem": "A 10-year-old dog has weight loss, ascites, and ventral edema. Testing confirms severe chronic liver failure, and serum total protein is low with a normal globulin fraction. The dog needs two new medications, and the clinician wants to predict which drug will most likely need a dose adjustment because its plasma protein binding will be altered. Which drug property predicts this?",
+  "options": [
+   "Weak acid, highly albumin bound",
+   "Weak base, glycoprotein bound",
+   "Hydrophilic drug, unbound in plasma",
+   "Hormone on a specific carrier protein",
+   "Weak base, poorly protein bound"
+  ],
+  "why": "Plasma proteins including albumin are made in the liver, and hypoalbuminemia causes edema, so this dog's low total protein with normal globulin reflects low albumin. The pharmacokinetics slides state that albumin binds acidic drugs and that patients with hypoalbuminemia from liver disease have different plasma protein binding requiring dose adjustment.",
+  "wrong": [
+   "Tempting because weak bases are also protein bound, but they bind alpha-1 acid glycoprotein, not albumin, so the low albumin affects them less.",
+   "Tempting because water-soluble drugs distribute differently in edema, but a drug with no plasma binding is not affected by a change in binding proteins.",
+   "Tempting because hormones are carried by proteins, but the slides state hormones bind specific high-affinity transport proteins, not albumin.",
+   "Tempting because it is a weak base, but a poorly bound drug has little binding to lose and its carrier is not albumin."
+  ],
+  "concept": "hypoalbuminemia and albumin-bound acidic drug dosing",
+  "disc": "Pharmacology",
+  "species": "Dog",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Blood and Cardiovascular Respiratory In-Class, pages 6 to 7; Week 5 Pharmacokinetics Drug Distribution & Biotransformation In-Class, pages 13, 15",
+  "flags": [
+   "Direction of the dose change is not stated on the slides, so the item asks only which drug needs adjustment"
+  ]
+ },
+ {
+  "id": "F-X-06",
+  "exam": "F",
+  "lec": "Integration: W3 + W8",
+  "weeks": [
+   3,
+   8
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "diagnosis",
+  "level": 3,
+  "steps": [
+   "Dry, crumbly, cheese-like centers that break easily are caseous necrosis; surrounding epithelioid macrophages, giant cells, and lymphocytes make the lesion a granuloma.",
+   "Caseating granulomas are typical of tuberculosis in cattle, while Johne's disease and foreign body granulomas are usually noncaseating; abscesses and fibrinous pneumonia have neutrophil or fibrin-rich exudates."
+  ],
+  "stem": "A 7-year-old dairy cow has lost weight over 4 months and has a soft, intermittent cough; her manure is normal. An enlarged retropharyngeal lymph node is excised. On cut section it holds firm foci with dry, greasy, crumbly centers resembling milk curd. Histology shows granular, structureless necrotic debris rimmed by epithelioid macrophages, multinucleated giant cells, and lymphocytes, with few neutrophils. Which disease is most likely?",
+  "options": [
+   "Bovine tuberculosis",
+   "Johne's disease",
+   "Foreign body granuloma",
+   "Lymph node abscess",
+   "Fibrinous bronchopneumonia"
+  ],
+  "why": "A dry, greasy, crumbly, curd-like center of granular debris is caseous necrosis, and the rim of epithelioid macrophages, giant cells, and lymphocytes makes it a granuloma. Caseous necrosis is shown as tuberculosis in a cow, and the chronic inflammation slides state that Mycobacterium tuberculosis granulomas have caseous centers.",
+  "wrong": [
+   "Tempting because Johne's disease is a mycobacterial granulomatous disease of cattle, but the slides state its granulomas usually lack necrotic centers (noncaseating), unlike these caseous foci.",
+   "Tempting because foreign material also forms granulomas with giant cells, but foreign body granulomas are usually noncaseating.",
+   "Tempting because abscess pus can be caseous (as in ovine caseous lymphadenitis), but abscesses are collections of neutrophil-rich pus, and this lesion has few neutrophils and a granulomatous rim.",
+   "Tempting in a coughing cow, but fibrinous pneumonia is an acute fibrin-rich exudate in the lung, not caseating granulomas in a lymph node."
+  ],
+  "concept": "caseating granuloma recognition as bovine tuberculosis",
+  "disc": "General pathology",
+  "species": "Cattle",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "In-class Cell injury, Adaptation, Healing and Repair, pages 28 to 30; L49a Chronic Inflammation, pages 25 to 26; L47 Acute Inflammation, pages 83, 87",
+  "flags": [
+   "Weight loss, cough, normal manure and node site are non-deciding outside details",
+   "W3 says caseous debris stains purple, W8 says eosinophilic; stain color omitted from stem",
+   "Setting changed from slaughter inspection to a live node biopsy to keep the case distinct from F-W03-07 (slaughter lung nodules, prevention construct) and the L49a p36 poll"
+  ]
+ },
+ {
+  "id": "F-X-07",
+  "exam": "F",
+  "lec": "Integration: W3 + W11",
+  "weeks": [
+   3,
+   11
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "diagnosis/identification",
+  "level": 3,
+  "steps": [
+   "Regenerative anemia with icterus, spherocytes, and no red plasma or urine indicates extravascular hemolysis, in which splenic macrophages engulf red cells.",
+   "Dark brown granules formed from the indigestible residue of hemoglobin after red cell phagocytosis are hemosiderin; lipofuscin is a yellow-brown age pigment and the dog is young."
+  ],
+  "stem": "A 4-year-old dog has had pale mucous membranes and yellow sclerae for 3 weeks. Hematocrit is 18% (37 to 55) with marked reticulocytosis, and the smear shows many small, round red cells lacking central pallor. Plasma and urine are not red. A splenic aspirate shows macrophages whose cytoplasm is packed with dark brown granules. Which substance are these granules most likely to be?",
+  "options": [
+   "Hemosiderin",
+   "Lipofuscin",
+   "Melanin",
+   "Heinz bodies",
+   "Histamine granules"
+  ],
+  "why": "Icterus, spherocytes, and reticulocytosis without hemoglobinemia or hemoglobinuria indicate extravascular hemolysis, where splenic macrophages engulf red cells. The cytology slides define hemosiderin as an iron-storage residue of hemoglobin linked to phagocytosis of red cells and visible as dark brown granules.",
+  "wrong": [
+   "Tempting because it is also a brown cytoplasmic pigment, but lipofuscin is a brown-yellow age pigment that accumulates over time, which does not fit a young dog with active red cell destruction.",
+   "Tempting because melanin is a brown pigment, but it is made by melanocytes in skin, hair, and retina, not formed from engulfed red cells.",
+   "Tempting because they are hemoglobin-derived, but Heinz bodies are oxidized hemoglobin inside red cells, and spherocytes point to antibody-mediated, not oxidative, damage.",
+   "Tempting because mast cells and basophils carry cytoplasmic granules, but their histamine granules are basophilic purple, not dark brown iron residue."
+  ],
+  "concept": "hemosiderin in macrophages after extravascular hemolysis",
+  "disc": "Clinical pathology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "VM510 Veterinary Foundation In Class Lesson 14 Cytology, page 42; In Class Lesson 14 Connective Tissue, page 13; Erythrocyte Morphology, pages 34, 40; Lesson 78 Classifying Anemias, page 33",
+  "flags": [
+   "Hematocrit value and reference interval supplied",
+   "Related to M1-X-01 (pigment-laden macrophages in a horse, answer monocyte origin); this item asks the pigment's identity after hemolysis, a different answer and fact"
+  ]
+ },
+ {
+  "id": "F-X-08",
+  "exam": "F",
+  "lec": "Integration: W4 + W7",
+  "weeks": [
+   4,
+   7
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "Spastic rigidity after a contaminated wound is tetanus: the toxin blocks glycine release in the spinal cord, whereas botulism causes flaccid paralysis.",
+   "An unvaccinated goat has no antitoxin antibody, and a primary adaptive response takes about 7 to 10 days, so immediate neutralization needs passive immunity: antibody against tetanus toxin."
+  ],
+  "stem": "An unvaccinated 2-year-old Boer goat buck was castrated with a rubber band 2 weeks ago. Today he stands with a stiff, extended neck and limbs, his muscles are rigid and tremble when touched, and a sudden noise worsens the spasms. Muscle tone is increased throughout, and he is not limp. Which product should be given now to neutralize the circulating toxin?",
+  "options": [
+   "Tetanus antitoxin",
+   "Tetanus toxoid",
+   "Botulinum antitoxin",
+   "Botulinum toxoid",
+   "Atropine"
+  ],
+  "why": "Rigid, spastic muscles after a contaminated wound fit tetanus, in which the toxin blocks release of the inhibitory transmitter glycine in the spinal cord. Because this goat is unvaccinated and a first adaptive response takes about 7 to 10 days, ready-made antibody is needed; the immune system slides give antibodies against tetanus toxin, made in one animal and given to another, as the example of passive immunity.",
+  "wrong": [
+   "Tempting because it protects against tetanus, but a toxoid is an inactivated toxin that must induce the goat's own response, which takes about 7 to 10 days after first exposure.",
+   "Tempting because it is a ready-made antibody, but botulism causes flaccid paralysis from blocked acetylcholine release, not this spastic rigidity.",
+   "Tempting as a clostridial vaccine, but it targets botulism, which causes flaccid paralysis, and any vaccine is too slow for immediate neutralization.",
+   "Tempting as a familiar emergency drug, but atropine is a competitive antagonist at muscarinic receptors and cannot bind or neutralize a circulating toxin."
+  ],
+  "concept": "passive immunity with tetanus antitoxin in an unvaccinated horse",
+  "disc": "Immunology",
+  "species": "Small ruminant",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": true,
+  "action": true,
+  "described": false,
+  "source": "Week 4 Propagation of Impulses and Synapses In-class, pages 11 to 12; Week 4 Drug Receptor Interactions, page 15; Lesson 44 Immune System Overview, pages 14, 22, 32; Vaccines Student Copy Inclass, pages 9 to 10",
+  "flags": [
+   "Rubber-band castration, goat species, stance and noise sensitivity are outside, non-deciding details; the slide passive immunity example uses a horse",
+   "Case changed from a horse nail puncture to keep it distinct from F-W04-01 (pony, glycine mechanism)",
+   "Related to F-W07-05 (rabies immunoglobulin, passive immunity); different disease, and the W4 spastic versus flaccid step decides between the antitoxins"
+  ]
+ },
+ {
+  "id": "F-X-09",
+  "exam": "F",
+  "lec": "Integration: W4 + W9",
+  "weeks": [
+   4,
+   9
+  ],
+  "mods": [
+   1,
+   2
+  ],
+  "construct": "management",
+  "level": 2,
+  "steps": [
+   "A drug whose target is a receptor rather than an enzyme, blocking the receptor through which PGE2 sensitizes sensory neurons (EP4), is the prostaglandin receptor antagonist grapiprant, the non-COX-inhibiting NSAID; the other options act on enzymes (W4 drug targets, W9 anti-inflammatory drugs)."
+  ],
+  "stem": "A 12-year-old Labrador retriever with osteoarthritis developed a gastric ulcer while receiving carprofen. The clinician wants continued anti-inflammatory pain relief from a drug whose target is a receptor rather than an enzyme, blocking the receptor through which PGE2 sensitizes sensory neurons. Which drug fits?",
+  "options": [
+   "Grapiprant",
+   "Firocoxib",
+   "Meloxicam",
+   "Prednisolone",
+   "Acetaminophen"
+  ],
+  "why": "The drug targets slides separate receptors from enzymes, listing cyclooxygenase as the enzyme target of NSAIDs. The anti-inflammatory slides describe grapiprant as a non-cyclooxygenase-inhibiting NSAID for canine osteoarthritis that acts as a specific antagonist of the prostaglandin EP4 receptor, the primary mediator of PGE2-driven inflammation and sensory neuron sensitization.",
+  "wrong": [
+   "Tempting because it is a selective COX-2 inhibitor used in dogs, but it still acts on an enzyme (cyclooxygenase), not on a prostaglandin receptor.",
+   "Tempting because it is a preferential COX-2 inhibitor for dogs and cats, but it is an enzyme inhibitor, and the clinician wants a receptor-acting drug.",
+   "Fails because glucocorticoids are listed as inhibitors of the enzyme phospholipase A2, acting upstream of prostaglandin synthesis rather than blocking a prostaglandin receptor.",
+   "Fails because the slides list it as a COX-3 inhibitor, an enzyme target, not as a prostaglandin receptor blocker."
+  ],
+  "concept": "grapiprant as an EP4 receptor antagonist (non-COX NSAID)",
+  "disc": "Pharmacology",
+  "species": "Dog",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": true,
+  "action": true,
+  "described": false,
+  "source": "Week 4 Lesson 25 Ligands and Drug targets p6, p17; Week 4 Drug Receptor Interactions p13; Lesson 69 anti-inflammatory drugs p12, p15, p16, p19 to p21",
+  "flags": [
+   "Gastric ulcer on carprofen is context; Lesson 69 p19 lists stomach ulceration as an NSAID adverse effect",
+   "Replaces original COX-1 ulcer item (near duplicate of M1-X-08 cyclooxygenase target and F-W08-03 COX inhibitor); this item's answer is a receptor antagonist"
+  ]
+ },
+ {
+  "id": "F-X-10",
+  "exam": "F",
+  "lec": "Integration: W4 + W12",
+  "weeks": [
+   4,
+   12
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "A P wave before every narrow QRS complex at 45 beats/min with long pauses and no ectopy is a bradyarrhythmia from depressed sinus automaticity; no response to atropine means blocking vagal M2 input will not help, which also rules out glycopyrrolate (Week 12 block, Lesson 74; L79).",
+   "A potent beta agonist increases the phase 4 slope, sinus rate and AV conduction; isoproterenol is listed for acute management and for bradycardia and heart block, while terbutaline is for chronic management (W4 sympathetic drugs; Lesson 74)."
+  ],
+  "stem": "An 11-year-old West Highland white terrier has episodes of weakness and collapse. The ECG shows a P wave before every narrow, normal QRS complex, a heart rate of 45 beats/min, and long pauses, with no premature complexes. After an IV dose of atropine the heart rate does not change. The clinician wants a drug for acute management of this rhythm. Which drug fits best?",
+  "options": [
+   "Isoproterenol",
+   "Terbutaline",
+   "Glycopyrrolate",
+   "Dobutamine",
+   "Ephedrine"
+  ],
+  "why": "Narrow QRS complexes each preceded by a P wave at a slow rate with pauses indicate a bradyarrhythmia from depressed automaticity, and the lack of response to atropine shows that blocking vagal M2 input is not enough. The arrhythmia slides list isoproterenol, a potent beta agonist that increases the slope of phase 4 depolarization, for acute management of bradyarrhythmias, and the sympathetic slides list bradycardia and heart block as its therapeutic use.",
+  "wrong": [
+   "Tempting because it is the other beta agonist listed for bradyarrhythmias, but the slides reserve it for chronic management of symptomatic bradyarrhythmias, not acute treatment.",
+   "Tempting because anticholinergics treat bradycardia, but it blocks M2 receptors as atropine does, and atropine has already failed to raise the heart rate.",
+   "Tempting because it is a beta1 agonist, but the slides list it as an IV inotrope for congestive heart failure and low-output hypotension, not among the drugs for bradyarrhythmias.",
+   "Tempting because it raises heart rate through beta1 receptors and noradrenaline release, but the slides present it as the ideal drug for mild hypotension, not for acute treatment of a bradyarrhythmia."
+  ],
+  "concept": "isoproterenol for acute management of a non-vagal bradyarrhythmia",
+  "disc": "Cardiovascular",
+  "species": "Dog",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": true,
+  "action": true,
+  "described": true,
+  "source": "Week 4 Sympathetic Nervous System and Drugs p25, p26, p32; CVR in class Lesson 74 Arrhythmias (Week 13 folder) p4, p11, p25, p26; L79 Hypotension and Hypertension p11, p14, p16",
+  "flags": [
+   "Breed, collapse history and the atropine trial are outside clinical framing; the slides do not describe an atropine response test, but the stem fact (no response) is what excludes glycopyrrolate",
+   "Lesson 74 p37: high-grade and third-degree AV block often need a pacemaker; the stem shows every P wave conducted, so drug therapy fits",
+   "Shares several options with F-X-26 (dobutamine for HFrEF); different arrhythmia, answer and construct focus",
+   "Replaces original digoxin DAD item, whose case and ECG wording duplicated M3-W12-02",
+   "Slides conflict on dobutamine and heart rate (W4 p26 'rhythm not altered' versus L79 p17 slight rise); the dobutamine distractor fails only because it is not listed for bradyarrhythmias"
+  ]
+ },
+ {
+  "id": "F-X-11",
+  "exam": "F",
+  "lec": "Integration: W3 + W14",
+  "weeks": [
+   3,
+   14
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "diagnosis/identification",
+  "level": 3,
+  "steps": [
+   "The lining is not ciliated pseudostratified columnar epithelium with goblet cells (respiratory epithelium of nasal cavity, trachea, and bronchi), so this is not a large conducting airway.",
+   "Ciliated cuboidal epithelium, a complete smooth muscle ring, no cartilage or glands, and no alveoli in the wall identify a bronchiole rather than a respiratory bronchiole or alveolar duct."
+  ],
+  "stem": "A feedlot steer dies of respiratory disease, and the pathologist examines a small intrapulmonary airway on H&E. It is lined by a single layer of ciliated cuboidal cells with no goblet cells, and its wall has a complete ring of smooth muscle with elastic fibers. There are no cartilage plates or glands, and no alveoli open directly from its wall. Which airway segment is this?",
+  "options": [
+   "Bronchiole",
+   "Bronchus",
+   "Trachea",
+   "Respiratory bronchiole",
+   "Alveolar duct"
+  ],
+  "why": "Ciliated pseudostratified columnar epithelium with goblet cells lines the larger airways, so this cuboidal lining is not a bronchus or trachea. The lung slides state that bronchioles have cuboidal or columnar ciliated epithelium, a complete ring of smooth muscle, and no cartilage or glands, while alveoli appear only further on in respiratory bronchioles and alveolar ducts.",
+  "wrong": [
+   "Tempting because bronchi also have smooth muscle, but they are lined by pseudostratified respiratory epithelium with goblet cells and have cartilage plates and glands.",
+   "Tempting as a ciliated airway, but the trachea has pseudostratified respiratory epithelium, mixed glands, and C-shaped hyaline cartilage rings.",
+   "Tempting because it follows the bronchiole, but a respiratory bronchiole is marked by a few alveoli along its wall, and none are present.",
+   "Tempting as a small airway, but alveolar ducts are composed of bunches of alveoli rather than a muscular cuboidal-lined wall."
+  ],
+  "concept": "bronchiole histology versus other airway segments",
+  "disc": "Respiratory",
+  "species": "Cattle",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "VM510 In Class Lesson 13 Epithelium, page 16; Lesson No 88 The Lungs and the thoracic wall, pages 30, 32 to 33, 48; Lesson 87 The Trachea and Bronchial Tree, pages 27, 37",
+  "flags": [
+   "Feedlot respiratory disease is a non-deciding outside detail"
+  ]
+ },
+ {
+  "id": "F-X-12",
+  "exam": "F",
+  "lec": "Integration: W2 + W12",
+  "weeks": [
+   2,
+   12
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "identification",
+  "level": 2,
+  "steps": [
+   "Baroreceptors sit in the aorta and carotid arteries; carotid baroreceptor afferents run in the glossopharyngeal nerve (CN IX), while aortic arch afferents run in the vagus (CN X)."
+  ],
+  "stem": "A goat bleeds heavily from a lacerated vessel. As arterial pressure falls, the stretch receptors in the wall of the carotid arteries fire less, and the brainstem responds with sympathetic increases in heart rate and contractility. Which nerve carries the sensory signal from these carotid receptors?",
+  "options": [
+   "Glossopharyngeal nerve",
+   "Vagus nerve",
+   "Sympathetic nerves",
+   "Hypoglossal nerve",
+   "Recurrent laryngeal nerve"
+  ],
+  "why": "Baroreceptors are stretch receptors in the walls of the aorta and carotid arteries that detect the drop in pressure after hemorrhage. The blood pressure slides show the carotid baroreceptors sending their sensory signal through the glossopharyngeal nerve (CN IX) to the nucleus tractus solitarius.",
+  "wrong": [
+   "Tempting because it is the other baroreceptor afferent, but the vagus (CN X) carries signals from the aortic arch, not the carotid receptors.",
+   "Tempting because the reflex raises sympathetic output, but sympathetic nerves are the motor (efferent) limb, not the sensory pathway.",
+   "Clearly wrong: the slides list only CN IX and CN X as baroreceptor sensory pathways, and the hypoglossal nerve is not one of them.",
+   "Tempting because it is a vagal branch running in the neck beside the trachea, but it is a motor nerve to the larynx, and only CN IX and CN X are named as baroreceptor sensory pathways."
+  ],
+  "concept": "carotid baroreceptor afferent nerve",
+  "disc": "Physiology",
+  "species": "Small ruminant",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "Homeostasis In-Class, pages 22, 24 to 25; CVR in class Lesson 78 Blood pressure and venous return, page 23; Lesson 87 The Trachea and Bronchial Tree, page 16",
+  "flags": [
+   "Goat laceration scenario is a non-deciding outside detail"
+  ]
+ },
+ {
+  "id": "F-X-13",
+  "exam": "F",
+  "lec": "Integration: W3 + W16",
+  "weeks": [
+   3,
+   16
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 2,
+  "steps": [
+   "Cilia beat in a coordinated way to move material over the epithelial surface (W3), and mucus on ciliated airway epithelium is carried to the pharynx by the mucociliary escalator (W16), so loss of cilia with mucus still present impairs that mechanism."
+  ],
+  "stem": "A 9-year-old dog that lives with two heavy smokers has a chronic cough. A bronchial biopsy shows a pseudostratified columnar lining that has lost most of its cilia, while goblet cells and surface mucus remain. Which airway clearance mechanism is most directly impaired?",
+  "options": [
+   "Mucociliary escalator",
+   "Alveolar macrophage phagocytosis",
+   "Cough reflex",
+   "Inertial impaction",
+   "Mucus secretion"
+  ],
+  "why": "The epithelium slides state that cilia beat in a coordinated fashion to move material over the epithelial surface, and goblet cells are unicellular mucous glands. The non-respiratory functions slides describe particles trapped in the mucus layer on ciliated epithelium being carried by the mucociliary escalator to the pharynx and swallowed, and note that chronic smoke exposure damages this epithelium so agents cannot be removed.",
+  "wrong": [
+   "Tempting because alveolar macrophages are the first line of defense and phagocytose particles, but they work in the fluid lining the alveoli, not by moving mucus along a ciliated bronchial lining.",
+   "Tempting because coughing removes material from the large bronchi, but this dog is coughing, so the reflex is intact.",
+   "Tempting because it is how large particles land on the larger airways, but it is a deposition mechanism, not a clearance mechanism, and it does not depend on cilia.",
+   "Fails because goblet cells and surface mucus remain; what is lost is the ciliary beating that moves the mucus."
+  ],
+  "concept": "ciliary loss impairing mucociliary clearance",
+  "disc": "Respiratory",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "VM510 In Class Lesson 13 Epithelium p16, p24, p27; Week 16 Non-Respiratory Functions of the Respiratory System p7, p8, p9, p10, p23",
+  "flags": [
+   "Smoker household follows the W16 p10 smoke exposure note; chronic cough is context",
+   "Related to F-W03-06 (respiratory epithelium metaplasia) and M3-W16-12 (particle deposition); different answer and construct",
+   "Replaces original monocyte-origin item, which duplicated the correct answer and fact of M1-X-01"
+  ]
+ }
+]

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 16 Systems 1 CVR: Set 1 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 16 Systems 1 CVR: Set 1</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w16s1", "title": "Week 16 Systems 1 CVR: Set 1", "other": "week-16-set-2.html", "otherLabel": "Try Set 2 for Week 16"};
+var QS = [{"lec": "Assessment of Respiratory Function", "stem": "A 9-year-old dog breathing 100% oxygen is anesthetized for a lung lobectomy. An arterial sample after induction shows PaO2 480 mmHg with SpO2 99%. Ninety minutes later, a second sample shows PaO2 140 mmHg, yet SpO2 still reads 99% with a tall, well-defined pleth waveform from a probe on a pink tongue. What best explains the unchanged SpO2?", "options": ["Low peripheral perfusion", "Flat upper curve segment", "Carboxyhemoglobin formation", "Pigmented probe site", "Ambient light artifact"], "correct": 1, "why": "The oxyhemoglobin dissociation curve is sigmoid and becomes flat at higher PaO2 values, so the slides state that at PaO2 above 100 mmHg, large changes in PaO2 do not cause discernible changes in SpO2. In anesthetized patients on oxygen-enriched gas, SpO2 stays high until PaO2 falls below 60 mmHg. A drop from 480 to 140 mmHg therefore stays on the flat part and is invisible to a device that measures saturation, not PaO2. The tall pleth on a pink tongue shows the reading is technically sound; it is accurate, just insensitive in this range.", "wrong": {"0": "Poor perfusion is a common reason for an unreliable SpO2. It gives a small, poorly defined pleth waveform, whereas this pleth is tall and well defined.", "2": "Carboxyhemoglobin falsely raises SpO2, which could explain a reading that seems too high. It follows carbon monoxide exposure such as smoke inhalation, which this surgical patient has not had.", "3": "Pigmentation is a listed cause of erroneous readings. The probe sits on a pink tongue, so pigmentation does not apply.", "4": "Ambient light interference is a listed artifact. Here the 99% is genuinely accurate, as the arterial samples confirm high saturation; the flat curve, not an artifact, is why it did not fall."}}, {"lec": "Lesson 96 Respiratory Drugs", "stem": "Each autumn, a producer's beef calves develop bovine respiratory disease complex within 10 days of leaving the farm. He weans them at the farm gate and loads them for a 12-hour truck haul on the same day. Which management change best targets the triggers of this disease?", "options": ["Cough suppression for all calves", "Inhaled bronchodilators", "Less weaning and transport stress", "Oral mucolytics", "Higher stocking density on arrival"], "correct": 2, "why": "The slides describe bovine respiratory disease complex as triggered by transport, weaning, or crowding alongside viral and bacterial pathogens such as Mannheimia haemolytica and Pasteurella multocida. This producer stacks two of these triggers on one day. The prevention list includes stress reduction and transport, ventilation, vaccination, and avoiding crowded housing. Separating weaning from shipping and easing transport targets the stress that weakens airway defenses and lets secondary bacteria cause pneumonia.", "wrong": {"0": "Cough suppression is a recognized treatment, so it can seem useful for coughing calves. It is indicated only for a nuisance cough and prevents nothing.", "1": "Bronchodilators relieve bronchoconstriction, one consequence of airway disease. They are treatment rather than prevention and do not touch weaning or transport.", "3": "Mucolytics help clear airway secretions once disease is present. They are not on the prevention list and leave the stress triggers in place.", "4": "Changing the pen is a management step, which makes this tempting. Crowding is itself a trigger, and the slides advise avoiding crowded housing."}}, {"lec": "Non-Respiratory Functions of the Lung", "stem": "An 11-year-old Standardbred mare coughs whenever she is stabled on hay. At rest she breathes out with a strong abdominal push at the end of each breath, and expiration takes far longer than inspiration. Inspiration looks easy. Which change during this forced expiration most narrows her intrathoracic airways?", "options": ["Negative intrapleural pressure", "Loss of alveolar surfactant", "Decreased lung compliance", "Positive pleural pressure", "Diaphragmatic weakness"], "correct": 3, "why": "Prolonged, forceful expiration with easy inspiration in a horse that coughs on hay fits an obstructive lung disease, in which effort occurs during expiration. The slides explain that in forced expiration the chest wall and diaphragm push the pleural membranes together, so intrapleural pressure becomes positive (25 cm H2O in the slide example, and as much as 120 cm H2O). Where airway pressure falls below this pleural pressure along the airway, the intrathoracic airways are compressed or collapse. Because of higher resistance in narrowed airways, the pressure outside the airways exceeds the pressure inside, which is dynamic airway compression.", "wrong": {"0": "Negative intrapleural pressure (about -8 cm H2O) is present at the start of passive expiration, so it belongs to this topic. The slides state that it helps keep the airways open, the opposite of narrowing them.", "1": "Surfactant prevents alveolar collapse at low lung volumes, so its loss sounds like a collapse mechanism. It acts at the alveoli, not on intrathoracic airways during forced expiration, and nothing here suggests surfactant loss.", "2": "Decreased compliance is the hallmark of restrictive disease. Restrictive disease causes inspiratory difficulty, whereas this mare breathes in easily and struggles to breathe out.", "4": "Muscle or nerve damage is a listed cause of restrictive disease. A weak diaphragm would not produce this strong expiratory push, and it impairs inspiration rather than narrowing airways in expiration."}}, {"lec": "Assessment of Respiratory Function", "stem": "A 7-year-old Warmblood gelding is mechanically ventilated at 8 breaths/min during colic surgery. For an hour the capnogram shows square waveforms, EtCO2 40 mmHg, and an inspiratory baseline of 0. During abdominal closure, a brief downward notch appears midway along each plateau, while EtCO2 stays at 42 mmHg and the baseline remains 0. What does this change most likely indicate?", "options": ["CO2 rebreathing", "Upper or lower airway obstruction", "Cardiovascular collapse", "Spontaneous breathing efforts", "Hyperventilation"], "correct": 3, "why": "A notch (cleft) in the plateau of an otherwise normal, square capnogram is the curare cleft, which the slides label as spontaneous ventilation when mechanical ventilation is used. The horse is starting to take its own breath against the ventilator, so a brief dip interrupts the alveolar plateau. A baseline that stays at 0 and an unchanged EtCO2 rule out problems that alter inspired CO2 or CO2 elimination. In the slide example of this waveform, EtCO2 is 42 mmHg and the cleft is marked by an arrow on the plateau.", "wrong": {"0": "CO2 rebreathing is tempting because it is another abnormal capnogram shape seen under anesthesia. It fails here because rebreathing gives waveforms that do not return to baseline (FiCO2 above 0), while this baseline stays at 0.", "1": "Obstruction changes waveform shape, so it is a natural suspect. On the slides it produces a slow, sloping upstroke without a square plateau, not a notch in an otherwise square waveform.", "2": "Collapse is a real risk during a long colic surgery. The slides show it as waveforms that become progressively shorter as less CO2 is eliminated, whereas EtCO2 here holds at 42 mmHg.", "4": "Hyperventilation is tempting because the breathing pattern seems to be changing. It lowers EtCO2 and narrows the waveforms, but the ventilator rate is fixed and EtCO2 has not fallen."}}, {"lec": "Non-Respiratory Functions of the Lung", "stem": "In an anesthetized pig, a physiologist infuses the same vasoactive substance on two occasions. Infused into a jugular vein, almost none of it is detected in femoral arterial blood. Infused directly into the left atrium at the same rate, arterial levels are high. Histamine infused into the jugular vein reaches arterial blood unchanged. Which substance was infused?", "options": ["Norepinephrine", "Epinephrine", "Serotonin", "Acetylcholine", "Angiotensin II"], "correct": 2, "why": "All blood returning from the systemic circulation flows through the lung, whose large capillary bed is ideal for cleansing blood of agents produced or released by other tissues. A jugular infusion passes through the lung before reaching the arteries, while a left atrial infusion bypasses it, so the difference shows the lung removed the substance almost entirely. The slides state that serotonin is cleared almost totally, norepinephrine only partially, and acetylcholine, epinephrine, and histamine are not removed. The unchanged histamine fits that list.", "wrong": {"0": "Norepinephrine is cleared by the lung, which makes it the nearest neighbor. The slides describe its removal as partial, not almost total.", "1": "Epinephrine is a vasoactive catecholamine like norepinephrine. The slides list it among substances the lung does not remove.", "3": "Acetylcholine is a vasoactive mediator in the circulation. The slides state it passes through the lung without removal.", "4": "Angiotensin II is linked to lung metabolism because angiotensin I is converted to it there. The lung produces it rather than removing it, so the venous infusion would not disappear on passing through."}}, {"lec": "Assessment of Respiratory Function", "stem": "A 6-year-old dog that has vomited for 3 days is tachypneic but calm, with no signs of pain or distress. Arterial blood gas on room air: pH 7.22 (7.31 to 7.46), PaCO2 26 mmHg (32 to 43), PaO2 96 mmHg (80 to 105), HCO3- 12 mmol/L (18 to 24). How is the low PaCO2 best interpreted?", "options": ["Primary hyperventilation from pain or stress", "Hypoventilation", "Severe hypoxemia", "CO2 rebreathing", "Compensation for metabolic acidosis"], "correct": 4, "why": "PaCO2 is below the dog reference range, and the slides give two causes of a low PaCO2: hyperventilation or compensation for metabolic acidosis. The pH of 7.22 is acidemic and the calculated bicarbonate is low, so the primary disturbance is metabolic, and the extra ventilation is the response to it. The slides state that acid-base parameters (pH, HCO3-) are what help determine metabolic versus respiratory imbalances. The calm dog with no pain or distress removes the other listed driver of hyperventilation.", "wrong": {"0": "Pain and stress are listed causes of hyperventilation with low CO2, so this is the nearest neighbor. Here the dog is calm and pain free, and the low pH with low HCO3- shows the ventilation is answering a metabolic acidosis.", "1": "Hypoventilation is a common cause of abnormal CO2. It raises PaCO2, because PaCO2 is inversely proportional to alveolar ventilation, which is the opposite of the 26 mmHg found here.", "2": "Tachypnea can suggest an oxygenation problem. Severe hypoxemia is a PaO2 below 60 mmHg, and this dog's PaO2 of 96 mmHg on room air is within the reference interval.", "3": "Rebreathing is a ventilation-related cause of abnormal CO2 values. It adds inspired CO2 and would raise rather than lower CO2, and this dog is not attached to a breathing system."}}, {"lec": "Non-Respiratory Functions of the Lung", "stem": "During endoscopy of a horse, a band of mucus carrying trapped dust moves steadily up the trachea. Where does the mucociliary escalator deliver this material?", "options": ["Alveolar interstitium", "Regional lymph nodes", "Terminal bronchioles and alveoli", "Nasal turbinates", "Pharynx for swallowing"], "correct": 4, "why": "The slides state that particles trapped in the mucus layer on top of the ciliated epithelium are transported by the mucociliary escalator to the pharynx and swallowed. More hazardous, irritating mucus is cleared by coughing instead. Goblet cells produce the mucus and the ciliated epithelium sweeps it toward the pharynx.", "wrong": {"0": "The interstitium is where soot too large for the escalator ends up (anthracosis). Material moving on the escalator is cleared, not deposited there.", "1": "Macrophages carry antigen to lymphoid tissues as antigen-presenting cells, which makes this tempting. The escalator moves mucus up the airway, not to lymph nodes.", "2": "These are deep regions where small particles deposit. The escalator moves material away from them, up toward the pharynx.", "3": "The turbinates warm, humidify, and filter incoming air. Tracheal mucus is moved to the pharynx, not forward into the nasal cavity."}}, {"lec": "Lesson 96 Respiratory Drugs", "stem": "A 2-year-old Boer goat has fever, depression, and a moist, productive cough that brings up purulent material. Thoracic radiographs show a lung pattern, and a transtracheal aspirate grows Pasteurella multocida. The owner asks for a drug to stop the coughing so the goat can rest. What is the most appropriate approach to the cough?", "options": ["Opioid antitussive", "Neurokinin-1 antagonist", "Antimicrobial treatment", "Inhaled glucocorticoid", "Oral bronchodilator"], "correct": 2, "why": "A productive cough that brings up purulent material in a febrile goat with a bacterial isolate is a purposeful cough, which the slides define as a beneficial cough that expels material and air from the airways and helps eliminate the underlying problem. Bacterial pneumonia, expelling purulent material, is the slide example of this type, and the listed treatment is to treat the underlying problem, here with antibiotics, which the slides list among treatments for respiratory disease. Suppressing the cough would leave purulent material in the airways. The slides reserve cough suppression for a nuisance cough, such as chronic bronchitis or mild allergic airway disease.", "wrong": {"0": "Opioid agonists (codeine, hydrocodone, butorphanol) are listed cough reflex drugs, so they answer the owner's request. Suppression is indicated only for a nuisance cough, and this cough is clearing purulent material.", "1": "Maropitant, the listed neurokinin-1 receptor antagonist, also acts on the cough reflex. Like the opioids, it would stop a purposeful cough that the goat needs to clear its airways.", "3": "Glucocorticoids manage inflammation in inflammatory pulmonary disease such as asthma and chronic bronchitis. They do not address a bacterial cause, which is the target for a purposeful cough.", "4": "Bronchodilators relieve bronchoconstriction, another listed consequence of airway disease. Nothing here points to bronchoconstriction as the problem, and a bronchodilator leaves the bacterial cause of the cough untreated."}}, {"lec": "Assessment of Respiratory Function", "stem": "A 4-year-old male Chow Chow is anesthetized for a 3-hour orthopedic procedure. Its lips and tongue are darkly pigmented, and the pulse oximeter clip on the tongue gives no stable reading, and the tongue surface is drying. Blood pressure and temperature are normal. Which site is the best alternative for the probe?", "options": ["Thigh skin", "Prepuce", "Pigmented lip", "Dorsal neck", "Tail base"], "correct": 1, "why": "The slides require a hairless, minimally pigmented area over a pulsating arteriolar bed, and list tongue, lip, pinna, toe, prepuce or vulva, abdominal fat, and Achilles tendon as sites. Pigmentation of skin or mucous membranes and drying of the tongue are both listed causes of erroneous measurements, so the tongue must be abandoned. In this male dog the prepuce meets every requirement. Normal blood pressure and temperature make low perfusion an unlikely cause of the failure.", "wrong": {"0": "The thigh has a good blood supply, which is tempting. In this heavily coated dog it is haired, and the slides call for a hairless site.", "2": "The lip is on the slide list of probe sites, so it is the closest neighbor. In this dog it is darkly pigmented, and pigmentation is a listed cause of erroneous readings.", "3": "The neck is easy to reach during surgery. It is covered by hair and is not one of the listed sites with a suitable pulsating arteriolar bed.", "4": "The tail base is accessible and away from the surgical field. It is haired, so it fails the hairless, minimally pigmented requirement."}}, {"lec": "Non-Respiratory Functions of the Lung", "stem": "A 13-year-old cat spent its whole life in a small cabin heated by a smoky wood stove. At necropsy after a road accident, the lungs have grey-black streaks. Histology shows black pigment granules packed in the interstitium around the airways, with little inflammation. Why did this material accumulate there instead of being removed?", "options": ["Size beyond escalator transport", "Gravitational settlement", "Diffusion into alveoli", "Mucociliary transport to the pharynx", "Alveolar macrophage digestion"], "correct": 0, "why": "Black pigment packed in the interstitium of a cat chronically exposed to smoke match anthracosis, which the slides illustrate with carbon pigment in lung tissue at 20x. The slides explain that larger particles such as soot or cigarette smoke components are too big for transport by the mucociliary escalator, so they are moved into the interstitium and deposited there. Chronic exposure also destroys the mucociliary epithelium, further reducing removal. The same slide carries the message to stop smoking for your health and your pets' health.", "wrong": {"1": "Gravitational settlement is a real deposition mechanism, so it explains how some particles land. It describes sedimentation against the walls of smaller airways, not why particles end up in the interstitium rather than being cleared.", "2": "Diffusion explains deposition of the smallest particles (under 0.1 micrometers) in small airways and alveoli. It does not explain movement of soot into the interstitium.", "3": "This is the normal clearance route for particles trapped in mucus, which is why it is tempting. Had it worked, the particles would have been swallowed, not retained in the interstitium.", "4": "Alveolar macrophages phagocytize particles and are the first line of defense. Digestion would remove particles, whereas the histology shows they persisted as pigment in the interstitium."}}, {"lec": "Lesson 96 Respiratory Drugs", "stem": "A 5-year-old cat has just been diagnosed with feline asthma and is starting anti-inflammatory therapy. The owner, who can use a spacer and face mask at home, wants a bronchodilator that can be given by inhalation during episodes. Which drug fits this route?", "options": ["Terbutaline", "Albuterol", "Clenbuterol", "Theophylline", "Fluticasone"], "correct": 1, "why": "The slides list three beta2-agonist bronchodilators with different routes: terbutaline IV, clenbuterol IV or PO, and albuterol by inhalation. Because the owner needs an inhaled bronchodilator for home use, albuterol matches. Beta2-agonists relax bronchial smooth muscle by receptor stimulation. The slides also stress that treating asthma in cats is not a one-drug approach, so the bronchodilator is added to anti-inflammatory therapy.", "wrong": {"0": "Terbutaline is a beta2-agonist suited to bronchodilation, so the class is right. The slides list it for IV use, not for inhalation at home.", "2": "Clenbuterol is also a beta2-agonist bronchodilator. Its listed routes are IV or PO, not inhalation.", "3": "Theophylline relaxes bronchial smooth muscle and is used in small animals. It is given orally, not by inhalation.", "4": "Fluticasone is given by inhalation, so the route fits. It is a glucocorticoid for inflammation, not a bronchodilator."}}, {"lec": "Non-Respiratory Functions of the Lung", "stem": "In a nursery barn, the herd veterinarian notices a faint ammonia smell at pig level from wet bedding, and a gas meter confirms a low concentration. Dust levels are low, and no infectious agents are found in the herd. The weaned pigs breathe normally at rest. Which protective response is this exposure most expected to trigger?", "options": ["Coughing", "Bronchospasm", "Bronchial mucus hypersecretion", "Sneezing", "Alveolar macrophage phagocytosis"], "correct": 3, "why": "Ammonia is listed as a highly soluble gas, and the slides state that highly soluble gases in low concentration dissolve in the upper airways (nose, pharynx), causing irritation there. Irritants stimulate protective mechanisms including bronchospasm, mucus hypersecretion, cough, and sneeze, and sneezing is the one listed among upper airway signs. Cough, by contrast, removes material from the trachea and large intrathoracic bronchi through irritant receptors in the bronchial epithelium. Only soluble gases at high concentration, or less soluble gases such as nitrogen dioxide, penetrate deeper toward the alveoli.", "wrong": {"0": "Cough is a listed protective response to irritant gases, so it is the closest neighbor. It is triggered by irritant receptors in the bronchial epithelium of the trachea and large bronchi, which a low concentration of a highly soluble gas does not reach.", "1": "Bronchospasm is stimulated by allergens and pollutants, which makes it tempting. It is a response of the lower airways, and this gas dissolves in the nose and pharynx before getting there.", "2": "Mucus hypersecretion is a listed protective response. The bronchial mucosa lies beyond the upper airways where a low concentration of ammonia dissolves.", "4": "Alveolar macrophages are the first line of defense in the alveoli. A low concentration of ammonia does not reach the alveoli, and macrophages phagocytize particles and microorganisms rather than dissolved gas."}}, {"lec": "Lesson 96 Respiratory Drugs", "stem": "A 13-year-old Arabian mare with equine asthma starts oral clenbuterol, and her breathing improves markedly over the first 2 weeks. By week 8, on the same dose, housing, and hay, the bronchodilator response is clearly smaller. She is not sweating or excited, and her heart rate is 36 beats/min. Which effect best explains the waning response?", "options": ["Receptor down-regulation", "Tocolytic action", "Muscarinic receptor blockade", "Phospholipase A2 inhibition", "Sodium channel blockade"], "correct": 0, "why": "Clenbuterol is one of the beta2-specific and non-specific adrenergic agonists listed on the slides, and receptor down-regulation is one of the adverse effects listed for this group. Continued stimulation leaves fewer responsive receptors, so the same dose gives less bronchial smooth muscle relaxation over time. Unchanged housing and hay make an environmental flare unlikely, and the absence of sweating, excitement, or tachycardia shows the other beta2 adverse effects are not in play. The slides list clenbuterol routes as IV or PO.", "wrong": {"1": "Tocolytic effects are also on the beta2-agonist adverse effect list, so the drug class is right. They are listed as a separate effect, not as the fading bronchodilator response seen here in a horse kept on a steady dose.", "2": "Muscarinic antagonists also relax bronchial smooth muscle, so this sounds like a bronchodilator mechanism. Clenbuterol works by stimulating beta2 receptors, not by blocking muscarinic receptors, and blockade would not explain a fading effect.", "3": "Phospholipase A2 inhibition is the anti-inflammatory action of glucocorticoids used in equine asthma. Clenbuterol is a bronchodilator, and this mechanism does not describe a loss of its effect.", "4": "Sodium channel blockade is how lidocaine acts on the cough reflex. It plays no part in the action of clenbuterol on bronchial smooth muscle."}}, {"lec": "Non-Respiratory Functions of the Lung", "stem": "A 1-year-old dog recovered from kennel cough 3 weeks ago. Fever and nasal discharge have resolved, and thoracic radiographs are normal, but brief coughing fits still follow excitement or cold air. Which mechanism best explains the persistent coughing?", "options": ["Airway epithelial injury", "Secondary bacterial pneumonia", "Cardiogenic pulmonary edema", "Restrictive lung disease", "Anthracosis from smoke"], "correct": 0, "why": "Kennel cough involves Bordetella bronchiseptica and viruses, and the slides state that injured epithelia become hyper-responsive: viral infection can damage the epithelium and cause coughing. The cough receptors in the bronchial epithelium have their sensitivity increased by inflammation, so mild stimuli now trigger the reflex. Resolved fever and normal radiographs show the infection itself has cleared.", "wrong": {"1": "Infections can weaken airway defenses and allow secondary bacteria to cause pneumonia, so this is a reasonable concern. Normal radiographs and no fever argue against pneumonia here.", "2": "Pulmonary edema causes a warning cough from a serious underlying process. A 1-year-old dog with normal radiographs and a recent viral illness does not fit.", "3": "Restrictive disease prevents full lung expansion and causes inspiratory difficulty. This dog only coughs with triggers and otherwise breathes normally, with normal radiographs.", "4": "Smoke particles can damage the mucociliary epithelium over time. This dog has no history of smoke exposure, and its cough began with an infectious illness."}}, {"lec": "Lesson 96 Respiratory Drugs", "stem": "A 10-year-old Cocker Spaniel has had a dry, harsh cough for 4 months. A 2-week antibiotic course made no difference. Thoracic radiographs show thickened bronchial walls, and an airway wash shows no organisms on cytology or culture. The clinician now wants an oral drug to control airway inflammation. Which drug is the best fit?", "options": ["Fluticasone", "Dexamethasone", "Theophylline", "Acetylcysteine", "Prednisolone"], "correct": 4, "why": "Failure of antibiotics, plus a wash with no organisms and a negative culture, points away from infection toward a non-infectious inflammatory airway disease such as chronic bronchitis. The therapeutic target is now inflammation, which glucocorticoids manage in inflammatory pulmonary disease. The slides list prednisone or prednisolone for chronic bronchitis in dogs, given orally. Inflammation, bronchoconstriction, and excess mucus are separate targets on the slides, so the drug must match the target chosen.", "wrong": {"0": "Fluticasone is a glucocorticoid on the slides, so the drug group is right. It is listed for use per inhalation, not as the oral drug the clinician wants.", "1": "Dexamethasone is an oral glucocorticoid on the slides, which makes it the closest neighbor. It is listed for equine asthma, while prednisone or prednisolone is the listed choice for canine chronic bronchitis.", "2": "Theophylline is an oral drug used in small animals, which makes it tempting. It is a bronchodilator that relaxes bronchial smooth muscle, not an anti-inflammatory.", "3": "Acetylcysteine helps clear airway mucus by hydrolysing disulphide bonds in mucin. It is a nebulised mucolytic and does not control airway inflammation."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-04-30";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

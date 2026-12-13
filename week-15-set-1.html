@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 15 Systems 1 CVR: Set 1 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 15 Systems 1 CVR: Set 1</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w15s1", "title": "Week 15 Systems 1 CVR: Set 1", "other": "week-15-set-2.html", "otherLabel": "Try Set 2 for Week 15"};
+var QS = [{"lec": "Lesson 89 Mechanics of Ventilation", "stem": "Researchers obtain healthy lungs from slaughtered pigs. One lung is inflated and deflated with air; its inflation and deflation curves follow clearly different paths, and high pressures are needed. A matched lung is first filled with saline; its two curves nearly overlap, and much less pressure is needed for the same volume. Which factor accounts for the difference?", "options": ["Tissue elastic recoil", "Alveolar surface tension", "Intrapleural liquid film", "Transpulmonary pressure", "Type II cell secretion"], "correct": 1, "why": "Filling the lung with saline replaces all air with liquid, so no air-water surface remains and surface tension disappears. The slides state that pressure-volume hysteresis (dynamic compliance) is mainly caused by alveolar surface tension, and that without surface tension the lung inflates more easily with no clear hysteresis. Surface tension accounts for about 2/3 of respiratory work, which is why the air-filled lung needed much higher pressures. Tissue elastic forces, the remaining 1/3, are present in both lungs.", "wrong": {"0": "Elastic tissue forces do resist inflation and account for about 1/3 of respiratory work. They are present in both the air-filled and saline-filled lungs, so they cannot explain why only the air-filled lung shows hysteresis.", "2": "The pleural liquid film is where intrapleural pressure is measured in a living animal. These are isolated lungs inflated directly, and the film does not differ between the two preparations.", "3": "Transpulmonary pressure holds the lungs open in a closed thorax, so it sounds relevant to inflation. Here it is the pressure being applied to both lungs, not a property that differs between the preparations.", "4": "Type II pneumocytes produce surfactant, which lowers surface tension, so this is a close neighbor. Both lungs came from healthy pigs with the same cells; the difference arises because saline removes the air-liquid interface entirely."}}, {"lec": "Lesson 91 Transport of Gases", "stem": "A laboratory studies venous blood from healthy dairy cows. One sample is treated with a compound that blocks carbonic anhydrase inside erythrocytes, and CO2 is then bubbled through both treated and untreated samples. Compared with the untreated sample, which process is most slowed in the treated sample?", "options": ["Oxygen binding to heme", "CO2 diffusion into the cells", "Bicarbonate formation", "Dissolved CO2 transport", "Hemoglobin synthesis"], "correct": 2, "why": "Inside erythrocytes, CO2 is converted to H+ and bicarbonate, and the slides state that carbonic anhydrase accelerates this reaction. Blocking the enzyme therefore slows bicarbonate formation, which matters because bicarbonate carries about 70% of CO2 in blood. In the lung the same enzyme speeds the reverse reaction that regenerates CO2 for expiration.", "wrong": {"0": "Oxygen binds to the iron of heme, and this binding interacts with CO2 and H+ through the Bohr and Haldane effects. Carbonic anhydrase does not catalyze oxygen binding, so blocking it does not directly slow this step.", "1": "CO2 does diffuse into erythrocytes before conversion, so this is the neighboring step. Diffusion depends on partial pressure and solubility, not on an enzyme.", "3": "About 7% of CO2 travels in physical solution, which requires no enzyme. Blocking carbonic anhydrase leaves this route intact.", "4": "Hemoglobin carries carbamino CO2 and buffers H+, so it is linked to CO2 transport. Its production is unrelated to carbonic anhydrase activity in a blood sample."}}, {"lec": "Lesson 92 Regulation of Respiratory Function", "stem": "A 3-year-old Angus cow with pneumonia is monitored with arterial blood gases. On day 1, PaO2 is 72 mmHg, PaCO2 is 39 mmHg, and respiratory rate is unchanged from her baseline. On day 3, PaO2 is 54 mmHg, PaCO2 is 38 mmHg, and she is breathing markedly faster. Which change best explains the increased ventilation on day 3?", "options": ["PaCO2 above 40 mmHg", "Lower CSF pH", "Lung overstretch", "PaO2 below 60 mmHg", "Lower hemoglobin saturation"], "correct": 3, "why": "PaCO2 stayed near 40 mmHg on both days, so the CO2 drive through central chemoreceptors did not change. The slides state that peripheral chemoreceptors in the carotid and aortic bodies are the only receptors detecting PaO2 and that they sense PaO2 below 60 mmHg. On day 1 a PaO2 of 72 mmHg was low but above that level, fitting the slide point that PO2 can fall well below normal without substantial change in respiration. On day 3 it crossed below 60 mmHg, and ventilation rose.", "wrong": {"0": "CO2 is the dominant regulator of breathing, so a CO2 rise is the usual first thought. Her PaCO2 was 38 to 39 mmHg on both days, so it cannot explain the new increase.", "1": "Central chemoreceptors read CO2 as CSF pH and drive breathing strongly. CSF pH follows PCO2, which did not rise here.", "2": "Stretch receptors in the airways do respond to lung inflation. Their reflex ends inspiration to prevent overinflation; it does not increase ventilation.", "4": "Saturation does fall as PaO2 drops, so this seems equivalent. The slides state that peripheral chemoreceptors do not sense oxygen content or saturation, only PaO2."}}, {"lec": "Lesson 89 Mechanics of Ventilation", "stem": "In a physiology study, electrodes record thoracic wall muscle activity in a resting Border Collie. During quiet expiration no muscle fires. When the dog starts barking repeatedly, one muscle becomes active with each expiration; its fibers run cranioventrally from the cranial edge of one rib to the caudal edge of the rib in front. Which muscle is this?", "options": ["External intercostals", "Diaphragm", "Scalenus", "Internal intercostals", "Serratus dorsalis cranialis"], "correct": 3, "why": "Quiet expiration is passive, resulting from relaxation of the diaphragm, which is why nothing fired at rest. Barking requires active expiration, and the slides name the internal intercostal muscles as the muscles that pull the ribs downward and inward, raising intrapleural pressure during forced exhalation such as barking or heavy panting. Their fibers run cranioventrally, from the cranial edge of each rib to the caudal edge of the rib directly in front, opposite to the external intercostals. The lab list also places the internal intercostal among the muscles of expiration.", "wrong": {"0": "The external intercostals form the other muscle layer between the ribs, so they are the closest neighbor. Their fibers run caudoventrally from the caudal edge of one rib to the cranial edge of the rib behind, and they lift the ribs for inspiration, not expiration.", "1": "The diaphragm is the main inspiratory muscle and is tempting because expiration involves it. However, expiration at rest results from its relaxation, and this dome-shaped musculotendinous partition does not run between ribs.", "2": "The scalenus is a respiratory muscle on the lab list, which makes it tempting. It is listed as a muscle of inspiration, so it would not fire with each forced expiration.", "4": "This muscle sits on the lab list next to the expiratory serratus dorsalis caudalis, so the names are easy to confuse. The serratus dorsalis cranialis is listed as a muscle of inspiration and does not match the intercostal fiber description."}}, {"lec": "CBL The Coughing Dog", "stem": "A client phones to book a visit for her 1-year-old Golden Retriever, who developed a harsh, honking cough with a gag 2 days after a weekend at a boarding facility. The clinic is busy with other patients. Which arrival arrangement best protects the hospital's other patients?", "options": ["Wait in the general waiting room", "Admit to the hospitalization ward", "Wait in the vehicle until called", "First appointment of the morning", "Walk through the treatment area"], "correct": 2, "why": "A harsh cough with a gag after boarding suggests kennel cough, which the slides stress is very contagious. Among the slide's biosafety steps is having the dog wait in the vehicle until the exam room is ready, which keeps him away from other patients in the waiting area. Other listed steps include scheduling the visit last in the day and taking the dog directly from the exam room to radiology, avoiding other patients and the hospitalization area.", "wrong": {"0": "This is the normal routine for most visits. It places a very contagious coughing dog among other patients, the exposure the slides aim to avoid.", "1": "Admission might seem cautious for a coughing dog. The slides specifically advise avoiding the hospitalization area so other patients are not exposed.", "3": "Scheduling is part of the slide plan, so timing is a close option. The slides recommend the last appointment of the day, not the first, so that fewer patients follow.", "4": "Moving quickly through the hospital can seem efficient. The slides advise routing the dog so it avoids other patients, not walking it through working areas."}}, {"lec": "Lesson 89 Mechanics of Ventilation", "stem": "A student volunteer breathes into a water-filled drum spirometer. Quiet breaths on the trace are 0.5 L. From the top of a quiet breath, a maximal inhalation adds 3.0 L; from the bottom of a quiet breath, a maximal exhalation removes 1.2 L more. A separate method shows 1.2 L remaining after maximal exhalation. What is the vital capacity?", "options": ["5.9 L", "3.5 L", "4.2 L", "2.4 L", "4.7 L"], "correct": 4, "why": "The quiet breath is the tidal volume (0.5 L), the extra inhalation above it is the inspiratory reserve volume (3.0 L), and the extra exhalation below it is the expiratory reserve volume (1.2 L). The slides define vital capacity as the maximum volume that can be breathed, equal to inspiratory reserve volume plus tidal volume plus expiratory reserve volume, which is 4.7 L here. The 1.2 L left after maximal exhalation is residual volume, which stays in the lungs and is not part of any breath. On the spirometer, vertical pen movements track respired volume, so each segment is read straight from the trace.", "wrong": {"0": "Adding the residual volume gives 5.9 L, which is total lung capacity, the maximum air the lungs can hold after a maximum inspiration. Vital capacity counts only air that can be breathed, so residual volume is excluded.", "1": "This is inspiratory reserve volume plus tidal volume, the most that can be inhaled from the bottom of a quiet breath. It leaves out the 1.2 L expiratory reserve volume that is also part of vital capacity.", "2": "This sums the two reserve volumes at the extremes of the trace. It omits the 0.5 L tidal volume between them, which vital capacity includes.", "3": "This is expiratory reserve volume plus residual volume, which the slides define as functional residual capacity, the volume left at rest after a normal exhalation. It is a resting lung volume, not the maximum volume that can be breathed."}}, {"lec": "Lesson 92 Regulation of Respiratory Function", "stem": "A horse with a head injury has an abnormal breathing pattern, and the clinician suspects damage to the brain region that contains the respiratory center. Where is this center located?", "options": ["Cerebral cortex and thalamus", "Cerebellum", "Hypothalamus", "Cervical spinal cord", "Pons and medulla oblongata"], "correct": 4, "why": "The slides locate the respiratory center in the brainstem, in groups of neurons in the pons and medulla oblongata. The dorsal respiratory group generates the inspiratory signal and the pontine respiratory group switches it off, so damage here can alter the breathing pattern. The central chemoreceptors that sense CO2 also lie in the medulla oblongata.", "wrong": {"0": "Higher brain regions are tempting because breathing can be changed voluntarily. The slides place the respiratory centers in the brainstem, not the cortex or thalamus.", "1": "The cerebellum sits close to the brainstem, which makes it a plausible guess. It is not where the slides place the respiratory neurons.", "2": "The hypothalamus controls many automatic functions, so it seems a reasonable site. The respiratory center described on the slides lies in the pons and medulla instead.", "3": "Motor signals to the diaphragm travel in the phrenic nerve, so cord injury can affect breathing. The rhythm-generating center itself is in the brainstem, not the cord."}}, {"lec": "Lesson 91 Transport of Gases", "stem": "Blood is sampled from the femoral vein of a 4-year-old Belgian Malinois police dog at rest and again at the end of a hard sprint. Both samples are analyzed at the same standard pH, PCO2, and temperature. At rest, PO2 is 40 mmHg with 75% saturation; after the sprint, PO2 is 15 mmHg with 20% saturation. Which property best explains the large oxygen release for this small PO2 drop?", "options": ["Bohr effect", "Haldane effect", "Cooperative heme binding", "Myoglobin oxygen storage", "Higher oxygen capacity"], "correct": 2, "why": "Because both samples were analyzed under identical pH, PCO2, and temperature, the curve has not shifted, so the difference reflects where the values fall on one curve. Between 40 and 15 mmHg the oxygen-hemoglobin curve is steep: the slides use these exact points, venous blood at rest (PO2 40 mmHg, 75% saturation) and in exercise (PO2 15 mmHg, 20% saturation). The sigmoid, non-linear shape comes from cooperative binding, in which oxygen binding to one heme group increases the affinity of the vacant heme groups.", "wrong": {"0": "The Bohr effect does increase oxygen release in exercising muscle by shifting the curve right. Analysis at the same standard pH, PCO2, and temperature removes any shift, so it cannot explain this difference.", "1": "The Haldane effect links oxygen loading of hemoglobin to release of CO2 and H+. It describes events in the lung, not oxygen release along the curve in muscle.", "3": "Myoglobin stores oxygen in muscle, so it seems relevant to a sprinting dog. These are blood samples, and myoglobin's curve is not sigmoidal, so it cannot explain hemoglobin saturation in venous blood.", "4": "Oxygen capacity is the maximum oxygen bound per liter of blood and depends on hemoglobin concentration. A capacity change would not explain why saturation falls so steeply over a small PO2 range."}}, {"lec": "Lesson 93 Thoracic Imaging Basics", "stem": "A 7-year-old cat with a cough is having thoracic radiographs. A right lateral view has been taken. The clinician now wants to compare the size of the caudal lobar pulmonary arteries and veins with nearby landmarks. Which radiographic view best shows these vessels?", "options": ["Left lateral view", "VD or DV view", "Repeat right lateral view", "Expiratory lateral view", "Inspiratory lateral view"], "correct": 1, "why": "The slides state that cranial pulmonary vessels are evaluated on the lateral view, while caudal vessels are evaluated on the VD/DV view. On that view the caudal vessels should be no wider than the 9th rib where they cross, which is the comparison the clinician wants. A thoracic study also needs at least two orthogonal views, so a VD or DV view completes the study as well.", "wrong": {"0": "Taking both laterals is common, so a left lateral is tempting as the next view. Lateral views are used for the cranial vessels, compared with the proximal third of the 4th rib, not the caudal lobar vessels.", "2": "Repeating the view already taken adds no new projection. Lateral views are used for cranial vessels, and the study still lacks an orthogonal view.", "3": "Expiration changes diaphragm position and is a technique fault rather than a way to see caudal vessels. It is still a lateral projection, which is not the view for caudal vessels.", "4": "Inspiration is the correct phase for thoracic radiographs, so this sounds like good technique. However, it remains a lateral projection, and the slides reserve the VD/DV view for caudal vessels."}}, {"lec": "Lesson 92 Regulation of Respiratory Function", "stem": "A 2-month-old Nubian goat kid is recovering from a localized brainstem injury after a head butt. Each inspiration is now very long and deep, and respiratory rate has dropped from 40 to 12 breaths/min. Inspiratory effort still begins normally with each breath, and the airways and lungs are normal on examination. Which structure's loss best explains this pattern?", "options": ["Pontine respiratory group", "Dorsal respiratory group", "Bronchial stretch receptors", "Medullary chemoreceptors", "Carotid body type I cells"], "correct": 0, "why": "Inspiration is driven by the inspiratory ramp signal from the dorsal respiratory group, and the slides state that the pontine respiratory group (pneumotaxic center) stops this ramp at the end of inspiration. By setting the length of inspiration, these pontine neurons control respiratory frequency, so losing them lets each breath run long and the rate falls. Inspiration still starts normally, which points away from the generator of the inspiratory signal, and the normal airways and lungs keep the problem in the brainstem.", "wrong": {"1": "The dorsal respiratory group generates the inspiratory signal, so it is the closest neighbor. Its loss would weaken or prevent inspiration, but here each inspiration starts normally and only fails to stop.", "2": "These receptors also end inspiration, through the Hering-Breuer reflex when the lung is overstretched. They lie in bronchial and bronchiolar smooth muscle, outside the brainstem, and this kid's injury is confined to the brainstem.", "3": "Central chemoreceptors drive ventilation in response to CO2 through CSF pH. Their loss would reduce the drive to breathe rather than lengthen each inspiration.", "4": "Type I cells of the carotid body sense PaO2, PCO2, and pH and increase ventilation. They lie in the carotid artery, outside the brainstem, and do not switch off inspiration."}}, {"lec": "CBL The Coughing Dog", "stem": "A 3-year-old Boxer was diagnosed with infectious tracheobronchitis 4 days ago. He is bright, eating well, and has no fever or nasal discharge. The owners report that harsh coughing fits keep him and the family awake most of the night. Which treatment addition fits this dog?", "options": ["Antibiotic course", "Night-time cough suppressant", "Long-term corticosteroids", "Hospitalization and oxygen therapy", "No treatment until recheck"], "correct": 1, "why": "This dog has uncomplicated infectious tracheobronchitis: he is bright, eating, and without fever or nasal discharge. The slides state that cough suppressants are usually not recommended because they impede the mucociliary escalator, but they can be used when coughing is severe and are helpful at night when coughing keeps the patient and family from sleeping. Supportive treatments like this ease clinical signs without treating the disease, which is usually self-limiting.", "wrong": {"0": "Antibiotics are a common reflex for an infectious cough. The slides state they are not indicated unless the patient shows signs of fever or pneumonia, and this dog has neither.", "2": "Steroids do appear in the supportive plan, which makes this tempting. The slides describe only a short course of anti-inflammatory steroids to decrease the cough, not long-term use.", "3": "Hospitalization would suit a dog with pneumonia or respiratory distress. This dog is bright and eating, and kennel cough is very contagious, so admitting him adds risk to other patients without benefit.", "4": "Waiting is reasonable for many self-limiting cases. Here the cough is disrupting sleep, which is the specific situation in which the slides say a cough suppressant is helpful."}}, {"lec": "Lesson 90 Diffusion of Gases and Lung Edema", "stem": "In a respiratory physiology study, a healthy Beagle breathes room air through a mask. At baseline, alveolar gas shows PO2 104 mmHg and PCO2 40 mmHg. The dog is then stimulated to breathe faster and deeper while its metabolism stays constant. Which alveolar values are most likely during the period of increased ventilation?", "options": ["PO2 160, PCO2 25 mmHg", "PO2 125, PCO2 0 mmHg", "PO2 104, PCO2 40 mmHg", "PO2 120, PCO2 30 mmHg", "PO2 90, PCO2 48 mmHg"], "correct": 3, "why": "With metabolism unchanged, a higher ventilatory rate brings in more fresh air and removes more CO2, so alveolar PO2 rises above 104 mmHg and PCO2 falls below 40 mmHg. The slides note that hyperventilation can push alveolar PO2 toward a theoretical maximum of 149 mmHg (with water vapor) but no higher. They also state that more ventilation lowers alveolar PCO2, but the theoretical minimum of 0 mmHg can never be achieved. Only PO2 120 and PCO2 30 mmHg fits both limits.", "wrong": {"0": "Both gases move in the right direction. However, a PO2 of 160 mmHg exceeds the 149 mmHg maximum the slides give for alveolar air with water vapor present.", "1": "The PO2 is plausible, and PCO2 does fall with hyperventilation. The slides state, though, that alveolar PCO2 can never reach the theoretical minimum of 0 mmHg.", "2": "These are the normal alveolar values the respiratory center maintains at rest. They would hold only if ventilation matched metabolism, not when ventilation rises while metabolism stays constant.", "4": "This pattern moves toward venous values, which is what happens in ventilation failure. Increased ventilation moves both values in the opposite direction."}}, {"lec": "Lesson 93 Thoracic Imaging Basics", "stem": "A 10-year-old cat has a newly detected soft heart murmur. Lateral radiographs taken today give a vertebral heart score of 7.9; the owner's healthy dog recently scored 9.8. The clinician wants to track whether this cat's heart enlarges over the next year. Which approach best detects a change in heart size?", "options": ["Serial VHS in this cat", "Comparison with dog VHS range", "Comparison with breed averages", "Width at the 9th rib level", "Intercostal spaces occupied"], "correct": 0, "why": "A VHS of 7.9 lies within the feline normal range on the slides (7.5 plus or minus 0.3, or below 8.0), so today's value is a baseline rather than a diagnosis. The slides note that VHS is not consistent from patient to patient because of breed variation, but it is good for detecting changes in one patient. Repeating the VHS in this same cat over time, measured the same way each visit, is therefore the best way to catch enlargement.", "wrong": {"1": "The canine normal range (9.2 to 10.3) would make 7.9 look small and later values falsely reassuring. Cats have their own lower range, so canine values do not apply.", "2": "Comparing with breed or population values seems objective. The slides warn that VHS is not consistent from patient to patient, so the cat's own earlier value is the better comparison.", "3": "Heart width no wider than half the thorax at the 9th rib is a slide criterion for the canine cardiac silhouette. It is a canine rule, not the method the slides give for following one patient over time.", "4": "Counting the intercostal spaces the heart occupies is a subjective method on the slides. VHS is the objective measurement the slides describe as good for detecting changes in a patient."}}, {"lec": "CBL The Coughing Dog", "stem": "A 5-year-old mixed-breed dog has coughed for 3 weeks. After history and examination, heartworm disease remains on the differential list, and the owner agrees to a specific blood test to rule it in or out. Which test fits this differential?", "options": ["Dirofilaria rapid ELISA", "Respiratory PCR swab", "Complete blood count", "Thoracic radiographs", "Otoscopic exam and cytology"], "correct": 0, "why": "The CBL diagnostic plan pairs each differential with tests, and for heartworm disease it lists the Dirofilaria immitis rapid ELISA along with thoracic radiographs. Because the owner agreed to a specific blood test, the rapid ELISA is the match. Building the differential list first is what lets each rule-out be matched to the test that confirms or excludes it.", "wrong": {"1": "A culture swab for PCR is on the same diagnostic plan, so it is a close neighbor. It identifies the organisms causing kennel cough, not heartworm.", "2": "A CBC is a blood test on the coughing plan, so it is tempting. It is paired with radiographs for pneumonia, not with heartworm disease.", "3": "Thoracic radiographs are paired with heartworm disease on the slides. They are imaging, not the specific blood test the owner agreed to.", "4": "Otoscopy and cytology were the workup for the ear findings in the CBL case. They do not address a cause of coughing."}}, {"lec": "Lesson 93 Thoracic Imaging Basics", "stem": "A lateral thoracic radiograph of a 6-year-old Labrador Retriever arrives without a positional marker. The heart, trachea, and lung fields look normal. The two diaphragmatic crura are not parallel: they diverge in a Y shape, and the crus nearest the table lies more cranially. In which position was the dog lying?", "options": ["Right lateral recumbency", "Dorsal recumbency", "Sternal recumbency", "Standing position", "Left lateral recumbency"], "correct": 4, "why": "On lateral thoracic views the dependent crus is shifted cranially, so the two crura separate in a predictable way. The slides state that in a right lateral the crura are parallel, while in a left lateral they diverge in a Y shape. A Y-shaped divergence therefore identifies a left lateral, taken with the dog in left lateral recumbency. This is also why the slides ask for the positional marker to be placed within the collimated area.", "wrong": {"0": "Right lateral is the other lateral and also has the dependent crus shifted cranially. In a right lateral the crura appear parallel, not diverging in a Y.", "1": "Dorsal recumbency produces a ventrodorsal view, which is orthogonal to a lateral. The film described is a lateral projection, so it cannot come from dorsal recumbency.", "2": "Sternal recumbency produces a dorsoventral view, the view preferred for patients in respiratory distress. This film is a lateral projection, so sternal positioning does not fit.", "3": "The slides describe thoracic laterals taken with the patient lying on one side. A dependent crus displaced cranially requires the dog to be recumbent on that side."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-04-23";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

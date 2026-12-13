@@ -1,0 +1,1731 @@
+{
+ "exam": [
+  {
+   "id": "EX-W16-01",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Normal EtCO2 range in cats",
+   "steps": [
+    "The cat normal EtCO2 range is 32 to 37 mmHg, so 34 mmHg is normocapnia, even though it would be low on the canine 35 to 45 mmHg scale.",
+    "A rectangular waveform returning to baseline with FiCO2 0 rules out rebreathing and obstruction, so no ventilatory intervention is needed."
+   ],
+   "stem": "A 4-year-old cat is anesthetized with an inhalant for dental cleaning and breathes spontaneously at 14 breaths/min. The capnogram shows rectangular waveforms with a sharp upstroke, a flat plateau, a sharp downstroke, and a baseline that returns to zero with every breath. The monitor reads EtCO2 34 mmHg and FiCO2 0 mmHg. The technician asks whether anything should change. What is the best course of action?",
+   "options": [
+    "Maintain current settings",
+    "Begin manual ventilation",
+    "Begin mechanical ventilation",
+    "Investigate CO2 rebreathing",
+    "Investigate airway obstruction"
+   ],
+   "why": "The slides give a normal EtCO2 of 32 to 37 mmHg for cats, so 34 mmHg is normal for this cat even though it would sit just below the 35 to 45 mmHg range for dogs. The square waveform that returns to baseline and an FiCO2 of 0 show no rebreathing or obstruction, so there is nothing to correct.",
+   "wrong": [
+    "Manual ventilation is the slide remedy for hypoventilation with a raised EtCO2, but this cat's value is within its normal range.",
+    "Mechanical ventilation is indicated by marked hypercapnia, such as a PaCO2 above 60 mmHg, which this cat does not have.",
+    "Rebreathing shows as a baseline that fails to return to zero and an FiCO2 above 0, but this baseline returns to zero and FiCO2 is 0.",
+    "Airway obstruction gives a slanted, sloping upstroke rather than the sharp rectangular waveform described here."
+   ],
+   "concept": "species-specific EtCO2 range (cat) on a normal capnogram",
+   "disc": "Physiology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p15, p16, p17, p55",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-02",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Anti-inflammatory choice in a cat with heart failure",
+   "steps": [
+    "Recurrent expiratory effort with eosinophilic airway cytology and no organisms is feline asthma, so airway inflammation is the target.",
+    "In cats, glucocorticoids carry an increased risk of CHF and of its exacerbation, with cyclosporine as the alternative, and this cat will not tolerate an inhalation mask."
+   ],
+   "stem": "An 8-year-old Maine Coon has recurrent episodes of coughing and expiratory effort each time fresh litter is poured. Airway cytology shows many eosinophils with no organisms. The cat was hospitalized for congestive heart failure 6 months ago and remains on heart medication. It fights violently whenever a face mask is held near it. Which anti-inflammatory drug fits best?",
+   "options": [
+    "Cyclosporine",
+    "Prednisolone",
+    "Dexamethasone",
+    "Fluticasone",
+    "Beclomethasone"
+   ],
+   "why": "Eosinophilic airway inflammation with expiratory effort and no organisms fits feline asthma, which the slides manage with glucocorticoids. For cats, the slides warn of an increased risk of CHF and of its exacerbation with glucocorticoids and name cyclosporine as the alternative. The inhaled glucocorticoids need a mask, which this cat will not accept.",
+   "wrong": [
+    "Prednisolone is the oral glucocorticoid for airway inflammation, but in cats glucocorticoids carry a risk of CHF exacerbation, which matters after this cat's heart failure.",
+    "Dexamethasone is an oral glucocorticoid listed for equine asthma and shares the CHF risk of glucocorticoids in cats.",
+    "Fluticasone is a glucocorticoid given per inhalation, which needs the face mask this cat refuses.",
+    "Beclomethasone is also an inhaled glucocorticoid and fails for the same reason as fluticasone."
+   ],
+   "concept": "cyclosporine instead of glucocorticoids in a cat with asthma and CHF",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p28, p29",
+   "flags": [
+    "Litter dust trigger and the cat's heart medication are outside, non-deciding details.",
+    "The slide states the CHF risk in one line (cats: increased risk and risk of exacerbation of CHF, cyclosporine alternative); faculty may confirm it is examinable."
+   ]
+  },
+  {
+   "id": "EX-W16-03",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 1,
+   "topic": "Dominant cell in alveolar lining fluid",
+   "steps": [
+    "Recall: about 85% of cells in the alveolar lining fluid are macrophages."
+   ],
+   "stem": "A bronchoalveolar lavage from a healthy horse is examined as a control sample. Which cell type should make up most of the cells from the fluid lining the alveoli?",
+   "options": [
+    "Macrophages",
+    "Neutrophils",
+    "Eosinophils",
+    "Mast cells",
+    "Lymphocytes"
+   ],
+   "why": "The slides state macrophages are the first line of defense and make up 85% of cells in the liquid layer lining the alveoli. They phagocytize particles and microorganisms deposited in the lungs.",
+   "wrong": [
+    "Neutrophils degrade leukotrienes and join inflammation but are not the dominant resident alveolar cell.",
+    "Eosinophils are recruited by chemokines in allergic airway disease rather than dominating healthy lining fluid.",
+    "Mast cells release histamine and leukotrienes in allergy but are not the main alveolar lining cell.",
+    "Lymphoid tissues receive antigen from macrophages, but lymphocytes are not the 85% population."
+   ],
+   "concept": "macrophages dominate alveolar lining fluid",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p9",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-04",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "FiCO2 as the rebreathing reading",
+   "steps": [
+    "A rising EtCO2 with unchanged rate and depth and a suspected circuit problem points to the dog inhaling CO2 again (rebreathing).",
+    "Without a waveform, the numeric sign of rebreathing is an inspired CO2 (FiCO2) above 0."
+   ],
+   "stem": "A 30-kg dog is anesthetized in a mobile clinic with a small capnometer that displays numbers only, with no waveform. Over 40 minutes the end-tidal value climbs from 40 to 52 mmHg although respiratory rate and depth have not changed. The anesthetist suspects a problem in the breathing circuit rather than in the dog. Which displayed reading best checks this suspicion?",
+   "options": [
+    "Inspired CO2 fraction",
+    "End-tidal CO2 value",
+    "Respiratory rate",
+    "Pulse oximeter saturation",
+    "Pulse rate"
+   ],
+   "why": "With unchanged rate and depth, a rising EtCO2 blamed on the circuit suggests the dog is rebreathing CO2. The slides define FiCO2 as the inspired fraction of CO2, which should be near 0 because we do not inspire CO2, and a value above 0 is called rebreathing; on a numbers-only capnometer this is the reading that confirms it.",
+   "wrong": [
+    "EtCO2 is the value already known to be rising, and on its own it cannot separate rebreathing from hypoventilation or raised metabolism.",
+    "Respiratory rate is unchanged and says nothing about CO2 in the inspired gas.",
+    "SpO2 reflects hemoglobin oxygen saturation, not CO2 returning through the circuit.",
+    "Pulse rate tracks the heart and gives no information about inspired CO2."
+   ],
+   "concept": "FiCO2 reading to detect rebreathing on a numbers-only capnometer",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p9, p15, p17",
+   "flags": [
+    "Slide p15 typo 'If FiO2 > 0' read as FiCO2 (matches p17 rebreathing figure, FI 7).",
+    "Mobile clinic and capnometer setting are non-deciding context."
+   ]
+  },
+  {
+   "id": "EX-W16-05",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Purposeful cough",
+   "steps": [
+    "A cough that expels material from the airways and helps remove an inhaled foreign body is a purposeful cough."
+   ],
+   "stem": "A 3-year-old Labrador retriever began coughing forcefully after running through tall grass. Bronchoscopy finds a grass awn lodged in a bronchus, and each cough brings up mucus. How is this cough classified on the lecture's scheme?",
+   "options": [
+    "Purposeful",
+    "Warning",
+    "Nuisance",
+    "Compressive",
+    "Allergic"
+   ],
+   "why": "The slides classify a beneficial cough that expels material and air from the airways and helps eliminate the underlying problem as purposeful, with an inhaled foreign body as an example. Its treatment is to treat the underlying problem rather than suppress the cough.",
+   "wrong": [
+    "A warning cough signals a serious underlying process such as pulmonary edema or neoplasia, not a lodged foreign body.",
+    "A nuisance cough is triggered unnecessarily, as in chronic bronchitis or mild allergic airway disease, and is the type for which suppression is indicated.",
+    "Compressive is one phase of every cough, not a class of cough.",
+    "Allergic airway disease appears under nuisance or warning coughs depending on severity, and this cough has a foreign body cause."
+   ],
+   "concept": "cough classification: inhaled foreign body",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p19, p20",
+   "flags": [
+    "Concept neighbor: S1-W16-05 (management) and M3-X-07 (management) use the cough classification; here it is identification."
+   ]
+  },
+  {
+   "id": "EX-W16-06",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Surfactant proteins as opsonins",
+   "steps": [
+    "With macrophages, complement, and lysozyme all normal, the missing factor is the opsonin that coats microbes for destruction in the alveolar lining, which the slides name as surfactant proteins A and B."
+   ],
+   "stem": "A 3-year-old goat has had repeated bacterial pneumonias. Lavage fluid shows normal numbers of alveolar macrophages and normal complement and lysozyme activity, but the macrophages ingest and destroy bacteria poorly until a protein family normally present in the alveolar lining is added back. Which proteins are most likely deficient?",
+   "options": [
+    "Surfactant proteins A and B",
+    "Immunoglobulin E",
+    "Major basic protein",
+    "Interleukins 4 and 13",
+    "Eosinophil cationic protein"
+   ],
+   "why": "The slides list complement, opsonins such as surfactant proteins A and B, and lysozyme as contributors to the destruction of harmful microorganisms in the alveoli. Alveolar macrophages then phagocytize the particles and microorganisms.",
+   "wrong": [
+    "IgE binds mast cells in type I hypersensitivity rather than acting as the alveolar opsonin named on the slides.",
+    "Major basic protein is released by degranulating eosinophils and mediates tissue damage in asthma.",
+    "Interleukins 4 and 13 are T helper 2 cytokines that drive allergy, not opsonins.",
+    "Eosinophil cationic protein is a tissue-damaging granule product, not an opsonin."
+   ],
+   "concept": "surfactant proteins A and B as alveolar opsonins",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p9, p17",
+   "flags": [
+    "Deficiency framing and add-back experiment are outside, non-deciding details."
+   ]
+  },
+  {
+   "id": "EX-W16-07",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "How a capnograph measures CO2",
+   "steps": [
+    "Recall: the capnograph measures CO2 in the sampling cell by infrared light absorption."
+   ],
+   "stem": "A clinic buys a capnograph for anesthesia monitoring, and a technician asks how the sampling cell measures the carbon dioxide in exhaled gas. Which technology does the device use?",
+   "options": [
+    "Infrared light absorption",
+    "Electrode electrical signals",
+    "Red light absorption",
+    "Chemical color change",
+    "Pressure transduction"
+   ],
+   "why": "The slides state the capnograph uses infrared light absorption technology to measure the amount of CO2 present in the sampling cell. The device sits between the endotracheal tube and the breathing system and connects to a monitor.",
+   "wrong": [
+    "Electrodes generating electrical signals describe the blood gas analyzer, not the capnograph.",
+    "Red light absorption is part of pulse oximetry, where deoxygenated hemoglobin absorbs more red light.",
+    "A chemical color change is not the measuring method the slides describe for capnography.",
+    "Pressure transduction is not how the capnograph quantifies CO2 in the sampling cell."
+   ],
+   "concept": "capnograph infrared measurement principle",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p11, p52",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-08",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Codeine as an antitussive",
+   "steps": [
+    "Codeine is an opioid receptor agonist among the cough reflex drugs, and hydrocodone is listed in the same group."
+   ],
+   "stem": "A 10-year-old Pomeranian with an airway obstruction has a dry, honking cough that is triggered unnecessarily and disrupts sleep, so suppression is indicated. Codeine controlled the cough well but is no longer available, so the clinician wants another drug acting on the same cough reflex target. Which drug fits?",
+   "options": [
+    "Hydrocodone",
+    "Maropitant",
+    "Lidocaine",
+    "Ipratropium bromide",
+    "Theophylline"
+   ],
+   "why": "Codeine is listed with hydrocodone and butorphanol as opioid receptor agonists among the cough reflex targets, so hydrocodone acts on the same target. Suppression is appropriate because the slides classify a cough from airway obstruction as a nuisance cough, for which suppression is indicated.",
+   "wrong": [
+    "Maropitant acts on the cough reflex, but through neurokinin-1 receptor antagonism, a different target from codeine.",
+    "Lidocaine acts on the cough reflex by sodium channel blockade, not on the opioid receptors codeine targets.",
+    "Ipratropium bromide is a muscarinic antagonist that relaxes bronchial smooth muscle and is not a cough reflex drug.",
+    "Theophylline is a methylxanthine bronchodilator, not an opioid receptor agonist."
+   ],
+   "concept": "opioid receptor agonist antitussives share one cough reflex target",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p20, p23",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-09",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Macrophages as antigen-presenting cells",
+   "steps": [
+    "Macrophages that carry ingested material to lymphoid tissue and activate the immune response are acting as antigen-presenting cells."
+   ],
+   "stem": "In calves exposed to an inhaled antigen, a pathologist sees alveolar macrophages carrying ingested material toward lymphoid tissue, followed by activation of the adaptive immune response in the regional lymph nodes. Which macrophage role does this illustrate?",
+   "options": [
+    "Antigen presentation",
+    "Surfactant production",
+    "Mucociliary transport",
+    "Antibody secretion",
+    "Histamine release"
+   ],
+   "why": "The slides describe macrophages as messengers to lymphoid tissues that act as antigen-presenting cells and play a critical role in activating the immune system. Carrying ingested antigen to lymph nodes before an adaptive response is that role.",
+   "wrong": [
+    "Surfactant lines the alveoli to reduce surface tension and is not what activates lymphoid tissue.",
+    "The mucociliary escalator moves mucus to the pharynx and is a ciliated epithelium function, not a macrophage one.",
+    "Antibody synthesis is a B lymphocyte function, such as IgE production after isotype switching.",
+    "Histamine release comes from mast cell degranulation, not from macrophages."
+   ],
+   "concept": "alveolar macrophages as antigen-presenting cells",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p8, p9, p16",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-10",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "PaCO2 and alveolar ventilation",
+   "steps": [
+    "Raising the rate at a fixed tidal volume increases alveolar ventilation, and PaCO2 (and EtCO2) falls because it is inversely proportional to alveolar ventilation."
+   ],
+   "stem": "A 500-kg horse is mechanically ventilated during colic surgery with EtCO2 58 mmHg. The anesthetist raises the ventilator rate from 6 to 10 breaths/min at the same tidal volume. Ten minutes later each capnogram waveform is narrower and lower, and EtCO2 reads 44 mmHg. What explains the fall in CO2?",
+   "options": [
+    "Greater alveolar ventilation",
+    "Lower cellular metabolism",
+    "Onset of cardiopulmonary arrest",
+    "Rebreathing of CO2",
+    "Airway obstruction"
+   ],
+   "why": "The slides state that PaCO2 is inversely proportional to alveolar ventilation, and EtCO2 estimates PaCO2, so more breaths at the same tidal volume remove more CO2. Narrower waveforms with a lower EtCO2 match the slide description of increased ventilation, unlike the progressive loss of waveform height in cardiopulmonary arrest.",
+   "wrong": [
+    "Lower metabolism could reduce CO2 production, but the fall followed the ventilator change and nothing altered the horse's metabolism.",
+    "Arrest shows waveforms progressively losing height breath after breath, whereas here the fall followed a rate increase and settled at a steady value.",
+    "Rebreathing raises CO2 and lifts the baseline, the opposite of this change.",
+    "Obstruction slopes the waveform upstroke and does not lower CO2 after a rate increase."
+   ],
+   "concept": "PaCO2 inversely proportional to alveolar ventilation (ventilator rate change)",
+   "disc": "Physiology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p8, p10, p21",
+   "flags": [
+    "Horse EtCO2 reference range is not on the slides; the item relies only on the direction of change.",
+    "Concept reuse: hyperventilation capnogram appears in S2-W16-01 (interpretation); here tested as mechanism."
+   ]
+  },
+  {
+   "id": "EX-W16-11",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Inhaled glucocorticoids in feline asthma",
+   "steps": [
+    "Aerosol-triggered expiratory wheezing with eosinophilic airway cytology and no organisms indicates allergic airway inflammation (feline asthma), which needs a glucocorticoid.",
+    "A cat that refuses tablets but accepts a mask needs the glucocorticoid given per inhalation, such as fluticasone."
+   ],
+   "stem": "A 3-year-old Siamese cat has recurrent wheezing and expiratory effort when the owner uses scented aerosol sprays. Lower airway cytology is dominated by eosinophils with no infectious organisms seen. The owner reports that the cat bites whenever tablets are attempted but sits calmly for a face mask and spacer. Which treatment best controls the airway inflammation?",
+   "options": [
+    "Inhaled fluticasone",
+    "Oral prednisolone",
+    "Inhaled albuterol",
+    "Inhaled ipratropium",
+    "Oral theophylline"
+   ],
+   "why": "Eosinophilic airway inflammation triggered by an aerosol fits feline asthma, which the slides manage with glucocorticoids to control inflammation. Fluticasone and beclomethasone are the glucocorticoids given per inhalation, which suits a cat that refuses tablets but accepts a mask and spacer.",
+   "wrong": [
+    "Prednisolone is an anti-inflammatory glucocorticoid, but it is given by mouth, which this cat refuses.",
+    "Albuterol is inhaled, but it is a beta2-agonist bronchodilator that relaxes smooth muscle rather than controlling inflammation.",
+    "Ipratropium is an inhaled muscarinic antagonist used in equine asthma, and it relaxes bronchial muscle rather than treating inflammation.",
+    "Theophylline is an oral bronchodilator, so it fails on both the route and the anti-inflammatory goal."
+   ],
+   "concept": "inhaled glucocorticoid for feline asthma inflammation",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p28, p33",
+   "flags": [
+    "Feline asthma poll (p37 to 38) not used; answer here rests on the glucocorticoid slide.",
+    "Slide p28 cat CHF and cyclosporine note not used (offlimits)."
+   ]
+  },
+  {
+   "id": "EX-W16-12",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Low-solubility gas reaches the alveoli",
+   "steps": [
+    "Deep alveolar lesions with no upper airway irritation point to a gas that bypasses the nose and pharynx.",
+    "At low concentration only a less soluble gas, such as nitrogen dioxide, does this; highly soluble gases at low concentration dissolve in the upper airways."
+   ],
+   "stem": "Two days after a tower silo is filled, several calves housed in an adjoining barn have rapid, labored breathing, yet no sneezing, nasal discharge, or eye irritation. Necropsy of one calf shows lesions concentrated deep in the lung at the alveolar level. Air testing finds a low concentration of one gas. Which gas best fits this pattern?",
+   "options": [
+    "Nitrogen dioxide",
+    "Concentrated ammonia",
+    "Sulfur dioxide",
+    "Chloride gas",
+    "Carbon monoxide"
+   ],
+   "why": "Highly soluble gases in low concentration, such as sulfur dioxide, chloride, and ammonia, dissolve in the nose and pharynx and cause irritation there. Less soluble gases such as nitrogen dioxide penetrate deeper and may reach the alveoli, matching deep lesions without upper airway signs at a low concentration.",
+   "wrong": [
+    "Soluble gases at high concentration can also penetrate deeply, but testing found a low concentration.",
+    "Sulfur dioxide is highly soluble and at low concentration irritates the upper airways, which these calves lack.",
+    "Chloride is highly soluble and would cause nasal and pharyngeal irritation at a low concentration.",
+    "Carbon monoxide binds hemoglobin to form carboxyhemoglobin rather than producing deep lung lesions."
+   ],
+   "concept": "low-solubility gas penetrates to the alveoli",
+   "disc": "Respiratory",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p11; In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p37",
+   "flags": [
+    "Silo filling as a source of nitrogen dioxide is outside, non-deciding context.",
+    "Concept reuse: M3-W16-11 tests gas solubility and depth as mechanism (high-concentration ammonia); here tested as cause."
+   ]
+  },
+  {
+   "id": "EX-W16-13",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Red and infrared light in pulse oximetry",
+   "steps": [
+    "Falling saturation means more hemoglobin is deoxygenated, and deoxygenated hemoglobin absorbs more red light (oxygenated hemoglobin absorbs more infrared)."
+   ],
+   "stem": "A technician asks why a pulse oximeter clip shines two wavelengths of light through a dog's tongue. During recovery the dog becomes severely hypoxemic, and its hemoglobin oxygen saturation falls. Which light will the blood under the probe now absorb relatively more of?",
+   "options": [
+    "Red light",
+    "Infrared light",
+    "Ultraviolet light",
+    "Green light",
+    "Blue light"
+   ],
+   "why": "The probe uses red and infrared light: hemoglobin saturated with oxygen absorbs more infrared light, and hemoglobin not saturated with oxygen absorbs more red light. The difference in absorption is calculated into the SpO2 percentage.",
+   "wrong": [
+    "Infrared light is absorbed more by oxygenated hemoglobin, the opposite form from most of this dog's hemoglobin.",
+    "Ultraviolet light is not one of the two wavelengths the probe uses.",
+    "Green light is not a probe wavelength; green on the slides refers to the perfusion indicator on some monitors.",
+    "Blue light is not used by the pulse oximeter described in the lecture."
+   ],
+   "concept": "differential red and infrared absorption by deoxygenated and oxygenated hemoglobin",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p33, p40",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-14",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Oral glucocorticoid for equine asthma",
+   "steps": [
+    "A pony that will not tolerate a mask needs the glucocorticoid given orally, and dexamethasone is listed for oral use in equine asthma."
+   ],
+   "stem": "A 14-year-old pony with equine asthma needs an anti-inflammatory drug, but it panics and rears whenever an inhalation mask is fitted. The owner can add medication to feed. Which drug fits this situation?",
+   "options": [
+    "Dexamethasone",
+    "Fluticasone",
+    "Beclomethasone",
+    "Ipratropium bromide",
+    "Albuterol"
+   ],
+   "why": "For equine asthma the slides list prednisolone or dexamethasone by oral administration, and fluticasone or beclomethasone per inhalation. A pony that will not accept a mask needs the oral glucocorticoid.",
+   "wrong": [
+    "Fluticasone is a glucocorticoid, but it is given per inhalation, which this pony will not tolerate.",
+    "Beclomethasone is also an inhaled glucocorticoid and needs the mask.",
+    "Ipratropium is an inhaled bronchodilator, not an anti-inflammatory, and also needs the mask.",
+    "Albuterol is an inhaled beta2-agonist bronchodilator, failing on both route and purpose."
+   ],
+   "concept": "oral glucocorticoid for equine asthma",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p29, p33, p34",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-15",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Lung inactivation of bradykinin",
+   "steps": [
+    "The enzyme that converts angiotensin I to angiotensin II is angiotensin-converting enzyme, which acts in the pulmonary capillary bed.",
+    "The slides state that bradykinin is inactivated by angiotensin-converting enzyme, so blocking the enzyme reduces pulmonary inactivation of bradykinin."
+   ],
+   "stem": "A 10-year-old dog with heart disease starts a drug that blocks the enzyme that converts angiotensin I to angiotensin II. All blood returning from the systemic circulation passes through the lung's large capillary bed. Besides reducing angiotensin II formation, which other vasoactive substance will the lung now inactivate less effectively?",
+   "options": [
+    "Bradykinin",
+    "Serotonin",
+    "Norepinephrine",
+    "Histamine",
+    "Prostaglandins"
+   ],
+   "why": "The slides state that bradykinin is inactivated by angiotensin-converting enzyme as blood passes through the lung, while angiotensin I is converted to angiotensin II. Blocking the enzyme reduces this pulmonary inactivation of bradykinin.",
+   "wrong": [
+    "Serotonin is cleared almost totally by the lung, but the slides do not link its removal to angiotensin-converting enzyme.",
+    "Norepinephrine is only partially cleared, and not by this enzyme.",
+    "Histamine is not removed by the lung at all.",
+    "Most prostaglandins are degraded in the lung, but not through angiotensin-converting enzyme."
+   ],
+   "concept": "bradykinin inactivation by pulmonary ACE",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p13",
+   "flags": [
+    "Use of an ACE inhibitor in heart disease is outside, non-deciding context.",
+    "Concept neighbors: M3-W16-13 (angiotensin I) and S1-W16-13 (serotonin) test other lung metabolic functions."
+   ]
+  },
+  {
+   "id": "EX-W16-16",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "FiO2 drives PaO2",
+   "steps": [
+    "PaO2 is about 5 times FiO2: about 500 mmHg on 100% oxygen and about 100 mmHg on room air, so both values are expected.",
+    "A PaO2 of 98 mmHg is above the 90 mmHg hypoxemia cutoff, so no oxygen or ventilatory support is needed."
+   ],
+   "stem": "A 6-year-old dog had a splenectomy under inhalant anesthesia while breathing 100% oxygen, and an arterial sample then showed PaO2 480 mmHg. Two hours after extubation, resting comfortably on room air with pink mucous membranes, a repeat arterial sample shows PaO2 98 mmHg and SpO2 is 97%. The owner worries the lungs have deteriorated. What is the best plan for oxygen support?",
+   "options": [
+    "Continue on room air",
+    "Return to 100% oxygen",
+    "Start manual ventilation",
+    "Repeat on a venous sample",
+    "Begin bronchodilator therapy"
+   ],
+   "why": "The slides state the most important factor influencing PaO2 is FiO2, and healthy animals have a PaO2 about 5 times the FiO2, so 480 mmHg on 100% oxygen and 98 mmHg on room air (FiO2 21%) are both expected. A PaO2 of 98 mmHg is above the 90 mmHg hypoxemia threshold, so this dog needs no added support.",
+   "wrong": [
+    "Returning to 100% oxygen treats hypoxemia, but a PaO2 of 98 mmHg on room air is normoxemia.",
+    "Manual ventilation treats hypoventilation shown by raised PaCO2 or EtCO2, which nothing in this calm dog suggests.",
+    "The slides require an arterial sample to judge oxygenation, so a venous repeat would be less informative.",
+    "Bronchodilators relieve bronchoconstriction, and this dog has no sign of airway narrowing."
+   ],
+   "concept": "FiO2 as the main determinant of PaO2 (100% oxygen to room air)",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p29, p30, p54",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-17",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Leukotriene receptor antagonists",
+   "steps": [
+    "Leukotrienes C4, D4, and E4 act on receptors to cause bronchospasm and increased vascular permeability.",
+    "With cyclooxygenase products and leukotriene B4 untouched, the response that falls is bronchospasm."
+   ],
+   "stem": "Researchers give horses with equine asthma a drug that blocks the receptors for leukotrienes C4, D4, and E4, while cyclooxygenase, phospholipase A2, and leukotriene B4 activity stay intact. The horses are then fed dusty hay, which normally triggers mast cell degranulation and lower airway signs. Which response should the drug most directly reduce?",
+   "options": [
+    "Bronchospasm",
+    "Platelet aggregation",
+    "Vasoconstriction",
+    "Neutrophil chemotaxis",
+    "Prostacyclin vasodilation"
+   ],
+   "why": "In the arachidonic acid pathway figure, leukotrienes C4, D4, and E4 cause bronchospasm and increased vascular permeability, and leukotriene receptor antagonists block that step. The obstructive disease slides add that leukotrienes released from mast cells promote smooth muscle contraction.",
+   "wrong": [
+    "Platelet aggregation comes from thromboxane A2 on the cyclooxygenase branch, which the drug leaves intact.",
+    "Vasoconstriction is also a thromboxane A2 effect on the cyclooxygenase side.",
+    "Neutrophil adhesion and chemotaxis come from leukotriene B4, which this drug does not block.",
+    "Prostacyclin vasodilation depends on cyclooxygenase, which still functions."
+   ],
+   "concept": "leukotriene receptor antagonist blocking bronchospasm",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p25; Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p17",
+   "flags": [
+    "Deciding facts come from the arachidonic acid pathway figure (image only, p25).",
+    "Research setting is non-deciding context."
+   ]
+  },
+  {
+   "id": "EX-W16-18",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Interleukin 4 and IgE switching",
+   "steps": [
+    "New allergen-specific IgE with seasonal expiratory signs indicates a type I hypersensitivity response that required sensitization.",
+    "During sensitization, T helper 2 cells secrete interleukins 4, 5, and 13, and interleukin 4 drives B cell isotype switching to IgE."
+   ],
+   "stem": "A 2-year-old cat first developed coughing and expiratory wheezes the spring after the owner moved beside a grass field, and signs have recurred each spring since. Serum testing now finds grass-specific IgE that was absent a year earlier. Which cytokine drove the change in antibody class that made this response possible?",
+   "options": [
+    "Interleukin 4",
+    "Interleukin 5",
+    "Interleukin 13",
+    "Histamine",
+    "MHC class II"
+   ],
+   "why": "In the type I hypersensitivity sequence, dendritic cells present antigen via MHC class II to naive CD4+ T cells, which become T helper 2 cells secreting interleukins 4, 5, and 13. Interleukin 4 is the one that induces B lymphocytes to undergo isotype switching and synthesize allergen-specific IgE, which binds mast cells.",
+   "wrong": [
+    "Interleukin 5 is secreted by the same T helper 2 cells, but the slides credit interleukin 4 with inducing IgE switching.",
+    "Interleukin 13 is also a T helper 2 product, but it is not the signal named for isotype switching.",
+    "Histamine is released later from mast cells and causes permeability and contraction, not antibody switching.",
+    "MHC class II is how dendritic cells present antigen to naive T cells, a step before the T helper 2 signal."
+   ],
+   "concept": "interleukin 4 drives IgE isotype switching",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p16",
+   "flags": [
+    "Serum allergen-specific IgE testing is outside, non-deciding context.",
+    "Concept neighbor: F-X-20 identifies feline asthma as type I hypersensitivity (diagnosis)."
+   ]
+  },
+  {
+   "id": "EX-W16-19",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Tongue drying and pulse oximetry",
+   "steps": [
+    "Normal pressure and temperature exclude low perfusion, unchanged lighting excludes ambient light, and a PaO2 of 410 mmHg excludes true hypoxemia.",
+    "Moving the clip did not help, which argues against compression at one site, leaving a dried tongue surface as the cause of the erroneous reading."
+   ],
+   "stem": "A 9-year-old Greyhound is anesthetized on 100% oxygen for a 3-hour dental procedure with a pulse oximeter clip on the tongue. SpO2 read 99% early on but now reads 86%. Blood pressure and temperature are normal, room lighting is unchanged, and the tongue surface looks dull and tacky. Moving the clip to a new site on the tongue did not help, and arterial PaO2 is 410 mmHg. What best explains the low reading?",
+   "options": [
+    "Drying of the tongue",
+    "Arterial compression by the clip",
+    "Peripheral vasoconstriction",
+    "True hypoxemia",
+    "Carboxyhemoglobin"
+   ],
+   "why": "The slides list drying of the tongue among causes of erroneous pulse oximeter readings, and a long procedure with a dull, tacky tongue fits it. A PaO2 of 410 mmHg confirms oxygenation is fine, and normal pressure, normal temperature, and unchanged lighting exclude the other listed artifacts.",
+   "wrong": [
+    "Gradual compression of the vessel is a listed cause, but moving the clip to a fresh site did not restore the reading.",
+    "Vasoconstriction lowers perfusion at the probe, but nothing here suggests it and blood pressure and temperature are normal.",
+    "A PaO2 of 410 mmHg is far above the 90 mmHg hypoxemia cutoff, so the low SpO2 is not real.",
+    "Carboxyhemoglobin follows smoke or carbon monoxide exposure and gives a falsely high reading, not a low one."
+   ],
+   "concept": "tongue drying as a cause of erroneous SpO2",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p35, p37, p54",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-20",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "M3 receptors on bronchial smooth muscle",
+   "steps": [
+    "Ipratropium is a muscarinic antagonist.",
+    "On bronchial smooth muscle, acetylcholine from parasympathetic neurons acts on M3 receptors (coupled to Gq) to produce shortening, so blocking M3 lets the muscle relax."
+   ],
+   "stem": "An 11-year-old Warmblood gelding with equine asthma has coughing and a strong abdominal push at the end of each expiration after being stabled on dusty hay. He receives inhaled ipratropium bromide during the flare, and his expiratory effort eases within an hour. Which receptor action on the bronchial smooth muscle explains the improvement?",
+   "options": [
+    "M3 receptor blockade",
+    "M2 receptor blockade",
+    "Beta2 receptor stimulation",
+    "Gs protein stimulation",
+    "Nicotinic receptor blockade"
+   ],
+   "why": "Ipratropium bromide is a muscarinic antagonist given by inhalation in equine asthma. The receptor figure shows acetylcholine acting on M3 receptors of the bronchial smooth muscle cell to cause shortening, so blocking M3 relieves bronchoconstriction.",
+   "wrong": [
+    "M2 receptors also appear in the figure, but the receptor linked to smooth muscle shortening is M3.",
+    "Beta2 stimulation also relaxes the muscle, but that is how beta2-agonists act, not a muscarinic antagonist.",
+    "Gs coupling belongs to the beta2 adrenergic receptor pathway, not to the receptor ipratropium blocks.",
+    "Nicotinic receptors are not part of the bronchial smooth muscle receptor figure."
+   ],
+   "concept": "muscarinic antagonist relaxes airway by M3 blockade",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p31, p34",
+   "flags": [
+    "Deciding receptor detail comes from the receptor figure (image, p31)."
+   ]
+  },
+  {
+   "id": "EX-W16-21",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "IgE cross-linking on re-exposure",
+   "steps": [
+    "Signs within minutes of a second exposure to the same allergen indicate a type I reaction in a sensitized animal whose mast cells already carry IgE.",
+    "On re-exposure the allergen cross-links IgE on mast cells, triggering degranulation and mediator release."
+   ],
+   "stem": "A 9-year-old Arabian mare first coughed after eating moldy hay last winter. This year, within minutes of being fed hay from the same moldy batch, she develops increased expiratory effort and coughing that settle after she is moved to pasture. At the cellular level, which event triggers the rapid release of mediators on this second exposure?",
+   "options": [
+    "IgE cross-linking on mast cells",
+    "Antigen presentation by dendritic cells",
+    "B cell isotype switching",
+    "Eosinophil granule release",
+    "Macrophage phagocytosis"
+   ],
+   "why": "When the allergen is inhaled again, IgE molecules on mast cells are cross-linked by a common antigen particle and the mast cells degranulate. Histamine and leukotrienes released from the granules promote vascular permeability and smooth muscle contraction, producing signs within minutes.",
+   "wrong": [
+    "Dendritic cell presentation via MHC class II happens during first sensitization, before allergen-specific IgE exists.",
+    "Isotype switching under interleukin 4 creates the IgE during sensitization; it is not the trigger on re-exposure.",
+    "Eosinophils are recruited afterward by chemokines from mast cell granules and mediate later tissue damage.",
+    "Macrophage phagocytosis clears particles and is not what releases histamine within minutes."
+   ],
+   "concept": "IgE cross-linking triggers mast cell degranulation on re-exposure",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p16, p17",
+   "flags": [
+    "Mast cell poll (p18) not used; deciding facts are on text slides p16 to p17."
+   ]
+  },
+  {
+   "id": "EX-W16-22",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Vasoconstriction and the pleth waveform",
+   "steps": [
+    "A small, poorly defined pleth means low perfusion at the probe, so the SpO2 is unreliable.",
+    "Normal pressure, normal temperature, and stillness exclude hypotension, hypothermia, and movement, leaving dexmedetomidine-induced peripheral vasoconstriction."
+   ],
+   "stem": "A 3-year-old Labrador retriever is sedated with dexmedetomidine for radiographs and breathes room air. Arterial pressure and rectal temperature are within normal limits, and the dog lies still. The pulse oximeter on the lip reads SpO2 84%, and its waveform is a low, flattened, poorly defined trace instead of sharp peaks with each heartbeat. Mucous membranes are pink. What best explains the reading?",
+   "options": [
+    "Drug vasoconstriction",
+    "Systemic hypotension",
+    "Patient movement",
+    "Low body temperature",
+    "Methemoglobin formation"
+   ],
+   "why": "The slides list low perfusion from peripheral vasoconstriction, naming dexmedetomidine, as a cause of erroneous SpO2, and state that in low perfusion states the pleth waveform is small and poorly defined. Normal pressure, normal temperature, and a still patient exclude the other perfusion and movement causes.",
+   "wrong": [
+    "Hypotension also lowers perfusion at the probe, but this dog's arterial pressure is normal.",
+    "Movement creates artifact, but the dog is lying still.",
+    "Hypothermia is another low-perfusion cause, but the rectal temperature is normal.",
+    "Methemoglobin causes bluish or chocolate-brown blood and would not explain a pleth that the slides link to low perfusion."
+   ],
+   "concept": "dexmedetomidine vasoconstriction causing low-perfusion SpO2 artifact",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p35, p38, p40, p41",
+   "flags": [
+    "Concept neighbor: M3-X-05 tests hypotension as the perfusion cause (interpretation); here the cause is drug vasoconstriction."
+   ]
+  },
+  {
+   "id": "EX-W16-23",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Beta2 receptor signaling",
+   "steps": [
+    "The beta2 receptor couples to Gs, which activates protein kinase A and relaxes the smooth muscle."
+   ],
+   "stem": "A dog having an episode of acute bronchoconstriction receives a beta2-agonist. On the bronchial smooth muscle cell, the receptor couples to a stimulatory G protein. Which intracellular step leads to the muscle relaxation that follows?",
+   "options": [
+    "PKA activation",
+    "Gq protein signaling",
+    "Gi protein signaling",
+    "Acetylcholine release",
+    "M3 receptor activation"
+   ],
+   "why": "The receptor figure shows the beta2 adrenergic receptor coupled to Gs, which activates protein kinase A (PKA) and produces relaxation. Beta2-agonists are listed first among the drugs that relax bronchial smooth muscle.",
+   "wrong": [
+    "Gq signaling follows M3 receptor activation and leads to shortening, not relaxation.",
+    "Gi is the inhibitory protein linked to M2 receptors, not the stimulatory protein named in the stem.",
+    "Acetylcholine release from parasympathetic nerves drives contraction rather than relaxation.",
+    "M3 receptor activation causes smooth muscle shortening, the opposite effect."
+   ],
+   "concept": "beta2 receptor Gs and PKA relaxation pathway",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p31",
+   "flags": [
+    "Deciding facts come from the receptor figure (image, p31)."
+   ]
+  },
+  {
+   "id": "EX-W16-24",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Negative pleural pressure in passive expiration",
+   "steps": [
+    "Quiet expiration is passive and driven by lung recoil, while forced expiration makes pleural pressure positive.",
+    "During passive expiration the intrapleural pressure stays negative, which helps keep the intrathoracic airways open."
+   ],
+   "stem": "A 5-year-old dog with mild lower airway inflammation breathes quietly at rest with no expiratory effort or wheeze. After a short sprint it breathes out forcefully and develops expiratory wheezes, which fade within minutes of rest. Which factor keeps its intrathoracic airways open during quiet expiration?",
+   "options": [
+    "Negative intrapleural pressure",
+    "Positive intrapleural pressure",
+    "Active expiratory muscle force",
+    "Alveolar elastic recoil",
+    "Bronchial muscle contraction"
+   ],
+   "why": "At the onset of passive expiration, driven by recoil of the expanded lung, intrapleural pressure stays negative (about -8 cm H2O), and this helps keep the airways open. In forced expiration the chest wall and diaphragm make intrapleural pressure positive, and where it exceeds airway pressure the airways compress, explaining the wheezes after the sprint.",
+   "wrong": [
+    "Positive intrapleural pressure appears only in forced expiration and compresses the airways.",
+    "Active muscle force is what makes pleural pressure positive during forced breathing.",
+    "Elastic recoil drives air out during passive expiration and creates the inward alveolar force, but it does not hold the airways open.",
+    "Bronchial smooth muscle contraction narrows the airways rather than keeping them open."
+   ],
+   "concept": "negative intrapleural pressure holds airways open in passive expiration",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p19, p20",
+   "flags": [
+    "Concept neighbor: S1-W16-07 tests positive pleural pressure in forced expiration (mechanism); this item tests the passive phase."
+   ]
+  },
+  {
+   "id": "EX-W16-25",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Electrosurgery and pulse oximetry",
+   "steps": [
+    "Readings that become erratic only while the cautery is used point to electrosurgical interference, so SpO2 should be judged when the cautery is off."
+   ],
+   "stem": "A 4-month-old pig is anesthetized for hernia repair with a pulse oximeter clip on the ear. SpO2 holds at 98% but jumps between 70% and 100% only during the seconds the surgeon uses the cautery handpiece, then settles again. Which SpO2 readings should guide the anesthetist for the rest of surgery?",
+   "options": [
+    "Readings with cautery off",
+    "Readings after a probe move",
+    "Readings under a light shield",
+    "Readings during cautery use",
+    "Pulse rate readings"
+   ],
+   "why": "The slides list use of electrosurgical equipment among causes of erroneous pulse oximeter readings. Because the values go erratic only while the cautery is active and settle when it stops, the reliable readings are the ones taken with the cautery off.",
+   "wrong": [
+    "Moving the clip does not remove interference that comes from the cautery itself.",
+    "Ambient light is a separate listed artifact, but it would not switch on and off with each use of the cautery.",
+    "Readings taken while the cautery is active are the erratic ones the slides attribute to electrosurgical equipment.",
+    "Pulse rate is derived from the same oximeter signal and says nothing about saturation."
+   ],
+   "concept": "electrosurgical interference with pulse oximetry",
+   "disc": "Physiology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p34, p35",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-26",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Beta2-agonist adverse effects in horses",
+   "steps": [
+    "Sweating, excitement, and tachycardia after a new oral bronchodilator match beta2-agonist adverse effects, with sweating listed specifically for horses.",
+    "Normal pupils and gut sounds exclude a muscarinic antagonist, and theophylline is not linked to sweating, so clenbuterol is the drug to withdraw."
+   ],
+   "stem": "A 12-year-old Thoroughbred gelding with equine asthma started a new oral bronchodilator 2 days ago. The owner now reports patchy sweating at rest, excitement, and a heart rate of 60 beats/min. His pupils are normal in size, gut sounds are normal, and he has shown no constipation or colic. Which medication should be withdrawn?",
+   "options": [
+    "Clenbuterol",
+    "Theophylline",
+    "Atropine",
+    "Ipratropium bromide",
+    "Dexamethasone"
+   ],
+   "why": "Clenbuterol is a beta2-agonist that can be given orally, and its listed adverse effects include excitement, increased heart rate, and sweating in horses. Normal pupils and gut sounds argue against a muscarinic antagonist, which causes pupil dilation, constipation, and colic.",
+   "wrong": [
+    "Theophylline is an oral bronchodilator that causes CNS excitement and cardiac stimulation, but sweating in horses is listed only for beta2-agonists.",
+    "Atropine raises heart rate but also dilates pupils and causes constipation and colic, which are absent.",
+    "Ipratropium is given by inhalation, not by mouth, and shares the muscarinic effects that are absent.",
+    "Dexamethasone is an oral glucocorticoid, not a bronchodilator, and is not linked to sweating or excitement on the slides."
+   ],
+   "concept": "beta2-agonist adverse effects (sweating, excitement) in a horse",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p32, p33, p34, p35",
+   "flags": [
+    "Concept neighbors: S1-W16-04 (down-regulation) and S2-W16-09 (tocolytic) test other beta2-agonist effects as mechanism."
+   ]
+  },
+  {
+   "id": "EX-W16-27",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Air trapping in obstructive disease",
+   "steps": [
+    "Prolonged expiration with narrowed, mucus-filled airways indicates obstructive lung disease.",
+    "Obstruction prevents complete exhalation, so air stays in the lungs (air trapping), producing hyperinflation."
+   ],
+   "stem": "A 6-year-old cat with chronic lower airway disease has a prolonged expiratory phase and tires after brief play. Breathing in looks easy. Bronchoscopy shows airways narrowed by inflammation and retained mucus, and thoracic radiographs show overinflated lungs. The abdomen is normal in size. Which process best explains the overinflated lungs?",
+   "options": [
+    "Air trapping",
+    "Decreased lung compliance",
+    "Alveolar collapse",
+    "Chest wall stiffness",
+    "Abdominal compression"
+   ],
+   "why": "In obstructive disease such as asthma, retained mucus and narrowed airways prevent complete exhalation, so air remains in the lungs after expiration. The slides call this air trapping, which causes hyperinflation with a higher residual volume and increases the work of breathing.",
+   "wrong": [
+    "Decreased compliance is the restrictive small-lung change, which causes inspiratory difficulty rather than retained air.",
+    "Alveolar collapse would reduce lung volume, the opposite of overinflation.",
+    "Chest wall stiffness is a restrictive change that limits expansion rather than trapping air.",
+    "Abdominal compression from obesity, ascites, or bloat is a restrictive cause that limits lung expansion."
+   ],
+   "concept": "air trapping and hyperinflation mechanism in obstructive disease",
+   "disc": "Respiratory",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p21, p22, p26",
+   "flags": [
+    "Radiographic overinflation is non-deciding context.",
+    "Concept reuse: M3-W16-10 tests obstructive lung volumes (interpretation); here air trapping is tested as mechanism."
+   ]
+  },
+  {
+   "id": "EX-W16-28",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Plethysmography as a reliability check",
+   "steps": [
+    "A sudden SpO2 fall with stable EtCO2, heart rate, and pressure could be real desaturation or an artifact at the probe.",
+    "The slides use the pleth waveform to judge perfusion at the probe site and therefore the reliability of the reading."
+   ],
+   "stem": "A 10-year-old cat breathing 100% oxygen during mass removal has an SpO2 that drops from 99% to 88% over 2 minutes, while EtCO2, heart rate, and blood pressure are unchanged. Before treating the cat for poor oxygenation, the anesthetist wants to know from the monitor whether the oximeter reading can be trusted. Which display feature is most useful?",
+   "options": [
+    "Plethysmography waveform",
+    "Capnography waveform shape",
+    "Pulse rate value",
+    "EtCO2 value",
+    "ECG trace"
+   ],
+   "why": "The slides state that poor perfusion at the probe site can make the reading unreliable, that a well-defined pleth suggests a strong pulse and good perfusion, and that clearly defined waveforms make readings more accurate. Checking the pleth first separates a true fall in saturation from a probe artifact.",
+   "wrong": [
+    "The capnogram reflects ventilation and CO2 elimination, not the quality of the oximeter signal.",
+    "Pulse rate is displayed by the oximeter, but the slides use the pleth, not the rate, to judge signal reliability.",
+    "EtCO2 is unchanged and describes ventilation, not whether the probe senses a good pulse.",
+    "The ECG shows cardiac electrical activity and says nothing about perfusion at the probe site."
+   ],
+   "concept": "pleth waveform as a check on SpO2 reliability",
+   "disc": "Physiology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p26, p40, p41",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-29",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Monitoring after atropine in a horse",
+   "steps": [
+    "Pupil dilation with tachycardia and no sweating after a bronchodilator points to a muscarinic antagonist such as atropine rather than a beta2-agonist.",
+    "The listed muscarinic antagonist adverse effects are constipation and colic, tachycardia or arrhythmia, and pupil dilation, so colic is the effect still to watch for."
+   ],
+   "stem": "A 16-year-old Quarter Horse mare in respiratory distress from a severe equine asthma flare receives a rescue bronchodilator injection on the farm. Within 30 minutes her breathing eases, her pupils are widely dilated, and her heart rate rises from 40 to 56 beats/min. She is not sweating. Which finding most needs close monitoring over the next day?",
+   "options": [
+    "Signs of colic",
+    "Patchy sweating",
+    "Vomiting episodes",
+    "Increased urination",
+    "Excitement"
+   ],
+   "why": "Pupil dilation and tachycardia after the bronchodilator, without sweating, fit a muscarinic antagonist such as atropine, which the slides say is used more in horses than in small animals. Their listed adverse effects are constipation and colic, tachycardia or arrhythmia, and pupil dilation, so colic is the serious gut effect still to watch for.",
+   "wrong": [
+    "Sweating in horses is a beta2-agonist adverse effect, and this mare's dilated pupils with no sweating point to a muscarinic antagonist.",
+    "Nausea and vomiting are listed for theophylline, not for muscarinic antagonists.",
+    "Diuresis is listed among theophylline's effects, not muscarinic antagonist effects.",
+    "Excitement is a listed beta2-agonist adverse effect, while pupil dilation without sweating marks a muscarinic antagonist."
+   ],
+   "concept": "muscarinic antagonist adverse effects in horses",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p32, p34, p35",
+   "flags": [
+    "Concept reuse: M3-W16-07 tests muscarinic adverse effects with a management construct (which drug to stop); this item uses a monitoring construct."
+   ]
+  },
+  {
+   "id": "EX-W16-30",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Obstructive versus restrictive pattern",
+   "steps": [
+    "Difficulty breathing out with easy inspiration and expiratory wheezes indicates expiratory, not inspiratory, difficulty.",
+    "Expiratory difficulty from airway narrowing defines obstructive lung disease; restrictive causes produce inspiratory difficulty."
+   ],
+   "stem": "A 9-year-old dog with a long history of cough now tires quickly on walks. At rest, breathing out takes noticeably longer than breathing in and ends with an abdominal push, while breathing in looks easy. Auscultation finds expiratory wheezes. The abdomen is normal in size and the dog is lean, with normal muscle tone. Which category of lung disease fits best?",
+   "options": [
+    "Obstructive lung disease",
+    "Restrictive lung disease",
+    "Neuromuscular disease",
+    "Pleural space disease",
+    "Extra-thoracic compressive disease"
+   ],
+   "why": "Obstructive lung disease narrows the airways and causes expiratory difficulty, with a longer time needed to exhale and exercise intolerance, as in bronchitis and asthma. Restrictive disease instead causes inspiratory difficulty because the lungs cannot fully expand.",
+   "wrong": [
+    "Restrictive disease causes inspiratory difficulty, but this dog breathes in easily.",
+    "Neuromuscular disease is a restrictive cause and would impair inspiration, and muscle tone is normal.",
+    "Pleural disease is restrictive and would make breathing in, not out, difficult.",
+    "Extra-thoracic compression from obesity, ascites, or bloat is restrictive, and this dog is lean with a normal abdomen."
+   ],
+   "concept": "classifying obstructive versus restrictive lung disease by breathing phase",
+   "disc": "Respiratory",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p21, p22, p26",
+   "flags": [
+    "Concept neighbors: F-W16-07 (restrictive TLC, interpretation) and S2-W16-06 (restrictive compliance, mechanism); here classification is tested as diagnosis."
+   ]
+  },
+  {
+   "id": "EX-W16-31",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Methemoglobinemia after benzocaine",
+   "steps": [
+    "Benzocaine is a listed cause of methemoglobin formation.",
+    "Bluish membranes, chocolate-brown blood, and a low SpO2 despite oxygen with a normal capnogram identify methemoglobinemia rather than a ventilation or perfusion problem."
+   ],
+   "stem": "A 2-year-old Beagle has its larynx sprayed with benzocaine before intubation for a short procedure. Thirty minutes later its mucous membranes are bluish, and blood drawn for a packed cell volume is chocolate-brown. SpO2 stays at 84% despite 100% oxygen, while the capnogram shape, respiratory rate, and EtCO2 are normal. Which condition best explains these findings?",
+   "options": [
+    "Methemoglobinemia",
+    "Carboxyhemoglobinemia",
+    "Hypoventilation",
+    "Low perfusion artifact",
+    "CO2 rebreathing"
+   ],
+   "why": "Benzocaine is listed on the slides as a drug that causes methemoglobin, formed when ferrous iron is oxidized to ferric iron that cannot carry oxygen. High concentrations give blood a bluish or chocolate-brown color, and a two-wavelength oximeter cannot read it correctly, so SpO2 stays low despite oxygen.",
+   "wrong": [
+    "Carboxyhemoglobin follows carbon monoxide or smoke exposure and gives a falsely high SpO2, not a low one.",
+    "Hypoventilation raises EtCO2, which is normal here.",
+    "A perfusion artifact would not turn drawn blood chocolate-brown.",
+    "Rebreathing shows as a raised FiCO2 and a baseline that fails to return to zero, and the capnogram is normal."
+   ],
+   "concept": "drug-induced methemoglobinemia identification (benzocaine)",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p36, p37, p38",
+   "flags": [
+    "Laryngeal benzocaine spray before intubation is non-deciding context; benzocaine itself is on slide p38.",
+    "SpO2 value 84% is supplied; the slide's unexplained 80 to 85% note was not used to decide the answer."
+   ]
+  },
+  {
+   "id": "EX-W16-32",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Acetylcysteine by nebulisation",
+   "steps": [
+    "The mucolytic that hydrolyses disulphide bonds in mucin is acetylcysteine, which the slides list per inhalation by nebulisation."
+   ],
+   "stem": "A 7-year-old dog with chronic bronchitis has thick, sticky airway secretions. The clinician chooses the mucolytic that hydrolyses disulphide bonds within mucin. Which route should be used for this drug?",
+   "options": [
+    "Nebulisation",
+    "Intravenous injection",
+    "Oral tablets",
+    "Subcutaneous injection",
+    "Topical skin application"
+   ],
+   "why": "The mucolytic that hydrolyses disulphide bonds within mucin is acetylcysteine, used in horses, dogs, and cats. The slides list it per inhalation by nebulisation, whereas bromhexine, the other mucus drug, is given orally.",
+   "wrong": [
+    "Intravenous administration is listed for terbutaline and clenbuterol, not acetylcysteine.",
+    "Oral administration is listed for bromhexine and dembrexine in horses, not acetylcysteine.",
+    "The slides give no subcutaneous route for any mucolytic.",
+    "Skin application would not deliver the drug to the airway mucus."
+   ],
+   "concept": "acetylcysteine route of administration",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p33, p40",
+   "flags": [
+    "Concept neighbor: M3-W16-09 tests acetylcysteine mechanism; this item tests route (management)."
+   ]
+  },
+  {
+   "id": "EX-W16-33",
+   "exam": "EX",
+   "lec": "W16: Non-Respiratory Functions of the Lung",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "topic": "Compressive phase of cough",
+   "steps": [
+    "Inability to close the glottis prevents the pressure rise of the compressive phase, so the cough is weak."
+   ],
+   "stem": "A 12-year-old Labrador retriever with laryngeal paralysis cannot fully close its glottis. When food material enters its trachea, it inhales deeply and contracts its expiratory muscles, but the cough is weak and does not clear the material. Which phase of the cough is impaired?",
+   "options": [
+    "Compressive phase",
+    "Inspiratory phase",
+    "Expulsive phase",
+    "Receptor activation phase",
+    "Swallowing phase"
+   ],
+   "why": "In the compressive phase the glottis closes while the expiratory muscles contract, producing a rapid rise in intrathoracic pressure. Without glottic closure that pressure cannot build, so air does not rush out at high velocity when the glottis opens.",
+   "wrong": [
+    "The dog inhales deeply, so the inspiratory phase is intact.",
+    "The expulsive phase follows and is weak only because pressure never built during the phase before it.",
+    "Irritant receptors are activated by surface deformation, and the dog does start to cough, so detection is working.",
+    "Swallowing clears mucus delivered to the pharynx by the escalator and is not a phase of cough."
+   ],
+   "concept": "cough phases: glottic closure in the compressive phase",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 16 Non-Respiratory Functions of the Respiratory System In-Class.pdf p8, p23",
+   "flags": [
+    "Laryngeal paralysis is outside, non-deciding context; the stem states the inability to close the glottis."
+   ]
+  },
+  {
+   "id": "EX-W16-34",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Measured versus calculated blood gas values",
+   "steps": [
+    "Recall: blood gas analyzers measure pH, PO2, and PCO2; bicarbonate, base excess, and SO2 are calculated."
+   ],
+   "stem": "An arterial sample from a dog is run on a blood gas analyzer, and the printout lists several values. Which value is calculated from the measured parameters rather than measured directly?",
+   "options": [
+    "Base excess",
+    "Blood pH",
+    "Partial pressure of O2",
+    "Partial pressure of CO2",
+    "Lactate concentration"
+   ],
+   "why": "The slides list pH, PO2, and PCO2 as the values a blood gas analysis measures. Bicarbonate, base excess, and hemoglobin saturation (SO2) are calculated from those measured parameters.",
+   "wrong": [
+    "pH is one of the three values the analyzer measures directly.",
+    "PO2 is measured directly by the analyzer's electrodes.",
+    "PCO2 is measured directly, not calculated.",
+    "Lactate is not among the measured or calculated values the lecture lists for blood gas analysis."
+   ],
+   "concept": "measured versus calculated blood gas parameters",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p50",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-35",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Respiratory emergency red flags",
+   "steps": [
+    "Open-mouth breathing at rest is a listed emergency sign that needs immediate care; the others are upper or lower airway signs."
+   ],
+   "stem": "A cat shelter receives calls about five cats with respiratory signs and can examine only one right away. Each caller reports one main finding. Which reported finding marks the cat that needs immediate veterinary care?",
+   "options": [
+    "Mouth breathing at rest",
+    "Clear nasal discharge",
+    "Frequent sneezing",
+    "Snoring during sleep",
+    "Mild exercise intolerance"
+   ],
+   "why": "The slides list open-mouth breathing at rest, pale or bluish gums, extreme restlessness or collapse, and hunched posture in livestock as emergency signs that require immediate veterinary care. The other findings are ordinary upper or lower airway signs without these red flags.",
+   "wrong": [
+    "Nasal discharge is an upper airway sign, not an emergency red flag.",
+    "Sneezing is an upper airway sign that does not on its own require immediate care.",
+    "Snoring or noisy breathing is an upper airway sign but is not listed as an emergency.",
+    "Exercise intolerance is a lower airway sign, but unlike open-mouth breathing at rest it is not an emergency sign."
+   ],
+   "concept": "respiratory emergency signs triage",
+   "disc": "Respiratory",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p6",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-36",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Cat PaCO2 reference interval",
+   "steps": [
+    "The cat PaCO2 reference interval is 26 to 36 mmHg, so 41 mmHg is raised for a cat even though it is normal for a dog (32 to 43 mmHg).",
+    "Increased PaCO2 is secondary to hypoventilation, which fits shallow breathing in a drowsy cat."
+   ],
+   "stem": "A 6-year-old cat is recovering from a limb amputation, still drowsy from an opioid, and breathing room air with shallow breaths. Arterial blood gas: pH 7.30, PaCO2 41 mmHg, PaO2 96 mmHg. What does this cat's PaCO2 indicate?",
+   "options": [
+    "Hypoventilation",
+    "Normal ventilation",
+    "Hyperventilation",
+    "Metabolic acidosis compensation",
+    "Impaired oxygenation"
+   ],
+   "why": "The cat reference interval for PaCO2 is 26 to 36 mmHg, whereas dogs run 32 to 43 mmHg, so 41 mmHg is raised for a cat. The slides state increased PaCO2 can be secondary to hypoventilation, which fits a drowsy cat taking shallow breaths, while the PaO2 of 96 mmHg is within the cat range of 95 to 115 mmHg.",
+   "wrong": [
+    "This is the canine trap: 41 mmHg is within the dog interval of 32 to 43 mmHg, but above the cat interval of 26 to 36 mmHg.",
+    "Hyperventilation lowers PaCO2, the opposite of this result.",
+    "Compensation for metabolic acidosis lowers PaCO2 rather than raising it.",
+    "PaCO2 reflects ventilation, and the PaO2 of 96 mmHg is within the cat reference range."
+   ],
+   "concept": "cat PaCO2 reference interval interpretation",
+   "disc": "Clinical pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p51, p55",
+   "flags": [
+    "Opioid drowsiness is non-deciding context."
+   ]
+  },
+  {
+   "id": "EX-W16-37",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Bacterial agents of BRD complex",
+   "steps": [
+    "Respiratory disease in cattle after crowding fits bovine respiratory disease complex.",
+    "The slides name Mannheimia haemolytica and Pasteurella multocida as its bacterial pathogens, excluding agents of other species' diseases."
+   ],
+   "stem": "Two weeks after 40 dairy heifers are regrouped into an overcrowded barn, several have nasal discharge, fever, cough, and increased respiratory effort. Fecal tests are negative for lungworm larvae, and no nasal bots are found. Lung tissue from a heifer that died is cultured. Which infectious agent is most expected?",
+   "options": [
+    "Mannheimia haemolytica",
+    "Bordetella bronchiseptica",
+    "Rhodococcus equi",
+    "Nasal bot larvae",
+    "Lungworm larvae"
+   ],
+   "why": "Crowding is one of the listed triggers of bovine respiratory disease complex, which the slides describe alongside viral and bacterial pathogens and name Mannheimia haemolytica and Pasteurella multocida. Negative parasite findings and the species setting point away from the other agents.",
+   "wrong": [
+    "Bordetella bronchiseptica is listed with viruses as a cause of kennel cough in dogs and cats, not of this cattle complex.",
+    "Rhodococcus equi appears in the foal pneumonia example, not in calves.",
+    "Nasal bots are listed for small ruminants, and none were found.",
+    "Nasal bots are listed for small ruminants, and none were found in these heifers."
+   ],
+   "concept": "bacterial agents of bovine respiratory disease complex",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p6, p16",
+   "flags": [
+    "Concept neighbors: BRD management (M3-W16-06, F-X-16) and prevention (S1-W16-12); here the cause is tested."
+   ]
+  },
+  {
+   "id": "EX-W16-38",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Venous PO2 is not PaO2",
+   "steps": [
+    "A reliable SpO2 of 97% with a well-defined pleth on room air shows normal arterial saturation, so the low PO2 does not reflect true hypoxemia.",
+    "The jugular sample is venous, and the slides state the sample must be arterial for PaO2, so the value cannot judge the lungs' oxygenation."
+   ],
+   "stem": "A 4-year-old dog is bright and alert after castration, breathing room air at 20 breaths/min with pink mucous membranes and an SpO2 of 97% with a well-defined pleth. A blood gas run on a jugular sample reports PO2 44 mmHg. A student calls this severe hypoxemia. How is this PO2 best interpreted?",
+   "options": [
+    "Unsuitable sample type",
+    "Severe hypoxemia",
+    "Low perfusion artifact",
+    "Methemoglobinemia",
+    "Hypoventilation"
+   ],
+   "why": "The slides state PaO2 reflects the lungs' ability to oxygenate blood and that the sample must be arterial. A jugular sample is venous, so its low PO2 says nothing about lung function, and a 97% SpO2 with a well-defined pleth already shows arterial saturation is normal.",
+   "wrong": [
+    "Severe hypoxemia is a PaO2 below 60 mmHg, but that cutoff applies to an arterial sample, and this dog's reliable SpO2 is normal.",
+    "Low perfusion would make the pulse oximeter unreliable, but the pleth is well defined and the PO2 came from a blood sample, not the probe.",
+    "Methemoglobinemia gives bluish membranes and chocolate-brown blood, while this dog is pink and its SpO2 is normal.",
+    "Hypoventilation is judged by PaCO2 or EtCO2, and nothing here suggests it in a bright dog breathing 20 times a minute."
+   ],
+   "concept": "venous PO2 misread as arterial hypoxemia",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p40, p52, p54",
+   "flags": [
+    "Venous PO2 reference values are not on the slides; the item relies only on the arterial-sample rule.",
+    "Concept neighbor: M3-W16-02 (test) asks for arterial PaO2 when SpO2 is unreliable; here the issue is sample type after a venous result."
+   ]
+  },
+  {
+   "id": "EX-W16-39",
+   "exam": "EX",
+   "lec": "W16: Lesson 96 Respiratory Drugs",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "topic": "Role of surfactant",
+   "steps": [
+    "Recall: surfactant lining the alveoli reduces surface tension and prevents collapse."
+   ],
+   "stem": "During a histology laboratory, students examine the fluid layer lining the alveoli of a healthy lung. What is the main effect of the surfactant in this layer?",
+   "options": [
+    "Lower surface tension",
+    "Higher surface tension",
+    "Mucus trapping of particles",
+    "Phagocytosis of particles",
+    "Humidifying inhaled air"
+   ],
+   "why": "Surfactant lining the alveoli reduces surface tension, lowers the work of inflation, and prevents alveolar collapse at low lung volumes. This sits within the respiratory zone, where the thin, moist surface is built for gas transfer.",
+   "wrong": [
+    "Surfactant lowers surface tension rather than raising it.",
+    "Trapping particles in mucus is done by goblet cell mucus in the conducting airways.",
+    "Phagocytosis of deep particles is the job of alveolar macrophages.",
+    "Warming and humidifying air is done by the nasal turbinates and mucosa."
+   ],
+   "concept": "surfactant reduces alveolar surface tension",
+   "disc": "Physiology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Respiratory drugs Lesson 96 In Class Presentation.pdf p4",
+   "flags": []
+  },
+  {
+   "id": "EX-W16-40",
+   "exam": "EX",
+   "lec": "W16: Assessment of Respiratory Function",
+   "weeks": [
+    16
+   ],
+   "mods": [
+    3
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Methemoglobin shifts the curve left",
+   "steps": [
+    "Sulfonamide overdose is a listed cause of methemoglobin, whose ferric iron cannot carry oxygen.",
+    "Methemoglobin also shifts the curve of the remaining ferrous hemoglobin to the left, increasing oxygen affinity and decreasing release to tissues."
+   ],
+   "stem": "A 4-year-old dog accidentally received an overdose of a sulfonamide and is now weak and tachypneic, and blood drawn by venipuncture is chocolate-brown. On supplemental oxygen its arterial PaO2 is 300 mmHg, yet signs of poor tissue oxygen delivery persist. Beyond the hemoglobin that can no longer carry oxygen, which property of the remaining normal hemoglobin worsens delivery to tissues?",
+   "options": [
+    "Increased oxygen affinity",
+    "Decreased oxygen affinity",
+    "Carbon monoxide binding",
+    "Ferrous iron oxidation",
+    "Low arterial PaO2"
+   ],
+   "why": "Sulfonamide overdose is a listed cause of methemoglobin, whose ferric iron cannot carry oxygen. The slides add that methemoglobin shifts the dissociation curve of the remaining ferrous hemoglobin to the left, increasing its oxygen affinity and decreasing oxygen release, which further reduces delivery to tissues even with a high PaO2.",
+   "wrong": [
+    "Decreased affinity would release oxygen more easily, the opposite of the slide's left shift.",
+    "Carbon monoxide binding forms carboxyhemoglobin after smoke exposure, not after a sulfonamide.",
+    "Oxidation of ferrous to ferric iron creates the nonfunctional methemoglobin itself, which the question has already set aside.",
+    "A PaO2 of 300 mmHg is high, so low arterial oxygen tension is not the problem."
+   ],
+   "concept": "methemoglobin left shift of the dissociation curve",
+   "disc": "Physiology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Respiratory System Evaluation WITH ACTIVITIES.pdf p37, p38",
+   "flags": [
+    "Concept reuse: methemoglobin mechanism tested in F-X-21 (iron oxidation); here the left shift of the remaining hemoglobin is tested."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# T1 Practice
+
+Practice materials for Systems 1 (VM510) at SGU SVM: weekly practice sets, Socratic study questions, module practice exams and the Final Mock Exam. Dr. Renae Azziz, Board Review Strategist.
+
+## Timed release
+
+Open dates live in `src/site/schedule.json` (America/Grenada time):
+
+- Weekly Set 1, Set 2 and Socratic questions open the Friday of their week (term starts Monday, January 11, 2027). The Weeks 12 and 13 block opens the Friday of Week 13.
+- Module practice exams open the week before that module's exam. The Final Mock Exam opens about three weeks before finals. These dates are `null` until they are set, so those items stay hidden.
+
+To change a date: edit `schedule.json`, run `python3 src/site/build_site.py <output folder>`, and copy the built files to the repo root.
+
+The lock hides items on the home page and shows a "Not open yet" page until the open date. Anyone who has a direct link to a file can still reach it.
+
+## Source files (`src/`)
+
+- `questions/module-final/` holds the reviewed week banks (module and final items, Socratic questions, slide digests, faculty flags). `X-M*.json` holds the cross-week items and `X-F-*.json` the cross-module items.
+- `questions/weekly/` holds the reviewed weekly study sets (Set 1, Set 2, Exam Mode, key terms, facilitator notes).
+- `build/` holds the deck, Word, PDF and web builders.
+- `site/` holds the site builder, page templates, schedule and browser tests.
+- `docs/` holds the question-writing and review rules used for every item.

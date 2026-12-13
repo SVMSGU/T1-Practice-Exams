@@ -1,0 +1,1619 @@
+{
+ "set1": [
+  {
+   "id": "S1-W08-01",
+   "exam": "S1",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Bite wound PAMP recognition",
+   "steps": [
+    "Pasteurella and anaerobic Bacteroides species are the Gram-negative and anaerobic bite-wound bacteria named on the slides, so the invading organisms are Gram-negative.",
+    "The PAMP of these Gram-negative bacteria that tissue PRRs such as TLRs recognize is lipopolysaccharide, not the peptidoglycan of Gram-positive cocci."
+   ],
+   "stem": "A 4-year-old outdoor cat has a hot, painful swelling on the forelimb two days after a fight. Aerobic culture of the wound grows a Pasteurella species, and anaerobic culture grows a Bacteroides species; no cocci are isolated. Which bacterial molecule will tissue macrophage Toll-like receptors most directly recognize?",
+   "options": [
+    "Lipopolysaccharide",
+    "Peptidoglycan",
+    "Lipoteichoic acid",
+    "Double-stranded RNA",
+    "HMGB1"
+   ],
+   "why": "Both isolates are named on the slides as the Gram-negative (Pasteurella) and anaerobic (Bacteroides) bite-wound bacteria whose PAMP is lipopolysaccharide (LPS). In the bite-wound case, innate immune cells use PRRs such as Toll-like receptors to recognize PAMPs and DAMPs, which triggers signaling and release of TNF-alpha and IL-1 by tissue macrophages. The absence of cocci matters because the slides pair peptidoglycan with the Gram-positive Staphylococcus and Streptococcus species in bite wounds. The acute inflammation lecture also lists LPS as the Gram-negative bacterial cell wall PAMP.",
+   "wrong": [
+    "Peptidoglycan is tempting because it is a bacterial PAMP listed in the same bite-wound slide. It fails here because the slides assign peptidoglycan to the Gram-positive Staphylococcus and Streptococcus species, and no cocci were isolated.",
+    "Lipoteichoic acid is tempting as another bacterial cell wall PAMP. It fails because the slides identify it as a Gram-positive cell wall component, while these isolates are Gram-negative and anaerobic organisms.",
+    "Double-stranded RNA is tempting because it is a classic PAMP recognized by PRRs. It fails because the slides list dsRNA as a viral PAMP, and this wound was contaminated with oral bacteria.",
+    "HMGB1 is tempting because the bite also damaged tissue and HMGB1 does alert innate cells. It fails because it is a DAMP released by stressed or dying host cells, not a molecule carried on the bacteria."
+   ],
+   "concept": "Gram-negative bite wound PAMP (LPS) recognition by TLRs",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 8 - Innate immunity_part2 responses p11, p12; Lesson 45_Inclass_Student p19, p20; L47 Acute Inflammation p36",
+   "flags": []
+  },
+  {
+   "id": "S1-W08-02",
+   "exam": "S1",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Cytoplasmic sensing of viral RNA",
+   "steps": [
+    "Viral RNA sensed inside the cytoplasm points to the cytoplasmic PRR family that the slides say detects viral RNA: RIG-I-like receptors."
+   ],
+   "stem": "A 3-year-old Thoroughbred in a training barn develops fever, serous nasal discharge, and a cough during a respiratory virus outbreak. In infected airway epithelial cells, viral RNA accumulates in the cytoplasm and is sensed there, triggering type I interferon production. Which sensor family most likely detects this RNA?",
+   "options": [
+    "RIG-I-like receptors",
+    "Toll-like receptors",
+    "NOD-like receptors",
+    "C-type lectin receptors",
+    "B-cell receptors"
+   ],
+   "why": "The slides list RIG-I-like receptors (RLRs) as cytoplasmic PRRs that detect viral RNA. The stem places the viral RNA in the cytoplasm of infected epithelial cells, and in the respiratory viral case, recognition of viral PAMPs by PRRs leads infected epithelial cells and resident macrophages to produce type I interferons (IFN-alpha and IFN-beta). Those interferons then establish an antiviral state in infected and neighboring cells.",
+   "wrong": [
+    "Toll-like receptors are tempting because the slides call them the most important PRRs on phagocytic cells. They fail here because the slides describe TLRs as membrane-bound, while this RNA is sensed in the cytoplasm.",
+    "NOD-like receptors are tempting because they are also cytoplasmic PRRs. They fail because the slides specify RIG-I-like receptors, not NOD-like receptors, as the cytoplasmic receptors that detect viral RNA.",
+    "C-type lectin receptors are tempting because they appear in the list of PRRs that meet PAMPs at mucosae. They fail because the slides do not link them to detection of viral RNA in the cytoplasm.",
+    "B-cell receptors are tempting because they also bind foreign molecules. They fail because they belong to adaptive B lymphocytes and bind specific antigen, not innate pattern recognition in infected epithelial cells."
+   ],
+   "concept": "RIG-I-like receptor detection of cytoplasmic viral RNA",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 45_Inclass_Student p20; Week 8 - Innate immunity_part2 responses p24; L47 Acute Inflammation p35",
+   "flags": [
+    "Equine respiratory virus outbreak setting is a non-deciding clinical frame (slides show an equine influenza image for the viral case)."
+   ]
+  },
+  {
+   "id": "S1-W08-03",
+   "exam": "S1",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Types of barrier defense",
+   "steps": [],
+   "stem": "During a swine herd health talk on enteric disease, a veterinarian explains that hydrochloric acid made by gastric parietal cells destroys many swallowed bacteria. Which type of innate defense mechanism is this?",
+   "options": [
+    "Chemical defense",
+    "Mechanical defense",
+    "Physical defense",
+    "Biological defense",
+    "Cellular defense"
+   ],
+   "why": "In the enteric bacterial infection case, the slides classify stomach acid (hydrochloric acid produced by parietal cells) as a chemical defense mechanism. Gastric acid has a very low pH (1 to 3) that destroys ingested pathogens. This is part of the external barrier division of innate immunity.",
+   "wrong": [
+    "Mechanical defense is tempting because the gut also moves bacteria along. It fails because the slides assign peristalsis, not acid, to the mechanical category.",
+    "Physical defense is tempting because acid acts at the mucosal surface. It fails because the slides reserve the physical category for the mucosal barrier that blocks penetration into deeper tissue.",
+    "Biological defense is tempting because it also limits enteric pathogens. It fails because the slides use this term for commensal bacteria competing for resources and attachment sites.",
+    "Cellular defense is tempting because parietal cells produce the acid. It fails because the acid acts as a chemical agent; cellular defense refers to cells such as neutrophils and macrophages."
+   ],
+   "concept": "gastric acid as chemical barrier",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 8 - Innate immunity_part2 responses p19; Lesson 45_Inclass_Student p6",
+   "flags": []
+  },
+  {
+   "id": "S1-W08-04",
+   "exam": "S1",
+   "lec": "W8: Complement System and Interactions",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Alternative pathway surface discrimination",
+   "steps": [
+    "C3b that binds factor B and amplifies C3 cleavage without antibody describes the alternative pathway C3 convertase (C3bBb) forming on the bacterium.",
+    "C3b persists on bacteria but not on host cells because factor H binds sialic acid-rich host surfaces and lets factor I inactivate C3b; bacterial walls lack sialic acid."
+   ],
+   "stem": "A 3-week-old goat kid with no prior exposure to the organism develops Gram-negative septicemia. Within hours, C3b on the bacterial surface binds factor B and amplifies further C3 cleavage, while the kid's own erythrocytes in the same blood carry no stable C3b. Which feature of the bacterial surface allows C3b to persist there?",
+   "options": [
+    "Absence of sialic acid",
+    "Factor H binding",
+    "Bound IgM antibody",
+    "Mannose-rich cell wall",
+    "Properdin deficiency"
+   ],
+   "why": "The C3b plus factor B amplification loop describes the alternative pathway, which needs no antibody and accounts for 80 to 90% of complement activation. On normal body cells, factor H binds C3b on glycoproteins rich in sialic acid and lets factor I cleave it into iC3b and C3c, so it never persists. Bacterial cell walls lack sialic acid, so bound C3b instead binds factor B, which factor D cleaves to leave the C3bBb convertase on the bacterium. The slides stress that factor H binding depends on the nature of the target surface.",
+   "wrong": [
+    "Factor H binding is tempting because factor H is the key regulator in this contrast. It fails because factor H binds the sialic acid-rich host erythrocytes, not the bacteria, and lets factor I inactivate C3b there; bacteria escape this brake.",
+    "Bound IgM antibody is tempting because IgM activates complement strongly. It fails because the kid has no prior exposure, and the slides state the classical pathway needs antigen-bound IgM or paired IgG and may take 7 to 10 days to activate.",
+    "A mannose-rich cell wall is tempting because mannose-binding lectin also activates complement without antibody. It fails because the lectin pathway builds a C4b2b convertase through MASPs, not the factor B-containing convertase described in the stem.",
+    "Properdin deficiency is tempting because properdin is part of the alternative pathway. It fails because properdin stabilizes C3bBb and lengthens its half-life, so a deficiency would weaken, not explain, amplification on the bacteria."
+   ],
+   "concept": "sialic acid and factor H surface discrimination in the alternative pathway",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Complement System and Interactions p17, p18, p19, p26, p33, p34",
+   "flags": []
+  },
+  {
+   "id": "S1-W08-05",
+   "exam": "S1",
+   "lec": "W8: Complement System and Interactions",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Testing for complement on red cells",
+   "steps": [
+    "Suspected immune-mediated hemolytic anemia calls for detecting antibody or complement on the patient's red blood cells, which the slides assign to the direct antiglobulin (Coombs) test."
+   ],
+   "stem": "A 3-year-old cat was normal at a wellness visit last month but now has lethargy and pale mucous membranes. The hematocrit is markedly low, and the clinician suspects immune-mediated hemolytic anemia. Which test best detects immune proteins coating the cat's red blood cells?",
+   "options": [
+    "Direct antiglobulin test",
+    "CH50 assay",
+    "AP50 assay",
+    "C3 ELISA",
+    "Complement fixation test"
+   ],
+   "why": "The slides list the Coombs test (direct antiglobulin test) for suspected immune-mediated hemolytic anemia (IMHA) because it detects complement and antibodies on red blood cells. The stem asks about proteins on the cat's own erythrocytes, not about serum levels or pathway function. This is the only complement assessment on the slide that examines the red cell surface directly.",
+   "wrong": [
+    "CH50 is tempting because it is a complement function test on the same slide. It fails because it measures the overall functional activity of the classical pathway in serum, not proteins bound to red cells.",
+    "AP50 is tempting for the same reason as CH50. It fails because it measures overall alternative pathway activity and says nothing about what coats the red cells.",
+    "C3 ELISA fails on a clear stem fact: it quantifies a specific serum complement component such as C3 or C4. It does not show whether antibody or complement is bound to erythrocytes.",
+    "The complement fixation test fails on a clear stem fact: the slides describe it as an older test, largely replaced by ELISA, that detects serum antibodies by their consumption of complement. It does not test the patient's red cells."
+   ],
+   "concept": "direct antiglobulin (Coombs) test for IMHA",
+   "disc": "Clinical pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Complement System and Interactions p55",
+   "flags": []
+  },
+  {
+   "id": "S1-W08-06",
+   "exam": "S1",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Serous exudate recognition",
+   "steps": [
+    "Clear watery fluid with specific gravity below 1.012 and very few leukocytes is low-protein, low-cell fluid, which rules out fibrinous and suppurative exudates (specific gravity above 1.02).",
+    "Raised fluid-filled blisters after skin injury from light exposure match serous inflammation, which the slides link to photosensitization."
+   ],
+   "stem": "Several white-faced Hereford cattle on a new pasture develop raised, fluid-filled blisters on unpigmented skin of the muzzle and back after sunny days. Aspirated blister fluid is clear, with a specific gravity of 1.008, very few leukocytes, and no mucus. Biopsy shows dilated dermal capillaries. Which exudate type best describes this lesion?",
+   "options": [
+    "Serous",
+    "Catarrhal",
+    "Fibrinous",
+    "Suppurative",
+    "Hemorrhagic"
+   ],
+   "why": "Serous inflammation is leakage of fluid with a low concentration of plasma protein and no to low numbers of leukocytes, essentially a transudate with specific gravity below 1.012. The slides list thermal injury to skin, including burns and photosensitization, as a cause that forms fluid-filled blisters. Grossly, serous lesions contain clear to slightly yellow watery fluid or form raised fluid-filled vesicles, and microscopically capillaries are dilated with erythrocytes (active hyperemia). The specific gravity of 1.008 and the scant cells fit this pattern exactly.",
+   "wrong": [
+    "Catarrhal inflammation is tempting because it also produces a clear fluid. It fails because catarrhal exudate is thick and gelatinous with abundant mucus from goblet cells and mucous glands, and this fluid has no mucus.",
+    "Fibrinous inflammation is tempting because it also starts with vascular leakage in the fluidic phase. It fails because fibrinous exudate has a high plasma protein concentration (specific gravity above 1.02) with leaked fibrinogen, not a specific gravity of 1.008.",
+    "Suppurative inflammation is tempting because blisters can look like pustules. It fails because suppurative exudate has high protein (specific gravity above 1.02) and high numbers of neutrophils, while this fluid has very few leukocytes.",
+    "Hemorrhagic inflammation is tempting because the dermal vessels are dilated with red cells. It fails because it requires bleeding into the affected tissue, and the blister fluid is clear, not bloody."
+   ],
+   "concept": "serous exudate from photosensitization",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L47 Acute Inflammation p78, p79, p80, p82, p87, p92",
+   "flags": [
+    "White-faced Hereford on new pasture is outside, non-deciding context; photosensitization as a cause of serous blisters is on the slides (p78)."
+   ]
+  },
+  {
+   "id": "S1-W08-07",
+   "exam": "S1",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Leukotriene B4 and COX inhibition",
+   "steps": [
+    "A COX-1 and COX-2 inhibitor blocks the cyclooxygenase arm (prostaglandins, thromboxane, prostacyclin) but leaves the 5-lipoxygenase arm of arachidonic acid metabolism working.",
+    "The lipoxygenase product that drives neutrophil adhesion and chemotaxis is leukotriene B4, so neutrophil recruitment continues."
+   ],
+   "stem": "A 7-year-old Quarter Horse with septic arthritis of the left carpus is started on a COX-1 and COX-2 inhibitor. Over the next 2 days, the lameness eases, but joint fluid neutrophil counts keep rising. Which arachidonic acid product most likely continues to drive neutrophil adhesion and chemotaxis into the joint?",
+   "options": [
+    "Leukotriene B4",
+    "Prostaglandin E2",
+    "Thromboxane A2",
+    "Prostacyclin",
+    "Leukotriene C4"
+   ],
+   "why": "The arachidonic acid figure shows that COX-1 and COX-2 inhibitors block cyclooxygenase, while the 5-lipoxygenase arm continues to make leukotrienes. Leukotriene B4 promotes neutrophil adhesion and chemotaxis, and the slides list LTB4 with C5a and IL-8 as a chemoattractant. Easing lameness fits reduced PGE2, which the slides list as a pain and fever mediator, while ongoing neutrophil influx fits the unblocked LTB4 pathway.",
+   "wrong": [
+    "Prostaglandin E2 is tempting because the figure lists PGD2 and PGE2 as chemoattractants for neutrophils. It fails because PGE2 is a cyclooxygenase product, which the COX-1 and COX-2 inhibitor blocks.",
+    "Thromboxane A2 is tempting as another arachidonic acid metabolite. It fails because it comes from the cyclooxygenase arm (blocked here), and the figure links it to platelet aggregation and vasoconstriction, not neutrophil recruitment.",
+    "Prostacyclin is tempting because it also comes from arachidonic acid. It fails because it is a cyclooxygenase product that inhibits platelet aggregation and causes vasodilation, and it is blocked by the drug.",
+    "Leukotriene C4 is tempting because it is a lipoxygenase product spared by COX inhibition. It fails because the figure links LTC4, LTD4, and LTE4 to increased vascular permeability and bronchospasm, while LTB4 is the one that drives neutrophil adhesion and chemotaxis."
+   ],
+   "concept": "LTB4 chemotaxis persisting despite COX inhibition",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "L47 Acute Inflammation p27, p41, p42, p61 (rendered arachidonic acid figure)",
+   "flags": [
+    "Septic arthritis frame is a non-deciding clinical detail.",
+    "Deciding facts come partly from the image-only arachidonic acid figure (p61), verified by rendering."
+   ]
+  },
+  {
+   "id": "S1-W08-08",
+   "exam": "S1",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Phases of acute inflammation",
+   "steps": [
+    "Protein-rich swelling at 2 hours is the fluidic phase and a neutrophil-dominated exudate at 12 hours is the cellular phase, so day 4 follows both.",
+    "Macrophages moving in to remove debris and new capillaries forming after only 4 days, with the stimulus cleared, define the reparative phase rather than chronic inflammation."
+   ],
+   "stem": "A 6-year-old mare sustains a shallow laceration on the forearm. At 2 hours the wound edges are swollen with protein-rich fluid, and at 12 hours neutrophils dominate the wound exudate. On day 4 the wound is clean, and a biopsy shows macrophages clearing debris and a few new capillaries. Which stage of inflammation does the day 4 biopsy represent?",
+   "options": [
+    "Reparative",
+    "Cellular",
+    "Fluidic",
+    "Chronic",
+    "Granulomatous"
+   ],
+   "why": "The slides state that acute inflammation passes through three phases in order: fluidic, cellular, and reparative (FCR). The reparative phase is characterized by macrophages moving into areas of entrapped stimulus and injured tissue to process and remove debris, after which they release molecules that start repair, including neovascularization when needed. Acute inflammation is short, lasting a few hours to a few days, so a clean wound at day 4 with macrophages and new capillaries fits repair, not chronicity.",
+   "wrong": [
+    "Cellular is tempting because cells dominate the day 4 biopsy. It fails because the cellular phase delivers neutrophils to kill or digest the stimulus, which was the 12-hour picture, while day 4 shows macrophages clearing debris and new vessels.",
+    "Fluidic is tempting because the wound began with swelling. It fails because the fluidic phase is the early leakage of plasma proteins and edema fluid to dilute and contain the stimulus, which was the 2-hour finding.",
+    "Chronic is tempting because macrophages and new capillaries also appear in chronic inflammation. It fails because chronic inflammation lasts weeks to years and follows failure to remove the stimulus, while this wound is clean at 4 days.",
+    "Granulomatous is tempting because macrophages are the main cells present. It fails because granulomatous inflammation needs a persistent, hard-to-remove agent and features epithelioid macrophages and multinucleated giant cells, none of which are described."
+   ],
+   "concept": "sequence of fluidic, cellular, and reparative phases",
+   "disc": "General pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "L47 Acute Inflammation p5, p15, p17, p19, p20, p49; L49a Chronic Inflammation p5, p24",
+   "flags": []
+  },
+  {
+   "id": "S1-W08-09",
+   "exam": "S1",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Separating inflammation from cortisol",
+   "steps": [
+    "Mature neutrophilia with lymphopenia, monocytosis, eosinopenia, and no left shift fits either a cortisol leukogram or established inflammation.",
+    "The slides state toxic change may be present with inflammation but is not expected with cortisol alone, so looking for toxic neutrophils on the film best separates the two."
+   ],
+   "stem": "A 9-year-old Labrador retriever is lethargic and inappetent. CBC: WBC 21.5 K/µL (RI 6.0 to 17.0), segmented neutrophils 18.4 K/µL (RI 3.0 to 11.5), bands 0.2 K/µL (RI 0.0 to 0.3), lymphocytes 0.8 K/µL (RI 1.5 to 5.0), monocytes 1.6 K/µL (RI 0.1 to 0.8), and eosinophils 0.0. Which blood film finding would most favor inflammation over a cortisol effect?",
+   "options": [
+    "Toxic change",
+    "Monocytosis",
+    "Lymphopenia",
+    "Eosinopenia",
+    "Mature neutrophilia"
+   ],
+   "why": "This dog has a mature neutrophilia with lymphopenia, monocytosis, and eosinopenia and no left shift, and the slides note that a mature neutrophilia can fit either inflammation or a cortisol effect. In the slides' comparison table, toxic change may be present with inflammation but is not expected with cortisol alone. Toxic neutrophils (cytoplasmic basophilia, vacuolation, Dohle bodies, giant forms) indicate accelerated granulopoiesis with severe bacterial or noninfectious inflammation. Finding them on the film would tip the interpretation toward inflammation.",
+   "wrong": [
+    "Monocytosis is tempting because it accompanies inflammation. It fails because the slides also list monocytosis in the cortisol leukogram, especially in dogs, so it cannot separate the two.",
+    "Lymphopenia is tempting because inflammation can cause it through redistribution to lymph nodes and tissues. It fails because lymphopenia is common with cortisol, so it does not favor inflammation.",
+    "Eosinopenia is tempting as an abnormal finding in this CBC. It fails because the slides place eosinopenia in the cortisol leukogram (NEMo rises, LE falls), so it points toward cortisol rather than away from it.",
+    "Mature neutrophilia is tempting because it is the dominant abnormality. It fails because the slides state directly that a mature neutrophilia can fit either pattern."
+   ],
+   "concept": "toxic change as the discriminator between inflammatory and cortisol leukograms",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Leukocytes and Protein In-Class p14, p15, p16, p25, p26, p29",
+   "flags": [
+    "Canine reference intervals supplied in the stem match the slide case tables."
+   ]
+  },
+  {
+   "id": "S1-W08-10",
+   "exam": "S1",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Blood film review in sick animals",
+   "steps": [
+    "Automated counts cannot settle the neutrophil maturity question in a sick animal, so the slides' rule applies: review the blood film with a manual differential."
+   ],
+   "stem": "A 4-year-old ewe is dull and febrile 2 days after lambing. The in-house impedance analyzer reports a WBC of 2.9 K/µL (RI 4.0 to 12.0) but cannot separate band neutrophils from segmented cells. Which next step best clarifies the neutrophil response?",
+   "options": [
+    "Blood film review",
+    "Repeat impedance count",
+    "Serum protein electrophoresis",
+    "Fibrinogen measurement",
+    "C3 ELISA"
+   ],
+   "why": "The slides list three counting methods and end with a clear rule: sick animal, review the blood film. A manual 100-cell differential on a blood film shows how many immature forms are present relative to segmented neutrophils and whether toxic change is present. With a low WBC in a febrile ewe, that comparison decides whether marrow supply is keeping pace with tissue demand.",
+   "wrong": [
+    "Repeating the impedance count is tempting because it checks the low result. It fails because impedance counts cells by electrical resistance after red cell lysis and, as the stem states, cannot separate bands from segmented cells.",
+    "Serum protein electrophoresis is tempting because it is also used to work up inflammation. It fails because it assesses globulin patterns, not neutrophil maturity or morphology.",
+    "Fibrinogen measurement fails on a clear stem fact: it is a protein marker and gives no band or segmented neutrophil counts.",
+    "C3 ELISA fails on a clear stem fact: it quantifies a serum complement component and says nothing about the neutrophil response."
+   ],
+   "concept": "blood film review to assess neutrophil maturity",
+   "disc": "Clinical pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Leukocytes and Protein In-Class p3, p10, p35",
+   "flags": [
+    "Ovine WBC reference interval supplied in the stem (outside value, non-deciding).",
+    "The analyzer's inability to separate bands is stated in the stem rather than taught on the slides."
+   ]
+  },
+  {
+   "id": "S1-W08-11",
+   "exam": "S1",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Diffuse granulomatous inflammation",
+   "steps": [
+    "Sheets of macrophages, epithelioid macrophages, and giant cells scattered at random through tissue with no discrete nodules describe diffuse (lepromatous) granulomatous inflammation, not a granuloma.",
+    "The slides link the diffuse (lepromatous) form to a TH2-biased immune response and the nodular (tuberculoid) form to a TH1 bias."
+   ],
+   "stem": "A 4-year-old Saanen doe has lost body condition over 6 months despite a good appetite, and diarrhea began only last week. At necropsy the ileal wall is diffusely thickened. Histology shows sheets of macrophages, epithelioid macrophages, and scattered multinucleated giant cells spread at random through the mucosa, with no discrete nodules or necrotic centers. Which immune bias is linked to this pattern?",
+   "options": [
+    "TH2-biased response",
+    "TH1-biased response",
+    "TH17-biased response",
+    "IgE-mediated response",
+    "Neutrophil-driven response"
+   ],
+   "why": "Cells dispersed as sheets distributed at random within tissue planes define granulomatous inflammation in its diffuse (lepromatous) form, while a granuloma has cells arranged in distinct masses or nodules. The slides classify diffuse (lepromatous) granulomatous inflammation as TH2-biased and nodular (tuberculoid) granulomas as TH1-biased. The long weight loss before diarrhea also fits the slide point that widespread chronic intestinal lesions can involve large areas and precede diarrhea by months or years.",
+   "wrong": [
+    "TH1-biased response is tempting because TH1 cells activate macrophages through IFN-gamma. It fails because the slides link TH1 bias to nodular (tuberculoid) granulomas, and this lesion has no discrete nodules.",
+    "TH17-biased response is tempting because TH17 cells drive chronic inflammation in some autoimmune diseases. It fails because the slides state that IL-17 induces chemokines that recruit neutrophils, not diffuse macrophage sheets.",
+    "IgE-mediated response is tempting because hypersensitivity can cause chronic inflammation. It fails because the slides link IgE reactions to eosinophils, mast cells, and basophils, none of which dominate this lesion.",
+    "Neutrophil-driven response is tempting because neutrophils can persist in some chronic lesions. It fails because chronic and granulomatous lesions shift from neutrophils to macrophages, lymphocytes, and giant cells, which is what the histology shows."
+   ],
+   "concept": "TH2 bias of diffuse (lepromatous) granulomatous inflammation",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "L49a Chronic Inflammation p20, p21, p30, p31, p35, p44; L47 Acute Inflammation p64",
+   "flags": [
+    "Disease not named; goat intestinal setting is non-deciding context consistent with the slide note on Johne's disease (p44)."
+   ]
+  },
+  {
+   "id": "S1-W08-12",
+   "exam": "S1",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "topic": "Early abscess management",
+   "steps": [
+    "Neutrophils and bacteria in a 3-day-old pocket with only a thin vascular rim mean a septic abscess before the fibrous capsule has formed.",
+    "At this thin, vascularized stage antibiotics can still penetrate the exudate, while waiting lets a thick, largely impermeable capsule form over weeks; so systemic antimicrobial therapy fits now."
+   ],
+   "stem": "An adult alpaca has a warm, fluctuant swelling on the neck 3 days after an injection given with a contaminated needle. Aspiration yields neutrophils with intracellular bacteria, and ultrasound shows a small pocket of exudate surrounded by a thin, vascular rim with no thick capsule. Which management step best fits this stage?",
+   "options": [
+    "Systemic antimicrobial therapy",
+    "Lancing and drainage",
+    "Await capsule maturation",
+    "Antifungal therapy",
+    "Observation without any treatment"
+   ],
+   "why": "The slides state that an abscess can form in 2 to 3 days, and fibroblasts first form a thin vascularized connective tissue area, at which point antibiotics can penetrate the area and enter the exudate. If the septic abscess persists, the thin rim matures over weeks into a thick, largely impermeable fibrous capsule that causes serious problems for systemic or topical antibiotic treatment. Intracellular bacteria make this a septic abscess, and the first clinical intervention for chronic or persistent inflammation is to remove the inciting agent with antimicrobial drugs. Treating now, while the wall is still thin, gives the drug its best chance.",
+   "wrong": [
+    "Lancing and drainage is tempting because it is the slide management for abscesses. It fails here because the slides reserve lancing for larger abscesses with abundant pus that dilutes the drug or a mature capsule, and this pocket is small with only a thin, permeable rim.",
+    "Awaiting capsule maturation is tempting because a walled-off abscess seems contained. It fails because the slides state the mature capsule is thick and largely impermeable, which causes serious problems for antibiotic treatment.",
+    "Antifungal therapy is tempting because the slides pair antibiotics and antifungal drugs as first interventions to remove the inciting factor. It fails because the aspirate shows bacteria, so an antifungal does not target this cause.",
+    "Observation without any treatment is tempting because the slides say sterile abscesses do not need drugs to kill an agent. It fails because intracellular bacteria make this a septic abscess, which needs the agent removed."
+   ],
+   "concept": "antibiotic penetration of an early thin-walled septic abscess",
+   "disc": "General pathology",
+   "species": "Camelid",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L49a Chronic Inflammation p45, p68, p70, p71",
+   "flags": [
+    "Choice of systemic antimicrobial versus lancing for a small early abscess is an inference from the slides' timing statements (p70, p71); faculty may wish to confirm."
+   ]
+  },
+  {
+   "id": "S1-W08-13",
+   "exam": "S1",
+   "lec": "W8: Antigen Processing and Presentation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "MHC class I presentation",
+   "steps": [
+    "Peptides from proteins made inside an infected cell and displayed on MHC class I are recognized by CD8+ cytotoxic T cells, which kill the infected cell."
+   ],
+   "stem": "A grower pig is infected with a virus that replicates inside its airway epithelial cells. These infected cells process viral proteins made in their own cytoplasm and display the resulting peptides on MHC class I molecules. Which cells will specifically recognize these peptide complexes and destroy the infected cells?",
+   "options": [
+    "Cytotoxic T lymphocytes",
+    "CD4+ T-helper lymphocytes",
+    "Natural killer cells",
+    "B lymphocytes",
+    "Plasma cells"
+   ],
+   "why": "The slides state that MHC-I is expressed on all nucleated host cells and presents endogenous peptides from proteins synthesized inside infected or tumor cells. MHC-I presentation activates CD8+ cytotoxic T cells (CTLs), which kill infected or abnormal cells and are critical for antiviral immunity. The CD8 molecule on the CTL binds the MHC-I molecule on the host infected cell.",
+   "wrong": [
+    "CD4+ T-helper lymphocytes are tempting because they also recognize peptide on MHC. They fail because they recognize peptide on MHC-II from professional or semi-professional APCs, not MHC-I on infected cells.",
+    "Natural killer cells are tempting because they also kill virus-infected cells. They fail because they target cells with reduced or absent MHC-I and do not specifically recognize a peptide on MHC-I.",
+    "B lymphocytes fail on a clear stem fact: they recognize antigen free in solution through the BCR and do not kill infected cells.",
+    "Plasma cells fail on a clear stem fact: they are effector B cells that make antibody and do not recognize peptide-MHC complexes or kill cells."
+   ],
+   "concept": "MHC-I endogenous peptide presentation to CD8+ CTLs",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Adaptive Immunity Student In-Class p25, p35, p37, p54",
+   "flags": []
+  },
+  {
+   "id": "S1-W08-14",
+   "exam": "S1",
+   "lec": "W8: Antigen Processing and Presentation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "How B and T cells see antigen",
+   "steps": [
+    "Binding intact protein free in tissue fluid with no presenting cell is how B cells recognize antigen through the BCR; T cells need antigen presented on MHC by another cell."
+   ],
+   "stem": "A 4-month-old calf receives a vaccine containing a soluble protein toxoid. Within days, some of its white blood cells bind the intact, unprocessed protein directly from tissue fluid, without any other cell processing or presenting it first. Which cells recognize antigen in this way?",
+   "options": [
+    "B lymphocytes",
+    "CD4+ T-helper cells",
+    "Cytotoxic T lymphocytes",
+    "Natural killer cells",
+    "Plasma cells"
+   ],
+   "why": "The slides compare antigen priming: B cells recognize antigen free in solution in the extracellular environment, and no other cells are involved. Their B-cell receptor (BCR) binds the antigen directly. T cells, by contrast, must have their antigen presented to them by another cell on an MHC molecule.",
+   "wrong": [
+    "CD4+ T-helper cells are tempting because they respond early to vaccines. They fail because their TCR must bind a processed peptide on MHC-II presented by a professional or semi-professional APC.",
+    "Cytotoxic T lymphocytes are tempting because they are antigen-specific lymphocytes. They fail because they must see peptide on MHC-I presented by an infected or tumor cell.",
+    "Natural killer cells fail on a clear stem fact: they are innate killers of virus-infected and tumor cells and do not bind a specific soluble protein antigen.",
+    "Plasma cells fail on a clear stem fact: they are terminally differentiated and generally do not express a BCR, so they cannot bind antigen this way."
+   ],
+   "concept": "B cells recognize free antigen via BCR",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Adaptive Immunity Student In-Class p54, p55, p56, p61; class_immuno_check-1 p21",
+   "flags": [
+    "Toxoid vaccine is a non-deciding outside detail."
+   ]
+  },
+  {
+   "id": "S1-W08-15",
+   "exam": "S1",
+   "lec": "W8: Essential Elements of the Adaptive Immune Response",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "topic": "Conformational epitopes in serology",
+   "steps": [
+    "Antibodies that bind the native protein but not the heat-denatured protein recognize epitopes that depend on the protein's folded shape (conformational epitopes).",
+    "Denaturing destroys conformational epitopes, so the assay must use antigen kept in its native conformation."
+   ],
+   "stem": "A poultry diagnostic laboratory screens a broiler flock for antibody to a viral surface protein. Serum that reacted strongly in last month's ELISA, which coated plates with the intact protein in its natural shape, now tests negative after the lab switched to a heat-treated version of the same protein. Which test material should the lab use to detect these antibodies?",
+   "options": [
+    "Native protein antigen",
+    "Heat-denatured protein",
+    "Linear peptide fragments",
+    "Hapten-carrier conjugate",
+    "Degraded protein fragments"
+   ],
+   "why": "The slides explain that protein epitopes may be conformational, meaning the immune response depends on recognizing the protein in its native state, with amino acids brought together by folding. Once these structures are changed by denaturing or degradation, the immunogenicity may be lost. The flock's antibodies bound the folded protein but not the heated one, so they recognize conformational epitopes, and the test must present native protein.",
+   "wrong": [
+    "Heat-denatured protein is tempting because it is the same protein. It fails because heating denatures the protein and destroys the conformational epitopes these antibodies recognize, which is why the serum now tests negative.",
+    "Linear peptide fragments are tempting because linear epitopes survive unfolding. They fail because the loss of reactivity after denaturing shows these antibodies bind conformational, not linear, epitopes.",
+    "A hapten-carrier conjugate is tempting because haptens are small molecules recognized by antibody. It fails because the target here is a viral protein epitope, not a small hapten bound to a carrier.",
+    "Degraded protein fragments are tempting because they still contain the protein's amino acids. They fail because the slides state that degradation, like denaturing, can destroy conformational epitopes."
+   ],
+   "concept": "conformational versus linear epitopes and denaturation",
+   "disc": "Immunology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "class_immuno_check-1 p24, p25",
+   "flags": [
+    "Poultry flock ELISA frame is non-deciding outside context."
+   ]
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W08-01",
+   "exam": "S2",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "NK cell target recognition",
+   "steps": [
+    "Infected cells that have switched off MHC class I cannot show viral peptide, so peptide-specific CD8+ T cells cannot recognize them.",
+    "Reduced or absent MHC-I and stress-induced molecules are the signals that natural killer cells use to recognize and kill infected cells early, before antibody appears."
+   ],
+   "stem": "A 2-year-old cat has an upper respiratory viral infection. Some infected epithelial cells have switched off MHC class I and now display stress-induced molecules on their surface, so viral peptides are no longer presented. During the first days, before any antibody is detectable, these cells are still being destroyed. Which cells are most likely responsible?",
+   "options": [
+    "Natural killer cells",
+    "Cytotoxic T lymphocytes",
+    "Neutrophils",
+    "Macrophages",
+    "CD4+ T-helper cells"
+   ],
+   "why": "The slides list how NK cells recognize targets: antibody bound to target cells (ADCC), stress-induced molecules on stressed or infected cells, reduced or absent MHC class I, and cytokines such as type I IFNs. NK cells kill virus-infected and tumor cells and play a major role in early antiviral defense. The slides stress that NK cells kill by poking holes, not by phagocytosis, and that in viral infections the focus is on stopping viral replication and spread.",
+   "wrong": [
+    "Cytotoxic T lymphocytes are tempting because they kill virus-infected cells. They fail because their TCR must bind viral peptide on MHC-I, and these cells have switched MHC-I off.",
+    "Neutrophils are tempting because they are the first phagocytes recruited in infection. They fail because the slides present them as phagocytes of bacteria, while virus-infected host cells are killed directly by NK cells.",
+    "Macrophages are tempting because they are recruited in respiratory viral infection. They fail because the slides give them the role of clearing viral particles and cell debris, not recognizing MHC-I-deficient cells.",
+    "CD4+ T-helper cells are tempting as antigen-specific lymphocytes. They fail because they recognize peptide on MHC-II from APCs and make cytokines rather than killing infected cells."
+   ],
+   "concept": "NK recognition of reduced MHC-I and stress molecules",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 45_Inclass_Student p16, p24; Week 8 - Innate immunity_part2 responses p24, p25; Adaptive Immunity Student In-Class p35, p37",
+   "flags": []
+  },
+  {
+   "id": "S2-W08-02",
+   "exam": "S2",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Ending demodicosis treatment",
+   "steps": [
+    "The slides set the endpoint for demodicosis treatment as negative skin scrapes on two successive follow-up visits one month apart, so one negative scrape is not enough."
+   ],
+   "stem": "An 11-month-old Staffordshire bull terrier with juvenile-onset generalized demodicosis has received a monthly isoxazoline for 3 months, with skin scraping every 4 weeks. Today's skin scraping is negative for Demodex mites for the first time, and hair is regrowing. Which finding should mark the end of ectoparasiticide treatment?",
+   "options": [
+    "Two consecutive negative scrapes",
+    "First negative skin scrape result",
+    "Complete hair coat regrowth",
+    "Resolution of all pruritus",
+    "Negative skin cytology result"
+   ],
+   "why": "The treatment plan on the slides states that ectoparasiticide treatment for juvenile-onset generalized demodicosis should continue until negative skin scrapes are obtained on two successive follow-up visits, one month apart. The follow-up plan repeats skin scrapings every 4 weeks until they are negative on two consecutive visits. Today's negative scrape is only the first, so treatment continues for at least another month.",
+   "wrong": [
+    "The first negative scrape is tempting because mites are no longer found. It fails because the slides require negative scrapes on two consecutive visits before stopping.",
+    "Complete hair coat regrowth is tempting because hair loss was the main complaint. It fails because the slides base the endpoint on skin scrapes, not on coat appearance.",
+    "Resolution of pruritus fails on a clear stem fact: the plan is guided by mite detection on scrapes, not by the itch.",
+    "A negative skin cytology result fails on a clear stem fact: the slides use cytology to follow papules and pustules from bacterial infection, while skin scrapes track Demodex mites."
+   ],
+   "concept": "demodicosis treatment endpoint by consecutive negative scrapes",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 8 CBL Lesson 2 Scruffy In-Class p49, p58, p61",
+   "flags": [
+    "Uses CBL treatment content with a new patient (not the CBL dog)."
+   ]
+  },
+  {
+   "id": "S2-W08-03",
+   "exam": "S2",
+   "lec": "W8: Complement System and Interactions",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "C5a and phagocyte recruitment",
+   "steps": [
+    "Complement acting on the bacteria forms a C5 convertase, which splits C5 into C5b (stays attached and starts the MAC) and C5a (soluble).",
+    "The soluble fragment C5a is the powerful attractant for neutrophils and macrophages, explaining the influx into the gland."
+   ],
+   "stem": "A 5-year-old dairy cow develops acute coliform mastitis. Within hours, complement is activated on the bacteria, and the gland fills with neutrophils and macrophages. Testing shows that a C5 convertase formed on the bacterial surface, and one of its C5 products diffused into the milk while the other remained on the bacteria. Which fragment most strongly attracts these phagocytes?",
+   "options": [
+    "C5a",
+    "C5b",
+    "C3b",
+    "C5b67",
+    "C9"
+   ],
+   "why": "All pathways lead to a C5 convertase that converts C5 to C5a, which is soluble in the serum, and C5b, which remains attached to the cell. The slides describe C5a as a powerful attractant for neutrophils and macrophages, part of the inflammatory effect of complement, and list it among the endogenous chemoattractants with IL-8 and LTB4. The fragment that diffused away is therefore the one recruiting phagocytes into the gland.",
+   "wrong": [
+    "C5b is tempting because it is the other product of C5 cleavage. It fails because C5b stays attached to the bacterial surface and binds C6 and C7 to begin the membrane attack complex.",
+    "C3b is tempting because it is the most important complement protein and coats bacteria. It fails because it is an opsonin that enhances phagocytosis, and it is not a product of C5 cleavage.",
+    "C5b67 is tempting because it is formed right after C5 cleavage. It fails because this complex inserts into the microbial cell wall as a step toward the MAC rather than attracting phagocytes.",
+    "C9 is tempting because it joins at the end of the cascade. It fails because 12 to 18 C9 molecules form the pore of the membrane attack complex, which causes lysis, not chemotaxis."
+   ],
+   "concept": "C5a as soluble chemoattractant from C5 cleavage",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Complement System and Interactions p38, p46; L47 Acute Inflammation p27, p55",
+   "flags": [
+    "Coliform mastitis frame is non-deciding context. C3a was deliberately not used as a distractor because L47 p5 and p52 credit chemotaxis to both C3a and C5a."
+   ]
+  },
+  {
+   "id": "S2-W08-04",
+   "exam": "S2",
+   "lec": "W8: Complement System and Interactions",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Testing overall complement function",
+   "steps": [
+    "A question about whether the classical pathway works as a whole, rather than how much of one component is present, calls for the total hemolytic complement assay for the classical pathway (CH50)."
+   ],
+   "stem": "A 2-year-old Labrador retriever has had repeated bacterial pneumonias. Serum C3 measured by ELISA is within the reference interval. The clinician now wants to know whether the classical pathway cascade works as a whole, from activation through lysis. Which test best answers this question?",
+   "options": [
+    "CH50 assay",
+    "AP50 assay",
+    "C3 ELISA",
+    "Direct antiglobulin test",
+    "Complement fixation test"
+   ],
+   "why": "The slides describe the total hemolytic complement assays (CH50 and AP50) as measuring the overall functional activity of the classical (CH50) or alternative (AP50) pathways, showing how the cascade works. A normal C3 ELISA only shows that one component is present in normal amounts. Because the question is about the classical pathway as a whole, CH50 is the right choice.",
+   "wrong": [
+    "AP50 is tempting because it is the companion functional test. It fails because it measures the alternative pathway, while the clinician asked about the classical pathway.",
+    "C3 ELISA is tempting because it is a common complement test in dogs. It fails because it quantifies a single component, and C3 was already measured and normal.",
+    "The direct antiglobulin test fails on a clear stem fact: it detects antibody or complement on red blood cells in suspected IMHA, which is not the question here.",
+    "The complement fixation test fails on a clear stem fact: it is an older test that detects antibodies by their consumption of complement, not a measure of the dog's own cascade function."
+   ],
+   "concept": "CH50 for overall classical pathway function",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Complement System and Interactions p55",
+   "flags": []
+  },
+  {
+   "id": "S2-W08-05",
+   "exam": "S2",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Exogenous bacterial chemoattractants",
+   "steps": [
+    "No host cells are present and the serum complement was heat-inactivated, so host-derived chemoattractants (C5a, IL-8, LTB4) cannot be responsible.",
+    "The remaining chemoattractant must come from the bacteria themselves; the slides name peptides with N-formylmethionine terminal amino acids as the exogenous bacterial chemoattractant."
+   ],
+   "stem": "A diagnostic laboratory studies neutrophils from a ewe with septic metritis. In a chamber containing only the ewe's purified neutrophils, the neutrophils migrate steadily toward a filtrate of the uterine bacterial culture. The filtrate was prepared with heat-inactivated serum, and no host cells were ever added to it. Which chemoattractant most likely guides this migration?",
+   "options": [
+    "N-formylmethionine",
+    "Leukotriene B4",
+    "Complement fragment C5a",
+    "Interleukin 8",
+    "Histamine"
+   ],
+   "why": "Chemotaxis is the movement of leukocytes along a chemical gradient toward the source of injury, and the slides divide chemoattractants into exogenous and endogenous groups. Endogenous chemoattractants are host products: the cytokine IL-8, the complement component C5a, and the arachidonic acid metabolite LTB4. Here complement was heat-inactivated and no host cells were present to make cytokines or leukotrienes, so only an exogenous bacterial product can explain the migration. The slides list bacterial products, specifically peptides with N-formylmethionine terminal amino acids, as exogenous chemoattractants.",
+   "wrong": [
+    "Leukotriene B4 is tempting because it is a powerful neutrophil chemoattractant that drives adhesion and chemotaxis. It fails because it is an arachidonic acid metabolite made from host cell membranes, and no host cells other than the target neutrophils were present to make it.",
+    "C5a is tempting because the slides call it a powerful attractant for neutrophils and macrophages. It fails because it is generated from host complement, and the serum in the filtrate was heat-inactivated.",
+    "Interleukin 8 is tempting because the slides state that neutrophils respond to IL-8. It fails because it is a host chemokine released by host cells, and none were added to the filtrate.",
+    "Histamine is tempting because it is released early in acute inflammation. It fails because it is a preformed mast cell amine that changes vessel caliber and permeability, not a chemoattractant listed for neutrophils, and no mast cells were present."
+   ],
+   "concept": "exogenous bacterial chemoattractant (N-formylmethionine peptides)",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "L47 Acute Inflammation p18, p26, p27, p39, p41, p66; Lesson 45 p12",
+   "flags": [
+    "Laboratory chamber design and septic metritis frame are outside, non-deciding context."
+   ]
+  },
+  {
+   "id": "S2-W08-06",
+   "exam": "S2",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Blocking leukotriene effects",
+   "steps": [
+    "Blocking the action of LTC4, LTD4, and LTE4 that are already released, without affecting prostaglandins, requires a drug that acts at the leukotriene receptor rather than on synthesis."
+   ],
+   "stem": "A 12-year-old horse has episodes of bronchospasm and increased airway vascular permeability attributed to leukotrienes C4, D4, and E4 already released in the lungs. The clinician wants a drug that blocks the action of these mediators at their target while leaving prostaglandin synthesis intact. Which drug class fits?",
+   "options": [
+    "Leukotriene receptor antagonist",
+    "5-lipoxygenase enzyme inhibitor",
+    "12-lipoxygenase inhibitor",
+    "COX-1 and COX-2 inhibitor",
+    "Glucocorticoid"
+   ],
+   "why": "The arachidonic acid figure shows LTC4, LTD4, and LTE4 causing increased vascular permeability and bronchospasm, with leukotriene receptor antagonists acting at that final step. A receptor antagonist blocks the effect of mediators that are already present and does not touch the cyclooxygenase arm. The slides place COX-1 and COX-2 inhibitors on the prostaglandin arm and steroids at phospholipase A2, upstream of both arms.",
+   "wrong": [
+    "A 5-lipoxygenase inhibitor is tempting because it also spares prostaglandins and reduces leukotrienes. It fails because it acts on synthesis, upstream of mediators already released in the lungs, rather than blocking their action at the target.",
+    "A glucocorticoid is tempting as a broad anti-inflammatory. It fails because the figure shows steroids inhibiting phospholipase A2, which reduces both prostaglandin and leukotriene synthesis, against the clinician's aim.",
+    "A COX-1 and COX-2 inhibitor fails on a clear stem fact: it blocks prostaglandin production and does not act on the leukotriene arm.",
+    "A 12-lipoxygenase inhibitor fails on a clear stem fact: the figure shows 12-lipoxygenase making lipoxins, not leukotrienes C4, D4, and E4."
+   ],
+   "concept": "leukotriene receptor antagonist for bronchospasm",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L47 Acute Inflammation p61 (rendered arachidonic acid figure)",
+   "flags": [
+    "Deciding facts come from the image-only arachidonic acid figure (p61), verified by rendering. Equine bronchospasm frame is non-deciding context."
+   ]
+  },
+  {
+   "id": "S2-W08-07",
+   "exam": "S2",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "topic": "Monitoring a degenerative left shift",
+   "steps": [
+    "Low WBC and segmented neutrophils with bands outnumbering segs and toxic change is a degenerative left shift: tissue demand exceeds marrow supply.",
+    "Recovery of supply is shown when segmented cells again outnumber immature forms (a regenerative pattern), the slides' sign that the marrow keeps pace with demand."
+   ],
+   "stem": "A 5-year-old cat with septic peritonitis has WBC 2.4 K/µL (RI 5.5 to 19.5), segmented neutrophils 0.6 K/µL (RI 2.5 to 12.5), and bands 1.1 K/µL (RI 0.0 to 0.3) with marked toxic change. After surgery and antimicrobials, the CBC is repeated on day 4. Which day 4 finding would best show that marrow supply now keeps pace with demand?",
+   "options": [
+    "Segs exceeding bands",
+    "Bands exceeding segs",
+    "Falling total WBC",
+    "More toxic change",
+    "Lymphocytosis"
+   ],
+   "why": "On day 1, immature neutrophils exceed segmented cells with a low WBC and toxic change, which the slides define as a degenerative left shift where demand exceeds supply and which may carry a poorer prognosis in dogs and cats. The slides contrast this with a regenerative left shift, in which segmented cells outnumber immature forms and the response keeps pace with demand ('Segs lead: marrow keeps pace. Bands take over: demand wins.'). A day 4 CBC with segs exceeding bands would therefore show recovery of marrow supply.",
+   "wrong": [
+    "Bands exceeding segs is tempting because more bands seem to show a stronger marrow response. It fails because immature forms outnumbering segmented cells is the slides' definition of demand outrunning supply.",
+    "A falling total WBC is tempting if one assumes inflammation is settling. It fails because a normal or decreased WBC with immature forms exceeding segs is the overwhelming pattern, so a fall does not show recovered supply.",
+    "More toxic change is tempting because it reflects accelerated granulopoiesis. It fails because the slides link toxic change to severe bacterial inflammation or endotoxemia, and it is especially concerning alongside neutropenia.",
+    "Lymphocytosis is tempting as a change in the leukogram. It fails because the slides link it to catecholamines, antigenic stimulation, hypoadrenocorticism, or lymphoid neoplasia, not to neutrophil supply from the marrow."
+   ],
+   "concept": "degenerative to regenerative left shift as marker of marrow supply",
+   "disc": "Clinical pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Leukocytes and Protein In-Class p9, p10, p15, p17, p18, p19, p24",
+   "flags": [
+    "Feline reference intervals supplied in the stem (outside values).",
+    "Related ledger concept: M2-W08-05 tests the mechanism of overwhelming inflammation (storage pool depletion); this item uses a different construct (monitoring)."
+   ]
+  },
+  {
+   "id": "S2-W08-08",
+   "exam": "S2",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Mature neutrophilia in established inflammation",
+   "steps": [
+    "Weeks of ongoing infection with a mature neutrophilia, minimal bands, and monocytosis is the established (chronic) inflammatory pattern, not an acute or overwhelming one.",
+    "Persistent cytokine stimulation causes granulocytic hyperplasia, which refills marrow reserves so more cells mature before release."
+   ],
+   "stem": "A 7-year-old Boxer with an infected bite wound had WBC 24.0 K/µL with bands 3.1 K/µL at presentation. Three weeks later the wound still drains. Today's CBC shows segmented neutrophils 26.5 K/µL (RI 3.0 to 11.5), bands 0.2 K/µL (RI 0.0 to 0.3), and monocytes 2.1 K/µL (RI 0.1 to 0.8). Which marrow change best explains the shift to mostly mature neutrophils?",
+   "options": [
+    "Granulocytic hyperplasia",
+    "Storage pool depletion",
+    "Release of younger cells",
+    "Catecholamine pool shift",
+    "Cortisol effect"
+   ],
+   "why": "The slides describe the established (chronic) inflammatory leukogram as a mature neutrophilia with minimal or absent left shift, often with monocytosis. They explain it by persistent cytokine stimulation, granulocytic hyperplasia that increases production, recovery of marrow storage reserves, and more cells maturing before release ('Bigger factory. Fuller shelf. More mature cells.'). The earlier left shift at presentation fits the acute response, and the drop in bands over 3 weeks fits this shift.",
+   "wrong": [
+    "Storage pool depletion is tempting because the dog has had a long, demanding infection. It fails because depletion produces a normal or low count with immature forms exceeding segs, the opposite of this mature neutrophilia.",
+    "Release of younger cells is tempting because it explains the first CBC. It fails because the slides link it to the acute response with increased bands, while bands are now within the reference interval.",
+    "A catecholamine pool shift is tempting because it also produces a mature neutrophilia without a left shift. It fails because it is a transient shift into the circulating pool that resolves quickly, not a change that persists over weeks of infection.",
+    "A cortisol effect is tempting because it gives a mature neutrophilia with monocytosis in dogs. It fails because it alters trafficking rather than marrow production, and the 3-week draining wound points to established inflammation."
+   ],
+   "concept": "granulocytic hyperplasia in established inflammation",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Leukocytes and Protein In-Class p12, p13, p17, p18, p21, p22, p25, p27, p28, p37",
+   "flags": []
+  },
+  {
+   "id": "S2-W08-09",
+   "exam": "S2",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "topic": "Monoclonal SPE pattern",
+   "steps": [
+    "A well-hydrated horse with high total protein and low-normal albumin has a hyperglobulinemia not explained by dehydration.",
+    "A single narrow, tall gamma spike is a monoclonal pattern (one dominant immunoglobulin), which raises concern for B cell or plasma cell neoplasia rather than polyclonal inflammation."
+   ],
+   "stem": "A 16-year-old gelding has gradual weight loss. He is well hydrated. Serum total protein is 9.6 g/dL (RI 5.8 to 7.7) with albumin 2.6 g/dL (RI 2.6 to 3.7). Serum protein electrophoresis shows a single narrow, tall spike in the gamma region rather than a broad hump. Which process does this result most suggest?",
+   "options": [
+    "Plasma cell neoplasia",
+    "Chronic inflammation",
+    "Dehydration",
+    "Acute phase response",
+    "Polyclonal immune response"
+   ],
+   "why": "The slides list three major considerations for hyperproteinemia: inflammation with increased globulins, dehydration, and immunoglobulin production by B cell or plasma cell neoplasia. On serum protein electrophoresis, a narrow restricted peak means one dominant immunoglobulin (a monoclonal pattern) and raises concern for B cell or plasma cell neoplasia, while a broad gamma expansion means many antibody-producing clones ('Broad = a choir. Narrow = a solo.'). With normal hydration and a narrow spike, neoplasia is the best fit.",
+   "wrong": [
+    "Chronic inflammation is tempting because it often raises globulins in older horses. It fails because inflammation produces a broad, polyclonal gamma expansion, not a single narrow spike.",
+    "Dehydration is tempting because it is one of the three causes of hyperproteinemia on the slides. It fails because the horse is well hydrated, and dehydration concentrates all proteins rather than producing a restricted gamma peak.",
+    "An acute phase response is tempting because it is an early protein change in inflammation. It fails because acute phase proteins change within hours to days and do not explain a restricted immunoglobulin spike.",
+    "A polyclonal immune response is tempting because it raises gamma globulins. It fails because polyclonal means many clones and a broad gamma expansion, while this pattern is narrow and dominated by one immunoglobulin."
+   ],
+   "concept": "monoclonal gammopathy interpretation on SPE",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Leukocytes and Protein In-Class p30, p31, p32, p33",
+   "flags": [
+    "Equine protein reference intervals supplied in the stem (outside values).",
+    "Related ledger concept: F-W08-04 tests the choice of SPE as a test; this item interprets an SPE result (different construct)."
+   ]
+  },
+  {
+   "id": "S2-W08-10",
+   "exam": "S2",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Persistence as a cause of chronic inflammation",
+   "steps": [
+    "Intact organisms inside macrophages in a long-standing granulomatous lesion, with little direct tissue damage, point to an agent that resists killing after phagocytosis.",
+    "The slides name Nocardia among agents that persist by resisting phagocytosis or, once internalized, preventing lysosome fusion or killing; this differs from isolation in pus or indestructible foreign material."
+   ],
+   "stem": "A 5-year-old hunting dog has chronic draining skin nodules that persist despite earlier treatment and has no history of other recurrent infections. Biopsy shows macrophage-rich granulomatous inflammation, with branching filamentous bacteria identified as Nocardia lying intact within macrophages. The organisms themselves cause little direct tissue damage. Which mechanism most likely keeps this inflammation going?",
+   "options": [
+    "Resistance to phagocytic killing",
+    "Hiding within pus",
+    "Indestructible foreign particles",
+    "Oxidative killing defect",
+    "Autoimmune reaction"
+   ],
+   "why": "The slides list persistence or resistance as a mechanism of chronic inflammation caused by Mycobacterium and Nocardia species, deep-seated mycoses, and some parasites. These agents avoid or resist phagocytosis or, once internalized, prevent fusion of primary and secondary lysosomes or killing by lysosomes. They usually do not produce molecules that cause severe tissue injury, but their presence continually incites chronic inflammation, leading to granulomatous inflammation and fibrosis.",
+   "wrong": [
+    "Hiding within pus is tempting because the nodules drain. It fails because the slides describe isolation for Streptococcus and Staphylococcus species, which are not naturally resistant to phagocytosis and hide in pus, while these organisms survive inside macrophages.",
+    "Indestructible foreign particles are tempting because grass awns cause similar draining lesions in hunting dogs. It fails because unresponsiveness applies to plant material, silica, asbestos, and sutures, and here living bacteria were identified.",
+    "An oxidative killing defect is tempting because it also lets microbes survive in leukocytes. It fails because it is a host genetic dysfunction of leukocytes, and the dog has no history of recurrent infections that a host defect would cause.",
+    "An autoimmune reaction is tempting because autoimmunity is a listed cause of chronic inflammation. It fails because a persistent infectious agent is identified within the lesion, not an altered response to self-antigens."
+   ],
+   "concept": "persistence/resistance to phagocytic killing (Nocardia) as cause of chronic inflammation",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "L49a Chronic Inflammation p6, p10, p11, p12, p14, p15",
+   "flags": [
+    "Hunting dog and branching filamentous morphology are non-deciding outside details; Nocardia as a persistence agent is on the slides (p10)."
+   ]
+  },
+  {
+   "id": "S2-W08-11",
+   "exam": "S2",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 2,
+   "topic": "Pus color and causative bacteria",
+   "steps": [
+    "The herd history suggests Corynebacterium ovis, but the slides link pus color to the pigment of the inciting bacterium, and green pus points to Pseudomonas aeruginosa rather than the yellow-pus agents."
+   ],
+   "stem": "A 3-year-old Boer goat comes from a herd where caseous lymphadenitis abscesses are common. A firm subcutaneous abscess on the flank is lanced and releases thick, green pus. Culture is pending. Which bacterium best fits this pus?",
+   "options": [
+    "Pseudomonas aeruginosa",
+    "Serratia marcescens",
+    "Corynebacterium ovis",
+    "Staphylococcus species",
+    "Streptococcus species"
+   ],
+   "why": "The slides state that pus color ranges from white to yellow to green depending on the pigment produced by the inciting bacterium and on the species. Green pus is linked to Pseudomonas aeruginosa. Yellow pus is linked to Staphylococcus, Streptococcus, and Corynebacterium ovis, and red pus to Serratia marcescens.",
+   "wrong": [
+    "Serratia marcescens is tempting because it is the other pigment producer named on the slides. It fails because the slides link it to red pus, not green.",
+    "Corynebacterium ovis is tempting because the herd history points to caseous lymphadenitis, a classic small ruminant abscess. It fails because the slides link it to yellow pus, not green.",
+    "Staphylococcus species fail on a clear stem fact: the slides link them to yellow pus.",
+    "Streptococcus species fail on a clear stem fact: the slides also link them to yellow pus."
+   ],
+   "concept": "pus color linked to Pseudomonas aeruginosa",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L49a Chronic Inflammation p69",
+   "flags": [
+    "Caseous lymphadenitis herd history is outside, non-deciding context (the slides name C. ovis and laminated caseous pus in ovine caseous lymphadenitis, L47 p87)."
+   ]
+  },
+  {
+   "id": "S2-W08-12",
+   "exam": "S2",
+   "lec": "W8: Antigen Processing and Presentation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "B cells as semi-professional APCs",
+   "steps": [
+    "B cells that bound antigen with the BCR, processed it, and displayed peptide on MHC-II are acting as semi-professional APCs, presenting to CD4+ T-helper cells.",
+    "B cells usually need cytokine help from T-helper cells to become plasma cells, and presenting their antigen on MHC-II is how they get that help."
+   ],
+   "stem": "A yearling horse receives its first dose of a protein vaccine. B cells whose receptors bind the vaccine protein internalize it, process it, and display the resulting peptides on MHC class II molecules. Two weeks later, some of these B cells have become antibody-secreting plasma cells. What was the main purpose of this MHC class II display?",
+   "options": [
+    "Obtaining cytokine help",
+    "Priming naive T cells",
+    "Activating cytotoxic T cells",
+    "Cross-presenting antigen",
+    "Binding free antigen"
+   ],
+   "why": "The slides explain that when B cells become antibody-producing plasma cells they usually need cytokine help from T-helper cells, and to get this help they must present their unique antigen to T-helper cells, so they must be semi-professional APCs. B cells bind antigen through the BCR, internalize and process it, and present peptides on MHC-II to CD4+ T-helper cells. MHC-II presentation provides cytokine help that is essential for full B cell activation and antibody production.",
+   "wrong": [
+    "Priming naive T cells is tempting because this is the horse's first vaccine dose. It fails because the slides state that dendritic cells are the only APCs that activate naive CD4+ T cells, while B cells present only to previously primed T-helper cells.",
+    "Activating cytotoxic T cells is tempting because presentation also activates T cells. It fails because CTLs recognize peptide on MHC-I, while MHC-II presentation is directed to CD4+ T-helper cells.",
+    "Cross-presenting antigen is tempting because it is another way APCs handle extracellular antigen. It fails because cross-presentation diverts extracellular antigen into the MHC-I pathway, not MHC-II.",
+    "Binding free antigen is tempting because B cells do recognize antigen free in solution. It fails because that recognition happens through the BCR before processing; MHC-II display is a later step for getting T cell help."
+   ],
+   "concept": "B cells present on MHC-II to obtain T-helper cytokine help",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Adaptive Immunity Student In-Class p11, p12, p14, p36, p44, p55, p57, p58, p59, p60",
+   "flags": []
+  },
+  {
+   "id": "S2-W08-13",
+   "exam": "S2",
+   "lec": "W8: Antigen Processing and Presentation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 2,
+   "topic": "MHC matching in transplantation",
+   "steps": [
+    "Graft rejection is driven largely by the recipient's response to foreign MHC on donor cells, so matching donor and recipient MHC most reduces rejection risk."
+   ],
+   "stem": "A 9-year-old cat with end-stage kidney disease is being evaluated for a kidney transplant from an unrelated donor cat. The owner asks how the team will reduce the risk that the cat's immune system rejects the new kidney. Which donor selection criterion matters most?",
+   "options": [
+    "MHC matching",
+    "Age matching",
+    "Sex matching",
+    "Body size matching",
+    "Coat color matching"
+   ],
+   "why": "The slides state that all normal nucleated cells express MHC-I, so in transplantation donor cells display foreign MHC-I to the recipient, except in identical twins. Graft rejection is driven largely by the immune response to these foreign MHC molecules, so MHC matching between donor and recipient is critical to reduce rejection risk. The TCR requirement for self-MHC (MHC restriction) is why matching is essential.",
+   "wrong": [
+    "Age matching is tempting because donor health matters for a graft. It fails because the slides attribute rejection to foreign MHC molecules, not to donor age.",
+    "Sex matching is tempting as a genetic similarity. It fails because the slides name MHC, not sex, as the main target of the rejection response.",
+    "Body size matching fails on a clear stem fact: the owner asked about immune rejection, which the slides link to foreign MHC rather than organ size.",
+    "Coat color matching fails on a clear stem fact: it has no role in antigen presentation or in the response to foreign MHC."
+   ],
+   "concept": "donor-recipient MHC matching to reduce graft rejection",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Adaptive Immunity Student In-Class p32, p33; class_immuno_check-1 p20",
+   "flags": [
+    "Feline kidney transplant is a non-deciding outside frame; the slide example is a generic kidney graft (p33)."
+   ]
+  },
+  {
+   "id": "S2-W08-14",
+   "exam": "S2",
+   "lec": "W8: Essential Elements of the Adaptive Immune Response",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Cross-reacting antibody and autoimmunity",
+   "steps": [
+    "Immune-mediated hemolytic anemia weeks after a bacterial infection, with no drug exposure, excludes a hapten-type drug reaction.",
+    "Antibodies made against microbial epitopes that resemble the animal's own tissue epitopes can cross-react with self, which the slides give as how some autoimmune reactions such as IMHA start."
+   ],
+   "stem": "A 6-year-old spayed female dog recovers from a bacterial infection without any drug treatment. Three weeks later she has weakness and pale mucous membranes, and immune-mediated hemolytic anemia is diagnosed. The antibodies coating her red blood cells also bind antigen prepared from the bacterium. Which process best explains the anemia?",
+   "options": [
+    "Cross-reacting antibody",
+    "Hapten-carrier binding",
+    "Cross-presentation",
+    "Factor H deficiency",
+    "Complement C3 deficiency"
+   ],
+   "why": "The slides explain that identical or similar epitopes are sometimes found on apparently unrelated antigenic molecules, so antibodies generated against an epitope on one antigen may react with an unrelated antigen. Some microbial epitopes are similar to the animal's own tissue epitopes, which is how some autoimmune reactions are initiated, with immune-mediated hemolytic anemia (IMHA) as the slide example. The antibodies that bind both the bacterium and her red cells show this cross-reaction.",
+   "wrong": [
+    "Hapten-carrier binding is tempting because the slides show a drug reaction after a bacterial skin infection. It fails because a hapten is a small molecule such as a drug bound to a carrier, and this dog received no drugs.",
+    "Cross-presentation is tempting because of the similar name. It fails because it describes extracellular antigen diverted into the MHC-I pathway to activate CTLs, not antibody binding self red cells.",
+    "Factor H deficiency is tempting because it also causes complement-mediated disease with anemia in Yorkshire pigs. It fails because it is an inherited defect leading to C3 deposits and renal failure, not antibodies that bind both a microbe and red cells.",
+    "Complement C3 deficiency is tempting because it follows recurrent bacterial infection in Brittany spaniels. It fails because it causes recurrent sepsis and wound infections, not antibody-coated red blood cells."
+   ],
+   "concept": "cross-reacting antibodies to microbial epitopes causing IMHA",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "class_immuno_check-1 p32, p34, p36, p38, p44; Complement System and Interactions p53, p54; Adaptive Immunity Student In-Class p44",
+   "flags": [
+    "Related ledger concept: F-W08-07 tests cross-reacting antibody in Brucella serology (management); this item tests the autoimmune consequence (mechanism)."
+   ]
+  },
+  {
+   "id": "S2-W08-15",
+   "exam": "S2",
+   "lec": "W8: Essential Elements of the Adaptive Immune Response",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Antigen, epitope, and hapten",
+   "steps": [],
+   "stem": "A diagnostic immunology report explains that a single bacterial surface protein carries several small regions, each bound by a different antibody. Which term describes each of these binding regions?",
+   "options": [
+    "Epitope",
+    "Hapten",
+    "Antigen",
+    "Fc region",
+    "Carrier protein"
+   ],
+   "why": "The slides define epitopes as antigenic determinants: the portion of the larger immunogenic molecule that actually binds with antibody, the BCR, or the TCR. A single antigen may have several different epitopes, each recognized by a different antibody. The bacterial protein as a whole is the antigen.",
+   "wrong": [
+    "Hapten is tempting because it is also a small structure that antibody binds. It fails because a hapten is a separate small molecule that is not immunogenic alone, not a region of a larger protein.",
+    "Antigen is tempting because the protein induces the antibodies. It fails because antigen names the whole molecule, while the question asks about each small binding region on it.",
+    "Fc region is tempting because it appears on the antibody-antigen slide. It fails because it is part of the antibody, while the Fab part is what binds antigen.",
+    "Carrier protein is tempting because it appears in the hapten concept. It fails because a carrier is the larger molecule a hapten binds to, not a region recognized by antibody."
+   ],
+   "concept": "epitope definition",
+   "disc": "Immunology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "class_immuno_check-1 p23, p24, p27, p38",
+   "flags": []
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "PAMPs (pathogen-associated molecular patterns)",
+   "def": "Conserved molecular structures found on pathogens, such as LPS and flagellin, that alert innate immune cells to infection."
+  },
+  {
+   "term": "DAMPs (damage-associated molecular patterns)",
+   "def": "Endogenous molecules released by stressed or dying cells, such as HMGB1 and ATP, that alert innate cells to tissue damage."
+  },
+  {
+   "term": "Pattern recognition receptors (PRRs)",
+   "def": "Receptors on innate immune cells, such as Toll-like receptors, that detect PAMPs and DAMPs and trigger signaling pathways."
+  },
+  {
+   "term": "Phagocytosis",
+   "def": "Process by which phagocytes engulf and destroy pathogens or debris, in the phases chemotaxis, adherence, ingestion, and destruction."
+  },
+  {
+   "term": "Complement system",
+   "def": "A family of about 30 plasma proteins that, when activated, interact sequentially as a self-assembling enzymatic cascade."
+  },
+  {
+   "term": "Membrane attack complex (MAC)",
+   "def": "Terminal complement complex of C5b, C6, C7, C8, and 12 to 18 C9 molecules that forms pores in target membranes, causing lysis."
+  },
+  {
+   "term": "Opsonization",
+   "def": "Coating of a pathogen, mainly by C3b (also C4b), that leads to enhanced phagocytosis."
+  },
+  {
+   "term": "Chemotaxis",
+   "def": "Movement of leukocytes toward the site of injury along a chemical gradient of chemoattractants."
+  },
+  {
+   "term": "Exudate",
+   "def": "Protein-rich inflammatory fluid that forms because vascular permeability increases through interendothelial gaps and endothelial damage."
+  },
+  {
+   "term": "Left shift",
+   "def": "Increased immature neutrophils in blood, usually bands, released as marrow demand rises."
+  },
+  {
+   "term": "Degenerative left shift",
+   "def": "Immature neutrophils exceed segmented neutrophils, often with a normal or low segmented count, meaning demand exceeds supply."
+  },
+  {
+   "term": "Granulomatous inflammation",
+   "def": "Chronic inflammation dominated by macrophages, epithelioid macrophages, and multinucleated giant cells; diffuse (lepromatous) when spread as sheets."
+  },
+  {
+   "term": "Granuloma",
+   "def": "Granulomatous inflammation in which the cells are arranged in distinct masses or nodules (tuberculoid granuloma)."
+  },
+  {
+   "term": "Abscess",
+   "def": "A collection of pus circumscribed by a fibrous capsule and visible grossly."
+  },
+  {
+   "term": "Epitope",
+   "def": "The portion of an antigen (antigenic determinant) that actually binds with antibody, the BCR, or the TCR."
+  },
+  {
+   "term": "Hapten",
+   "def": "A small molecule that cannot generate an immune response alone but becomes immunogenic when bound to a larger molecule or cell."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+    "questions": [
+     {
+      "q": "Why does a bite wound bypass the first line of innate defense, and which skin features (physical, chemical, mechanical) normally keep bacteria out?",
+      "hint": "Sort the skin defenses into physical, chemical, and mechanical, then ask what a tooth does to them.",
+      "strong": "A strong answer includes the bite as penetrating trauma that breaches the stratified squamous epidermis (physical barrier) and injects oral bacteria into deeper tissue, bypassing sebum with unsaturated fatty acids on an acidic (pH 3 to 5), salty surface that sweat helps acidify (chemical), and hair that traps particles (mechanical).",
+      "push": "Which bacteria from the mouth would you predict in the wound, and which PAMP would each carry?"
+     },
+     {
+      "q": "Why would a respiratory viral infection rely more on type I interferons and NK cells than on neutrophil phagocytosis?",
+      "hint": "Think about where a virus replicates and what a neutrophil can and cannot engulf.",
+      "strong": "A strong answer includes that viruses replicate inside host cells, so the priority is to stop viral replication and spread rather than phagocytose; PRRs recognizing viral PAMPs lead epithelial cells and resident macrophages to make type I interferons (IFN-alpha and IFN-beta), and NK cells kill infected cells by poking holes, which is not phagocytosis.",
+      "push": "In the comparison table, which key cells and key mediator differ between the viral case and the two bacterial cases?"
+     },
+     {
+      "q": "Why are Toll-like receptors described as the most important PRRs on phagocytic cells?",
+      "hint": "Look at where TLRs sit and which cells carry them.",
+      "strong": "A strong answer includes that TLRs are membrane-bound PRRs on phagocytic cells, there are more than 10 of them, and they are being studied as therapeutic targets; when a PRR binds a PAMP, the pathogen is recognized, engulfed, and destroyed, and gene activation leads to cytokines that promote inflammation and activate adaptive immunity.",
+      "push": "Which PRRs work in the cytoplasm instead, and which one detects viral RNA?"
+     },
+     {
+      "q": "Why would a deficiency of neutrophils be more immediately dangerous than a deficiency of macrophages in an early bacterial infection?",
+      "hint": "Compare the two cells on recruitment order, speed, and job in an extracellular bacterial infection.",
+      "strong": "A strong answer includes that neutrophils are the first phagocytes recruited from blood in bacterial infection, are highly phagocytic, and are faster and more efficient at clearing bacteria (the strangles feedback), while macrophages arrive later and their absence has a less immediate impact.",
+      "push": "Given a neutrophil lifespan of only 6 to 10 hours, what does the body need to keep doing during a bacterial infection?"
+     },
+     {
+      "q": "What signals on an infected or stressed host cell would make an NK cell target it?",
+      "hint": "List the four recognition signals on the NK cell slide.",
+      "strong": "A strong answer includes antibody bound to the target (ADCC), stress-induced molecules on stressed or infected cells, reduced or absent MHC class I, and cytokines such as type I IFNs; NK cells kill virus-infected and tumor cells with perforins that form pores and granzymes that induce apoptosis.",
+      "push": "Why would a virus that switches off MHC class I escape cytotoxic T cells but not NK cells?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Complement System and Interactions",
+    "questions": [
+     {
+      "q": "Why can the alternative pathway act on a bacterium within minutes, while the classical pathway may take 7 to 10 days to contribute?",
+      "hint": "Compare what each pathway needs before it can start.",
+      "strong": "A strong answer includes that the alternative pathway starts from spontaneous C3 breakdown with no antibody and accounts for 80 to 90% of activation, while the classical pathway needs antigen-bound IgM or paired IgG, so it is not activated until antibodies and immune complexes form, which may take 7 to 10 days.",
+      "push": "Which protein stabilizes the alternative pathway C3 convertase and sets up the positive feedback loop?"
+     },
+     {
+      "q": "What would you expect to happen in an animal that cannot make factor H, and why?",
+      "hint": "Factor H is the brake on C3b in the alternative pathway.",
+      "strong": "A strong answer includes that factor H inactivates C3b as soon as it is generated, so without it C3b activation is uncontrolled; the slides describe Yorkshire piglets born healthy that fail to thrive, become anemic, and die of renal failure, with petechial hemorrhages on the kidneys and massive C3 deposits but no immunoglobulins on immunofluorescence.",
+      "push": "How does the absence of immunoglobulin deposits tell you this is not an antibody-driven (classical pathway) disease?"
+     },
+     {
+      "q": "Why do all three pathways end up producing the same outcomes even though they start differently?",
+      "hint": "Follow each pathway until the routes meet.",
+      "strong": "A strong answer includes that all three pathways converge to form a C3 convertase (C4b2b for classical and lectin, C3bBb for alternative) and then a C5 convertase (C4b2b3b or C3bBbC3b); C3b opsonizes, C5a attracts neutrophils and macrophages and with C3a degranulates mast cells, and C5b with C6, C7, C8, and 12 to 18 C9 forms the MAC that lyses cells.",
+      "push": "Why does C5b stay on the cell while C5a moves away, and what does each do as a result?"
+     },
+     {
+      "q": "Which complement test would you choose to measure a single component, and which to measure overall pathway function?",
+      "hint": "Separate tests that count a component from tests that check the whole cascade.",
+      "strong": "A strong answer includes ELISA to quantify a specific component such as C3 or C4, CH50 or AP50 to measure overall functional activity of the classical or alternative pathway, the Coombs test for complement or antibody on red cells in suspected IMHA, and that the older complement fixation test detects antibody by complement consumption.",
+      "push": "For a Brittany spaniel with recurrent sepsis, which result would you expect on C3 ELISA, and why?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+    "questions": [
+     {
+      "q": "Why does fluid that leaks during acute inflammation contain more protein than fluid that forms with high hydrostatic pressure?",
+      "hint": "Compare what pushes fluid out in each case and whether the endothelium is damaged.",
+      "strong": "A strong answer includes that a transudate forms from increased hydrostatic pressure or decreased osmotic pressure, while an exudate forms because vascular permeability increases through interendothelial gaps and endothelial damage, letting plasma proteins such as fibrinogen and albumin leak; serous fluid has specific gravity below 1.012 while fibrinous and suppurative exudates exceed 1.02.",
+      "push": "What does leaked fibrinogen do once it reaches the tissue, and how does that help the cellular phase?"
+     },
+     {
+      "q": "Why do neutrophils arrive before macrophages, and what guides them to the exact site of injury?",
+      "hint": "Think about the chemoattractant gradient and the order of the adhesion cascade.",
+      "strong": "A strong answer includes that neutrophils are the first leukocytes into the exudate, guided by a chemotactic gradient greatest at the source (N-formylmethionine peptides, IL-8, C5a, LTB4) through margination, rolling, adhesion (activation and stable adherence), and transmigration; macrophages enter later in the reparative phase.",
+      "push": "Which molecule is missing in BLAD, and what do lung vessels look like in an affected calf?"
+     },
+     {
+      "q": "How would you tell a fibrinous from a suppurative exudate grossly and microscopically?",
+      "hint": "Compare protein content, leukocyte numbers, and gross appearance.",
+      "strong": "A strong answer includes that fibrinous exudate is high in protein with no to few leukocytes, grossly a thick, stringy, white-gray to yellow layer that can be peeled off, and microscopically pink fibrin layers; suppurative exudate is high in protein with many neutrophils (pus), and fibrinous exudates are often rapidly infiltrated by neutrophils, as in Mannheimia haemolytica pneumonia.",
+      "push": "How would a hyaline membrane in BRSV infection differ from a fibrinous pseudomembrane?"
+     },
+     {
+      "q": "Which mediators would you expect to drive fever and pain in an inflamed joint, and where do they come from?",
+      "hint": "Use the mediator table for fever and pain, then the arachidonic acid figure.",
+      "strong": "A strong answer includes fever from IL-1, TNF, IL-6, and PGE2, and pain from bradykinin and PGE2, made by macrophages, mast cells, and other effector cells from membrane products; steroids inhibit phospholipase A2 upstream of both prostaglandins and leukotrienes, while COX-1 and COX-2 inhibitors block only the prostaglandin arm.",
+      "push": "Which arachidonic acid product would keep recruiting neutrophils after a COX inhibitor is given?"
+     },
+     {
+      "q": "What must happen for acute inflammation to resolve completely rather than heal by fibrosis or become chronic?",
+      "hint": "List the resolution events in order and ask what must be intact for regeneration.",
+      "strong": "A strong answer includes that the AIR is completed in sequence, the inciting agent is eliminated, mediators decay, vascular permeability returns to normal, leukocyte emigration stops, remaining neutrophils undergo apoptosis, macrophages and lymphatics remove exudate, and the stroma and basement membrane are intact; failure to remove the stimulus leads to granulation tissue, fibrosis, or chronicity.",
+      "push": "After clearing debris, what do macrophages release that starts repair?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Leukocytes, Inflammation and Proteins",
+    "questions": [
+     {
+      "q": "What does it tell you when segmented neutrophils outnumber bands in a left shift, and what does it tell you when bands outnumber segmented cells?",
+      "hint": "Compare which cell type leads in each pattern and what that says about supply.",
+      "strong": "A strong answer includes that segs exceeding immature forms is a regenerative left shift where marrow keeps pace with demand, while immature forms exceeding segs (often with a normal or low segmented count) is a degenerative left shift where demand exceeds supply; overwhelming inflammation can have a normal or low WBC because neutrophils migrate into tissue and deplete the storage pool.",
+      "push": "Which accompanying findings make the degenerative pattern especially concerning, and in which species may it carry a poorer prognosis?"
+     },
+     {
+      "q": "Why does established inflammation usually show a mature neutrophilia with little left shift?",
+      "hint": "Think about what the marrow does after days to weeks of cytokine stimulation.",
+      "strong": "A strong answer includes persistent cytokine stimulation, granulocytic hyperplasia that increases production, recovery of marrow storage reserves, and more cells maturing before release, giving a mature neutrophilia with minimal or absent left shift, often with monocytosis and reactive lymphocytes.",
+      "push": "What do reactive lymphocytes look like, and what do they indicate?"
+     },
+     {
+      "q": "How would you distinguish a cortisol leukogram from an inflammatory one in a sick dog?",
+      "hint": "Use the inflammation versus cortisol table.",
+      "strong": "A strong answer includes that cortisol gives mature neutrophilia, lymphopenia, eosinopenia, and monocytosis (especially dogs) with little or no left shift, while inflammation may have a substantial left shift and toxic change; a mature neutrophilia alone can fit either pattern.",
+      "push": "How would the catecholamine leukogram differ from the cortisol leukogram in the lymphocyte count?"
+     },
+     {
+      "q": "What would you do next with an animal whose total protein and globulins are high?",
+      "hint": "Hyperproteinemia has three major considerations on the slides.",
+      "strong": "A strong answer includes considering inflammation with increased globulins, dehydration concentrating proteins, and immunoglobulin production by B cell or plasma cell neoplasia; SPE separates a broad polyclonal gamma expansion (inflammatory or immune response) from a narrow monoclonal peak (concern for B cell or plasma cell neoplasia).",
+      "push": "How does the timing of acute phase protein changes differ from the timing of the antibody response?"
+     },
+     {
+      "q": "Why would an excited cat show a lymphocytosis that disappears quickly?",
+      "hint": "Think about which pool the cells come from and how fast the effect starts and ends.",
+      "strong": "A strong answer includes that catecholamines cause a transient shift into the circulating pool, giving a mature neutrophilia without a left shift and a lymphocytosis, especially in an excited cat, which may resolve quickly ('Excited cat? Cells come out to play.').",
+      "push": "Why does a persistent lymphocytosis call for investigation rather than being blamed on excitement?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Lesson 49a Chronic Inflammation",
+    "questions": [
+     {
+      "q": "Why do some agents, such as mycobacteria or grass awns, cause chronic inflammation almost immediately while others do so only after acute inflammation fails?",
+      "hint": "Look at the list of underlying mechanisms and at which agents invoke chronic inflammation directly.",
+      "strong": "A strong answer includes that Mycobacterium species, foreign materials such as silicates and grass awns, and immune-mediated disease can invoke chronic inflammation almost immediately, while others follow failure of the AIR; persistence or resistance to phagocytic killing applies to mycobacteria and Nocardia, isolation in pus to Staphylococcus and Streptococcus, and unresponsiveness to indestructible material such as grass awns.",
+      "push": "Why do persistent agents like mycobacteria cause chronic inflammation even though they produce few molecules that injure tissue?"
+     },
+     {
+      "q": "How would you distinguish a granuloma from diffuse granulomatous inflammation on histology?",
+      "hint": "Compare how the macrophages are arranged in each.",
+      "strong": "A strong answer includes that in granulomatous inflammation macrophages, epithelioid macrophages, and multinucleated giant cells are dispersed as sheets at random through tissue (diffuse or lepromatous), while in a granuloma they form distinct masses or nodules (tuberculoid); diffuse is TH2 biased and nodular is TH1 biased.",
+      "push": "Which granulomas typically have caseous necrosis, and which are usually noncaseating?"
+     },
+     {
+      "q": "Why do large, mature abscesses respond poorly to antibiotics, and what would you do instead?",
+      "hint": "Think about the capsule and what the pus does to a drug.",
+      "strong": "A strong answer includes that an early abscess has a thin vascularized wall that antibiotics can penetrate, but over weeks it matures into a thick, largely impermeable fibrous capsule, and abundant pus dilutes the antibiotic below the concentration needed, so larger abscesses are lanced to drain the pus; sterile abscesses need capsule breakdown but no antibiotics.",
+      "push": "What are the two origins of sterile abscesses given on the slides?"
+     },
+     {
+      "q": "Why do birds and reptiles not form liquid pus?",
+      "hint": "Think about the neutrophil enzyme that drives liquefaction.",
+      "strong": "A strong answer includes that myeloperoxidase in neutrophils contributes to neutrophil necrosis and liquefaction into pus, and reptiles and birds lack this enzyme, so they cannot liquefy neutrophils into pus.",
+      "push": "Apart from the species, what determines the color of pus in an abscess?"
+     },
+     {
+      "q": "Why is sequestration by abscess or granuloma called a last-ditch defense rather than true healing?",
+      "hint": "Compare sequestration with return to normal structure and function.",
+      "strong": "A strong answer includes that abscess or granuloma formation and granulomatous exudates only isolate and dilute a cause that could not be removed, are compensatory defensive mechanisms, do not return tissue to normal, and usually leave substantial tissue injury and loss; healing by resolution needs minimal damage to stroma and basement membranes, while loss of the tissue framework leads to fibrosis.",
+      "push": "What does granulation tissue look like on histology, and how does it differ from mature scar?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Antigen Processing and Presentation",
+    "questions": [
+     {
+      "q": "Why are dendritic cells essential for a first-time immune response, while macrophages and B cells are not?",
+      "hint": "Think about which T cells each APC can activate.",
+      "strong": "A strong answer includes that dendritic cells are the only APCs that activate naive CD4+ T cells, are about 100 times more effective than macrophages or B cells, and so start the primary response, while macrophages and B cells present only to previously primed T-helper cells and support ongoing responses.",
+      "push": "Where are dendritic cells positioned, and which organs lack them?"
+     },
+     {
+      "q": "Why does the source of an antigen (inside or outside the host cell) decide which MHC class presents it?",
+      "hint": "Follow the antigen from where it was made to the MHC groove.",
+      "strong": "A strong answer includes that endogenous proteins made inside infected or tumor cells are presented on MHC-I, expressed by all nucleated cells, to CD8+ cytotoxic T cells, while extracellular proteins taken up by APCs are presented on MHC-II to CD4+ T-helper cells; the origin of the pathogen determines the MHC pathway.",
+      "push": "How can endogenous antigen end up in the MHC-II pathway after NK cells or CTLs kill an infected cell?"
+     },
+     {
+      "q": "How can a killed vaccine produce cytotoxic T cells?",
+      "hint": "Think about how an extracellular antigen can reach MHC-I.",
+      "strong": "A strong answer includes cross-presentation: dendritic cells or macrophages engulf killed West Nile virus vaccine antigen, most enters the MHC-II pathway for a strong antibody response, but a portion is shuttled into the MHC-I pathway to activate CD8+ CTLs.",
+      "push": "With any infection or vaccination both pathways operate; what decides which one dominates?"
+     },
+     {
+      "q": "Why must B cells act as semi-professional APCs in order to become plasma cells?",
+      "hint": "Think about what B cells need from T-helper cells.",
+      "strong": "A strong answer includes that B cells usually need cytokine help from T-helper cells to become plasma cells, and to get it they must bind antigen with the BCR, process it, and present it on MHC-II as semi-professional APCs; plasma cells are terminally differentiated and generally do not express a BCR, so they cannot act as APCs.",
+      "push": "Why does a B cell present only its own unique antigen to T-helper cells?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Essential Elements of the Adaptive Immune Response",
+    "questions": [
+     {
+      "q": "What features make a molecule a good antigen?",
+      "hint": "Use the criteria on the 'good antigen' slide.",
+      "strong": "A strong answer includes the features on the slide (size, stability, antigenicity, complexity, and foreignness), that antigens include proteins, nucleoproteins, polysaccharides, lipoproteins, and some glycolipids, and the summary point on the importance of protein antigens.",
+      "push": "Why are donor MHC molecules antigenic to a transplant recipient?"
+     },
+     {
+      "q": "How can a small drug that is not immunogenic on its own trigger an immune reaction?",
+      "hint": "Think about haptens and what happens on re-exposure.",
+      "strong": "A strong answer includes that a hapten cannot generate an immune response alone, but when it binds a larger molecule or cell (as amoxicillin binds serum or skin proteins) the adaptive immune system sees it as foreign; once antibody is made, the hapten alone can be bound on re-exposure because of memory.",
+      "push": "In the pyoderma case, which clinical signs on day 10 pointed to an adverse drug reaction rather than infection?"
+     },
+     {
+      "q": "Why might a cow with no brucellosis test positive for Brucella abortus antibody?",
+      "hint": "Think about shared epitopes between unrelated organisms.",
+      "strong": "A strong answer includes that Brucella abortus and Yersinia enterocolitica share epitopes, so antibody to Yersinia can give a false positive Brucella test; the solution is a test that detects only B. abortus and not antibody to shared epitopes.",
+      "push": "Besides diagnostics, which two other areas do the slides say cross-reacting antibodies affect?"
+     },
+     {
+      "q": "How can cross-reacting antibodies to microbial epitopes lead to autoimmune disease?",
+      "hint": "Compare microbial epitopes with the animal's own tissue epitopes.",
+      "strong": "A strong answer includes that some microbial epitopes are similar to the animal's own tissue epitopes, so antibody made against the microbe can react with self tissue, which is how some autoimmune reactions are initiated; the slide example is immune-mediated hemolytic anemia (IMHA).",
+      "push": "Which complement test would you use to detect antibody or complement on the red cells in such a case?"
+     },
+     {
+      "q": "Why can denaturing a protein destroy some of its epitopes but not others?",
+      "hint": "Compare amino acids in sequence with amino acids brought together by folding.",
+      "strong": "A strong answer includes that a linear epitope is formed by amino acids in sequence, while a conformational epitope is formed by amino acids separated in sequence but brought together by folding; denaturing or degradation changes the native structure and can destroy conformational epitopes, so immunogenicity may be lost.",
+      "push": "Why might a serology test built with heat-treated antigen miss antibodies that a test using native antigen detects?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "Day 0: a grower pig's tail is bitten by a pen mate; the tail skin is broken and contaminated with oral bacteria. Which innate barrier has failed, and which molecules and receptors will first alert the tissue to damage and to bacteria? Decide which tissue cells start the inflammatory response.",
+     "guide": "Facilitator guide: the group should decide that the skin (physical epithelial barrier, plus chemical and mechanical skin defenses) has been breached by penetrating trauma that injects oral bacteria. DAMPs from damaged tissue and PAMPs on the bacteria (peptidoglycan on Gram-positive and LPS on Gram-negative and anaerobic bacteria) are recognized by PRRs such as TLRs. Tissue macrophages (sentinel cells with dendritic cells) start the response by releasing TNF-alpha and IL-1, which promote vasodilation, increased blood flow, and recruitment of more immune cells."
+    },
+    {
+     "prompt": "Day 1: the tail is red, hot, swollen, and painful, and the pig resents handling. Decide which phase of acute inflammation is under way and which mediators explain each cardinal sign.",
+     "guide": "Facilitator guide: the group should decide this is acute inflammation with the cardinal signs of redness, heat, swelling, pain, and loss of function. The fluidic phase is under way, moving into the cellular phase as neutrophils arrive. Redness and heat reflect vasodilation (nitric oxide, bradykinin, and prostaglandins on the mediator slide), swelling reflects increased vascular permeability (histamine, bradykinin, C3a, C5a, leukotrienes), pain reflects bradykinin and PGE2, and the swelling fluid is an exudate because interendothelial gaps let plasma proteins leak."
+    },
+    {
+     "prompt": "Day 3: the pig is dull and febrile. A CBC shows WBC above the reference interval with bands above the reference interval but fewer than segmented neutrophils, and mild toxic change. Decide which leukogram pattern this is and what it says about marrow supply versus demand.",
+     "guide": "Facilitator guide: the group should decide this is an acute inflammatory leukogram with a regenerative left shift, because segmented neutrophils exceed bands, which the slides read as the marrow keeping pace with demand. Mild toxic change indicates accelerated granulopoiesis with significant bacterial inflammation. Fever fits IL-1, TNF, IL-6, and PGE2. A drop in WBC with immature forms exceeding segs would signal a degenerative shift where demand has outrun supply."
+    },
+    {
+     "prompt": "Week 4: a firm swelling at the tail base holds thick yellow pus inside a thick wall, and a course of antimicrobials has not shrunk it. Decide on the next management step and justify it.",
+     "guide": "Facilitator guide: the group should decide this is a mature septic abscess: weeks have passed, the wall is thick, and antimicrobials failed, which the slides explain by a thick, largely impermeable fibrous capsule and abundant pus that dilutes the drug. The next step is to lance the abscess to drain the pus, consistent with the slide statement that larger abscesses are often lanced. Yellow pus fits Staphylococcus or Streptococcus species on the slides."
+    },
+    {
+     "prompt": "Week 6: the herd veterinarian plans to vaccinate the pen against the bacterium with a killed product. Decide which cells must present the vaccine antigen to start the primary response, and which MHC pathway will dominate.",
+     "guide": "Facilitator guide: the group should decide that dendritic cells must present the vaccine antigen, because they are the only APCs that activate naive CD4+ T-helper cells and start a primary response. A killed vaccine is extracellular antigen taken up by APCs, so the MHC-II pathway dominates, driving T-helper cytokine help and a strong antibody response. Some antigen can be shuttled into MHC-I by cross-presentation in dendritic cells or macrophages, as with the killed West Nile virus vaccine example, generating some CD8+ CTLs."
+    }
+   ]
+  }
+ }
+}

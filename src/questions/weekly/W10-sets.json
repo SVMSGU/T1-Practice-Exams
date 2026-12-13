@@ -1,0 +1,1592 @@
+{
+ "set1": [
+  {
+   "id": "S1-W10-01",
+   "exam": "S",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Pre-export testing into a disease-free country is a situation where missing an infected animal has serious consequences, so sensitivity is the priority",
+    "The profile with the highest sensitivity (99%) fits, accepting some false positives that go on to further testing"
+   ],
+   "stem": "Twenty Warmblood horses with no clinical signs are being prepared for export to a country that is free of a serious contagious viral disease. The importing country will accept no infected horse, and any horse that tests positive can be held for further testing before shipment. Which serum test profile best fits this pre-export step?",
+   "options": [
+    "99% sensitivity, 85% specificity",
+    "85% sensitivity, 99% specificity",
+    "60% sensitivity, 99% specificity",
+    "90% sensitivity, 90% specificity",
+    "70% sensitivity, 70% specificity"
+   ],
+   "why": "Pre-export testing aims to avoid moving infected animals into disease-free areas, a situation the slides list for a highly sensitive test. A highly sensitive test minimizes false negatives, so a negative result can be trusted to rule out infection (SnNout). The 85% specificity means some healthy horses may test positive, but the slides note that false positives are acceptable because test positives undergo additional testing. The slides list \"testing animals before export: disease free status is critical for international trade\" as a key use of a highly sensitive test.",
+   "wrong": [
+    "This profile is ideal for confirming a positive result, because high specificity lets you trust positives (SpPin). Here the concern is missing an infected horse, and 85% sensitivity would let about 15 of every 100 infected horses test negative and travel.",
+    "Near-perfect specificity is tempting because few healthy horses would be held back. With only 60% sensitivity, many infected horses would test falsely negative, the exact error export testing must avoid.",
+    "A balanced test looks like a safe compromise. It still misses more infected horses than the 99% sensitive option, and the export setting calls for prioritizing sensitivity rather than balancing the two values.",
+    "Every test has both a sensitivity and a specificity value, and both can be low. This profile would miss about 30% of infected horses and also mislabel many healthy horses, so it fails both goals."
+   ],
+   "concept": "choosing a highly sensitive test for pre-export testing",
+   "disc": "One Health and public health",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 11, 28, 30, 36",
+   "topic": "Highly sensitive test before export",
+   "flags": []
+  },
+  {
+   "id": "S1-W10-02",
+   "exam": "S",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "Sort the results against the reference standard: TP = 36, FP = 48 minus 36 = 12, FN = 4, TN = 52 minus 4 = 48",
+    "Sensitivity uses reference-positive animals (TP + FN = 40) as the denominator, so 36/40 = 90%; the 12 false positives are excluded"
+   ],
+   "stem": "A diagnostic lab evaluates a new serum antibody test for a herd disease of alpacas, using necropsy with culture as the reference standard. Of 48 alpacas that test positive, 36 are positive by the reference standard. Of 52 alpacas that test negative, 4 are positive by the reference standard. What is the sensitivity of the new test?",
+   "options": [
+    "90%",
+    "80%",
+    "75%",
+    "84%",
+    "60%"
+   ],
+   "why": "Sensitivity is TP / (TP + FN) times 100, with animals that are diseased according to the reference standard as the denominator. The 4 reference-positive alpacas hidden among the test negatives are the false negatives, so TP + FN = 36 + 4 = 40 and sensitivity is 36/40 = 90%. The 12 test-positive alpacas that are reference negative are false positives and do not enter the sensitivity calculation, a point the slides make with the FeLV SNAP example, where 5 false positives were ignored and sensitivity was still 100%.",
+   "wrong": [
+    "This is the specificity, TN / (TN + FP) = 48/60, after the 48 true negatives and 12 false positives are sorted out. It describes how well the test identifies alpacas without the disease, not how many diseased alpacas it detects.",
+    "This is 36/48, which divides by all test-positive animals. Sensitivity uses reference-positive animals (TP + FN) as the denominator, so false positives do not belong in it and the false negatives among the test negatives must be added.",
+    "This is (36 + 48)/100, the proportion of all results that agree with the reference standard. It mixes positives and negatives, while sensitivity looks only at the 40 truly diseased alpacas.",
+    "This is 60/100, the proportion of reference-negative alpacas in the study (12 false positives plus 48 true negatives). It describes the study population, not how the test performs."
+   ],
+   "concept": "calculating sensitivity from a reference-standard comparison",
+   "disc": "One Health and public health",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 15, 16, 22 to 23",
+   "topic": "Calculating sensitivity",
+   "flags": [
+    "Alpaca herd disease is unnamed (hypothetical); numbers supplied in stem"
+   ]
+  },
+  {
+   "id": "S1-W10-03",
+   "exam": "S",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "steps": [
+    "No reasoning step: apparently healthy flocks tested to detect disease early, with positives sent for further testing, defines a screening test"
+   ],
+   "stem": "A state program samples apparently healthy commercial poultry flocks every month to detect avian influenza early. Flocks that test positive go on to further testing. What kind of test is the monthly program using?",
+   "options": [
+    "Screening test",
+    "Diagnostic test",
+    "Confirmatory test",
+    "Gold standard test",
+    "Prognostic test"
+   ],
+   "why": "Screening tests are done in apparently healthy individuals or populations to detect disease presence, and test-positive individuals usually require further investigation. The slides list avian influenza surveillance in poultry as a food animal screening example. Because missing infected birds could cause rapid spread in a region, this program would prioritize high sensitivity.",
+   "wrong": [
+    "Diagnostic tests are applied to individuals with suspicion of disease, usually with clinical signs present. These flocks are apparently healthy, so the program fits screening.",
+    "Confirmatory tests follow a positive screen and favor high specificity. Here the monthly test is the first step, and its positives are the ones sent on for further testing.",
+    "A gold or reference standard defines true disease status when sensitivity and specificity of a new test are measured. Routine monthly flock sampling is not that comparison.",
+    "Diagnostic tests can provide a prognosis for a sick individual. These flocks have no clinical disease, and the goal is early detection, not predicting outcome."
+   ],
+   "concept": "screening versus diagnostic test definition",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 8 to 11, 29",
+   "topic": "Screening versus diagnostic tests",
+   "flags": []
+  },
+  {
+   "id": "S1-W10-04",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "The known reagents are a capture antibody and an enzyme-labeled detection antibody, so the unknown being detected is antigen (sandwich or antigen capture ELISA)",
+    "With valid controls, a colored well means antigen is present, which indicates the pathogen itself (current infection), not the host's antibody response"
+   ],
+   "stem": "A 5-year-old mixed-breed dog from a mosquito-prone area is tested before starting a preventive. Its serum is added to a well coated with antibody specific to a heartworm protein. After washing, an enzyme-labeled antibody to the same protein is added, then substrate. The well turns colored, the positive control is colored, and the negative control stays clear. What does this result show?",
+   "options": [
+    "Circulating parasite antigen",
+    "Circulating antiparasite antibody",
+    "Past exposure, now cleared",
+    "Vaccine-induced antibody",
+    "Memory B-cell response"
+   ],
+   "why": "The known reagents are antibodies (a capture antibody and an enzyme-tagged detection antibody), so the unknown being measured is antigen, which makes this a sandwich or antigen capture ELISA. The colored well, with a colored positive control and a clear negative control, means antigen was captured and the run worked. Antigen detection indicates the presence of the pathogen itself, which the slides call current infection. The slide example of an antigen capture ELISA is this heartworm setup: capture antibody, antigen in serum, wash, HRP-labeled detection antibody, substrate.",
+   "wrong": [
+    "An indirect ELISA detects antibody, but it uses known antigen on the well and an enzyme-tagged secondary antibody. Here the well is coated with antibody and the detection reagent binds the parasite protein, so antigen is what was captured.",
+    "This is the usual interpretation of a positive antibody test. Antigen detection shows the pathogen is present now, so a cleared infection would not give this result.",
+    "Vaccination can make a healthy animal antibody-positive. This test does not measure antibody at all, so vaccination history cannot explain the colored well.",
+    "Antibody class can help separate primary from memory responses, but that requires a test that detects antibody. This format captures a parasite protein, so it says nothing about the type of host response."
+   ],
+   "concept": "antigen capture ELISA detects antigen (current infection)",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immunodiagnostics I STUDENT copy pp. 19, 24, 48, 50 to 51",
+   "topic": "Antigen capture ELISA interpretation",
+   "flags": [
+    "Mosquito-prone area and preventive are non-deciding outside details"
+   ]
+  },
+  {
+   "id": "S1-W10-05",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A known negative control should give no color; a colored negative control means the test is not working correctly",
+    "No result on the plate can be trusted, so the run must be repeated before anything is reported"
+   ],
+   "stem": "A lab runs a serum antibody ELISA for bovine leukemia virus on samples from 90 dairy cows with no clinical signs. When the plate is read, 41 sample wells are colored, the known positive control is colored, and the known negative control well is also colored. The herd manager wants results today. What should the lab do next?",
+   "options": [
+    "Rerun the full assay",
+    "Report 41 infected cows",
+    "Report 41 exposed cows",
+    "Confirm positives by PCR",
+    "Resample in 3 weeks"
+   ],
+   "why": "Diagnostic labs run a known positive and a known negative control each time a test is done, to ensure the test is working correctly. A known negative sample should not change color, so a colored negative control means the run is faulty and none of the 41 colored wells can be trusted. The plate must be repeated with controls that perform correctly before any result is reported. If the run were valid, antibody to bovine leukemia virus would indicate current infection, because the slides list BLV among persistent infections.",
+   "wrong": [
+    "For a persistent virus such as BLV, a valid antibody-positive result does indicate current infection, so this is tempting. The colored negative control makes every result on this plate unreliable.",
+    "Antibody usually indicates exposure rather than current infection, which makes this interpretation tempting. The faulty negative control means no interpretation should be made from this plate yet.",
+    "Following screening positives with another test is good practice. Confirming results from a run that failed its negative control wastes effort, because the first test has not produced valid results.",
+    "Paired samples help when antibody may not yet be present early in infection. The problem here is the test run, not the timing of sampling, so the same serum should simply be retested."
+   ],
+   "concept": "interpreting a failed negative control",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Immunodiagnostics I STUDENT copy pp. 23, 40",
+   "topic": "Positive and negative controls",
+   "flags": [
+    "Colored negative control as a failed run is an inference from 'controls ensure the test is working correctly'"
+   ]
+  },
+  {
+   "id": "S1-W10-06",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Joint fluid is a listed sample for antibody detection and samples the affected site"
+   ],
+   "stem": "A 7-year-old gelding has a hot, swollen left hock. The veterinarian will submit serum and also wants to look for antibody against a suspected infectious agent at the affected site itself. Which additional sample should be collected?",
+   "options": [
+    "Synovial fluid",
+    "Nasal swab",
+    "Whole blood cells",
+    "Skin biopsy",
+    "Saliva sample"
+   ],
+   "why": "The slides list serum, cerebrospinal fluid, joint fluid, and body cavity fluids as samples used to detect antibodies. Synovial (joint) fluid comes from the hock itself, so it lets the lab look for antibody at the affected site. The other samples on the slide list (swabs, blood cells, tissue) are listed for antigen detection.",
+   "wrong": [
+    "Swabs of body areas are listed as samples for antigen detection. A nasal swab neither samples the joint nor appears on the antibody sample list.",
+    "Blood cells are listed as a sample for detecting antigen. Antibody is measured in fluids such as serum or joint fluid, and blood cells do not sample the hock.",
+    "Tissue biopsies are used to detect antigen, for example in immunohistochemistry. The skin is not the affected site, and tissue is not a listed antibody sample.",
+    "Saliva is listed among swab-type samples for antigen detection. It does not reflect the inflamed hock and is not on the antibody sample list."
+   ],
+   "concept": "samples used for antibody detection",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Immunodiagnostics I STUDENT copy p. 29",
+   "topic": "Samples for antibody detection",
+   "flags": []
+  },
+  {
+   "id": "S1-W10-07",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "The goal is to show the organism (antigen) in tissue, which excludes tests that measure serum antibody",
+    "The reagent is a FITC-labeled primary antibody read with a fluorescent microscope, which is the direct immunofluorescence test rather than IHC"
+   ],
+   "stem": "Several adult ewes in one flock are lame, with moist, foul-smelling tissue between the claws. The veterinarian submits scrapings of diseased hoof tissue and asks the lab to demonstrate Dichelobacter nodosus within it, even if few bacteria are present. The lab has FITC-labeled anti-D. nodosus antibody and a fluorescent microscope. Which test fits this request?",
+   "options": [
+    "Direct immunofluorescence",
+    "Indirect immunofluorescence",
+    "Immunohistochemistry",
+    "Indirect ELISA",
+    "Rose Bengal agglutination"
+   ],
+   "why": "The goal is to find the organism (antigen) in tissue, and the reagent is an antibody to D. nodosus labeled directly with FITC, which emits green light under a fluorescent microscope. That is the direct immunofluorescence test, which the slides say identifies antigen in a tissue sample and can identify small numbers of bacteria. The slides list D. nodosus, Listeria monocytogenes, and clostridia in diseased tissues as uses of the direct test.",
+   "wrong": [
+    "The indirect test also uses FITC, which makes it tempting. Its main purpose is measuring antibodies in serum, using antigen on a slide and a labeled secondary antibody, so it answers a different question.",
+    "IHC also detects pathogen antigens in tissue sections. It uses an enzyme-conjugated secondary antibody and DAB read with a light microscope, not a FITC-labeled antibody read by fluorescence.",
+    "An indirect ELISA detects antibody in a fluid sample using known antigen as the reagent. It cannot show organisms within a tissue scraping.",
+    "The Rose Bengal test is an agglutination test for antibodies to Brucella spp. in serum. It neither targets D. nodosus nor examines tissue."
+   ],
+   "concept": "direct immunofluorescence to detect bacterial antigen in tissue",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Immunodiagnostics II STUDENT copy pp. 3, 5, 7, 10, 34",
+   "topic": "Direct immunofluorescence",
+   "flags": [
+    "Clinical description of footrot lesions is outside detail; the slide names D. nodosus only as a dFA target"
+   ]
+  },
+  {
+   "id": "S1-W10-08",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "A weak newborn calf that may not have nursed raises concern for failure of passive transfer, which is judged by the serum IgG concentration, and the quantitative gold standard for that measurement is radial immunodiffusion"
+   ],
+   "stem": "A 2-day-old Holstein calf was weak at birth and was not seen nursing for its first 12 hours. The veterinarian wants a measured value showing whether the calf absorbed enough maternal antibody from colostrum. Which test is the gold standard for this measurement?",
+   "options": [
+    "Radial immunodiffusion",
+    "Double immunodiffusion",
+    "Virus neutralization",
+    "Western blot",
+    "Direct immunofluorescence"
+   ],
+   "why": "A weak newborn calf that may not have nursed is at risk of failure of passive transfer, which is judged by how much maternal IgG reached its serum. Radial (single) immunodiffusion, the Mancini method, is quantitative and is the gold standard for measuring IgG concentration in the serum of calves and foals to detect failure of passive transfer. The slides contrast it with double immunodiffusion, which is qualitative.",
+   "wrong": [
+    "Double immunodiffusion (Ouchterlony) is also a gel precipitation test, so it is a near neighbor. It is qualitative, showing precipitin lines, and cannot give a measured IgG concentration.",
+    "Virus neutralization measures functional antibody against a particular virus. It does not measure total serum IgG, which passive transfer assessment needs.",
+    "Western blot separates and identifies specific proteins, for example to confirm glanders in horses. It is not the slide gold standard for calf IgG concentration.",
+    "Direct immunofluorescence detects antigen in tissue with a labeled antibody. It does not quantify serum immunoglobulin."
+   ],
+   "concept": "radial immunodiffusion for failure of passive transfer",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Immunodiagnostics II STUDENT copy pp. 27 to 28",
+   "topic": "Radial immunodiffusion",
+   "flags": []
+  },
+  {
+   "id": "S1-W10-09",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "steps": [
+    "A grey-black DAB precipitate after primary antibody, HRP secondary, and DAB means the target antigen (KIT) is present in the cells",
+    "Diffuse cytoplasmic KIT staining in most cells of a skin mass supports a mast cell tumor, not the nuclear GATA-3 pattern of a Sertoli cell tumor"
+   ],
+   "stem": "A 9-year-old Boxer has a raised skin mass. Fixed sections are incubated with primary antibody against KIT (CD117), then HRP-conjugated secondary antibody, then DAB. Under a light microscope, most neoplastic cells contain a diffuse grey-black cytoplasmic precipitate, while a known negative tissue shows none. Which diagnosis does this finding support?",
+   "options": [
+    "Mast cell tumor",
+    "Sertoli cell tumor",
+    "Melanoma",
+    "B-cell lymphoma",
+    "T-cell lymphoma"
+   ],
+   "why": "In IHC, DAB forms a grey-black precipitate where the enzyme-labeled antibody has bound, so these cells contain KIT antigen. The slides state that KIT (CD117) staining aids in the diagnosis of canine mast cell tumors and show dog skin in which most cells have diffuse cytoplasmic KIT staining. IHC is used primarily to diagnose cancer and determine tumor type, and the negative tissue shows the staining is specific to this sample.",
+   "wrong": [
+    "The slides show a canine Sertoli cell tumor typed by IHC, so this is a near neighbor. That tumor was identified by strong nuclear staining for GATA-3 in the testis, not cytoplasmic KIT staining in a skin mass.",
+    "Canine melanoma appears in the course only as the target of a therapeutic vaccine. The slides link KIT staining to mast cell tumors, not melanoma.",
+    "Immunodiagnostics can identify CD molecules to tell whether a cell is a B cell. That would need an antibody to a B-cell marker, and the slides tie KIT to mast cell tumors.",
+    "T cells can also be identified by their CD molecules. The reagent here targets KIT, which the slides associate with canine mast cell tumors rather than lymphocytes."
+   ],
+   "concept": "IHC interpretation for tumor typing",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immunodiagnostics II STUDENT copy pp. 10, 12; Immunodiagnostics I STUDENT copy p. 28",
+   "topic": "Immunohistochemistry for tumor typing",
+   "flags": [
+    "Boxer breed is a non-deciding outside detail"
+   ]
+  },
+  {
+   "id": "S1-W10-10",
+   "exam": "S",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A young cat with anorexia, lethargy, and cloudy, high-protein, highly cellular abdominal fluid fits the wet form of FIP",
+    "Wet FIP is a Type III reaction: immune complexes deposit on endothelium, activate complement, and cause vasculitis that lets fluid and cells leak"
+   ],
+   "stem": "A 10-month-old cat from a multicat household has 2 weeks of anorexia, lethargy, and a progressively enlarging abdomen. It has had no new foods, drugs, or insect stings. Abdominocentesis yields cloudy fluid with high protein and high cellularity. Which mechanism best explains the fluid accumulation?",
+   "options": [
+    "Immune complex vasculitis",
+    "IgE-mediated mast cell release",
+    "Th1-driven macrophage activation",
+    "Antibody to host cell receptors",
+    "CD4+ T cell depletion"
+   ],
+   "why": "A young cat with anorexia, lethargy, and cloudy, high-protein, highly cellular abdominal fluid matches the slide picture of the wet form of FIP. Its pathogenesis is a strong Th2 response with excessive antibody, antigen-antibody complexes that deposit on vascular endothelium, complement activation, and vasculitis. Damaged, leaky vessel walls let fluid and cells escape into body cavities, producing the effusion. The slides class this as a Type III hypersensitivity and use it as an example of an adaptive immune response causing disease.",
+   "wrong": [
+    "Histamine from mast cells does increase vascular permeability, so this is tempting. Type I reactions are rapid allergic events after re-exposure, not a weeks-long effusion with immune complex vasculitis.",
+    "Type IV reactions cause inflammation through IFN-gamma-activated macrophages. The slides attribute wet FIP to a strong Th2, antibody-driven response, not a delayed Th1 reaction.",
+    "Type II reactions involve antibody binding to antigens on host cells, sometimes altering receptor function. Wet FIP involves antigen-antibody complexes formed in blood and deposited on vessels, which is Type III.",
+    "Loss of CD4+ T cells describes FIV, a secondary immunodeficiency. The FIP effusion comes from an excessive immune response, not a deficient one."
+   ],
+   "concept": "wet FIP pathogenesis as Type III hypersensitivity",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immunologic disease in-class student copy pp. 9 to 10, 30",
+   "topic": "Wet FIP pathogenesis",
+   "flags": [
+    "Multicat household and serosal vasculitis wording are outside detail; histology image on slide not used as deciding fact"
+   ]
+  },
+  {
+   "id": "S1-W10-11",
+   "exam": "S",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "No reaction to the first mismatched transfusion means this dog had no natural anti-RBC antibodies; the first transfusion sensitized it",
+    "Antibodies develop in about 7 to 10 days, so 3 weeks later recipient antibodies bind donor RBC antigens and destroy them (Type II)"
+   ],
+   "stem": "A 6-year-old dog with internal bleeding receives an untyped whole blood transfusion and improves with no reaction. Three weeks later, after more bleeding, it receives blood from the same donor. Within hours its PCV falls again and its mucous membranes become pale. What best explains the reaction to the second transfusion?",
+   "options": [
+    "Acquired anti-donor RBC antibodies",
+    "Preexisting natural anti-RBC antibodies",
+    "Donor-specific IgE on mast cells",
+    "Immune complexes in vessel walls",
+    "Th1 cells attacking donor RBCs"
+   ],
+   "why": "The first mismatched transfusion caused no reaction, which fits a species without natural anti-RBC antibodies. The slides explain that in such species a first mismatched transfusion causes sensitization, and antibodies develop in about 7 to 10 days. Three weeks later, those recipient antibodies bind donor RBC antigens and destroy the transfused cells, a Type II hypersensitivity. This is why the second transfusion from the same donor failed.",
+   "wrong": [
+    "Cats, pigs, and humans have natural anti-RBC antibodies and can react to a first mismatched transfusion. This dog tolerated its first transfusion, so the antibodies were made after that exposure.",
+    "Type I reactions also need prior sensitization, so the timing is tempting. Type I is IgE and mast cell histamine release, not antibody binding to donor red cells with a falling PCV.",
+    "Type III reactions involve complexes of antibody with antigen in solution that deposit in vessels. Here the antigen sits on the donor RBC surface, which defines Type II.",
+    "Type IV reactions are T cell-mediated and take 24 to 72 hours. The slides describe transfusion reactions as antibody-mediated (Type II), with recipient antibody binding donor RBCs."
+   ],
+   "concept": "delayed transfusion reaction after sensitization in a species without natural anti-RBC antibodies",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immunologic disease in-class student copy pp. 13, 26, 28",
+   "topic": "Transfusion reactions (Type II)",
+   "flags": [
+    "Concept related to ledger M2-W10-05 (natural antibodies, pig); different construct (cause) and species"
+   ]
+  },
+  {
+   "id": "S1-W10-12",
+   "exam": "S",
+   "lec": "W10: Vaccines Part 1",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "FIV destroys CD4+ T cells, so the cat is immunocompromised and modified live vaccines are a risk",
+    "Killed vaccines often require adjuvants, which the owner wants to avoid; the canarypox-vectored rabies vaccine has no replicating rabies virus and is the slide adjuvant-free option"
+   ],
+   "stem": "A 6-year-old cat diagnosed with feline immunodeficiency virus last year now has recurrent gingivitis. It is due for rabies vaccination. The owner asks for a product with no live rabies virus and no adjuvant, because a previous cat developed an injection-site sarcoma. Which product best fits?",
+   "options": [
+    "Canarypox-vectored vaccine",
+    "Adjuvanted killed vaccine",
+    "Modified live vaccine",
+    "Toxoid vaccine",
+    "Temperature-sensitive intranasal vaccine"
+   ],
+   "why": "FIV destroys CD4+ T cells, so this cat is immunocompromised, and the slides list immunocompromised individuals among the risks of modified live vaccines. The canarypox-vectored rabies vaccine contains no rabies virus capable of replication, and canarypox replicates only in avian species, which the slides say improves safety particularly in immunocompromised animals. The feline vaccine slide pairs injection-site sarcoma concerns with an adjuvant-free canarypox product.",
+   "wrong": [
+    "Killed vaccines can be given to immunocompromised animals, so this is a strong near neighbor. They often require adjuvants, which the owner specifically wants to avoid.",
+    "Modified live vaccines need no adjuvant and give strong immunity. They may be a risk for immunocompromised individuals, and this cat has FIV.",
+    "A toxoid is an inactivated toxin, such as tetanus toxoid. Rabies protection comes from immunity to the virus G protein, not to a toxin.",
+    "Temperature-sensitive mutants are live attenuated agents used intranasally for feline herpesvirus-1 and feline calicivirus. They are still live organisms, and the slides do not describe this approach for rabies."
+   ],
+   "concept": "vaccine selection for an immunocompromised (FIV) cat",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Vaccines Student Copy Inclass pp. 9, 18 to 19, 21 to 22, 38, 40; Student version Lesson 72 Viral Vaccines part 2 p. 15; Immunologic disease in-class student copy p. 35",
+   "topic": "Vaccine choice for an immunocompromised cat",
+   "flags": [
+    "Recurrent gingivitis is a non-deciding outside detail",
+    "Slide 'Adjuvants? Adjuvant-free canary-pox' is terse; faculty may confirm intended link"
+   ]
+  },
+  {
+   "id": "S1-W10-13",
+   "exam": "S",
+   "lec": "W10: Vaccines Part 1",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "A water-in-oil emulsion is a depot adjuvant (Freund's incomplete), which delays antigen removal and prolongs the immune response"
+   ],
+   "stem": "A swine producer uses a killed bacterial vaccine formulated as a water-in-oil emulsion. She asks what the emulsion does, since the bacteria are already inactivated. Which effect of this adjuvant type explains the prolonged immune response?",
+   "options": [
+    "Slower clearance from the site",
+    "Greater uptake by APCs",
+    "Host cytokine stimulation",
+    "Bacterial replication in tissue",
+    "Lipid nanoparticle packaging"
+   ],
+   "why": "Freund's incomplete adjuvant, a water-in-oil emulsion, is the slide example of a depot adjuvant. Depot adjuvants delay antigen removal, which prolongs the immune response. Killed whole-organism vaccines are among those that especially benefit from adjuvants, because they stimulate weaker immune responses than live vaccines.",
+   "wrong": [
+    "Promoting antigen uptake by APCs is the action of particulate adjuvants, such as antigens embedded in lipid nanoparticles. A water-in-oil emulsion is the depot type.",
+    "Immunostimulatory adjuvants, molecules from microbes such as LPS and PAMPs, promote cytokine production by host cells. An oil emulsion is not a microbial molecule.",
+    "Replication drives the strong response to modified live vaccines. Killed vaccines cannot infect the host or replicate.",
+    "Lipid nanoparticles are a particulate adjuvant approach and the delivery system for mRNA vaccines. They are not a water-in-oil emulsion."
+   ],
+   "concept": "depot adjuvant mechanism",
+   "disc": "Pharmacology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Vaccines Student Copy Inclass pp. 15 to 16, 18 to 19",
+   "topic": "Vaccine adjuvants",
+   "flags": [
+    "Oil-adjuvanted killed swine bacterial vaccine is a non-deciding outside detail"
+   ]
+  },
+  {
+   "id": "S1-W10-14",
+   "exam": "S",
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Brief quietness and mild injection-site soreness in a dog that is eating and playful are common and mild, which defines a side effect rather than an adverse reaction"
+   ],
+   "stem": "A healthy 1-year-old Beagle receives its booster vaccines. The next day the owner calls: the dog was quiet overnight and is mildly sore at the injection site, but it is eating and playful today, with no facial swelling or breathing difficulty. How should this event be classified?",
+   "options": [
+    "Side effect",
+    "Adverse reaction",
+    "Vaccine failure",
+    "Type I hypersensitivity",
+    "Loss of efficacy"
+   ],
+   "why": "The slides define a side effect as a common but mild consequence after vaccination and an adverse reaction as a more serious but uncommon occurrence. Brief quietness and mild injection-site soreness in a dog that is eating and playful the next day fit a side effect. The veterinarian should still tell owners what to watch for and what to do.",
+   "wrong": [
+    "Adverse reactions are serious and uncommon, so any post-vaccine event can seem to qualify. This dog's mild, short-lived signs do not meet that description.",
+    "Vaccine failure would mean the vaccine did not protect against disease. Nothing here involves later infection; the dog simply had mild signs after injection.",
+    "Type I reactions can follow injected drugs or vaccines and cause hives or anaphylaxis. The absence of facial swelling, hives, or breathing difficulty argues against it.",
+    "Efficacy concerns whether the vaccine can do its job, for example after heat exposure or use of an incorrect route. Mild soreness does not stop the vaccine from working."
+   ],
+   "concept": "side effect versus adverse reaction",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Student version Lesson 72 Viral Vaccines part 2 pp. 4, 20; Immunologic disease in-class student copy p. 15",
+   "topic": "Side effect versus adverse reaction",
+   "flags": [
+    "Specific signs (quietness, soreness) are outside examples of 'common but mild'"
+   ]
+  },
+  {
+   "id": "S1-W10-15",
+   "exam": "S",
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Recently vaccinated food animals have a vaccine withdrawal time, so the label must be checked before slaughter"
+   ],
+   "stem": "Thirty beef steers were vaccinated with a clostridial vaccine 5 days ago as part of the herd's core program. A buyer now offers to take them to slaughter this week. Before agreeing, what must the producer check on the vaccine label?",
+   "options": [
+    "Withdrawal time",
+    "Duration of immunity",
+    "Booster interval",
+    "Storage temperature",
+    "Route of administration"
+   ],
+   "why": "The slides stress that in food animals there is a vaccine withdrawal time, so recently vaccinated cattle cannot simply be sent to slaughter without checking it. Blackleg is part of the cattle clostridial core, so this question comes up routinely in beef herds. The label, set by the manufacturer, carries the information needed for this decision.",
+   "wrong": [
+    "Duration of immunity tells how long protection lasts after vaccination. It does not decide whether the steers can enter the food chain this week.",
+    "The booster interval matters for animals that stay in the herd. Steers leaving for slaughter need withdrawal information, not the next dose date.",
+    "Storage temperature affects vaccine efficacy and is checked before vaccinating. The vaccine was given 5 days ago, so storage cannot change the slaughter decision.",
+    "The route is set by the manufacturer and matters at the time of injection. It does not answer whether vaccinated steers can be slaughtered now."
+   ],
+   "concept": "vaccine withdrawal time in food animals",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Student version Lesson 72 Viral Vaccines part 2 pp. 9, 17",
+   "topic": "Vaccine withdrawal time",
+   "flags": [
+    "Slide states only that a withdrawal time exists; the meaning (interval before slaughter) is general knowledge"
+   ]
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W10-01",
+   "exam": "S",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "A chemotherapy decision is a situation where incorrectly diagnosing a healthy animal is serious, so specificity is the priority",
+    "The profile with the highest specificity (99%) gives positives that can be trusted to rule in disease"
+   ],
+   "stem": "A 7-year-old Golden Retriever has enlarged peripheral lymph nodes. The oncologist will start a costly chemotherapy protocol, with hospitalization and possible side effects, only if a particular cancer is confirmed. Several lab tests for this cancer are available. Which profile should guide the decision to treat?",
+   "options": [
+    "80% sensitivity, 99% specificity",
+    "99% sensitivity, 80% specificity",
+    "99% sensitivity, 60% specificity",
+    "90% sensitivity, 90% specificity",
+    "60% sensitivity, 60% specificity"
+   ],
+   "why": "The slides list important treatment decisions, such as chemotherapy, as a situation for a highly specific test, to minimize unnecessary treatment, hospitalization, side effects, and financial burden. A highly specific test minimizes false positives, so a positive result can be trusted to rule in disease (SpPin). Among the options, 99% specificity gives the most trustworthy positive result, even though some affected dogs could be missed.",
+   "wrong": [
+    "High sensitivity is ideal for screening because negatives can be trusted. For a treatment decision, 80% specificity means about 1 in 5 dogs without the cancer would test positive and could be treated needlessly.",
+    "This profile would rarely miss the cancer, which feels safe. Its low specificity means many dogs without cancer would test positive and receive chemotherapy they do not need.",
+    "A balanced test is reasonable in general. When incorrectly diagnosing a healthy animal is the main concern, the slides call for prioritizing specificity, and 90% is lower than 99%.",
+    "Both values can be low in the same test. This profile would mislabel many dogs in both directions and cannot support a high-stakes treatment decision."
+   ],
+   "concept": "choosing a highly specific test before a treatment decision",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 11, 24, 33, 36",
+   "topic": "Highly specific test before treatment",
+   "flags": [
+    "Concept related to ledger M2-W10-01 (confirm before culling, test construct); this item uses a management construct and treatment setting",
+    "Lymph node enlargement and cancer type are non-deciding outside details"
+   ]
+  },
+  {
+   "id": "S2-W10-02",
+   "exam": "S",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Test negative but positive by the reference standard defines a false negative"
+   ],
+   "stem": "A shelter evaluates a new SNAP test for Lyme disease, using the Quant C6 test as the reference standard. A 4-year-old dog tests negative on the new SNAP test. Two days later, its Quant C6 result comes back positive. How is the SNAP result for this dog classified?",
+   "options": [
+    "False negative",
+    "True negative",
+    "False positive",
+    "True positive",
+    "Indeterminate result"
+   ],
+   "why": "A false negative is a diseased animal incorrectly identified as negative: test negative but positive by the reference standard. Here the Quant C6 reference standard shows the dog has Lyme disease, while the new SNAP test called it negative. False negatives lower sensitivity, because they sit in the TP + FN denominator.",
+   "wrong": [
+    "A true negative is test negative and negative by the reference standard. This dog is positive by the reference standard, so the negative SNAP result is wrong.",
+    "False positives are healthy animals that test positive. This dog tested negative and has the disease, the opposite pattern.",
+    "True positives are test positive and positive by the reference standard. The SNAP test did not call this dog positive.",
+    "The SNAP result was a clear negative, and the reference standard defines the dog's true status. Comparing the two gives a definite classification."
+   ],
+   "concept": "classifying test results against a reference standard",
+   "disc": "Clinical pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 15 to 16, 32",
+   "topic": "True and false results",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-03",
+   "exam": "S",
+   "lec": "W10: Sensitivity and Specificity",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Sensitivity and specificity require comparison with a reference standard; for bovine TB that is postmortem lesions and/or culture of Mycobacterium bovis"
+   ],
+   "stem": "A company develops a new blood test for bovine tuberculosis and must report its sensitivity and specificity. Blood and tissue from 300 cattle sent to slaughter will be used. Against which reference standard should the new results be compared?",
+   "options": [
+    "Necropsy lesions and culture",
+    "Caudal fold tuberculin skin reaction",
+    "Repeat blood sampling",
+    "Serum antibody ELISA",
+    "Herd coughing history"
+   ],
+   "why": "Sensitivity and specificity are determined by comparing test results to a reference (gold) standard that defines true disease status. For the bovine tuberculin skin test, the slides give the reference standard as postmortem examination with detection of Mycobacterium bovis lesions and/or bacterial culture. Because these cattle are going to slaughter, necropsy findings and culture can classify each animal as truly infected or not.",
+   "wrong": [
+    "The caudal fold tuberculin test is a herd screening test used to identify as many potentially infected cattle as possible. Its positives need further testing, so it cannot define true status.",
+    "Repeating the new test checks consistency, not accuracy. Without an independent reference, true and false results cannot be separated.",
+    "Another blood test might seem a reasonable comparison. It has its own false positives and negatives and is not the slide reference standard for bovine TB.",
+    "Clinical history is not a defined reference standard. Screening aims to detect animals before clinical signs appear, so many infected cattle would have no history at all."
+   ],
+   "concept": "reference standard for determining sensitivity and specificity",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity pp. 13 to 14, 28",
+   "topic": "Reference standard",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-04",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "A test that uses known antigen detects antibody, which shows a humoral response (exposure), not the organism",
+    "Leptospira is not a persistent pathogen on the slides, and the dog is healthy and recently vaccinated, so the result reflects vaccination or past exposure"
+   ],
+   "stem": "A healthy 3-year-old Labrador retriever has a wellness visit before travel. It has normal exam findings and no history of illness, and its records show leptospirosis vaccination 6 months ago. A serum test that uses known Leptospira antigen as its reagent is positive. What is the best interpretation?",
+   "options": [
+    "Vaccination or past exposure",
+    "Active leptospirosis",
+    "Persistent lifelong infection",
+    "Organism present in blood",
+    "False-positive result"
+   ],
+   "why": "A test that uses known antigen measures antibody, and antibody shows a humoral immune response, not the pathogen itself. The slides state that antibody detection does not confirm disease, because healthy animals may test positive due to prior exposure or vaccination. Leptospira is the slide example of a dog that is exposed, mounts an immune response, and clears the infection. This healthy, recently vaccinated dog fits that interpretation.",
+   "wrong": [
+    "A positive result can feel like a diagnosis. Antibody detection alone cannot confirm current infection, and this dog has no clinical signs.",
+    "For EIAV, BLV, FIV, and FeLV, antibody does indicate current infection because these infections persist. Leptospira is not on that list; the slides use it as an example of an infection that is cleared.",
+    "Presence of the pathogen is what an antigen test shows. This test used known antigen as the reagent, so it detected antibody, not the organism.",
+    "Any test that is not 100% specific can give false positives. Here a positive result is expected in a vaccinated dog, so there is no reason to call it false."
+   ],
+   "concept": "antibody detection reflects exposure or vaccination, not disease",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immunodiagnostics I STUDENT copy pp. 19 to 21, 23",
+   "topic": "Interpreting a positive antibody test",
+   "flags": [
+    "Concept related to ledger F-W10-04 (Brucella DIVA interpretation); different pathogen, species, and reasoning"
+   ]
+  },
+  {
+   "id": "S2-W10-05",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "The controls worked and nasal swabs are a listed antigen sample, so the run and sample type are not the problem",
+    "Swabs held 4 days in a hot vehicle point to poor sample quality, a slide reason a negative antigen test may not rule out infection"
+   ],
+   "stem": "Several 10-week-old pigs in a nursery have fever, coughing, and nasal discharge, and the virus was confirmed last week in pen-mates. Nasal swabs are collected for an antigen test for this respiratory virus but sit in a hot truck for 4 days before reaching the lab. All swabs test negative, and the controls perform correctly. What is the most likely explanation?",
+   "options": [
+    "Poor sample quality",
+    "Absence of the virus",
+    "Antibody not yet present",
+    "Wrong sample type",
+    "Invalid test run"
+   ],
+   "why": "The slides warn that a negative antigen test may not rule out infection and can result from poor sample quality, wrong sample type, or low test sensitivity. Swabs are a listed sample for antigen detection and the controls worked, so the sample type and the run are not the problem. Four days in a hot truck makes poor sample quality the best explanation, and the slides list \"was the sample collected and stored properly?\" among the questions to ask when interpreting any test. The pigs' clinical signs should still guide interpretation.",
+   "wrong": [
+    "A negative result is tempting to accept at face value. The virus was confirmed in pen-mates, the pigs are sick, and the slides state that a negative antigen test may not rule out infection, especially with mishandled samples.",
+    "Lack of antibody early in infection explains negative serology, not a negative antigen test. This test looks for the virus itself rather than the host response.",
+    "Wrong sample type is one of the slide reasons for a negative antigen test in an infected animal. Swabs are a listed antigen sample, so the type is appropriate here.",
+    "A faulty run would show up in the controls. Both controls performed correctly, so the run itself is valid."
+   ],
+   "concept": "causes of a false-negative antigen test",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immunodiagnostics I STUDENT copy pp. 3, 24, 29, 40",
+   "topic": "Negative antigen test results",
+   "flags": [
+    "Unnamed respiratory virus is hypothetical"
+   ]
+  },
+  {
+   "id": "S2-W10-06",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics I",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Unlabeled reagent antibodies give no visible signal even when binding occurs, so no well, including the positive control, can change color"
+   ],
+   "stem": "A lab runs an indirect ELISA for antibody in serum from 40 goats. A new technician adds an unlabeled anti-goat IgG secondary antibody instead of the enzyme-conjugated one, then adds substrate. No well changes color, including the known positive control. What explains this result?",
+   "options": [
+    "Missing enzyme label",
+    "Goats lacking antibody",
+    "Low test specificity",
+    "Wrong sample type",
+    "No antigen in the serum"
+   ],
+   "why": "Reagent antibodies are labeled so that antigen-antibody binding can be seen; unlabeled reagent antibodies produce no observable signal even when binding occurs. In an indirect ELISA, the enzyme on the secondary antibody acts on the substrate to produce the color change, so without it no well can change color. The failure of the known positive control confirms the problem lies in the test, not the goats.",
+   "wrong": [
+    "Many clear wells could reflect unexposed goats. The known positive control also failed, which points to the reagents rather than the samples.",
+    "Poor specificity increases false positives, meaning extra colored wells. It cannot explain a plate with no color at all.",
+    "Serum is the main sample for antibody detection, so the sample type is correct. Sample type also cannot explain the positive control failing.",
+    "An indirect ELISA detects antibody using known antigen as the reagent; it is not looking for antigen in the serum. Antigen in the samples is irrelevant to this format."
+   ],
+   "concept": "why reagent antibodies are labeled",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immunodiagnostics I STUDENT copy pp. 29, 31, 48 to 49",
+   "topic": "Labeling reagent antibodies",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-07",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "A single screening positive in a healthy horse must be confirmed with a highly specific test before quarantine",
+    "The slides list Western blot for confirmation of glanders in horses"
+   ],
+   "stem": "A 12-year-old horse awaiting import clearance has a positive screening serologic test for glanders. It has no clinical signs and comes from a farm with no history of the disease. Because a positive finding could lead to quarantine or euthanasia, the authorities will act only on a result they can trust. Which test should be requested next?",
+   "options": [
+    "Western blot",
+    "Coggins test",
+    "Repeat screening serology",
+    "Rose Bengal test",
+    "Radial immunodiffusion"
+   ],
+   "why": "Screening positives need confirmation with a highly specific test before decisions such as quarantine or movement restrictions, because a highly specific test lets you trust a positive result. The slides list confirmation of glanders in horses as a use of the Western blot, which separates proteins by gel electrophoresis, transfers them to a nitrocellulose membrane, and visualizes them. A healthy horse with a single screening positive is exactly where a false positive must be ruled out.",
+   "wrong": [
+    "Coggins (AGID) is the official gold standard for a different equine disease, equine infectious anemia. It would not confirm glanders.",
+    "Repeating the screen is tempting and cheap. Screening tests prioritize sensitivity, so the same test would carry the same false-positive risk and confirms nothing.",
+    "Rose Bengal is an agglutination test for antibodies to Brucella spp. It is not the slide test for glanders.",
+    "Radial immunodiffusion measures IgG concentration, for example to detect failure of passive transfer in foals. It does not confirm a particular infection."
+   ],
+   "concept": "Western blot to confirm glanders",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Immunodiagnostics II STUDENT copy pp. 13 to 14, 28, 30, 34; Fall2026_STUDENT_Inclass_T1_II_L62_Diagnostic Sensitivity and Specificity p. 33",
+   "topic": "Western blot confirmation",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-08",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Measuring functional antibody that prevents virus from infecting cells after distemper vaccination is the slide use of virus neutralization"
+   ],
+   "stem": "A research kennel is evaluating a new canine distemper vaccine. Serum will be collected from 20 dogs 4 weeks after vaccination, and the team wants to know whether the dogs made functional antibodies that block infection of host cells. Which test best measures this?",
+   "options": [
+    "Virus neutralization",
+    "Direct immunofluorescence",
+    "Indirect immunofluorescence",
+    "Immunohistochemistry",
+    "Ascoli ring precipitation"
+   ],
+   "why": "Neutralization tests detect antibodies that bind to the surface of viruses or toxins and prevent them from infecting host cells. The slides call virus neutralization the gold standard because of its high specificity and sensitivity in measuring functional protective antibodies, and list assessing the efficacy and potency of canine distemper vaccines as a use. Serum collected after vaccination supplies the antibodies to be tested.",
+   "wrong": [
+    "Direct immunofluorescence detects antigen in tissue with a labeled primary antibody. It does not measure serum antibody or its function.",
+    "Indirect immunofluorescence does measure serum antibody, so it is a near neighbor. It shows binding to antigen on a slide, not whether the antibody blocks infection of cells.",
+    "IHC can detect canine distemper virus antigen in tissue sections. It looks for the virus, not for the dog's protective antibody.",
+    "Ascoli's ring test detects heat-stable Bacillus anthracis antigens in tissue. It has nothing to do with vaccine-induced antibody."
+   ],
+   "concept": "virus neutralization to assess vaccine efficacy",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Immunodiagnostics II STUDENT copy pp. 5, 7, 12, 26, 39",
+   "topic": "Virus neutralization test",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-09",
+   "exam": "S",
+   "lec": "W10: Immunodiagnostics II",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "monitoring",
+   "level": 3,
+   "steps": [
+    "No precipitin line in the mare's well with a line in the positive control is a valid negative Coggins result",
+    "Coggins detects EIA about 2 weeks after infection and the exposure was 4 days ago, so she must stay separated and be retested after that window"
+   ],
+   "stem": "A 6-year-old mare shared a paddock with a horse confirmed positive for equine infectious anemia and was moved away 4 days ago. Her Coggins test (agar gel immunodiffusion) today shows no precipitin line between her serum well and the antigen well, while the positive control forms a clear line. What is the best plan for this mare?",
+   "options": [
+    "Retest in about 2 weeks",
+    "Declare her free of infection",
+    "Permanent quarantine",
+    "Test with radial immunodiffusion",
+    "Repeat the test tomorrow"
+   ],
+   "why": "In double immunodiffusion, antibody and antigen diffuse through agar and form a visible precipitin line where they meet in optimal proportions, so no line with a working positive control is a negative result. The slides state that the Coggins test detects EIA about 2 weeks after infection, and this mare was possibly exposed only 4 days ago. A negative now cannot rule out infection, so she should stay separated and be retested after that window. Because most EIAV-infected horses remain lifelong carriers and a transmission risk, missing her would endanger other horses.",
+   "wrong": [
+    "A negative result with valid controls is tempting to accept. The test was run before the 2-week detection window, so the negative does not yet rule out infection.",
+    "Permanent quarantine or euthanasia is required for antibody-positive horses. This mare tested negative, so that step is premature.",
+    "Radial immunodiffusion is the quantitative gel method for measuring IgG, for example in foals with failure of passive transfer. It is not the official EIA test.",
+    "Retesting is the right idea, but one day does not solve the timing problem. Detection needs about 2 weeks after infection."
+   ],
+   "concept": "timing of Coggins testing after possible EIA exposure",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Immunodiagnostics II STUDENT copy pp. 26 to 27, 30; Immunodiagnostics I STUDENT copy p. 23",
+   "topic": "Coggins test timing",
+   "flags": [
+    "Concept related to ledger M2-W10-03 and M2-X-05 (EIA); this item uses a monitoring construct (test timing)"
+   ]
+  },
+  {
+   "id": "S2-W10-10",
+   "exam": "S",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Disease in related dogs with no drug or infection trigger points to primary (genetic) autoimmunity",
+    "Loss of adhesion between epidermal cells with epidermal autoantibodies matches pemphigus foliaceus, in which autoantibodies target desmoglein"
+   ],
+   "stem": "A 4-year-old Akita has crusting skin lesions on the face and ears. Two littermates developed similar disease. A skin biopsy shows epidermal cells that have lost their attachments to one another, and immunologic testing shows autoantibodies bound within the epidermis. No drug or infection preceded the lesions. Which molecule do these autoantibodies most likely target?",
+   "options": [
+    "Desmoglein",
+    "TSH receptor",
+    "Red cell surface antigen",
+    "Leukocyte adhesion molecule",
+    "Microbial cross-reactive antigen"
+   ],
+   "why": "Loss of attachment between epidermal cells, with autoantibodies in the epidermis, matches the slide description of pemphigus foliaceus in dogs, in which autoantibodies target desmoglein and disrupt epidermal cell adhesion. Disease in related dogs with no preceding drug or infection fits primary (genetic) autoimmunity, since increased risk in certain breeds suggests a genetic predisposition. Autoimmunity uses the same mechanisms as hypersensitivity, but the target is a self-antigen.",
+   "wrong": [
+    "Autoantibodies against the TSH receptor are the slide example of Type II cell stimulation in Graves' disease. They cause hyperthyroidism, not separation of epidermal cells.",
+    "Antibodies to RBCs cause immune-mediated hemolytic anemia with pale mucous membranes and weakness. This dog's disease is confined to the skin.",
+    "Canine leukocyte adhesion deficiency is an inherited defect in neutrophil adhesion and migration, a primary immunodeficiency. It is not an autoantibody disease and does not separate epidermal cells.",
+    "Molecular mimicry after infection causes secondary autoimmunity. No infection preceded these lesions, and the family pattern points to a primary cause."
+   ],
+   "concept": "pemphigus foliaceus autoantibody target",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immunologic disease in-class student copy pp. 27, 33 to 35",
+   "topic": "Pemphigus foliaceus",
+   "flags": [
+    "Akita breed, face and ear distribution, and biopsy wording are outside details; deciding facts (desmoglein, epidermal adhesion, breed risk) are on the slide"
+   ]
+  },
+  {
+   "id": "S2-W10-11",
+   "exam": "S",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Hives about 20 minutes after re-exposure to an injected drug fit a Type I (immediate) reaction",
+    "The first exposure sensitized the cow: IgE was made and bound to mast cells, so the second dose triggered degranulation"
+   ],
+   "stem": "A 3-year-old Jersey cow received an injectable drug for the first time last month with no problems. Today she receives the same drug again. About 20 minutes later, raised, flat-topped swellings appear over her neck and flanks; she is alert with normal breathing and normal mucous membranes. What best explains why signs appeared this time but not after the first injection?",
+   "options": [
+    "IgE already bound to mast cells",
+    "Natural antibodies to the drug",
+    "Immune complexes from the first dose",
+    "Drug-specific Th1 memory cells",
+    "IgG coating her red cells"
+   ],
+   "why": "Hives about 20 minutes after re-exposure fit a Type I reaction, which appears about 30 minutes after re-exposure. During the first exposure, the drug triggered Th2 activation and IgE production, and the IgE bound to mast cells; this sensitization phase takes about 7 to 10 days and causes no clinical signs. On re-exposure, the drug binds the mast cell-bound IgE, causing degranulation and histamine release, which produces localized reactions such as hives. Drugs are listed among injected allergens on the slides.",
+   "wrong": [
+    "Natural antibodies explain why cats and pigs can react to a first mismatched transfusion. This cow did not react the first time, so no preformed antibody was present.",
+    "Type III reactions involve immune complexes and begin about 2 to 8 hours after exposure, often causing vasculitis. Hives within 20 minutes point to mast cell-bound IgE instead.",
+    "Type IV reactions also need prior sensitization, but they take 24 to 72 hours to appear. A reaction at 20 minutes is far too fast for T cell-mediated inflammation.",
+    "IgG binding to host cells is Type II and causes cell destruction such as hemolytic anemia. Skin swellings with normal mucous membranes do not fit."
+   ],
+   "concept": "Type I sensitization explaining reaction on re-exposure",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Immunologic disease in-class student copy pp. 11, 13, 15 to 17, 28",
+   "topic": "Type I sensitization",
+   "flags": [
+    "Concept related to ledger F-X-20 (diagnosis) and M2-X-08 (mast cell degranulation mechanism); this item uses a cause construct (sensitization)"
+   ]
+  },
+  {
+   "id": "S2-W10-12",
+   "exam": "S",
+   "lec": "W10: Immunologic Disease Processes",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "steps": [
+    "No reasoning step: primary immunodeficiency is genetic and secondary is acquired, so the cause separates them"
+   ],
+   "stem": "A student compares canine leukocyte adhesion deficiency with the immunodeficiency caused by feline immunodeficiency virus. What feature separates a primary from a secondary immunodeficiency?",
+   "options": [
+    "Underlying cause",
+    "Age at onset of signs",
+    "Type of clinical signs",
+    "Innate versus adaptive arm",
+    "Loss of B versus T cells"
+   ],
+   "why": "Primary immunodeficiencies are genetic, inherited defects in immune function, while secondary ones are acquired from external factors such as infections. Canine leukocyte adhesion deficiency is inherited, while FIV causes its deficiency by infecting and destroying CD4+ T cells. The slide poll on this question gives the cause as the correct answer.",
+   "wrong": [
+    "Primary deficiencies such as SCID often show signs in young animals, which makes age tempting. The defining difference is genetic versus acquired cause, not timing.",
+    "Both kinds lead to infections, and the signs vary. Signs do not define the category.",
+    "Both primary and secondary deficiencies can involve either innate or adaptive immunity. Leukocyte adhesion deficiency is primary and innate while FIV is secondary and adaptive, so the arm does not separate them.",
+    "SCID removes both functional B and T cells, and FIV destroys CD4+ T cells. The cell type lost does not define primary versus secondary."
+   ],
+   "concept": "primary versus secondary immunodeficiency",
+   "disc": "Immunology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immunologic disease in-class student copy pp. 35 to 39",
+   "topic": "Primary versus secondary immunodeficiency",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-13",
+   "exam": "S",
+   "lec": "W10: Vaccines Part 1",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Duration of immunity data were not required for USDA licensure (exceptions: rabies and new vaccines with no existing products), so the longer interval must come from data gathered after licensing"
+   ],
+   "stem": "A cat owner notices that a long-established core vaccine for her cat once carried a yearly booster label and now lists a 3-year interval. She knows the USDA licensed this product decades ago. Which source most likely supports the longer interval?",
+   "options": [
+    "Post-licensing studies",
+    "Original USDA licensure data",
+    "Vaccine efficacy data",
+    "Herd immunity estimates",
+    "Maternal antibody data"
+   ],
+   "why": "Unlike vaccine efficacy data, duration of immunity data were not required for licensure by the USDA, except for rabies vaccines and new vaccines with no pre-existing products. Historically many labels recommended yearly boosters, but data from post-licensing studies increasingly show that the duration of immunity of many vaccines persists longer than a year. A long-established non-rabies core vaccine with a new 3-year interval fits that pattern.",
+   "wrong": [
+    "Licensure data are the obvious place to look for a label claim. For an established non-rabies vaccine, the USDA did not require duration of immunity data at licensure, so these data would not support the 3-year interval.",
+    "Efficacy data are required for licensure and show reduced disease in vaccinated versus unvaccinated animals. The slides separate efficacy from duration of immunity, so efficacy data do not show how long protection lasts.",
+    "Herd immunity is the indirect protection of unvaccinated animals when transmission is reduced. It describes the population, not how long one cat stays protected after a dose.",
+    "Maternal antibodies from colostrum explain why kitten schedules differ from adult schedules. They do not tell how long vaccine-induced protection lasts in an adult cat."
+   ],
+   "concept": "post-licensing evidence for vaccine duration of immunity",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Vaccines Student Copy Inclass pp. 49 to 50; Student version Lesson 72 Viral Vaccines part 2 pp. 10, 15",
+   "topic": "Duration of immunity evidence",
+   "flags": [
+    "Owner scenario is illustrative; the 3-year interval echoes the feline slide note of 3-year protection"
+   ]
+  },
+  {
+   "id": "S2-W10-14",
+   "exam": "S",
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "The calves showed no harm from the vaccine, so safety was not the issue",
+    "Storage at high temperature is a human error that affects efficacy, and the later outbreak shows the vaccine did not do its job"
+   ],
+   "stem": "A feedlot crew vaccinates 200 calves with a modified live respiratory vaccine that spent a full day on a truck dashboard in summer heat. No calf develops swelling, fever, or illness after vaccination. Six weeks later, a respiratory outbreak affects many of the vaccinated calves. Which aspect of the vaccine was most likely compromised?",
+   "options": [
+    "Efficacy",
+    "Safety",
+    "Duration of immunity",
+    "Herd immunity",
+    "Genetic stability"
+   ],
+   "why": "The slides separate the two by asking whether a situation causes danger or pain to the animal or its offspring (safety) or impedes the vaccine from doing its job (efficacy). Storing a vaccine at high temperature is listed among human errors that affect efficacy, and modified live vaccines need careful handling such as refrigeration. The calves showed no harm from vaccination but were not protected, which points to efficacy.",
+   "wrong": [
+    "Safety concerns a vaccine's potential to do harm, such as under-attenuation or inoculation site reactions. These calves had no fever, swelling, or illness after vaccination.",
+    "Duration of immunity is how long protection lasts once a vaccine has worked. Heat damage before injection means protection may never have been established, which is an efficacy failure.",
+    "Herd immunity arises when enough animals are protected to reduce transmission. It depends on individual protection, which is what the heat damaged.",
+    "Genetic instability is listed as a safety factor because it could let a vaccine agent cause harm. No calf became ill from the vaccine itself."
+   ],
+   "concept": "vaccine safety versus efficacy",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Student version Lesson 72 Viral Vaccines part 2 pp. 9, 20; Vaccines Student Copy Inclass p. 22",
+   "topic": "Vaccine safety versus efficacy",
+   "flags": []
+  },
+  {
+   "id": "S2-W10-15",
+   "exam": "S",
+   "lec": "W10: Lesson 72 Vaccines Part 2",
+   "weeks": [
+    10
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Vaccines will sit for days without refrigeration, so the product must tolerate poor cold chain",
+    "Killed vaccines are stable and easy to store (freeze-dried), while modified live vaccines need refrigeration and mRNA needs very low temperatures"
+   ],
+   "stem": "A veterinarian serves goat farmers in a remote, very hot region where vaccines often sit for days without refrigeration before use. A disease of these herds can be prevented with modified live, killed, or mRNA vaccines. The farmers accept that boosters may be needed. Which vaccine type best fits these conditions?",
+   "options": [
+    "Killed vaccine",
+    "Modified live vaccine",
+    "mRNA vaccine",
+    "Intranasal live vaccine",
+    "Toxoid vaccine"
+   ],
+   "why": "The slides say the veterinarian chooses the vaccine type considering the patient, cost, and logistics, and give the example of a herd where extreme heat and difficulty keeping vaccines within the cold chain may determine the use of another type of vaccine. Killed vaccines are more stable and easy to store, and can be freeze-dried. Modified live vaccines need careful handling such as refrigeration, and mRNA vaccines require very low temperatures, so both are poor fits. The trade-off is that killed vaccines often need adjuvants and boosters, which the farmers accept.",
+   "wrong": [
+    "Modified live vaccines give strong, long-lasting immunity, which is attractive for herds. They need careful handling, including refrigeration, which these farms cannot provide.",
+    "mRNA vaccines are highly effective and quick to develop. The mRNA is unstable and requires very low storage temperatures, the hardest cold chain to maintain.",
+    "Intranasal delivery is convenient for herds. A live attenuated agent still needs careful handling and refrigeration.",
+    "A toxoid is an inactivated toxin and protects against toxin-mediated disease such as tetanus. The vaccines available for this disease target the organism, not a toxin."
+   ],
+   "concept": "vaccine type selection under cold-chain limits",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Student version Lesson 72 Viral Vaccines part 2 p. 9; Vaccines Student Copy Inclass pp. 9, 18 to 19, 22, 45",
+   "topic": "Vaccine choice and cold chain",
+   "flags": [
+    "Unnamed goat disease is hypothetical"
+   ]
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Sensitivity",
+   "def": "Proportion of truly diseased animals that test positive: TP divided by (TP + FN), times 100."
+  },
+  {
+   "term": "Specificity",
+   "def": "Proportion of non-diseased animals that test negative: TN divided by (TN + FP), times 100."
+  },
+  {
+   "term": "False negative",
+   "def": "A diseased animal incorrectly identified as negative: test negative but positive by the reference standard."
+  },
+  {
+   "term": "Reference standard",
+   "def": "The gold standard that test results are compared with to determine sensitivity and specificity, such as postmortem lesions and culture for bovine TB."
+  },
+  {
+   "term": "Screening test",
+   "def": "A test done in apparently healthy individuals or populations to detect disease; positives usually need further investigation."
+  },
+  {
+   "term": "SnNout and SpPin",
+   "def": "A highly sensitive test with a negative result rules disease out; a highly specific test with a positive result rules disease in."
+  },
+  {
+   "term": "Antigen capture (sandwich) ELISA",
+   "def": "An ELISA that captures antigen from the sample with a reagent antibody and detects it with an enzyme-tagged antibody and substrate."
+  },
+  {
+   "term": "Indirect ELISA",
+   "def": "An ELISA that detects antibody: known antigen binds antibody from the sample, then an enzyme-tagged secondary antibody and substrate give a color change."
+  },
+  {
+   "term": "Immunohistochemistry (IHC)",
+   "def": "Detects and locates antigens in tissue sections with a primary antibody, an enzyme-labeled secondary antibody, and DAB (grey-black precipitate), read by light microscope."
+  },
+  {
+   "term": "Radial immunodiffusion",
+   "def": "A quantitative gel precipitation test; the gold standard for measuring serum IgG in calves and foals to detect failure of passive transfer."
+  },
+  {
+   "term": "Virus neutralization test",
+   "def": "Measures functional protective antibodies that stop a virus (or toxin) from infecting host cells; a gold standard for serological virus identification."
+  },
+  {
+   "term": "Hypersensitivity",
+   "def": "An exaggerated adaptive immune response to an antigen: Type I IgE-mediated, II antibody-mediated cytotoxicity, III immune complex, IV T cell-mediated (delayed)."
+  },
+  {
+   "term": "Autoimmunity",
+   "def": "An adaptive immune response against the body's own tissues, using the same mechanisms as the hypersensitivities."
+  },
+  {
+   "term": "Adjuvant",
+   "def": "A substance added to a vaccine, especially killed or highly purified antigen vaccines, to maximize its effectiveness."
+  },
+  {
+   "term": "DIVA vaccine",
+   "def": "A vaccine paired with a test that Differentiates Infected/exposed from Vaccinated Animals, such as RB51, which lacks LPS O-side chains."
+  },
+  {
+   "term": "Core vaccine",
+   "def": "A vaccine recommended for all animals of a species regardless of lifestyle, unless there is a specific medical reason not to vaccinate."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W10: Sensitivity and Specificity",
+    "questions": [
+     {
+      "q": "Why does a screening test in apparently healthy animals prioritize sensitivity, while a test used to confirm disease in a sick animal prioritizes specificity?",
+      "hint": "Look at the \"Main concern\" row of the screening versus diagnostic test table.",
+      "strong": "A strong answer includes that screening tests are used in apparently healthy animals or populations, where the main concern is missing diseased animals, so high sensitivity (few false negatives) comes first and positives go on to confirmation. Diagnostic tests are used in animals suspected of disease, where the main concern is incorrectly diagnosing healthy animals, so high specificity (few false positives) comes first because results guide treatment and management.",
+      "push": "In a shelter intake program, what could happen to the other animals if the screening test missed an infected newcomer?"
+     },
+     {
+      "q": "Why do false positives not enter the calculation of sensitivity?",
+      "hint": "Write out the formula and ask which animals make up TP + FN.",
+      "strong": "A strong answer includes that sensitivity = TP / (TP + FN) times 100, and the denominator is the animals diseased by the reference standard. False positives are healthy by the reference standard, so they belong in the specificity denominator (TN + FP). In the FeLV SNAP example, 5 false positives did not change the 100% sensitivity but lowered specificity to 75%.",
+      "push": "If a new test called every animal positive, what would its sensitivity and its specificity be?"
+     },
+     {
+      "q": "If a test is highly sensitive, why can you trust its negative results but not necessarily its positive results?",
+      "hint": "Which kind of error does a highly sensitive test keep to a minimum?",
+      "strong": "A strong answer includes that a highly sensitive test minimizes false negatives, so a negative result can be trusted to rule disease out (SnNout). It can still produce false positives (the FeLV SNAP example had 5), so a positive result may need confirmation. A highly specific test is the mirror image: it minimizes false positives, so a positive result rules disease in (SpPin).",
+      "push": "A test is 70% sensitive and 99% specific. Which result, positive or negative, would you trust more, and why?"
+     },
+     {
+      "q": "A herd screening test for a serious disease is positive in several cattle. What would you do next before culling any of them, and why?",
+      "hint": "What kind of test should follow a positive screening result, and which error does it minimize?",
+      "strong": "A strong answer includes retesting the positives with a highly specific confirmatory test before culling, because screening tests favor sensitivity and produce false positives. The slides list using a highly specific test before culling cattle screened for bovine TB, to avoid loss of valuable animals, economic loss, and welfare concerns, and before imposing quarantine or movement restrictions. Slide examples of screen then confirm: Johne's disease ELISA positives confirmed by fecal culture or PCR, and FeLV ELISA positives confirmed by IFA or PCR.",
+      "push": "Why is it acceptable for the first test in this sequence to have some false positives?"
+     },
+     {
+      "q": "Why might PCR be the better test on day 2 of a viral respiratory illness but serology the better choice on day 10?",
+      "hint": "Look at the canine influenza time course: when is virus shed, and when does antibody appear?",
+      "strong": "A strong answer includes that viral shedding often occurs before clinical signs and peaks early, so PCR is preferred in the acute stage but is of little value once illness has lasted more than 5 days. Antibody is not present early in the course of disease because of the short incubation period, so serology fits later and may need paired samples 2 to 3 weeks apart.",
+      "push": "If you see the dog on day 2, what sampling plan would give you both a PCR result and a serology result?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Immunodiagnostics I",
+    "questions": [
+     {
+      "q": "Why does a positive antibody test usually tell you about exposure rather than current infection?",
+      "hint": "Does an antibody show you the pathogen or the host's response to it?",
+      "strong": "A strong answer includes that antibody reflects the humoral immune response, so it shows past or ongoing exposure, not the pathogen itself. The infection may have been cleared (the slide example is a dog exposed to Leptospira that clears it) or may never have caused disease, and healthy animals can test positive from vaccination. The exception is pathogens that persist for life: for EIAV, BLV, FIV, and FeLV, antibody indicates current infection, and EIAV antibody-positive horses must be euthanized or permanently quarantined.",
+      "push": "Why does a positive antibody test lead to permanent quarantine for a horse with EIAV but not for a healthy dog with Leptospira antibody?"
+     },
+     {
+      "q": "In any immunodiagnostic test, one component is known and one is unknown. How would you decide which is which for a given test?",
+      "hint": "Ask what the lab supplies as a reagent and what comes from the patient.",
+      "strong": "A strong answer includes that the reagent is the known component and the patient sample holds the unknown. If the test supplies known antigen, it detects antibody (serology, indirect ELISA); if it supplies known antibody, it detects antigen (direct or antigen capture ELISA). In an indirect ELISA, known antigen is the reagent on the plate, antibody in the patient's serum is the analyte, and an enzyme-tagged secondary antibody plus substrate reveals binding as a color change.",
+      "push": "In the heartworm antigen capture ELISA, which components are known reagents, and what is the analyte?"
+     },
+     {
+      "q": "Why do reagent antibodies need a label, and what would happen if the label were missing?",
+      "hint": "Can you see an antibody bind to an antigen without help?",
+      "strong": "A strong answer includes that antigen-antibody binding is not directly visible, and unlabeled reagent antibodies produce no observable signal even when binding occurs. Labels such as fluorescent dyes, enzymes, or chromogens give a measurable or visible signal. The two main labels are fluorochromes, read with a fluorescent microscope (the rabies virus in brain tissue example), and enzymes, which act on a substrate to give a color change (ELISA).",
+      "push": "If a technician forgot the enzyme label, what would the positive control look like, and what would that tell you?"
+     },
+     {
+      "q": "Why is serology generally safer for laboratory staff than isolating the pathogen?",
+      "hint": "What does serology detect, and what would isolation require the lab to handle?",
+      "strong": "A strong answer includes that serology detects the immune response (antibody) rather than the pathogen itself, while culturing or handling a live pathogen may pose risks to laboratory personnel. The slide example is West Nile virus, whose isolation requires a Biosafety Level 3 laboratory.",
+      "push": "What can serology not tell you that detecting the pathogen itself could?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Immunodiagnostics II",
+    "questions": [
+     {
+      "q": "Why is the indirect immunofluorescence test brighter than the direct test?",
+      "hint": "Count how many labeled antibodies can end up on each antibody bound to the antigen in each format.",
+      "strong": "A strong answer includes that in the indirect test several labeled secondary antibodies bind to each primary antibody, so fluorescence is considerably brighter than in the direct test, where only the labeled primary is present. Using labeled secondary antibodies specific for each immunoglobulin class lets you determine the class of the bound primary antibody. FITC is the main dye and emits green light under a fluorescent microscope.",
+      "push": "Which slide examples use the indirect test to measure serum antibody, and which use the direct test to find antigen in tissue?"
+     },
+     {
+      "q": "You need to show where a viral antigen sits within a fixed tissue section using a light microscope. Which test would you choose and why?",
+      "hint": "Which test combines antibodies, histology, and a chromogen read with a light microscope?",
+      "strong": "A strong answer includes immunohistochemistry, which detects, locates, and quantifies specific antigens within tissue sections using a light microscope. The tissue is fixed on a slide, a primary antibody is added, then an enzyme (HRP) conjugated secondary antibody, then DAB. A grey-black DAB precipitate means the antigen is present at that site. Slide uses include tumor typing and pathogens such as feline or porcine coronavirus, Listeria, and canine distemper virus.",
+      "push": "How does IHC differ from direct immunofluorescence in the label used and the microscope needed?"
+     },
+     {
+      "q": "Why does a precipitation reaction become visible only when antigen and antibody are in balanced proportions?",
+      "hint": "Think about what must form for a precipitate to be visible: single antigen-antibody pairs or a network?",
+      "strong": "A strong answer includes that soluble antigens bind specific antibodies (usually IgG and IgM) to form a visible, insoluble lattice, and this happens best at the equivalence zone, where the ratio of antigen to antibody is balanced. In gel diffusion, lines or rings form where antigen and antibody meet in optimal proportions. Radial immunodiffusion (Mancini) is quantitative; double immunodiffusion (Ouchterlony) is qualitative.",
+      "push": "Which double immunodiffusion test is the official gold standard for a horse disease, and how soon after infection can it detect that disease?"
+     },
+     {
+      "q": "A foal is 2 days old and you are concerned it did not get enough colostrum. Which immunodiffusion test would you request and why?",
+      "hint": "Which immunodiffusion test gives a measured amount rather than a yes or no?",
+      "strong": "A strong answer includes single radial immunodiffusion, the gold standard for measuring IgG concentration in the serum of calves and foals to detect failure of passive transfer. It is quantitative.",
+      "push": "What other uses of radial immunodiffusion are listed on the slides?"
+     },
+     {
+      "q": "Why is the virus neutralization test considered a gold standard for measuring protective antibody?",
+      "hint": "What do neutralizing antibodies do to a virus, and why does that matter for protection?",
+      "strong": "A strong answer includes that neutralizing antibodies bind to the surface of a virus or toxin and prevent it from infecting host cells, so the test measures functional, protective antibody. It is considered the gold standard for serological virus identification because of its high specificity and sensitivity (examples: BVDV, IBR, equine influenza virus). It can assess the efficacy and potency of vaccines, such as canine distemper vaccine, by testing serum from vaccinated dogs.",
+      "push": "Which cattle and horse viruses do the slides list as identified by virus neutralization?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Immunologic Disease Processes",
+    "questions": [
+     {
+      "q": "How can a normal, protective immune response end up causing disease? Use the wet form of FIP as your example.",
+      "hint": "Follow the chain from antibody production to fluid in the abdomen.",
+      "strong": "A strong answer includes that wet FIP is immune-mediated: a strong Th2 response produces excessive antibody, antigen-antibody complexes form in blood and deposit on vascular endothelium (Type III), complement activation triggers inflammation and recruits neutrophils and macrophages, and the resulting vasculitis damages vessel walls and increases permeability. Fluid and cells leak into body cavities, giving cloudy, high-protein, cellular effusions.",
+      "push": "Where else can immune complexes deposit, and what clinical sign would each site produce?"
+     },
+     {
+      "q": "Why does a Type I reaction appear within minutes after re-exposure but not after the first exposure?",
+      "hint": "What has to be made and put in place during the first exposure?",
+      "strong": "A strong answer includes that the first exposure is the sensitization phase (about 7 to 10 days, no clinical signs): APCs activate Th2 cells, B cells produce IgE, and IgE binds mast cells by its Fc region. On re-exposure, the allergen binds the Fab region of the mast cell-bound IgE, the mast cells degranulate, and histamine, leukotrienes, and other mediators cause vasodilation, increased permeability, smooth muscle contraction, and mucus production within about 30 minutes.",
+      "push": "What factors decide whether the reaction stays localized, such as hives, or becomes anaphylaxis?"
+     },
+     {
+      "q": "Why can a cat or pig react to its first mismatched transfusion, while some other species react only to a later one?",
+      "hint": "Does the recipient already have anti-RBC antibodies before its first transfusion?",
+      "strong": "A strong answer includes that cats, pigs, and humans have natural anti-RBC antibodies, so they can react to a first mismatched transfusion. Other species lack natural antibodies, so a first mismatched transfusion causes sensitization; antibodies develop in about 7 to 10 days and destroy any later incompatible transfused RBCs. Either way the reaction is Type II: recipient antibodies bind donor RBC antigens.",
+      "push": "Which use of immunodiagnostics on the slides would help you prevent this reaction?"
+     },
+     {
+      "q": "How would the timing of a skin reaction help you separate Type I from Type IV hypersensitivity?",
+      "hint": "Compare the effector-phase timing for each type.",
+      "strong": "A strong answer includes that Type I appears about 30 minutes after re-exposure and is driven by IgE and mast cell histamine release, while Type IV is delayed, typically 24 to 72 hours. Type IV is T cell-mediated: antigen-activated Th1 cells release IFN-gamma, which activates macrophages and causes inflammation. Triggers include haptens such as poison ivy and topical medications (the slide shows topical penicillin contact dermatitis that resolved after the drug was removed).",
+      "push": "A skin reaction appears 48 hours after a new topical ointment. What would you expect after the ointment is stopped, based on the slide example?"
+     },
+     {
+      "q": "Why is SCID in Arabian foals classed as a primary immunodeficiency, while FIV causes a secondary one?",
+      "hint": "Ask where the defect comes from: the animal's genes or something acquired.",
+      "strong": "A strong answer includes that primary immunodeficiencies are inherited (genetic) defects and secondary ones are acquired from external factors such as infections. SCID in Arabian foals is a genetic defect in DNA rearrangement that prevents functional antigen receptors, so foals have no functional B or T cells. FIV infects and destroys CD4+ T cells, causing a secondary deficiency of adaptive immunity. SCID foals look normal at first because maternal antibodies protect them; signs (fever, respiratory infections, diarrhea, recurrent severe infections) appear at 2 to 8 weeks.",
+      "push": "Canine leukocyte adhesion deficiency is also primary. Which arm of the immune system does it affect, compared with SCID?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Vaccines Part 1",
+    "questions": [
+     {
+      "q": "Why does a modified live vaccine usually give stronger cell-mediated immunity than a killed vaccine?",
+      "hint": "What does a live attenuated organism do inside the host that a killed one cannot?",
+      "strong": "A strong answer includes that a modified live vaccine contains a modified virus or intracellular bacterium that infects and replicates inside host cells, the closest thing to natural infection, so it elicits strong cellular and antibody responses with many epitopes and no adjuvant. Killed vaccines cannot infect the host, stimulate weaker responses, often need adjuvants and boosters, and inactivation may destroy epitopes. Intracellular pathogens need cell-mediated immunity: for Brucella abortus, an intracellular bacterium, a modified live vaccine works while a killed vaccine did not.",
+      "push": "What trade-offs do you accept when you choose a modified live vaccine for this reason?"
+     },
+     {
+      "q": "Why do killed and purified protein vaccines often need adjuvants?",
+      "hint": "Compare how strongly a purified protein alone stimulates the immune system with how a live organism does.",
+      "strong": "A strong answer includes that killed whole organisms and highly purified antigens stimulate weaker responses, so adjuvants are added to maximize effectiveness (often chosen empirically). Depot adjuvants, such as Freund's incomplete water-in-oil emulsion, delay antigen removal and prolong the response; particulate adjuvants, such as antigens in lipid nanoparticles, promote uptake by APCs; immunostimulatory adjuvants, such as LPS and other PAMPs, promote cytokine production. Adjuvants can enhance T-helper responses that support both CMI and humoral immunity.",
+      "push": "Which vaccine type on the slides needs no adjuvant at all, and why?"
+     },
+     {
+      "q": "What would you check before giving a modified live vaccine to a pregnant or immunocompromised animal, and why?",
+      "hint": "List what can go wrong when the vaccine organism is still alive.",
+      "strong": "A strong answer includes always checking the label, because modified live vaccines are generally not given to pregnant animals. Listed risks are residual virulence or persistent infection, risk to the fetus, risk to the veterinarian or other people if accidentally injected or exposed, the need for careful handling such as refrigeration, and risk to immunocompromised individuals. Brucella abortus vaccine strains can cause abortion in cows and orchitis in bulls. Killed vaccines can be given to immunocompromised animals.",
+      "push": "Which slide example shows a vectored vaccine described as improving safety, particularly in immunocompromised animals?"
+     },
+     {
+      "q": "How does a DIVA vaccine let a control program tell vaccinated cattle from exposed cattle?",
+      "hint": "What does the vaccine strain lack, and what does the surveillance test look for?",
+      "strong": "A strong answer includes that DIVA means Differentiate Infected/exposed from Vaccinated Animals and is not a vaccine type. RB51 is a modified live Brucella abortus strain that lacks LPS O-side chains (a rifampicin-resistant natural mutant). The surveillance test detects antibody to field-strain LPS antigens that RB51 does not express, so vaccinated cattle do not make antibody to the test antigens, and a positive result points to field-strain exposure. This supports control and eradication programs.",
+      "push": "Why does a DIVA strategy need both a particular vaccine strain and a matching test?"
+     },
+     {
+      "q": "Why can a canarypox-vectored rabies vaccine not cause rabies in a cat?",
+      "hint": "Which virus is actually alive in the vaccine, and in which species can it replicate?",
+      "strong": "A strong answer includes that the vaccine contains no live rabies virus capable of replication, and canarypox replication is limited to avian species. The vector carries the gene for the rabies G protein; the vector infects host cells, the cells make the G protein, and the G protein stimulates neutralizing antibody. This improves safety, particularly in immunocompromised animals.",
+      "push": "How does a replicating vector differ from a non-replicating vector in the immunity it produces?"
+     }
+    ]
+   },
+   {
+    "lec": "W10: Lesson 72 Vaccines Part 2",
+    "questions": [
+     {
+      "q": "Why are puppies and kittens vaccinated on a different schedule than adults?",
+      "hint": "Where do newborns get their first antibodies, and what can those antibodies do to a vaccine?",
+      "strong": "A strong answer includes that puppies and kittens acquire maternal antibodies through colostrum (passive immunity), and these antibodies can interfere with vaccination, so a later dose is needed to stimulate an active immune response. Boosters then give a faster, stronger response because memory cells already exist. Orphans that did not drink colostrum start vaccination earlier.",
+      "push": "What does a first vaccine dose do, and what does a booster do?"
+     },
+     {
+      "q": "A vaccine has been chosen for a herd. Who decides its route and frequency, and why can you not simply switch the route?",
+      "hint": "Separate choosing the product from the instructions for using it.",
+      "strong": "A strong answer includes that the veterinarian chooses the vaccine, considering age, breed, physiologic status (pregnancy), immunologic status (immunocompromised), cost, and logistics, such as heat and cold chain problems for a herd. Once a vaccine is selected, its route and frequency are set by the manufacturer, which guarantees its safety and efficacy. A vaccine developed for one route, such as intramuscular, cannot be given by another route without compromising safety and efficacy.",
+      "push": "What slide example shows logistics, rather than the patient, changing the vaccine type?"
+     },
+     {
+      "q": "How would you decide whether a problem after vaccination affects vaccine safety or vaccine efficacy?",
+      "hint": "Ask two questions: does it harm the animal or its offspring, and does it stop the vaccine from working?",
+      "strong": "A strong answer includes that safety is the vaccine's potential to do harm (under-attenuation, genetic instability, contaminating viruses, adverse effects in pregnant animals, inoculation site reactions), while efficacy is its ability to do its job (heat lability, vaccination frequency, fever or hypothermia, debilitation, very young or very old animals, corticosteroids or cytotoxic drugs, and human errors such as improper mixing, incorrect route, storage at high temperature, and vaccinating too often). A vaccine stored in a hot vehicle is an efficacy problem.",
+      "push": "Where would you place a vaccine given to a dog on corticosteroids, and why?"
+     },
+     {
+      "q": "A vaccinated dog develops a cough after boarding. What would you tell the owner?",
+      "hint": "How many agents can cause kennel cough, and are all of them in the vaccine?",
+      "strong": "A strong answer includes that kennel cough has many causes (for example Bordetella bronchiseptica, canine influenza, canine distemper virus, canine parainfluenza virus, canine adenovirus, respiratory coronavirus, Mycoplasma), and not all are included in the multiagent vaccine, so protection is partial. No kennel cough vaccine prevents disease 100%. Label claims differ (prevention of infection or disease, aid in prevention or control, reduced shedding), and route (intranasal versus parenteral) may affect the mucosal response. Set expectations with the owner before vaccinating.",
+      "push": "Why does explaining this before vaccination matter for the client's trust?"
+     },
+     {
+      "q": "Why does vaccinating most of a population also protect unvaccinated animals?",
+      "hint": "What happens to the chances of transmission when most animals cannot be infected?",
+      "strong": "A strong answer includes that vaccines protect unvaccinated animals indirectly because opportunities for transmission in the population are reduced; this is herd immunity. The R0 value determines the level of vaccination needed to achieve herd immunity. A program must consider the proportion of vaccinated animals that are protected, the duration of protection, and the coverage achieved.",
+      "push": "Which questions do the slides say a vaccination program must answer?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "Before the heifers arrive, she wants every one checked for exposure to Brucella. Would you choose a highly sensitive or a highly specific test for this first round, and why?",
+     "guide": "Facilitator guide: The group should choose a highly sensitive test. Testing apparently healthy animals before they join a herd in an eradication program is screening, and missing an exposed heifer could spread infection, so the priority is few false negatives. A negative from a highly sensitive test can be trusted (SnNout), while positives need confirmation. The slides list herd screening and testing before animals move into disease-free areas as uses of highly sensitive tests."
+    },
+    {
+     "prompt": "The screening test detects antibody. Two heifers test positive and the rest are negative. What does an antibody-positive result tell you, and what would you do next with these two heifers?",
+     "guide": "Facilitator guide: Antibody means exposure: the heifer mounted a humoral response, but antibody alone does not confirm current infection or disease, and the slides use routine Brucella abortus screening of cattle as their example. Keep the two heifers out of the herd and confirm with a highly specific test before any culling or quarantine decision. For the follow-up, the slides' key concepts state that two negative serology tests are used to make sure no exposed animals enter a herd or country, because antibody may not yet be present soon after exposure."
+    },
+    {
+     "prompt": "The lab runs a card agglutination test on the two heifers' serum along with positive and negative controls. Describe what a positive and a negative well would look like, and what each control proves about the run.",
+     "guide": "Facilitator guide: Agglutination tests detect antibody by visible clumping, so a positive well shows clumps when heifer serum meets the Brucella antigen (the Rose Bengal test is the slide example), and a negative well shows no clumping. The known positive control must clump and the known negative control must not; together they prove the test is working correctly on that run. The known reagent is the Brucella antigen, and the unknown is antibody in the heifers' serum."
+    },
+    {
+     "prompt": "The herd is cleared, and the producer now wants to vaccinate the remaining non-pregnant heifers against brucellosis. Which type of vaccine would you choose, and how will it affect future surveillance testing?",
+     "guide": "Facilitator guide: The group should choose RB51, the modified live DIVA vaccine the US uses in non-pregnant heifers. Brucella abortus is intracellular, so good cell-mediated immunity is needed; a modified live vaccine provides it, while a killed vaccine did not work. RB51 lacks LPS O-side chains, and surveillance tests detect antibody to field-strain LPS, so vaccinated heifers will not be called positive and surveillance can continue."
+    },
+    {
+     "prompt": "During vaccination a farm worker accidentally injects a small amount of the modified live vaccine into his hand. What risks do you explain to him, and what does this case teach about handling modified live vaccines?",
+     "guide": "Facilitator guide: Attenuated Brucella abortus vaccine strains have residual virulence and can cause undulant fever (a systemic, flu-like disease) and abortion in people, a serious zoonosis; brucellosis is reportable in cattle and humans in the US. The slides list risk to the veterinarian if accidentally injected, or to other people exposed, among the drawbacks of modified live vaccines, so they need careful handling. Modified live vaccines are generally not given to pregnant animals because vaccine strains can cause abortion and harm the fetus; always check the label."
+    }
+   ]
+  }
+ }
+}

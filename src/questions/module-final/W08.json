@@ -1,0 +1,1027 @@
+{
+ "week": 8,
+ "lectures": [
+  {
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "file": "Lesson 45_Inclass_Student.pdf; Week 8 - Innate immunity_part2 responses.pdf (CBL: Week 8 CBL Lesson 2 Scruffy In-Class.pdf folded here)",
+   "outcomes": [
+    "Differentiate between innate immunity and adaptive immunity",
+    "Describe the components of innate immunity, including physicochemical barriers, cells of innate immunity, and molecules of innate immunity",
+    "Explain the communication mechanisms of innate immunity, including signaling pathways and inflammatory mediators",
+    "Explain which cells, molecules, and communication mechanisms contribute to the innate immune response during a clinical case",
+    "Apply the terms and concepts relevant to innate immunity in a chronological order of their occurrence during pathogenesis and healing"
+   ]
+  },
+  {
+   "lec": "W8: Complement System and Interactions",
+   "file": "Complement System and Interactions In-class STUDENT COPY.pdf",
+   "outcomes": [
+    "Define the term complement system",
+    "Describe the major components of the complement system",
+    "Identify the THREE complement activation pathways",
+    "Explain the mechanisms that initiate and activate each pathway (classical, lectin and alternative)",
+    "Outline the sequence of events leading to the formation of the membrane attack complex (MAC)",
+    "Discuss the biological consequences of complement activation: opsonization, inflammation and cell lysis",
+    "Relate complement to clinical relevance in veterinary medicine"
+   ]
+  },
+  {
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "file": "L47 Wk 8 Systems 1 F26 I&I  Acute Inflammation.pdf",
+   "outcomes": [
+    "Apply how the cardinal signs of inflammation are used to recognize inflammation in a clinical setting",
+    "Outline the major steps in the acute inflammatory response (AIR)",
+    "Distinguish the major phases involved in the inflammatory process",
+    "Illustrate the steps of the vascular response and identify which steps are present within the cardinal signs of inflammation"
+   ]
+  },
+  {
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "file": "Leukocytes and Protein In-Class.pdf; Week 8 In-Lab Leukogram Patterns.pdf; Week 8 Lab 9 Leukocyte Laboratory.pdf",
+   "outcomes": [
+    "Recognize inflammatory leukogram patterns",
+    "Distinguish inflammation from hormonal effects",
+    "Interpret left shifts and toxic change",
+    "Recognize acute and delayed protein responses",
+    "Identify leukocytosis (acute and chronic inflammatory leukograms) and inflammatory protein patterns and describe pathogenesis (lab)",
+    "Identify leukopenia patterns induced by inflammation, bone marrow damage and describe pathogenesis (lab)",
+    "Identify leukocyte lineage nuclear and cytoplasmic features (neutrophils, monocytes, eosinophils, basophils) using histology images and blood film digital images of domestic animal species (lab)"
+   ]
+  },
+  {
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "file": "L49a Wk 8 Systems 1 F26 I&I Chronic Inflammation Student Copy 2.pdf",
+   "outcomes": [
+    "Understand the essential concepts of chronic inflammation",
+    "List the beneficial and harmful aspects of chronic inflammation",
+    "Enumerate and describe the outcomes of chronic inflammation",
+    "Understand the essential concepts of repair, healing, and sequestration of tissue injury",
+    "Understand abscess formation",
+    "Distinguish between granulomatous inflammation and granuloma"
+   ]
+  },
+  {
+   "lec": "W8: Antigen Processing and Presentation",
+   "file": "Adaptive Immunity Student In-Class.pdf",
+   "outcomes": [
+    "Differentiate between the innate and adaptive immune response",
+    "Differentiate the 3 types of Pro/Semi-pro Antigen Presenting Cells (APCs)",
+    "Describe the role of MHC molecules in antigen presentation to T-lymphocytes and in susceptibility and resistance to diseases involving the adaptive immune response (infectious and autoimmune diseases)",
+    "Differentiate how B- and T-lymphocytes recognize antigen and describe the importance of B-cells being semi-pro APCs in addition to antibody producing cells",
+    "Describe the steps needed after antigen recognition for B- and T-lymphocytes to become effector cells"
+   ]
+  },
+  {
+   "lec": "W8: Essential Elements of the Adaptive Immune Response",
+   "file": "class_immuno_check-1.pdf",
+   "outcomes": [
+    "Differentiate among antigen, epitope and hapten",
+    "Describe key microbial and non-microbial antigens and their importance to clinical practice",
+    "Interpret cross-reacting antibody to shared or similar epitopes and its importance"
+   ]
+  }
+ ],
+ "module": [
+  {
+   "id": "M2-W08-01",
+   "exam": "M",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Uninfected neighboring cells resisting viral replication before any antibody is made describes the innate antiviral state, which the slides attribute to type I interferons released by infected epithelial cells and resident macrophages."
+   ],
+   "stem": "A 2-month-old beef calf with fever and a cough has a respiratory virus detected on a nasal swab. Within the first day, uninfected airway cells next to infected ones begin limiting viral replication, before any antibody appears. Which mediator best explains this protection?",
+   "options": [
+    "Type I interferons",
+    "Tumor necrosis factor",
+    "Interleukin-8",
+    "Lysozyme",
+    "Complement C5a"
+   ],
+   "why": "Recognition of viral PAMPs by PRRs leads resident macrophages and infected respiratory epithelial cells to produce type I interferons (IFN-alpha and IFN-beta). The slides state that these act on infected and neighboring cells to establish an antiviral state that limits viral replication and spread, and they are the key mediator in the respiratory viral infection case.",
+   "wrong": [
+    "Tempting because tissue macrophages release TNF-alpha early in infection, but the slides present TNF as a pro-inflammatory cytokine that promotes vasodilation and recruitment of immune cells, not one that makes neighboring cells resist viral replication.",
+    "Tempting as an early cytokine, but IL-8 is a chemokine that attracts neutrophils and does not create an antiviral state in neighboring cells.",
+    "Tempting because lysozyme is an antimicrobial substance in airway secretions, but it is a barrier defense molecule, not a mediator released by infected cells to protect their neighbors.",
+    "Tempting as an early innate effector, but C5a is a complement fragment that attracts and activates leukocytes and has no role in establishing an antiviral state."
+   ],
+   "concept": "type I interferon antiviral state",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 8 - Innate immunity_part2 responses p24, p26; Lesson 45_Inclass_Student p25; L47 Acute Inflammation p41",
+   "flags": []
+  },
+  {
+   "id": "M2-W08-02",
+   "exam": "M",
+   "lec": "W8: Complement System and Interactions",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 2,
+   "steps": [
+    "Recognize the Yorkshire piglet syndrome (failure to thrive, anemia, renal failure, renal petechiae) as factor H deficiency, which the slides confirm by immunofluorescence showing massive renal C3 deposits without immunoglobulin."
+   ],
+   "stem": "Several Yorkshire piglets that were healthy at birth stop growing, become anemic, and die of renal failure. Necropsy shows multiple petechial hemorrhages on the kidney surfaces. An inherited lack of an alternative-pathway regulatory protein is suspected. Which test on kidney tissue best supports this suspicion?",
+   "options": [
+    "Renal C3 immunofluorescence",
+    "Direct antiglobulin test",
+    "Complement fixation test",
+    "Serum protein electrophoresis",
+    "Blood film review"
+   ],
+   "why": "The suspected defect is factor H deficiency, an autosomal recessive trait in Yorkshire pigs in which C3b is not inactivated and the alternative pathway runs uncontrolled. The slides state that indirect immunofluorescence of affected kidneys shows massive deposits of C3 but no immunoglobulins, so a renal C3 immunofluorescence study directly supports the diagnosis.",
+   "wrong": [
+    "Tempting because the piglets are anemic and the Coombs test detects complement or antibody on red blood cells, but it is a blood test for suspected immune-mediated hemolytic anemia and does not show the renal C3 deposits of factor H deficiency.",
+    "Tempting because it involves complement, but the complement fixation test is an older serologic test that detects antibodies by complement consumption, not a way to show C3 deposits in kidney tissue.",
+    "Tempting as a general protein test, but serum protein electrophoresis is run on serum and separates polyclonal from monoclonal globulin patterns; it cannot show complement deposited in the kidney.",
+    "Tempting as a quick first look in a sick animal, but a blood film reviews blood cell morphology and cannot detect C3 deposited in renal tissue."
+   ],
+   "concept": "porcine factor H deficiency confirmation",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Complement System and Interactions p18, p54, p55",
+   "flags": []
+  },
+  {
+   "id": "M2-W08-03",
+   "exam": "M",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Thick, stringy, elastic, yellow-gray strands that peel away from a red synovial surface, made of homogeneous pink material with few leukocytes, indicate fibrinous inflammation (fibrinous synovitis), not suppurative, catarrhal, or fibrous change.",
+    "The fibrin in a fibrinous exudate comes from fibrinogen, a large plasma protein that leaks through severely injured endothelium and polymerizes outside the vessels (not mucin, collagen, or other plasma proteins)."
+   ],
+   "stem": "A 3-week-old lamb is lame with warm, swollen hock and stifle joints and dies 2 days later. At necropsy, the synovial membranes are red and covered with thick, stringy, elastic, yellow-gray strands that peel away easily. Histologically, the strands are homogeneous pink layers containing few leukocytes. Which substance is the source of this material?",
+   "options": [
+    "Fibrinogen",
+    "Albumin",
+    "Mucin",
+    "Immunoglobulin",
+    "Collagen"
+   ],
+   "why": "The stringy, elastic exudate that can be peeled off (unlike a fibrous response) and the homogeneous eosinophilic layers with few leukocytes identify fibrinous synovitis. The slides state that fibrinous inflammation follows more severe endothelial injury that allows leakage of large-molecular-weight fibrinogen, which polymerizes outside the vessels to fibrin.",
+   "wrong": [
+    "Tempting because albumin also leaks into inflammatory exudates and is present in the fibrin layers, but it does not polymerize into stringy, elastic strands; that property belongs to fibrinogen converting to fibrin.",
+    "Tempting because catarrhal exudate is also thick and gelatinous, but mucins are secreted by goblet cells and mucous glands of mucous membranes, not leaked from microvessels onto a synovial membrane.",
+    "Tempting as another plasma protein, but the slides attribute the polymerized strands of fibrinous exudate to fibrinogen, not to antibody.",
+    "Tempting because chronic lesions become firm and fibrous, but collagen is deposited by fibroblasts in a fibrous response, which cannot be peeled away like this fibrinous exudate."
+   ],
+   "concept": "fibrinous exudate pathogenesis (fibrinogen leakage)",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L47 Acute Inflammation p24, p82, p84, p86",
+   "flags": [
+    "Lamb joint case and time course are outside clinical framing; deciding gross and histologic fibrinous pattern is on the slides"
+   ]
+  },
+  {
+   "id": "M2-W08-04",
+   "exam": "M",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Chronic inflammation (macrophages, lymphocytes, plasma cells, fibrosis) centered on indestructible plant material persists until the inciting factor is removed, and the slides state some foreign bodies can be removed surgically."
+   ],
+   "stem": "A 3-year-old hunting dog has had a draining tract between the toes for 6 weeks. Two antimicrobial courses each gave only brief improvement. Biopsy shows macrophages, lymphocytes, plasma cells, and fibrosis surrounding a fragment of grass awn. What is the most appropriate next step?",
+   "options": [
+    "Surgical extraction",
+    "Longer antimicrobial course",
+    "Systemic antifungal therapy",
+    "Glucocorticoid therapy",
+    "Monitoring without treatment"
+   ],
+   "why": "The biopsy shows chronic inflammation centered on plant material, which the slides list as virtually indestructible and unresponsive to phagocytosis and enzymic breakdown. The first clinical intervention in chronic inflammation is to remove the inciting factor, and the slides note that some foreign bodies can be removed surgically; until the awn is gone, the lesion will persist.",
+   "wrong": [
+    "Tempting because the dog improved briefly on antimicrobials, but drugs cannot remove indestructible plant material, so the stimulus and the chronic response would persist.",
+    "Tempting because deep mycoses also cause persistent chronic inflammation, but the biopsy identifies a plant fragment, not fungal organisms, as the persistent cause.",
+    "Tempting as a way to reduce inflammation, but it leaves the indestructible plant material in place, and the slides state the first clinical intervention in chronic inflammation is removal of the inciting factor.",
+    "Tempting because some small chronic lesions go unnoticed, but failure to remove the inciting stimulus leaves a persistent, unresolved lesion, and this tract has already drained for 6 weeks."
+   ],
+   "concept": "foreign body chronic inflammation removal",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L49a Chronic Inflammation p5, p10, p12, p45; L47 Acute Inflammation p49; Week 8 CBL Scruffy p47",
+   "flags": [
+    "Interdigital location and hunting use are non-deciding clinical details"
+   ]
+  },
+  {
+   "id": "M2-W08-05",
+   "exam": "M",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Second CBC: leukopenia, segmented neutropenia, bands (1.1 K/µL, above the 300/µL horse guide) exceeding segmented cells, lymphopenia, and toxic change (diffuse basophilia, vacuolation, Döhle bodies) = degenerative left shift, the overwhelming inflammation pattern.",
+    "Overwhelming inflammation occurs when rapid neutrophil migration into tissue depletes the marrow storage pool, so younger cells enter blood and replacement cannot match demand."
+   ],
+   "stem": "A 6-year-old mare has acute profuse diarrhea and fever. Admission CBC: WBC 13.8 K/µL (RI 5.5 to 12.5), segmented neutrophils 10.9 K/µL (RI 2.7 to 6.7), bands 0.6 K/µL (RI 0 to 0.1). Twelve hours later: WBC 2.4, segmented neutrophils 0.5, bands 1.1, lymphocytes 0.4 K/µL (RI 1.5 to 5.0); neutrophils have diffuse blue cytoplasm, foamy vacuoles, and small blue-gray inclusions. Which mechanism best explains the second leukogram?",
+   "options": [
+    "Storage pool depletion",
+    "Marginating pool shift",
+    "Cortisol redistribution",
+    "Granulocytic hyperplasia",
+    "Reserve release matching demand"
+   ],
+   "why": "Twelve hours later the mare has leukopenia, segmented neutropenia, more bands than segmented cells, lymphopenia, and toxic change (basophilia, vacuolation, Döhle bodies), which is the overwhelming inflammatory pattern with a degenerative left shift. The slides explain that rapid neutrophil migration into tissue depletes the marrow storage pool, so younger neutrophils enter the blood and replacement cannot yet match tissue demand.",
+   "wrong": [
+    "Tempting because catecholamines move neutrophils between pools, but a catecholamine leukogram is a transient mature neutrophilia without a left shift, often with lymphocytosis, the opposite of this leukopenia with bands exceeding segmented cells.",
+    "Tempting because lymphopenia fits a cortisol leukogram, but cortisol produces a mature neutrophilia with little or no left shift and no toxic change, not neutropenia with a degenerative left shift.",
+    "Tempting because persistent cytokine stimulation expands production, but that mechanism explains established inflammation with mature neutrophilia and minimal left shift, which takes time and does not fit a fall to neutropenia within 12 hours.",
+    "Tempting because it describes the admission CBC, where segmented cells outnumbered bands in a regenerative left shift, but by 12 hours bands exceed segmented cells, showing demand has outstripped supply."
+   ],
+   "concept": "overwhelming inflammation storage pool depletion",
+   "disc": "Clinical pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Leukocytes and Protein In-Class p9, p10, p14, p17, p18, p22, p25, p27, p28; Week 8 Lab 9 Leukocyte Laboratory p2",
+   "flags": [
+    "Equine reference intervals and values supplied in the stem (not on slides); decision rests on relative values, the slide band threshold for horses, and slide pattern definitions"
+   ]
+  },
+  {
+   "id": "M2-W08-06",
+   "exam": "M",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Five weeks of growth with thick yellow pus and degenerate neutrophils indicates a septic abscess old enough to have a mature, thick fibrous capsule (the slides state a capsular wall takes weeks to form).",
+    "A thick, largely impermeable capsule plus abundant pus that dilutes the drug keep antimicrobials below killing concentration, so large abscesses are lanced to drain the pus."
+   ],
+   "stem": "A 5-year-old alpaca has a firm swelling over the jaw that has enlarged over 5 weeks. Aspiration yields thick yellow pus with many degenerate neutrophils and bacteria. A 14-day course of a systemic antimicrobial, selected from culture results, produced no change in size. The mass is now large, with a soft center. Which is the most appropriate next step?",
+   "options": [
+    "Lancing and drainage",
+    "Longer systemic antimicrobial course",
+    "Higher systemic antimicrobial dose",
+    "Topical antimicrobial ointment",
+    "Monitoring alone"
+   ],
+   "why": "Five weeks of growth with thick yellow pus and degenerate neutrophils indicate a septic abscess old enough to be walled off; the slides state that the fibrous capsule takes weeks to form and is thick and largely impermeable, causing serious problems for systemic or topical antibiotic treatment. Abundant pus also dilutes the drug below the concentration needed to kill bacteria, so larger abscesses are lanced to drain the pus.",
+   "wrong": [
+    "Tempting because the infection is bacterial, but the thick impermeable capsule and the diluting effect of the pus, not the treatment length, kept the drug from working.",
+    "Tempting because more drug seems to answer dilution, but the mature capsule still blocks systemic treatment and the large volume of pus still dilutes the drug; the slides give drainage as the solution for large abscesses.",
+    "Tempting as a local option, but the slides state that a thick fibrous abscess capsule also blocks topical diffusion of antibiotics.",
+    "Tempting because the capsule walls off the cause, but a septic abscess persists while the bacteria remain hidden in pus, protected from immune responses and antimicrobial drugs."
+   ],
+   "concept": "mature septic abscess management",
+   "disc": "General pathology",
+   "species": "Camelid",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "L49a Chronic Inflammation p11, p68, p69, p70, p71",
+   "flags": [
+    "Alpaca jaw location and culture-selected antimicrobial are non-deciding clinical details"
+   ]
+  },
+  {
+   "id": "M2-W08-07",
+   "exam": "M",
+   "lec": "W8: Antigen Processing and Presentation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A killed (inactivated) vaccine virus cannot replicate, so no viral proteins are made inside host cells; the antigen is exogenous.",
+    "Killed vaccine antigen is extracellular, engulfed by dendritic cells or macrophages, and normally enters the MHC-II pathway, driving antibody.",
+    "CD8+ cytotoxic T cells recognize peptide only on MHC-I, so some engulfed vaccine antigen must have been diverted into the MHC-I pathway: cross-presentation."
+   ],
+   "stem": "A 4-year-old gelding receives two doses of a killed (inactivated) West Nile virus vaccine. Six weeks later, his blood contains virus-neutralizing antibody and also CD8+ T cells that kill cells displaying West Nile virus peptides. Which process best explains activation of these CD8+ T cells?",
+   "options": [
+    "Cross-presentation",
+    "Intracellular vaccine replication",
+    "MHC-II presentation",
+    "BCR-mediated uptake",
+    "Reduced MHC-I recognition"
+   ],
+   "why": "A killed vaccine supplies extracellular antigen that is engulfed by dendritic cells or macrophages; most enters the MHC-II pathway and drives the antibody response. The slides use the killed West Nile virus vaccine as the example of cross-presentation, in which a portion of engulfed antigen is shuttled into the MHC-I pathway so CD8+ cytotoxic T cells are activated, explaining cell-mediated immunity from a killed vaccine.",
+   "wrong": [
+    "Tempting because MHC-I normally presents proteins made inside infected cells, but a killed (inactivated) vaccine virus cannot replicate, so no viral proteins are synthesized inside host cells.",
+    "Tempting because engulfed vaccine antigen mostly enters the MHC-II pathway, but MHC-II presents to CD4+ T-helper cells, not to CD8+ cytotoxic T cells.",
+    "Tempting because B cells internalize antigen through their BCR, but they then present it on MHC-II to T-helper cells, which explains help for antibody production rather than CD8+ activation.",
+    "Tempting because reduced or absent MHC-I is a recognition signal, but that signal is used by NK cells, which are innate cells, not antigen-specific CD8+ T cells."
+   ],
+   "concept": "cross-presentation by killed vaccine",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Adaptive Immunity Student In-Class p35, p36, p37, p44; Lesson 45_Inclass_Student p24",
+   "flags": [
+    "Two-dose schedule and 6-week timing are outside non-deciding details",
+    "That an inactivated virus cannot replicate is a definitional step not stated verbatim on the slides (slides state killed vaccines still generate cell-mediated immunity via cross-presentation)"
+   ]
+  },
+  {
+   "id": "M2-W08-08",
+   "exam": "M",
+   "lec": "W8: Essential Elements of the Adaptive Immune Response",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 1,
+   "steps": [],
+   "stem": "A cat develops antibodies against a small drug molecule only after the drug binds to the cat's own serum proteins; the drug by itself could not induce an immune response. Which term best describes the drug?",
+   "options": [
+    "Hapten",
+    "Epitope",
+    "Allergen",
+    "Opsonin",
+    "Antigen"
+   ],
+   "why": "Haptens are small molecules that cannot generate an immune response by themselves, but once bound to a larger molecule or cell in the animal the adaptive immune system sees them as foreign. The slides use amoxicillin binding serum proteins as the hapten example.",
+   "wrong": [
+    "Tempting because an epitope is the part that antibody binds, but an epitope is a portion of a larger antigen, not a small molecule that needs a carrier to become immunogenic.",
+    "Tempting because drug reactions can look allergic, but allergens are listed as nonmicrobial antigens that can induce a response on their own.",
+    "Tempting because opsonins coat targets, but an opsonin such as C3b enhances phagocytosis and does not describe a small molecule that needs a protein carrier.",
+    "Tempting because the drug ends up as a target of antibody, but an antigen can induce an adaptive response by itself, whereas this drug could not until it was bound to a carrier."
+   ],
+   "concept": "hapten definition",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "class_immuno_check-1 p10, p18, p38, p44, p53 to p56",
+   "flags": []
+  }
+ ],
+ "final": [
+  {
+   "id": "F-W08-01",
+   "exam": "F",
+   "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [],
+   "stem": "A cat with a viral respiratory infection has natural killer cells attacking infected host cells. Which NK cell product forms pores in the target cell membrane?",
+   "options": [
+    "Perforin",
+    "Granzyme",
+    "Lysozyme",
+    "Interleukin-1",
+    "Membrane attack complex"
+   ],
+   "why": "The slides state that NK cells kill virus-infected and tumor cells by releasing perforins, which form pores in target cells, and granzymes, which induce apoptosis. NK cells kill by poking holes in infected cells rather than by phagocytosis.",
+   "wrong": [
+    "Tempting because granzymes are released together with perforin, but granzymes induce apoptosis rather than forming the pores.",
+    "Tempting as an antimicrobial enzyme, but lysozyme is a barrier enzyme in tears and saliva, not a product NK cells use to kill host cells.",
+    "Tempting as an innate mediator, but IL-1 is a pro-inflammatory cytokine released by tissue macrophages, not a pore-forming molecule.",
+    "Tempting because it also forms membrane pores, but the membrane attack complex (C5b to C9) is assembled from complement proteins, not released by NK cells."
+   ],
+   "concept": "NK cell perforin killing",
+   "disc": "Immunology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Lesson 45_Inclass_Student p6, p16; Week 8 - Innate immunity_part2 responses p22, p25; Complement p38",
+   "flags": []
+  },
+  {
+   "id": "F-W08-02",
+   "exam": "F",
+   "lec": "W8: Complement System and Interactions",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "A Brittany spaniel with recurrent sepsis, pneumonia, pyometra, and wound infections, an affected littermate, and more IgM than IgG fits the autosomal recessive C3 deficiency described in this breed.",
+    "ELISA quantifies specific complement components such as C3, whereas CH50 and AP50 measure only overall pathway activity."
+   ],
+   "stem": "A 2-year-old Brittany spaniel is presented for the third time in a year: first for pneumonia, then for an infected wound, and now for pyometra with signs of sepsis. A littermate had similar recurrent infections. Serum testing shows that IgM exceeds IgG. Which test most directly quantifies the protein suspected to be missing?",
+   "options": [
+    "C3 ELISA",
+    "CH50 assay",
+    "AP50 assay",
+    "Direct antiglobulin test",
+    "Complement fixation test"
+   ],
+   "why": "Brittany spaniels can carry an autosomal recessive C3 deficiency; homozygous dogs have no C3, make antibody less well (often more IgM than IgG), and suffer recurrent sepsis, pneumonia, pyometra, and wound infections. Among the complement assays on the slides, ELISA is the one that quantifies a specific component such as C3.",
+   "wrong": [
+    "Tempting because classical pathway activity would be low without C3, but CH50 measures the overall functional activity of the pathway and cannot identify which component is missing.",
+    "Tempting because the alternative pathway depends on C3, but AP50 also measures overall pathway function rather than quantifying one protein.",
+    "Tempting because it detects complement, but the Coombs test looks for complement or antibody on red blood cells in suspected immune-mediated hemolytic anemia, which is not this dog's problem.",
+    "Tempting because its name includes complement, but this older test detects antibodies by whether they consume complement and does not measure the dog's own C3."
+   ],
+   "concept": "canine C3 deficiency testing",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Complement System and Interactions p17, p53, p55",
+   "flags": [
+    "Visit sequence and littermate history are invented clinical details"
+   ]
+  },
+  {
+   "id": "F-W08-03",
+   "exam": "F",
+   "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "On the slide mediator lists, fever (IL-1, TNF, IL-6, PGE2) and pain (bradykinin, PGE2) share prostaglandin E2.",
+    "Prostaglandins are made from arachidonic acid by cyclooxygenase; COX inhibitors act after arachidonic acid release, whereas steroids block phospholipase A2 upstream."
+   ],
+   "stem": "A 10-year-old gelding has a hot, swollen, painful hock 1 day after a kick, and his rectal temperature is 39.4 C. The clinician wants one drug that blocks synthesis of a mediator common to both the fever and the pain, while leaving release of arachidonic acid from cell membranes intact. Which drug class best fits?",
+   "options": [
+    "COX inhibitor",
+    "Glucocorticoid",
+    "5-lipoxygenase inhibitor",
+    "Leukotriene receptor antagonist",
+    "Antihistamine"
+   ],
+   "why": "On the slides, both fever and pain list prostaglandin E2 as a mediator, so the target is prostaglandin synthesis. Prostaglandins are made from arachidonic acid by cyclooxygenase, which COX-1 and COX-2 inhibitors (for example aspirin) block, while steroids act further upstream on phospholipase A2 and would stop arachidonic acid release.",
+   "wrong": [
+    "Tempting because steroids reduce prostaglandin production, but they do so by inhibiting phospholipase A2, which blocks release of arachidonic acid from the membrane, the step the clinician wants to leave intact.",
+    "Tempting because it also acts on arachidonic acid metabolism, but 5-lipoxygenase produces leukotrienes, which the slides link to chemotaxis, permeability, and bronchospasm rather than to fever and pain.",
+    "Tempting as an anti-inflammatory lipid drug, but it blocks leukotriene effects such as increased permeability and bronchospasm, not the prostaglandin shared by fever and pain.",
+    "Tempting because histamine is an early vasoactive mediator, but the slides list histamine under permeability and smooth muscle contraction, not fever, and it is not a lipid mediator."
+   ],
+   "concept": "prostaglandin E2 and COX inhibition",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "L47 Acute Inflammation p39, p40, p41, p42, p61",
+   "flags": [
+    "Antihistamine as a drug class is outside the slides; its failure is reasoned from slide mediator lists",
+    "Temperature value supplied (not deciding)"
+   ]
+  },
+  {
+   "id": "F-W08-04",
+   "exam": "F",
+   "lec": "W8: Leukocytes, Inflammation and Proteins",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Total protein minus albumin leaves about 7.6 g/dL of globulin, so the hyperproteinemia is driven by hyperglobulinemia.",
+    "Hyperproteinemia with hypoalbuminemia and hyperglobulinemia in a well-hydrated goat argues against dehydration, leaving inflammation or B cell or plasma cell neoplasia.",
+    "Serum protein electrophoresis separates these: broad polyclonal gamma expansion suggests an inflammatory or immune response; a narrow monoclonal peak raises concern for B cell or plasma cell neoplasia."
+   ],
+   "stem": "An 8-year-old doe has lost weight over 3 months. Mucous membranes are moist and skin turgor is normal. Serum: total protein 9.8 g/dL (RI 6.0 to 7.5), albumin 2.2 g/dL (RI 2.7 to 3.9). Two weeks later the values are unchanged. Which test is the best next step?",
+   "options": [
+    "Serum protein electrophoresis",
+    "Repeat protein after fluid therapy",
+    "Plasma fibrinogen measurement",
+    "Blood film for toxic change",
+    "Manual 100-cell differential"
+   ],
+   "why": "Total protein minus albumin leaves about 7.6 g/dL of globulin, so the increase is in globulins. The slides give three major considerations for hyperproteinemia: inflammation with increased globulins, dehydration, and immunoglobulin production by B cell or plasma cell neoplasia. Normal hydration and low albumin argue against dehydration, and serum protein electrophoresis then separates a broad polyclonal gamma expansion (inflammatory or immune response) from a narrow monoclonal peak (concern for B cell or plasma cell neoplasia).",
+   "wrong": [
+    "Tempting because dehydration is one cause of hyperproteinemia, but the doe is well hydrated and her albumin is low rather than concentrated, so fluids would not explain the globulin increase.",
+    "Tempting because increased fibrinogen supports inflammation, but it cannot show whether the globulin increase comes from many clones or one dominant immunoglobulin.",
+    "Tempting because toxic change marks severe inflammation, but it reflects accelerated granulopoiesis and says nothing about the source of the excess globulin.",
+    "Tempting as a basic test in a sick animal, but leukocyte counts cannot distinguish a polyclonal from a monoclonal globulin pattern."
+   ],
+   "concept": "hyperglobulinemia work-up with SPE",
+   "disc": "Clinical pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Leukocytes and Protein In-Class p15, p30, p31, p32, p33",
+   "flags": [
+    "Caprine reference intervals and values supplied in the stem; decision rests on direction of change"
+   ]
+  },
+  {
+   "id": "F-W08-05",
+   "exam": "F",
+   "lec": "W8: Lesson 49a Chronic Inflammation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Birds lack myeloperoxidase, the neutrophil enzyme that drives neutrophil necrosis and liquefaction, so they cannot form liquid pus."
+   ],
+   "stem": "A backyard hen has a firm swelling on the foot that developed over 3 weeks after a puncture wound. On incision, the center is filled with dry, firm, yellow, crumbly material rather than liquid pus. Which feature of the hen's inflammatory cells best explains this appearance?",
+   "options": [
+    "Absent myeloperoxidase",
+    "Absent NADPH oxidase activity",
+    "Absent lysozyme",
+    "Absent properdin",
+    "Absent MHC class II"
+   ],
+   "why": "Myeloperoxidase in neutrophils contributes to neutrophil necrosis and liquefaction, which turns an abscess into liquid pus. The slides state that birds and reptiles lack this enzyme and so cannot liquefy neutrophils into pus, which explains the dry, firm core in this hen.",
+   "wrong": [
+    "Tempting because loss of NADPH oxidase is a leukocyte defect that causes chronic inflammation, but it impairs free radical formation and oxidative killing, allowing microbes to persist, rather than preventing liquefaction.",
+    "Tempting as an antimicrobial enzyme, but lysozyme is a barrier enzyme in tears and saliva and is not the enzyme the slides link to liquefaction of neutrophils.",
+    "Tempting as a complement factor, but properdin stabilizes the alternative pathway C3 convertase and plays no part in liquefying neutrophils.",
+    "Tempting as an immune cell feature, but MHC-II is used for antigen presentation to T-helper cells and does not affect how neutrophils break down into pus."
+   ],
+   "concept": "avian lack of myeloperoxidase (no liquid pus)",
+   "disc": "General pathology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "L49a Chronic Inflammation p14, p68; Lesson 45_Inclass_Student p6; Complement p19; Adaptive Immunity p36",
+   "flags": [
+    "Slides say neutrophils; avian granulocyte terminology and foot location are outside non-deciding details"
+   ]
+  },
+  {
+   "id": "F-W08-06",
+   "exam": "F",
+   "lec": "W8: Antigen Processing and Presentation",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Never encountered means the responding CD4+ T-helper cells are naive. The slides state dendritic cells are the only APCs able to activate naive CD4+ T cells."
+   ],
+   "stem": "A group of 4-month-old pigs receives its first injection of a vaccine protein that none of them has ever encountered. Which cell type must present this antigen to CD4+ T-helper cells for the pigs' response to begin?",
+   "options": [
+    "Dendritic cells",
+    "Macrophages",
+    "B lymphocytes",
+    "Plasma cells",
+    "Natural killer cells"
+   ],
+   "why": "This is a first exposure, so the responding T-helper cells are naive. The slides state that dendritic cells are the only APCs capable of activating naive CD4+ T cells, making them essential for initiating the primary adaptive response; they are about 100 times more effective at antigen presentation than macrophages or B cells.",
+   "wrong": [
+    "Tempting because macrophages engulf antigen and present it on MHC-II, but they activate only previously primed T-helper cells, not naive ones.",
+    "Tempting because B cells are semi-professional APCs that present on MHC-II, but they present only to previously activated T-helper cells and support rather than initiate responses.",
+    "Tempting because they arise from B cells, but plasma cells are terminally differentiated, generally do not express a BCR, and cannot act as APCs.",
+    "Tempting as an innate lymphocyte, but natural killer cells kill virus-infected and tumor cells with perforins and granzymes and do not present antigen to T-helper cells."
+   ],
+   "concept": "dendritic cells prime naive CD4 T cells",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Adaptive Immunity Student In-Class p9, p11, p12, p61; Lesson 45_Inclass_Student p16",
+   "flags": []
+  },
+  {
+   "id": "F-W08-07",
+   "exam": "F",
+   "lec": "W8: Essential Elements of the Adaptive Immune Response",
+   "weeks": [
+    8
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "B. abortus causes late-term abortion, yet the herd has had none, and Yersinia enterocolitica shares epitopes with B. abortus, so the positives may be cross-reacting antibody (false positives).",
+    "The slide solution to cross-reactivity is a test that detects only B. abortus and not antibody to shared epitopes."
+   ],
+   "stem": "A closed beef herd of 40 cows has had no abortions or stillbirths in the past 3 years. At routine screening, 6 cows test positive for Brucella abortus antibody. Yersinia enterocolitica was recently isolated from calves with diarrhea on the farm. What is the best next step for the seropositive cows?",
+   "options": [
+    "Specific confirmatory test",
+    "Repeat the screening test",
+    "Culling of all seropositive cows",
+    "Whole-herd vaccination",
+    "Antimicrobial treatment"
+   ],
+   "why": "Brucella abortus causes late-term abortion in cattle, yet this herd has had none, and Yersinia enterocolitica, which shares epitopes with B. abortus, is present on the farm. The slides give this pair as an example of cross-reacting antibody producing false positives, and the stated solution is a test that detects only B. abortus and not antibody to the shared epitopes.",
+   "wrong": [
+    "Tempting because repeating a result seems prudent, but the same screening test would detect the same cross-reacting antibody to shared epitopes and give the same false positive.",
+    "Tempting as disease control, but the positives may be false, caused by antibody to Yersinia epitopes that cross-react with B. abortus, so culling before confirmation could remove uninfected cows.",
+    "Tempting as prevention, but it does not answer whether these cows are infected, and the slides list vaccines among the settings where cross-reacting antibody matters.",
+    "Tempting if infection is assumed, but no infection has been confirmed and the antibody may reflect Yersinia exposure rather than brucellosis."
+   ],
+   "concept": "cross-reacting antibody false positive serology",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "class_immuno_check-1 p24, p32, p33, p34, p35",
+   "flags": [
+    "Herd size, counts, and calf diarrhea are invented non-deciding details; brucellosis regulatory policy is outside the slides"
+   ]
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W8: Lesson 45 Innate Immunity Cells and Molecules",
+    "outcomes": [
+     "Differentiate between innate immunity and adaptive immunity",
+     "Describe the components of innate immunity, including physicochemical barriers, cells of innate immunity, and molecules of innate immunity",
+     "Explain the communication mechanisms of innate immunity, including signaling pathways and inflammatory mediators",
+     "Explain which cells, molecules, and communication mechanisms contribute to the innate immune response during a clinical case",
+     "Apply the terms and concepts relevant to innate immunity in a chronological order of their occurrence during pathogenesis and healing"
+    ],
+    "questions": [
+     {
+      "q": "Why does a bite wound bypass the first line of innate defense, and which skin features (physical, chemical, mechanical) normally keep bacteria out?",
+      "followup": "What molecules then signal that tissue is damaged and that bacteria have entered?"
+     },
+     {
+      "q": "Why would a respiratory viral infection rely more on type I interferons and NK cells than on neutrophil phagocytosis?",
+      "followup": "How do type I interferons protect cells that are not yet infected?"
+     },
+     {
+      "q": "Why are Toll-like receptors described as the most important PRRs on phagocytic cells?",
+      "followup": "What two key outcomes follow when a PRR binds a PAMP?"
+     },
+     {
+      "q": "Why would a deficiency of neutrophils be more immediately dangerous than a deficiency of macrophages in an early bacterial infection?",
+      "followup": "What features of neutrophils (recruitment order, lifespan) explain this?"
+     },
+     {
+      "q": "What signals on an infected or stressed host cell would make an NK cell target it?",
+      "followup": "How does the NK cell then kill the cell, and how is that different from phagocytosis?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Complement System and Interactions",
+    "outcomes": [
+     "Define the term complement system",
+     "Describe the major components of the complement system",
+     "Identify the THREE complement activation pathways",
+     "Explain the mechanisms that initiate and activate each pathway (classical, lectin and alternative)",
+     "Outline the sequence of events leading to the formation of the membrane attack complex (MAC)",
+     "Discuss the biological consequences of complement activation: opsonization, inflammation and cell lysis",
+     "Relate complement to clinical relevance in veterinary medicine"
+    ],
+    "questions": [
+     {
+      "q": "Why can the alternative pathway act on a bacterium within minutes, while the classical pathway may take 7 to 10 days to contribute?",
+      "followup": "What is it about bacterial cell walls that lets C3b persist there but not on normal body cells?"
+     },
+     {
+      "q": "What would you expect to happen in an animal that cannot make factor H, and why?",
+      "followup": "How does the necropsy and immunofluorescence picture in Yorkshire piglets reflect that?"
+     },
+     {
+      "q": "Why do all three pathways end up producing the same outcomes even though they start differently?",
+      "followup": "Which convertases form, and which fragments carry out opsonization, inflammation, and lysis?"
+     },
+     {
+      "q": "Which complement test would you choose to measure a single component, and which to measure overall pathway function?",
+      "followup": "Why is the complement fixation test now largely replaced?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Lesson 47 Innate Immunity and Acute Inflammation",
+    "outcomes": [
+     "Apply how the cardinal signs of inflammation are used to recognize inflammation in a clinical setting",
+     "Outline the major steps in the acute inflammatory response (AIR)",
+     "Distinguish the major phases involved in the inflammatory process",
+     "Illustrate the steps of the vascular response and identify which steps are present within the cardinal signs of inflammation"
+    ],
+    "questions": [
+     {
+      "q": "Why does fluid that leaks during acute inflammation contain more protein than fluid that forms with high hydrostatic pressure?",
+      "followup": "What change in the endothelium makes the difference?"
+     },
+     {
+      "q": "Why do neutrophils arrive before macrophages, and what guides them to the exact site of injury?",
+      "followup": "What happens to neutrophil migration if they cannot adhere firmly to the endothelium?"
+     },
+     {
+      "q": "How would you tell a fibrinous from a suppurative exudate grossly and microscopically?",
+      "followup": "Why do fibrinous exudates so often become fibrinosuppurative?"
+     },
+     {
+      "q": "Which mediators would you expect to drive fever and pain in an inflamed joint, and where do they come from?",
+      "followup": "Why would a steroid affect more mediator families than a COX inhibitor?"
+     },
+     {
+      "q": "What must happen for acute inflammation to resolve completely rather than heal by fibrosis or become chronic?",
+      "followup": "What is the central role of macrophages in that process?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Leukocytes, Inflammation and Proteins",
+    "outcomes": [
+     "Recognize inflammatory leukogram patterns",
+     "Distinguish inflammation from hormonal effects",
+     "Interpret left shifts and toxic change",
+     "Recognize acute and delayed protein responses",
+     "Identify leukocytosis (acute and chronic inflammatory leukograms) and inflammatory protein patterns and describe pathogenesis (lab)",
+     "Identify leukopenia patterns induced by inflammation, bone marrow damage and describe pathogenesis (lab)",
+     "Identify leukocyte lineage nuclear and cytoplasmic features (neutrophils, monocytes, eosinophils, basophils) using histology images and blood film digital images of domestic animal species (lab)"
+    ],
+    "questions": [
+     {
+      "q": "What does it tell you when segmented neutrophils outnumber bands in a left shift, and what does it tell you when bands outnumber segmented cells?",
+      "followup": "Why can a normal or low WBC count still mean severe inflammation?"
+     },
+     {
+      "q": "Why does established inflammation usually show a mature neutrophilia with little left shift?",
+      "followup": "What is happening in the marrow to produce that pattern?"
+     },
+     {
+      "q": "How would you distinguish a cortisol leukogram from an inflammatory one in a sick dog?",
+      "followup": "Which features (left shift, toxic change) are not expected with cortisol alone?"
+     },
+     {
+      "q": "What would you do next with an animal whose total protein and globulins are high?",
+      "followup": "How would serum protein electrophoresis change your thinking?"
+     },
+     {
+      "q": "Why would an excited cat show a lymphocytosis that disappears quickly?",
+      "followup": "Which pool shift explains the mature neutrophilia without a left shift?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Lesson 49a Chronic Inflammation",
+    "outcomes": [
+     "Understand the essential concepts of chronic inflammation",
+     "List the beneficial and harmful aspects of chronic inflammation",
+     "Enumerate and describe the outcomes of chronic inflammation",
+     "Understand the essential concepts of repair, healing, and sequestration of tissue injury",
+     "Understand abscess formation",
+     "Distinguish between granulomatous inflammation and granuloma"
+    ],
+    "questions": [
+     {
+      "q": "Why do some agents, such as mycobacteria or grass awns, cause chronic inflammation almost immediately while others do so only after acute inflammation fails?",
+      "followup": "Which underlying mechanisms (persistence, isolation, unresponsiveness) apply to each?"
+     },
+     {
+      "q": "How would you distinguish a granuloma from diffuse granulomatous inflammation on histology?",
+      "followup": "Which T-helper bias is linked to each form?"
+     },
+     {
+      "q": "Why do large, mature abscesses respond poorly to antibiotics, and what would you do instead?",
+      "followup": "How does the timing of capsule formation affect treatment choices?"
+     },
+     {
+      "q": "Why do birds and reptiles not form liquid pus?",
+      "followup": "What enzyme normally drives liquefaction?"
+     },
+     {
+      "q": "Why is sequestration by abscess or granuloma called a last-ditch defense rather than true healing?",
+      "followup": "What determines whether tissue heals by resolution or by fibrosis?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Antigen Processing and Presentation",
+    "outcomes": [
+     "Differentiate between the innate and adaptive immune response",
+     "Differentiate the 3 types of Pro/Semi-pro Antigen Presenting Cells (APCs)",
+     "Describe the role of MHC molecules in antigen presentation to T-lymphocytes and in susceptibility and resistance to diseases involving the adaptive immune response (infectious and autoimmune diseases)",
+     "Differentiate how B- and T-lymphocytes recognize antigen and describe the importance of B-cells being semi-pro APCs in addition to antibody producing cells",
+     "Describe the steps needed after antigen recognition for B- and T-lymphocytes to become effector cells"
+    ],
+    "questions": [
+     {
+      "q": "Why are dendritic cells essential for a first-time immune response, while macrophages and B cells are not?",
+      "followup": "Where do dendritic cells sit and where do they travel after taking up antigen?"
+     },
+     {
+      "q": "Why does the source of an antigen (inside or outside the host cell) decide which MHC class presents it?",
+      "followup": "Which T-cell subset responds to each MHC class?"
+     },
+     {
+      "q": "How can a killed vaccine produce cytotoxic T cells?",
+      "followup": "What is this process called and which cells perform it?"
+     },
+     {
+      "q": "Why must B cells act as semi-professional APCs in order to become plasma cells?",
+      "followup": "Why can a plasma cell no longer act as an APC?"
+     }
+    ]
+   },
+   {
+    "lec": "W8: Essential Elements of the Adaptive Immune Response",
+    "outcomes": [
+     "Differentiate among antigen, epitope and hapten",
+     "Describe key microbial and non-microbial antigens and their importance to clinical practice",
+     "Interpret cross-reacting antibody to shared or similar epitopes and its importance"
+    ],
+    "questions": [
+     {
+      "q": "What features make a molecule a good antigen?",
+      "followup": "Why are complex proteins better antigens than small stable molecules?"
+     },
+     {
+      "q": "How can a small drug that is not immunogenic on its own trigger an immune reaction?",
+      "followup": "Why can the drug alone be bound by antibody on re-exposure?"
+     },
+     {
+      "q": "Why might a cow with no brucellosis test positive for Brucella abortus antibody?",
+      "followup": "What kind of test would you use to resolve the result?"
+     },
+     {
+      "q": "How can cross-reacting antibodies to microbial epitopes lead to autoimmune disease?",
+      "followup": "Which disease example is given on the slides?"
+     },
+     {
+      "q": "Why can denaturing a protein destroy some of its epitopes but not others?",
+      "followup": "What is the difference between a linear and a conformational epitope?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "The Tail-Bitten Grower Pig",
+   "intro": "A 10-week-old grower pig in a crowded pen is found with a bitten, bleeding tail. Over the next weeks you follow the wound from first injury to a lasting immune response. Work through each stage as a group and commit to one decision before moving on.",
+   "stages": [
+    {
+     "prompt": "Day 0: a grower pig's tail is bitten by a pen mate; the tail skin is broken and contaminated with oral bacteria. Which innate barrier has failed, and which molecules and receptors will first alert the tissue to damage and to bacteria? Decide which tissue cells start the inflammatory response.",
+     "followup": "Which cytokines do those cells release, and what do they do to local blood vessels?"
+    },
+    {
+     "prompt": "Day 1: the tail is red, hot, swollen, and painful, and the pig resents handling. Decide which phase of acute inflammation is under way and which mediators explain each cardinal sign.",
+     "followup": "Why is the fluid in the swollen tissue protein-rich rather than a transudate?"
+    },
+    {
+     "prompt": "Day 3: the pig is dull and febrile. A CBC shows WBC above the reference interval with bands above the reference interval but fewer than segmented neutrophils, and mild toxic change. Decide which leukogram pattern this is and what it says about marrow supply versus demand.",
+     "followup": "What change in the CBC would worry you that demand has outrun supply?"
+    },
+    {
+     "prompt": "Week 4: a firm swelling at the tail base holds thick yellow pus inside a thick wall, and a course of antimicrobials has not shrunk it. Decide on the next management step and justify it.",
+     "followup": "Why did the capsule and the pus protect the bacteria from the drug?"
+    },
+    {
+     "prompt": "Week 6: the herd veterinarian plans to vaccinate the pen against the bacterium with a killed product. Decide which cells must present the vaccine antigen to start the primary response, and which MHC pathway will dominate.",
+     "followup": "How could the killed vaccine still generate some cytotoxic T cells?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Acute inflammation progresses through 3 phases in order: fluidic, cellular, reparative (FCR); short duration, hours to a few days (L47 Acute Inflammation, p5, p15)",
+  "Cardinal signs: redness, swelling, heat, pain, loss of function (L47 Acute Inflammation, p4)",
+  "Exudate forms from increased vascular permeability through interendothelial gaps; transudate from increased hydrostatic or decreased osmotic pressure (L47 Acute Inflammation, p23)",
+  "Fibrinogen in exudates polymerizes to fibrin, confines the stimulus, and forms a scaffold for fibroblast and endothelial migration in wound healing (L47 Acute Inflammation, p24)",
+  "Neutrophils are the first leukocytes into the exudate; granules include lysosomes, MMPs, elastases, myeloperoxidases (L47 Acute Inflammation, p25)",
+  "Chemoattractants: bacterial N-formylmethionine peptides, IL-8, C5a, LTB4 (L47 Acute Inflammation, p27)",
+  "Leukocyte adhesion cascade: margination, rolling, adhesion (activation and stable adherence), transmigration; BLAD in cattle reflects lack of beta2 integrin (CD18) (L47 Acute Inflammation, p31, p33)",
+  "PAMPs include LPS (Gram-negative), lipoteichoic acid (Gram-positive), peptidoglycan, bacterial DNA, dsRNA (viruses), glucans (fungi) (L47 Acute Inflammation, p36)",
+  "Fever mediators: IL-1, TNF, IL-6, PGE2; pain mediators: bradykinin, PGE2 (L47 Acute Inflammation, p42)",
+  "Steroids inhibit phospholipase A2; COX-1/COX-2 inhibitors (aspirin) block prostaglandins; lipoxygenase inhibitors and leukotriene receptor antagonists act on the leukotriene arm (L47 Acute Inflammation, p61)",
+  "TH1 cells produce IFN-gamma (cell-mediated immunity); TH2 cells produce IL-4 (humoral immunity) (L47 Acute Inflammation, p64)",
+  "Serous exudate: low protein, few leukocytes, specific gravity < 1.012; fibrinous and suppurative: specific gravity > 1.02 (L47 Acute Inflammation, p78, p82, p87)",
+  "Fibrinous pneumonia with Mannheimia haemolytica becomes fibrinosuppurative; BHV-1 causes acute fibrinous respiratory response; BRSV produces hyaline membranes (L47 Acute Inflammation, p83, p85)",
+  "Suppurative inflammation commonly from Staphylococcus, Streptococcus, E. coli; Streptococcus equi brain abscess in horses; Listeria microabscesses in cows (L47 Acute Inflammation, p88)",
+  "Chronic inflammation: shift from neutrophils to lymphocytes, macrophages, plasma cells, MGCs, with fibroplasia and angiogenesis (L49a Chronic Inflammation, p4)",
+  "Johne's disease and IBD can involve extensive intestine and precede diarrhea by months or years (L49a Chronic Inflammation, p44)",
+  "Nodular (tuberculoid) granulomas are TH1 biased; diffuse (lepromatous) granulomatous inflammation is TH2 biased (L49a Chronic Inflammation, p35)",
+  "Mycobacterium tuberculosis granulomas have caseous necrosis; Johne's disease and foreign body granulomas are usually noncaseating (L49a Chronic Inflammation, p26)",
+  "Abscess pus color: yellow with Staphylococcus, Streptococcus, Corynebacterium ovis; green with Pseudomonas aeruginosa; red with Serratia marcescens (L49a Chronic Inflammation, p69)",
+  "Birds and reptiles lack myeloperoxidase and cannot liquefy neutrophils into pus (L49a Chronic Inflammation, p68)",
+  "Abscess capsule takes weeks to form, is thick and largely impermeable; large abscesses are lanced (L49a Chronic Inflammation, p71)",
+  "Left shift guides: dogs and cats > 1,000/µL immature neutrophils, horses and cattle > 300/µL, all species > 10% immature forms (Leukocytes and Protein In-Class, p9)",
+  "Cortisol leukogram: mature neutrophilia, lymphopenia, eosinopenia, monocytosis (especially dogs); catecholamine: mature neutrophilia and lymphocytosis (excited cat) (Leukocytes and Protein In-Class, p25, p27)",
+  "Eosinophilia: hypersensitivity, tissue parasites, low cortisol; basophilia: hypersensitivity and parasitism (Leukocytes and Protein In-Class, p29)",
+  "Positive acute phase proteins rise and negative ones (albumin, per lab) fall within hours to days; antibody response takes days to weeks (Leukocytes and Protein In-Class, p30; Week 8 In-Lab Leukogram Patterns, p3)",
+  "SPE: broad polyclonal gamma expansion with inflammation; narrow monoclonal peak raises concern for B cell or plasma cell neoplasia (Leukocytes and Protein In-Class, p33)",
+  "EDTA (purple top) retains fibrinogen; red top has fibrinogen consumed (Week 8 Lab 9 Leukocyte Laboratory, p1)",
+  "Neutrophils have a short lifespan (6 to 10 hours); skin pH 3 to 5; gastric pH 1 to 3 (Lesson 45_Inclass_Student, p5, p6, p13)",
+  "NK cells recognize ADCC-bound antibody, stress molecules, reduced or absent MHC-I, and type I IFNs; kill via perforins and granzymes (Lesson 45_Inclass_Student, p16, p24)",
+  "Complement is about 30 plasma proteins, up to 10% of serum protein; C3 made by hepatocytes and macrophages (Complement System and Interactions, p4, p5, p17)",
+  "Alternative pathway accounts for 80 to 90% of complement activation; properdin stabilizes C3bBb (Complement System and Interactions, p17, p19)",
+  "Classical pathway needs antigen-bound IgM or paired IgG and may take 7 to 10 days after infection onset (Complement System and Interactions, p26)",
+  "MAC: C5b binds C6 and C7, then C8, then 12 to 18 C9 molecules (Complement System and Interactions, p38)",
+  "Brittany spaniel C3 deficiency (recurrent sepsis, pneumonia, pyometra); Yorkshire pig factor H deficiency (renal failure, C3 deposits) (Complement System and Interactions, p53, p54)",
+  "Dendritic cells are the only APCs that activate naive CD4+ T cells; macrophages and B cells activate only primed T cells (Adaptive Immunity Student In-Class, p11, p12)",
+  "MHC-I on all nucleated cells presents endogenous peptides to CD8+ CTLs; MHC-II presents exogenous peptides to CD4+ T-helper cells (Adaptive Immunity Student In-Class, p35 to p37)",
+  "Killed West Nile virus vaccine can generate CTLs through cross-presentation (Adaptive Immunity Student In-Class, p44)",
+  "MHC proteins are named by species: HLA, DLA, BoLA, ELA (Adaptive Immunity Student In-Class, p29)",
+  "Brucella abortus and Yersinia enterocolitica share epitopes, causing false positive serology; B. abortus causes late-term abortion in cattle (class_immuno_check-1, p35)",
+  "Haptens are not immunogenic alone but become so when bound to a carrier; amoxicillin binding serum proteins is the slide example (class_immuno_check-1, p38, p44)"
+ ],
+ "offlimits": [
+  "L47 Acute Inflammation p5 vs p7: 'major steps of acute inflammation' (Initiation, Activation, Outcome) are described with complement pathway steps on p5 but with tissue injury, PAMPs, and vascular events in the p7 figure; avoided as a tested sequence",
+  "L47 Acute Inflammation p39: bradykinin labeled a 'vasoactive amine'; it is listed separately elsewhere; avoided",
+  "L47 Acute Inflammation p56: alternative pathway described as 'Factor D cleavage of C3b in plasma', conflicting with Complement lecture p19 (factor D cleaves factor B); avoided",
+  "L47 Acute Inflammation p96 vs p95: fibrinopurulent vs fibrinosuppurative naming between poll option and feedback; slide poll case not reused",
+  "L47 Acute Inflammation p93: hemorrhagic inflammation slide uses 'Symptoms' and human viral examples only; not tested",
+  "Complement System and Interactions p48 (figure): C2a listed for vascular permeability and C5b67 for leukocyte chemotaxis, conflicting with text naming (C2b in C4b2b) and with C5a as the chemotactic fragment; avoided",
+  "Complement System and Interactions p21, p23, p28, p35, p40, p49: poll questions with blank feedback (mastitis initiation, properdin amplification, cat viral classical pathway, foal lectin pathway, MAC sequence, C9 deficiency, C3b in autoimmunity); answers not tested from these polls",
+  "Adaptive Immunity Student In-Class p36: MHC Class II slide lists macrophages and B cells as 'Professional APCs', conflicting with p7/p12 (only dendritic cells professional; macrophages and B cells semi-professional); professional/semi-professional labels not tested",
+  "Adaptive Immunity Student In-Class p38, p39, p62 to p64: Think/Pair/Share and short-answer questions on humoral vs cell-mediated responses (FeLV, FIV, BLV) with answers not shown; not tested",
+  "Adaptive Immunity Student In-Class p48, p49 and p51, p52: BLV MHC alleles, autoimmune HLA risk, cheetah and Tasmanian devil slides marked FYI; not tested",
+  "Adaptive Immunity Student In-Class p60: CTL activation diagram titled 'Activation of Th-1 cell' with garbled labels; not tested",
+  "class_immuno_check-1 p58 to p59: 'Discuss and link' places fungi spores under non-microbial antigens; avoided",
+  "class_immuno_check-1 p44: hapten mechanism states antibody to amoxicillin 'results in protein lysis'; mechanism unclear, only the hapten definition was tested",
+  "class_immuno_check-1 p7, p11, p19: polls (memory response, good antigen, blood transfusion antigen) without answers shown; not tested",
+  "Week 8 CBL Scruffy p47: demodex control attributed to the innate immune system while young-dog disease is linked to an inheritable T-cell defect; not tested",
+  "Week 8 CBL Scruffy p59 vs p61: neuter timing differs (after bacterial infection resolves vs after both demodicosis and folliculitis resolve); not tested",
+  "Week 8 CBL Scruffy p38 to p41: superficial vs deep skin scrape matching for Demodex and Sarcoptes has no answer shown; not tested",
+  "Leukocytes and Protein In-Class p8 and Lab 9 p6, p7, p10, p14, p18, p19, p22, p23: image-only or blank pages without interpretable text; Lab 9 p16 numbers (5.4, 3.0, 0.3) lack context; not tested",
+  "Leukocytes and Protein In-Class p36: final case challenge has no answer shown; In-Lab Leukogram Patterns cases (Heidi, Pierre, Tippy) have no answer key; used only as pattern background, not copied"
+ ]
+}

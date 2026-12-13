@@ -1,0 +1,1613 @@
+{
+ "set1": [
+  {
+   "id": "S1-W09-01",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "The class that predominates later in the response and is the main antibody of the memory response is IgG, so the detector must recognize IgG.",
+    "The antibody of interest is the horse's own, now bound to the known antigen in the well, so the detector is an enzyme-labeled antibody made in another species against horse IgG (it binds the Fc of horse IgG)."
+   ],
+   "stem": "A 9-year-old gelding lives on a farm where several cattle were recently diagnosed with leptospirosis, and he now has fever and lethargy. The clinic runs a plate assay: wells are coated with Leptospira antigen, the gelding's serum is added, and the plate is washed. Which reagent should be added next to detect his antibody of the class that predominates in a memory response?",
+   "options": [
+    "Enzyme-labeled anti-equine IgG",
+    "Enzyme-labeled anti-equine IgM",
+    "Enzyme-labeled equine IgG",
+    "Enzyme-labeled Leptospira antigen",
+    "Enzyme-labeled anti-bovine IgG"
+   ],
+   "why": "IgM appears first, but class-switched IgG predominates later and is the main antibody of the memory response, so the target class is IgG. The wells hold the known antigen and the gelding's serum is the unknown, so any horse antibody to Leptospira is now bound to the plate but invisible. The lecture's Leptospira example solves this with a reagent antibody made against the patient species' IgG and labeled with an enzyme (HRP); adding substrate then gives a color change. Because the reagent's Fab binds the Fc region of equine IgG, enzyme-labeled anti-equine IgG reports exactly the class asked about.",
+   "wrong": [
+    "This is tempting because the same format works for IgM, and IgM is the first class in a primary response. The question asks for the class that predominates in a memory response, which is IgG, and the class name refers to the Fc region the reagent binds.",
+    "Labeled horse IgG cannot bind the gelding's own antibody, because the detector has to be an antibody raised against horse IgG. Antibody-to-antibody reagents are made by injecting one species' immunoglobulin into a different species.",
+    "Labeled antigen seems to complete a sandwich, but the antigen is the known that already coats the well. The unknown is the horse's antibody, which only an anti-equine immunoglobulin reagent can reveal.",
+    "The cattle on the farm make this tempting as the suspected source of infection. An anti-bovine reagent binds the Fc of cattle IgG, so it would not detect antibody in a horse sample."
+   ],
+   "concept": "anti-species IgG conjugate as the detector in an antibody ELISA",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "B-cells and antibodies Student copy.pdf p22, p43, p52 to p55",
+   "flags": [
+    "Leptospirosis in cattle on the farm is non-deciding context."
+   ],
+   "topic": "Detecting patient IgG with an anti-species reagent"
+  },
+  {
+   "id": "S1-W09-02",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "The lesion (macrophages, multinucleated giant cells, a lymphocyte cuff, fibrosis) is granulomatous inflammation, the tubercle that follows a weak DTH response to Mycobacterium.",
+    "All Mycobacteria are acid-fast positive, so the stain places the rods in the genus but cannot identify M. bovis or any other species."
+   ],
+   "stem": "A cull cow from a herd with no recent tuberculosis testing is examined at slaughter. Several firm nodules are present in the lungs. Histology of a nodule shows sheets of macrophages, multinucleated giant cells, a cuff of lymphocytes, and fibrosis. An acid-fast stain shows red-staining rods. What can be concluded about the organism from these findings?",
+   "options": [
+    "Mycobacterium genus only",
+    "Mycobacterium bovis",
+    "Mycobacterium avium complex",
+    "Mycobacterium tuberculosis",
+    "Attenuated Mycobacterium bovis"
+   ],
+   "why": "The nodules are tubercles: macrophages, multinucleated giant cells, a lymphocyte cuff, and fibrosis define granulomatous (chronic) inflammation, the outcome of a weak cell-mediated (DTH) response to Mycobacterium. The acid-fast stain confirms acid-fast rods, but the lecture states that all Mycobacteria are acid-fast positive, so the stain is not specific for M. bovis. The findings therefore support a mycobacterial granuloma without naming the species. Naming M. bovis would need a more specific test.",
+   "wrong": [
+    "M. bovis is the most likely species in a cow with tubercles, which makes this tempting. The acid-fast stain cannot confirm it, because every Mycobacterium species stains acid-fast.",
+    "M. avium complex organisms appear on the slides as the group the Comparative Cervical test separates from M. bovis. Neither the lesion pattern nor a stain distinguishes them, so naming them is unsupported.",
+    "Cattle occasionally acquire M. tuberculosis from close contact with infected people. The stain and the granuloma look the same for any Mycobacterium, so this species cannot be singled out.",
+    "Attenuated M. bovis is the modified live human TB vaccine on the slides. There is no TB vaccine for cattle, and a stain cannot tell a vaccine strain from a field strain."
+   ],
+   "concept": "acid-fast stain identifies genus only in a tuberculous granuloma",
+   "disc": "Bacteriology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 51 B & T in-class Student.pdf p28, p30, p35, p36, p42",
+   "flags": [
+    "Slaughter inspection framing is non-deciding context."
+   ],
+   "topic": "What an acid-fast stain can and cannot tell you"
+  },
+  {
+   "id": "S1-W09-03",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "The colt nursed within 1 hour and often, well before gut absorption declines at 8 to 12 hours, so ingestion failure and gut closure do not explain the low IgG.",
+    "Milk dripping for days before foaling is premature lactation, a dam-side production failure that leaves little antibody-rich colostrum at birth."
+   ],
+   "stem": "A Thoroughbred mare dripped milk from her teats for 4 days before foaling. Her colt stood and nursed vigorously within 1 hour of birth and has nursed about every hour since. At 10 hours of age a stall-side serum test shows the colt's IgG is below 400 mg/dL. What is the most likely reason for this result?",
+   "options": [
+    "Premature lactation",
+    "Poor suckling drive",
+    "Early gut closure",
+    "Multiple-birth competition",
+    "Missing prenatal transfer"
+   ],
+   "why": "The colt did everything right: he nursed within 1 hour and often, inside the window when gut absorption of IgG through FcRn is highest. An IgG below 400 mg/dL still means failure of passive transfer, so the problem lies with what he drank. The slides list premature lactation as a production failure on the dam's side, because the colostrum leaked away before birth. Ingestion failures (weak neonate, poor suckling drive, multiple births, poor mothering) do not fit a colt that nursed vigorously from the first hour.",
+   "wrong": [
+    "Poor suckling drive is an ingestion failure on the slides (jaw defects, damaged teats). This colt nursed vigorously from the first hour, so it does not fit.",
+    "Absorption only begins to decline after about 8 to 12 hours and is little to none by 24 hours. A colt nursing from 1 hour of age had an open gut for many feedings.",
+    "Multiple births appear under inadequate intake on the slides. Nothing suggests twins, and the colt nursed often, so competition for colostrum is not the explanation.",
+    "It is true that foals receive no maternal antibody before birth because the equine placenta has three cell layers. That applies to every foal, including those with adequate transfer, so it does not explain this failure."
+   ],
+   "concept": "premature lactation as a production failure cause of FPT",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Fall2026 Mucosal Neonatal Immunity p17, p18, p22, p23, p34, p35",
+   "flags": [
+    "The 10-hour test time is a supplied detail consistent with the slide statement that foals should have absorbed sufficient IgG by 4 to 8 h."
+   ],
+   "topic": "Production failure versus ingestion failure"
+  },
+  {
+   "id": "S1-W09-04",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "CD8 CTLs recognize peptides on MHC-I, which normally come from proteins made inside an infected cell, but a killed virus cannot infect cells.",
+    "Dendritic cells and macrophages can shuttle engulfed extracellular antigen into the MHC-I pathway (cross-presentation), so a killed vaccine still generates antigen-specific CTLs."
+   ],
+   "stem": "A swine herd is vaccinated with an inactivated (killed) viral vaccine, and the vaccine virus cannot enter or replicate in host cells. Four weeks later, blood from vaccinated pigs contains virus-specific antibody and also virus-specific CD8 T cells that destroy infected target cells in a laboratory assay. Which process best explains the CD8 T-cell response?",
+   "options": [
+    "Cross-presentation by dendritic cells",
+    "MHC-II presentation by B cells",
+    "Vaccine replication in muscle",
+    "NK cell recognition of antigen",
+    "Antibody-dependent cellular cytotoxicity"
+   ],
+   "why": "CD8 molecules on CTLs bind MHC-I, which usually displays peptides from proteins made inside an infected host cell. A killed vaccine virus never infects cells, so that route is closed. The slides explain that dendritic cells and macrophages can engulf antigen from outside cells and shuttle some of it into the pathway for presentation to CTLs on MHC-I, a process called cross-presentation. The review slide states that a killed virus vaccine generates both virus-specific antibody and virus-specific CTLs for exactly this reason.",
+   "wrong": [
+    "B cells are semi-professional APCs that present peptides on MHC-II, which explains the antibody response. MHC-II is read by CD4 T-helper cells, and B cells present to CTLs only when they are themselves infected.",
+    "Replication inside host cells is how a natural infection loads MHC-I. The stem states the vaccine virus cannot enter or replicate in cells, so this route is unavailable.",
+    "NK cells kill infected host cells and matter in intracellular infections. They are innate cells and do not generate antigen-specific CD8 T cells.",
+    "ADCC uses antibody to help NK cells kill target cells, and these pigs do have antibody. It is an effector mechanism, not a way to activate virus-specific CD8 T cells."
+   ],
+   "concept": "cross-presentation explains CTLs after a killed vaccine",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes Student copy.pdf p19 to p22, p25 to p27",
+   "flags": [
+    "The laboratory CTL killing assay is an illustrative detail, not on the slides."
+   ],
+   "topic": "Cross-presentation and killed vaccines"
+  },
+  {
+   "id": "S1-W09-05",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "A rise from 1:4 to 1:256 between acute and convalescent sera tested in parallel is more than four-fold, so the dog has a current infection with that serovar.",
+    "Leptospira has more than 200 serovars with distinct, non-cross-reactive antibody responses, and animal vaccines protect against several but not all, so a serovar outside the product explains disease despite correct vaccination."
+   ],
+   "stem": "A 4-year-old hunting dog received a multivalent Leptospira vaccine, boostered as labeled, 5 months ago. It now has fever, vomiting, and icterus. Acute serum and convalescent serum taken 3 weeks apart, tested in parallel, show a rise from 1:4 to 1:256 against one Leptospira serovar and stable titers against the serovars in the product. What best explains this illness?",
+   "options": [
+    "Serovar not in the product",
+    "Maternal antibody interference",
+    "Cross-reacting antibody",
+    "Incomplete primary series",
+    "Waning protective antibody"
+   ],
+   "why": "The rise from 1:4 to 1:256 against one serovar is far more than four-fold, so the dog has a current infection with that serovar. Titers to the serovars in the product stayed level, which fits earlier vaccine antibody rather than the cause of disease. The serology lecture notes that Leptospira has more than 200 serovars, that serovars carry distinct surface antigens that trigger non-cross-reactive antibody, and that animal vaccines protect against several but not all serovars. Infection with a serovar the product does not include explains illness in a correctly vaccinated dog.",
+   "wrong": [
+    "Maternal antibody can neutralize vaccine antigen, but only in young animals during the window of susceptibility. A 4-year-old dog has no maternal antibody left.",
+    "Cross-reacting antibody can confuse a single positive result. A large rise against one serovar with no change against the others points to a specific new infection, and serovars are defined by non-cross-reactive responses.",
+    "An incomplete series could leave a dog unprotected. This dog was boostered as labeled, and its titers to the product serovars are present and stable.",
+    "Waning antibody is a reason to boost on schedule. It would not explain a dramatic rise against a serovar the vaccine never targeted."
+   ],
+   "concept": "Leptospira serovar specificity and vaccine coverage",
+   "disc": "Immunology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Serology in-class Student copy.pdf p13, p14, p47 to p50",
+   "flags": [
+    "Booster timing 'as labeled' is non-deciding; the slides give no Leptospira vaccine schedule.",
+    "A 1:4 to 1:256 rise satisfies both readings of the slide's 'four-fold (four dilutions)' wording."
+   ],
+   "topic": "Serovars and vaccine coverage"
+  },
+  {
+   "id": "S1-W09-06",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "The wheals faded after H1 blockade, so histamine, a preformed mediator released within seconds, drove the immediate phase.",
+    "Signs persisting hours later despite H1 blockade come from newly synthesized mediators; leukotrienes (LTC4, LTD4, LTE4) cause bronchoconstriction, vascular permeability, and mucus secretion."
+   ],
+   "stem": "A 12-year-old mare develops raised wheals over her body and labored breathing 10 minutes after a new fly spray is applied. An H1 antagonist is given and the wheals fade within 30 minutes. Six hours later the wheals have not returned, but wheezing, increased airway mucus, and bronchoconstriction persist. Which mediators most likely sustain the late airway signs?",
+   "options": [
+    "Leukotrienes",
+    "Histamine",
+    "Serotonin",
+    "Thromboxane A2",
+    "Lipoxins"
+   ],
+   "why": "The wheals faded with an H1 antagonist, which fits histamine, a preformed mediator released within seconds that dominates the immediate phase. Hours later the airway signs persist with H1 receptors blocked, so a newly synthesized mediator must be responsible. The lipoxygenase branch of arachidonic acid metabolism produces leukotrienes, and LTC4, LTD4, and LTE4 cause bronchoconstriction, increased vascular permeability, and mucus secretion. The acute allergic reaction slide makes this point directly: timing explains why one drug class, such as an antihistamine, may not control every phase.",
+   "wrong": [
+    "Histamine started the reaction and explains the wheals. It acts early and transiently, and its H1 effects were already blocked, so it does not explain signs that persist hours later.",
+    "Serotonin is a preformed amine that can cause bronchoconstriction in some species. Like histamine it is released rapidly from storage, so it fits the immediate phase rather than the sustained one.",
+    "Thromboxane A2 is another arachidonic acid product, which makes it a near neighbor. Its main actions on the slides are vasoconstriction and platelet aggregation, not mucus secretion and bronchoconstriction.",
+    "Lipoxins are also made from arachidonic acid. They are pro-resolving mediators that inhibit neutrophil recruitment, so they would dampen the reaction rather than sustain it."
+   ],
+   "concept": "late-phase leukotriene effects after antihistamine",
+   "disc": "General pathology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Inflammatory Mediators Lesson 56 p6, p9, p11, p12, p19, p39",
+   "flags": [
+    "Fly spray as the allergen and the horse framing are non-deciding; the case integration slide (p39) is species-general, and the horse is listed with respiratory involvement in anaphylaxis (p12)."
+   ],
+   "topic": "Early versus late allergic mediators"
+  },
+  {
+   "id": "S1-W09-07",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "Bronchoconstriction and airway mucus are leukotriene effects, and leukotrienes come from the lipoxygenase branch, which NSAIDs do not block.",
+    "Glucocorticoids induce lipocortin (annexin A1), which inhibits phospholipase A2 upstream of both COX and LOX, so leukotrienes fall as well as prostaglandins."
+   ],
+   "stem": "A 6-year-old cat has recurrent coughing and wheezing with excess airway mucus. A course of an NSAID did not change the airway signs. The cat is switched to an inhaled glucocorticoid, and the coughing and mucus decrease over 2 weeks. Which target does the glucocorticoid act on that the NSAID did not?",
+   "options": [
+    "Phospholipase A2",
+    "Cyclooxygenase-2",
+    "Cyclooxygenase-1",
+    "Prostaglandin EP4 receptor",
+    "Histamine H1 receptor"
+   ],
+   "why": "Bronchoconstriction and mucus secretion are leukotriene actions, and leukotrienes are made by lipoxygenase, a branch that NSAIDs leave untouched. Glucocorticoids act through lipocortin (annexin A1) to inhibit phospholipase A2, the enzyme that releases arachidonic acid from membrane phospholipids. Blocking this first step reduces both COX products and LOX products, so leukotriene-driven signs improve. The slides also list inhalation as a glucocorticoid route for asthma in cats and horses.",
+   "wrong": [
+    "COX-2 is the inducible enzyme at inflamed sites and the main anti-inflammatory NSAID target. Blocking it lowers prostaglandins but leaves the lipoxygenase pathway, and the leukotrienes, untouched.",
+    "COX-1 is constitutive and protects the gastric mucosa and renal function. Inhibiting it adds adverse effects without reducing leukotrienes.",
+    "Grapiprant blocks the EP4 receptor, the main mediator of PGE2-driven pain and inflammation. It acts on one prostaglandin receptor and does not reduce leukotrienes.",
+    "H1 blockade reduces histamine-driven permeability and itch. Glucocorticoids are not H1 antagonists, and the slides place their action at phospholipase A2."
+   ],
+   "concept": "glucocorticoid phospholipase A2 inhibition versus COX inhibition",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 69 anti-inflammatory drugs p6, p12, p24, p25; Inflammatory Mediators Lesson 56 p19",
+   "flags": [
+    "Feline asthma appears on the slides only as an indication for inhaled glucocorticoids; the clinical description is illustrative."
+   ],
+   "topic": "Where glucocorticoids act in the arachidonic acid cascade"
+  },
+  {
+   "id": "S1-W09-08",
+   "lec": "W9: Abortions at Happy Heel Farm CBL",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "steps": [
+    "Placentitis with red cotyledons and a Gram-negative intracellular bacterium confirmed by PCR indicate Chlamydia abortus, which persists with latency, so the flock is endemic.",
+    "Ewes from an accredited free flock are unvaccinated and susceptible; the slides advise buying accredited stock and vaccinating on arrival into a farm with endemic C. abortus."
+   ],
+   "stem": "A 150-ewe Suffolk flock had late-gestation abortions last season. Placentas showed red cotyledons with exudate between them, and PCR on a placenta confirmed a Gram-negative intracellular bacterium. The owner will buy 30 ewe lambs from a flock accredited free of that bacterium, which screens by serology and does not vaccinate. What should be done when the ewe lambs are delivered?",
+   "options": [
+    "Vaccination on arrival",
+    "Withholding vaccination",
+    "Serologic screening only",
+    "Long-acting oxytetracycline",
+    "Immediate flock mixing"
+   ],
+   "why": "Placentitis with red cotyledons and a Gram-negative intracellular bacterium confirmed by PCR point to Chlamydia abortus, which causes persistent, latent infection, so the home flock should be treated as endemic. Ewes from an accredited free flock are screened by serology and not vaccinated, so they arrive fully susceptible. The CBL slides state that the best approach is to purchase from accredited stock and vaccinate on arrival, and that accredited ewes will need vaccination when bought by a farm with endemic C. abortus. Vaccination is described as an excellent means of control in flocks with an endemic problem.",
+   "wrong": [
+    "Accredited flocks withhold vaccination so their screening serology stays interpretable. Once these ewes join an endemic flock, that reason no longer applies and they need protection.",
+    "Screening new animals is sound bioexclusion when the risk is bringing infection in. Here the incoming ewes are clean and the resident flock carries the agent, so testing them does not protect them.",
+    "Long-acting oxytetracycline is the emergency step used to reduce abortions in an affected flock. It is not a preventive step for uninfected newcomers, and antibiotic use for C. abortus is described as controversial.",
+    "Mixing susceptible newcomers into an endemic flock exposes them to aborted material and vaginal discharge, the transmission routes on the slides. They would have no protection."
+   ],
+   "concept": "vaccinating accredited replacements entering an endemic C. abortus flock",
+   "disc": "One Health and public health",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In-class sheep abortion for students Fall 2026.pdf p18, p32, p36, p43, p58, p59",
+   "flags": [
+    "Uses the statement printed beneath the p59 poll ('Ewes from accredited flocks will need to be vaccinated later if bought by a farm with endemic Chlamydia abortus') and p58, not the unrevealed poll answer. Flock details are new, not the CBL case."
+   ],
+   "topic": "Bringing clean replacements into an endemic flock"
+  },
+  {
+   "id": "S1-W09-09",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Screening cattle for M. bovis exposure detects the cell-mediated (DTH) memory Th1 response, not antibody.",
+    "Skin tests need a second handling to read the reaction at about 72 hours; the IFN-gamma release assay uses a single whole blood sample tested in vitro."
+   ],
+   "stem": "A rancher can gather and restrain his range cattle only once this season. Twenty cows must be screened for exposure to Mycobacterium bovis before sale, and blood can be collected at the single gathering. Which diagnostic approach best fits these conditions?",
+   "options": [
+    "Interferon-gamma release assay",
+    "Caudal fold tuberculin test",
+    "Comparative cervical tuberculin test",
+    "Serum antibody ELISA",
+    "Acid-fast stained smear"
+   ],
+   "why": "Screening cattle for M. bovis exposure targets the cell-mediated (DTH) response, that is, antigen-specific memory Th1 cells, rather than antibody. Both skin tests require injecting PPD and returning to read the reaction, which peaks at about 72 hours, so they need a second gathering this rancher cannot provide. The IFN-gamma release assay uses whole blood: peripheral blood mononuclear cells are incubated overnight with M. bovis antigen and the IFN-gamma made is measured. The slides list its advantages as one patient visit, results in about 24 hours, and nothing injected into the cow.",
+   "wrong": [
+    "The caudal fold test is the standard screening skin test for exposure. It must be read about 72 hours after injection, which requires restraining every cow a second time.",
+    "The comparative cervical test separates M. bovis from M. avium complex exposure in cows that are positive on the caudal fold test. It is a follow-up skin test that also needs a 72-hour reading.",
+    "A single blood sample fits the logistics, which makes this attractive. TB testing in cattle is designed to detect the cell-mediated response, not antibody.",
+    "An acid-fast stain detects organisms rather than an immune response, and it is positive for all Mycobacteria. It is neither a screen for exposure nor specific for M. bovis."
+   ],
+   "concept": "IGRA as a single-visit TB screen in cattle",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 51 B & T in-class Student.pdf p36, p38, p43 to p46, p53",
+   "flags": [
+    "The slide notes the IGRA is USDA approved under certain circumstances; regulatory acceptance is non-deciding here."
+   ],
+   "topic": "Choosing a TB test when cattle can be handled once"
+  },
+  {
+   "id": "S1-W09-10",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Antibody early in a primary response is mostly IgM, and phagocytes have no Fc receptor for IgM, so IgM cannot directly link microbes to phagocytes."
+   ],
+   "stem": "A heifer is infected with a bacterial pathogen for the first time. Five days after antibody first becomes detectable, nearly all of her pathogen-specific antibody is IgM. Which antibody function is most limited at this stage because of the class present?",
+   "options": [
+    "Phagocyte Fc receptor binding",
+    "Classical complement pathway activation",
+    "Agglutination of bacterial cells",
+    "Neutralization of microbes",
+    "Antigen binding by Fab"
+   ],
+   "why": "Early in a primary response the antibody is mostly IgM, and class-switched IgG predominates later. The IgM slide states that phagocytes have no Fc receptor for IgM, which limits its direct interaction with phagocytic cells. IgG, by contrast, binds phagocytes through Fc gamma receptors and acts as an opsonin. IgM still activates complement, agglutinates well, and neutralizes, so those functions are already available to this heifer.",
+   "wrong": [
+    "Complement activation is a key antibody function, but the slides state that IgM activates complement. It is not the function limited here.",
+    "Agglutination depends on crosslinking, and pentameric IgM is described as excellent at agglutination. This function is strong early in the response.",
+    "Neutralization requires antigen binding, which IgM does well; its pentameric structure makes it highly effective at neutralizing. The IgM class does not restrict it.",
+    "Every antibody class binds antigen through its Fab, and class switching does not change the Fab. Antigen binding is present from the first IgM onward."
+   ],
+   "concept": "IgM lacks phagocyte Fc receptors",
+   "disc": "Immunology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "B-cells and antibodies Student copy.pdf p23, p37, p43, p44",
+   "flags": [],
+   "topic": "What IgM cannot do"
+  },
+  {
+   "id": "S1-W09-11",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Most antibody is in the gamma fraction, and ruminants receive no maternal antibody before birth, so a nearly flat gamma region at 2 days means no colostral IgG was absorbed."
+   ],
+   "stem": "A 2-day-old Holstein calf born unobserved is dull. Serum protein electrophoresis shows a tall albumin peak, alpha and beta peaks of normal size, and an almost flat gamma region; gamma globulin measures 0.1 g/dL. What does this pattern indicate?",
+   "options": [
+    "Failure of passive transfer",
+    "Monoclonal gammopathy",
+    "Normal post-suckling pattern",
+    "Acute-phase response",
+    "Hypoalbuminemia"
+   ],
+   "why": "Most antibody is found in the gamma globulin fraction. The slides compare a calf before suckling (gamma below 0.1 g/dL) with the same calf after colostrum (gamma 1.0 g/dL). Because ruminants receive no maternal antibody across the placenta, a 2-day-old calf with a flat gamma region has not absorbed colostral IgG. This is failure of passive transfer, and at 2 days the calf is already past gut closure.",
+   "wrong": [
+    "A monoclonal gammopathy is a narrow spike in the gamma region from one B-cell clone, suggesting a plasma cell tumor. This calf shows the opposite, almost no gamma globulin.",
+    "After colostrum the slide calf had a gamma value of 1.0 g/dL. A value of 0.1 g/dL matches the pre-suckling pattern, not a successful transfer.",
+    "Acute-phase proteins can sit in the gamma fraction and alter other peaks. The defining finding here is the near absence of gamma globulin, which reflects missing antibody.",
+    "Low albumin would shrink the albumin peak, and the albumin peak here is tall. The abnormality is confined to the gamma region."
+   ],
+   "concept": "electrophoresis pattern of FPT in a calf",
+   "disc": "Clinical pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Fall2026 Mucosal Neonatal Immunity p18, p23, p40; B-cells and antibodies p32, p34",
+   "flags": [
+    "The gamma value of 0.1 g/dL mirrors the slide's pre-suckling calf and is supplied in the stem."
+   ],
+   "topic": "Reading a calf electrophoresis for passive transfer"
+  },
+  {
+   "id": "S1-W09-12",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "A titer is the reciprocal of the highest serum dilution that still gives a positive result; the last colored well is 1:32."
+   ],
+   "stem": "A laboratory tests serum from a doe in a two-fold dilution series from 1:2 through 1:256 in antigen-coated wells. Color develops in the wells for 1:2, 1:4, 1:8, 1:16, and 1:32, while the wells from 1:64 onward stay clear. How should the antibody titer be reported?",
+   "options": [
+    "32",
+    "64",
+    "16",
+    "5",
+    "256"
+   ],
+   "why": "A titer is the reciprocal of the highest dilution of serum that still gives a positive result. In this format color means antibody to the known antigen was detected, and the last colored well is 1:32, so the titer is 32 (sometimes written as 1:32). The slides show the same setup: wells coated with a known antigen, diluted sera added, and color change meaning antibody was detected at that dilution.",
+   "wrong": [
+    "64 is the first dilution with no color. The titer uses the highest positive dilution, not the first negative one.",
+    "1:16 is positive, but a higher dilution (1:32) is also positive. Reporting 16 underestimates the amount of antibody.",
+    "Five wells are positive, which makes counting tempting. A titer is the reciprocal of a dilution, not the number of positive wells.",
+    "256 is the end of the dilution series tested. Those wells stayed clear, so the number reflects the range of the test, not this doe's antibody."
+   ],
+   "concept": "reading a titer from a dilution series",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Serology in-class Student copy.pdf p35, p37 to p40",
+   "flags": [],
+   "topic": "Reading an antibody titer"
+  },
+  {
+   "id": "S1-W09-13",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Kininases such as ACE degrade bradykinin, so an ACE inhibitor raises bradykinin, which increases vascular permeability (edema) without histamine."
+   ],
+   "stem": "A 10-year-old dog with heart disease was started on an ACE inhibitor 3 weeks ago. It now has recurrent episodes of facial swelling without wheals or itching, and the swelling does not respond to an H1 antagonist. Which change best explains the swelling?",
+   "options": [
+    "Reduced kinin degradation",
+    "Increased histamine release",
+    "Reduced prostacyclin synthesis",
+    "Increased thromboxane synthesis",
+    "Increased lipoxin production"
+   ],
+   "why": "Bradykinin is generated from kininogen by kallikrein and is short-lived because kininases such as ACE degrade it within seconds to minutes. The slides state that ACE inhibitors can increase bradykinin levels. Bradykinin acting on B2 receptors causes vasodilation and increased vascular permeability, producing edema. The absence of wheals and itch, and the lack of response to an H1 antagonist, point away from histamine.",
+   "wrong": [
+    "Histamine causes edema with wheals and pruritus and is the first mediator many think of for swelling. This swelling has neither and does not respond to H1 blockade.",
+    "PGI2 causes vasodilation and inhibits platelet aggregation, so less of it would not create edema. The slides do not link ACE inhibition to prostacyclin.",
+    "Thromboxane A2 causes vasoconstriction and platelet aggregation, not plasma leakage. Nothing connects ACE inhibition to thromboxane.",
+    "Lipoxins are pro-resolving and limit neutrophil recruitment. More lipoxin would calm inflammation rather than cause recurrent swelling."
+   ],
+   "concept": "ACE inhibition raises bradykinin",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Inflammatory Mediators Lesson 56 p14, p19, p20, p22",
+   "flags": [
+    "Heart disease as the indication for an ACE inhibitor and the facial swelling presentation are outside the slides (non-deciding); the deciding fact that ACE inhibitors increase bradykinin is on p14."
+   ],
+   "topic": "Bradykinin and ACE inhibitors"
+  },
+  {
+   "id": "S1-W09-14",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Sparing COX-1 (gastric and renal protection) calls for a selective COX-2 inhibitor; of those, the slides list robenacoxib for cats and dogs."
+   ],
+   "stem": "A 13-year-old cat with osteoarthritis pain has normal kidney values, is well hydrated, and receives no other drugs. The clinician wants the NSAID that best spares COX-1, which protects the gastric mucosa and kidney, and that the lecture lists for cats. Which drug fits?",
+   "options": [
+    "Robenacoxib",
+    "Meloxicam",
+    "Flunixin meglumine",
+    "Phenylbutazone",
+    "Acetylsalicylic acid"
+   ],
+   "why": "Sparing COX-1 means choosing the most COX-2 selective drug, because COX-1 is constitutive and protects the gastric mucosa and renal perfusion. The lecture classifies firocoxib and robenacoxib as selective COX-2 inhibitors and lists robenacoxib for cats and dogs. Meloxicam is also listed for cats and dogs, but only as a preferential (moderately selective) COX-2 inhibitor. Normal kidney values, good hydration, and no corticosteroids mean none of the listed NSAID contraindications applies.",
+   "wrong": [
+    "Meloxicam is listed for cats and dogs, which makes it a strong near neighbor. It is only preferentially COX-2 selective, so it spares COX-1 less than a selective inhibitor.",
+    "Flunixin meglumine is a non-specific COX inhibitor listed for horses. It blocks COX-1 as well as COX-2.",
+    "Phenylbutazone is a non-specific COX inhibitor listed for horses and is linked to idiosyncratic hepatotoxicity. It does not spare COX-1.",
+    "Aspirin is listed with the COX-1 preferring, non-selective inhibitors. It would do the opposite of what the clinician wants."
+   ],
+   "concept": "selective COX-2 inhibitor choice for a cat",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 69 anti-inflammatory drugs p7, p14 to p16, p22",
+   "flags": [
+    "Aspirin is labeled both 'preferential COX-1' and 'non-selective' on p15; either reading makes it wrong here."
+   ],
+   "topic": "Choosing a COX-2 selective NSAID for a cat"
+  },
+  {
+   "id": "S1-W09-15",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 1,
+   "steps": [
+    "No reasoning step: FPT is assessed by measuring IgG in the neonate's serum."
+   ],
+   "stem": "A 1-day-old alpaca cria is weak, and the veterinarian suspects failure of passive transfer. Which sample should be collected to assess whether maternal antibody reached the cria's circulation?",
+   "options": [
+    "Serum",
+    "Dam's colostrum",
+    "Feces",
+    "Nasal swab",
+    "Saliva"
+   ],
+   "why": "Failure of passive transfer means the neonate did not absorb enough maternal antibody into its circulation, so the sample is the neonate's serum. The FPT test on the slides uses the foal's serum as the sample and measures IgG, which reflects colostral IgG that was absorbed.",
+   "wrong": [
+    "Colostral quality matters when looking for a cause of FPT. Testing it does not show what the cria actually absorbed into circulation.",
+    "Feces reflect what passed through the gut, not what reached the bloodstream. Antibody that stays in the gut gives local protection only.",
+    "Mucosal secretions carry IgA for local protection. They do not reflect the circulating IgG that defines passive transfer.",
+    "Saliva contains IgA from a mucosal surface. It does not measure absorbed maternal IgG in the blood."
+   ],
+   "concept": "neonatal serum as the FPT sample",
+   "disc": "Immunology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Fall2026 Mucosal Neonatal Immunity p24, p38",
+   "flags": [
+    "Camelid framing: the slides use the foal as the FPT example; the principle (test neonatal serum for IgG) is stated generally."
+   ],
+   "topic": "Sample for passive transfer testing"
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W09-01",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Antibody to a single epitope with identical lots is monoclonal antibody from one B-cell clone; immunized animals make polyclonal antibody to many epitopes.",
+    "Monoclonal antibody comes from fusing a plasma cell (antibody to one epitope) with a cancer B cell (lives forever), forming a hybridoma that keeps producing antibody."
+   ],
+   "stem": "A diagnostic company needs an unlimited supply of a reagent antibody for a feline virus test. Every lot must bind only one epitope on the viral capsid so results are identical from lot to lot. Immunizing rabbits gave lots that varied and bound several epitopes. Which source of reagent antibody meets the requirement?",
+   "options": [
+    "Hybridoma cell line",
+    "Hyperimmune goat serum",
+    "Cultured plasma cells alone",
+    "Pooled convalescent cat serum",
+    "Colostrum from immune queens"
+   ],
+   "why": "A reagent that binds a single epitope with no lot-to-lot variation is a monoclonal antibody, derived from one B-cell clone. Immunized animals respond to the many epitopes on an antigen with many B-cell clones, so their serum is polyclonal, exactly what happened with the rabbits. The slides describe making monoclonal antibody by fusing a plasma cell that makes antibody to one epitope with a cancer B cell that lives forever. The fusion product, a hybridoma, lives indefinitely and keeps manufacturing the same antibody.",
+   "wrong": [
+    "Hyperimmune serum is a common reagent source, as with goat anti-dog IgG. It is polyclonal, from many B-cell clones each targeting a different epitope, so it fails the single-epitope requirement.",
+    "A single plasma cell does make antibody to one epitope, which is half of the answer. Without fusion to a cancer B cell it does not live forever, so it cannot supply an unlimited reagent.",
+    "Recovered cats have antibody to the virus, but their response is polyclonal because each viral protein carries multiple epitopes. Pooled serum also varies between lots.",
+    "Colostrum is rich in maternal antibody that comes mostly from the dam's serum. That antibody is still polyclonal and limited in supply."
+   ],
+   "concept": "monoclonal antibody production by hybridoma",
+   "disc": "Immunology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "B-cells and antibodies Student copy.pdf p29 to p31, p52; Immune responses to Microbes p3",
+   "flags": [
+    "The feline virus test reagent is an illustrative frame."
+   ],
+   "topic": "Monoclonal versus polyclonal reagents"
+  },
+  {
+   "id": "S2-W09-02",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "In birds the cloacal bursa is the primary lymphoid site of B-cell development and maturation.",
+    "Bursal damage removes the supply of mature B cells, so antibody responses fail, while T cells, which develop in the thymus, keep cell-mediated responses intact."
+   ],
+   "stem": "Broiler chicks in one flock recovered from a viral disease at 3 weeks of age that left the cloacal bursa small and scarred. At 6 weeks, after routine vaccination, they make very little vaccine-specific antibody, yet their T-cell-mediated responses remain normal. Which defect best explains this pattern?",
+   "options": [
+    "Impaired B-cell development",
+    "Impaired T-cell development",
+    "Absent maternal antibody",
+    "Splenic red pulp loss",
+    "Peyer's patch maturation failure"
+   ],
+   "why": "In birds the bursa is the primary site of B-cell development and maturation; immature B cells migrate there from the bone marrow for final development. Damage to the bursa early in life removes the source of mature, naive B cells that would respond to vaccine antigen by becoming plasma cells. T cells develop in the thymus, which explains why cell-mediated responses are intact. A deficit limited to antibody therefore points to the B-cell development site.",
+   "wrong": [
+    "Failed T-cell development in the thymus would impair cell-mediated immunity, and these birds have normal T-cell responses. Congenitally athymic animals are the ones that lack functional Th cells and CTLs.",
+    "Maternal antibody gives short-lived passive protection to the young. Its absence would not stop a 6-week-old bird from making its own antibody after vaccination.",
+    "The red pulp filters and stores red blood cells. Adaptive responses occur in the white pulp, and nothing here points to the spleen.",
+    "Peyer's patches are the primary B-cell tissue in ruminants, which makes this a near neighbor. In birds that role belongs to the bursa, the organ damaged here."
+   ],
+   "concept": "bursa as the avian primary B-cell site",
+   "disc": "Immunology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 51 B & T in-class Student.pdf p11 to p13, p16",
+   "flags": [
+    "The viral cause of bursal damage (for example infectious bursal disease) is outside the slides and non-deciding."
+   ],
+   "topic": "The bursa and avian B cells"
+  },
+  {
+   "id": "S2-W09-03",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "At 30 hours the calf is past gut closure, which is complete by about 24 hours after birth.",
+    "By then the original enterocytes have sloughed and the new enterocytes lack FcRn, so IgG can no longer be bound and taken up into lacteals and capillaries."
+   ],
+   "stem": "A Jersey heifer calf born during a storm is found at 30 hours of age, weak and not yet nursed. She is tube-fed high-quality first milking from her dam. The next day her serum IgG is barely higher than before the feeding. Why did the feeding fail to raise her serum IgG?",
+   "options": [
+    "Loss of FcRn-bearing enterocytes",
+    "IgA predominance in bovine colostrum",
+    "Two-layer placental barrier",
+    "Naive neonatal immune system",
+    "Maternal antibody interference"
+   ],
+   "why": "Maternal IgG reaches neonatal circulation by binding FcRn on intestinal epithelial cells and being taken up by pinocytosis. Gut permeability is highest right after birth, declines after about 8 to 12 hours, and by 24 hours there is little to no absorption. The slides explain why: by 24 hours the neonatal enterocytes have sloughed and the new enterocytes lack FcRn for IgG. At 30 hours the antibody stays in the gut, where it can still protect locally but cannot raise serum IgG.",
+   "wrong": [
+    "IgA dominates most milk and is not absorbed, which makes this tempting. The slides state that IgG dominates ruminant colostrum and milk, so the feeding contained plenty of IgG.",
+    "The ruminant placenta (2 cell layers) explains why the calf was born without maternal antibody. It has no bearing on absorption from the gut after birth.",
+    "Neonates of long-gestation species have a functional but naive immune system. That affects their own active responses, not uptake of preformed maternal IgG.",
+    "Maternally derived antibody can neutralize vaccine antigen in young animals. It does not block intestinal absorption of colostral IgG."
+   ],
+   "concept": "gut closure and loss of FcRn after 24 hours",
+   "disc": "Physiology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Fall2026 Mucosal Neonatal Immunity p16, p18, p19, p22, p23, p27, p44",
+   "flags": [],
+   "topic": "Why late colostrum does not reach the blood"
+  },
+  {
+   "id": "S2-W09-04",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "An intracellular, Gram-negative bacterium causing abortion that persists from season to season fits Chlamydia (C. abortus).",
+    "Chlamydia secretes CPAF, a protease that degrades transcription factors needed for MHC-I and MHC-II expression, reducing antigen presentation to CTLs and T-helper cells."
+   ],
+   "stem": "A ewe that aborted last season from an intracellular Gram-negative bacterium still harbors the organism this year. Studies of her infected cells show that a protease secreted by the bacterium into the host cell cytoplasm degrades transcription factors the cell needs. Which immune evasion mechanism best explains the persistence?",
+   "options": [
+    "Reduced MHC expression",
+    "Antigenic drift",
+    "Provirus integration",
+    "Cyst wall sequestration",
+    "Complement inactivation"
+   ],
+   "why": "An intracellular, Gram-negative bacterium that causes ewe abortion and persists into the next season fits Chlamydia abortus. The immune evasion slide states that Chlamydia secretes CPAF into the host cell cytoplasm, a protease that degrades transcription factors required to express MHC-I and MHC-II molecules. With less MHC, infected cells present fewer peptides to CTLs and T-helper cells, weakening the cell-mediated response that intracellular pathogens require. Evasion of this kind is how pathogens establish chronic or latent infection.",
+   "wrong": [
+    "Antigenic drift is a viral strategy on the slides that escapes humoral immunity by mutation. The stem describes a protease acting on host transcription factors, not changes in the organism's own antigens.",
+    "Integration of the viral genome as a provirus is how retroviruses persist. A bacterium degrading host transcription factors is a different mechanism.",
+    "A surrounding cyst wall hides Trichinella larvae, a parasite strategy. Nothing in the stem describes a cyst.",
+    "Inactivation of complement appears among parasite evasion strategies. The protease here targets transcription factors inside the host cell, which act on MHC expression, not on complement."
+   ],
+   "concept": "Chlamydia CPAF reduces MHC expression",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes Student copy.pdf p54, p58, p60; In-class sheep abortion p36",
+   "flags": [],
+   "topic": "How Chlamydia hides from T cells"
+  },
+  {
+   "id": "S2-W09-05",
+   "lec": "W9: Serology",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 3,
+   "steps": [
+    "Whether the horse can infect mosquitoes depends on virus in its blood now (viremia), not on antibody.",
+    "With vector-borne viruses, viremia and infectiousness can occur before seroconversion, so the agent must be detected (PCR or culture) rather than the antibody response."
+   ],
+   "stem": "In late summer a horse on a farm near wetlands develops fever and mild ataxia. A mosquito-borne virus is suspected, and the other horses share the same mosquito exposure. The owner wants to know today whether this horse could be a source of virus for biting mosquitoes. Which approach answers that question best?",
+   "options": [
+    "PCR on blood",
+    "Single serum IgG titer",
+    "Acute and convalescent titers",
+    "Serum IgM titer",
+    "Serum protein electrophoresis"
+   ],
+   "why": "The question is whether virus is circulating now, because a mosquito becomes infected by feeding on a viremic host. The serology slides show that with vector-borne viruses such as West Nile and Eastern Equine Encephalitis viruses, the infected animal can infect a new vector before it seroconverts and maybe before clinical signs. For the mosquito-borne virus timeline, viremia is detected with culture and PCR, and serology is often negative when the patient is first ill. Detecting the agent, not the antibody response, answers a transmission question.",
+   "wrong": [
+    "A single IgG titer reflects past exposure and appears late in a primary response. It cannot show whether virus is in the blood today.",
+    "Paired titers can confirm recent infection, but the convalescent sample is taken 14 to 21 days later. That answer comes too late, and rising antibody does not show viremia.",
+    "IgM appears first and suggests a recent first exposure, which makes it tempting. In the slide timeline IgM appears around day 12, after viremia has begun, so a negative result would not exclude infectiousness.",
+    "Electrophoresis shows the gamma globulin fraction as a whole. It is not specific for any virus and says nothing about viremia."
+   ],
+   "concept": "detecting the agent to judge infectiousness before seroconversion",
+   "disc": "Virology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Serology in-class Student copy.pdf p18, p19, p26, p47",
+   "flags": [
+    "The wetland setting and ataxia are non-deciding details.",
+    "The IgM at about day 12 timeline comes from the human Zika, Dengue, and Chikungunya slide and is applied by analogy in a distractor explanation."
+   ],
+   "topic": "Detect the agent when transmission is the question"
+  },
+  {
+   "id": "S2-W09-06",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "steps": [
+    "A crush injury with negative cultures is sterile inflammation, so the trigger is a host-derived DAMP rather than a microbial PAMP.",
+    "HMGB1, normally a nuclear protein, is passively released from necrotic cells and acts as an alarmin through RAGE and TLR2/TLR4, activating NF-kB and cytokine production."
+   ],
+   "stem": "A cow is trapped under a gate for several hours and develops a large area of crushed, necrotic muscle. By the next day the area is hot and swollen, and a biopsy shows neutrophil infiltration. Aerobic and anaerobic cultures of the tissue are negative. Which molecule most likely started the inflammatory response?",
+   "options": [
+    "HMGB1",
+    "Lipopolysaccharide",
+    "Flagellin",
+    "Lipoteichoic acid",
+    "Unmethylated CpG DNA"
+   ],
+   "why": "A crush injury with negative cultures is sterile, so the trigger must come from damaged host cells rather than microbes. HMGB1 is normally a nuclear DNA-binding protein; it is passively released from necrotic cells and functions as an alarmin, a damage-associated molecular pattern (DAMP). It signals through RAGE and TLR2/TLR4 to activate NF-kB and the production of pro-inflammatory cytokines and chemokines. The slide's key concept is that HMGB1 is a DAMP, not a microbial PAMP.",
+   "wrong": [
+    "LPS from Gram-negative bacteria is a potent trigger through TLR4, a receptor HMGB1 also uses. Negative cultures and a crush injury give no source of LPS.",
+    "Flagellin is a bacterial PAMP recognized by TLR5. No bacteria were found, so there is no flagellin to recognize.",
+    "Lipoteichoic acid is a PAMP from Gram-positive bacteria. The negative cultures and sterile mechanism of injury rule it out.",
+    "Unmethylated CpG DNA is a bacterial or viral nucleic acid detected by endosomal TLR9. Necrotic host cells release host molecules, not microbial DNA."
+   ],
+   "concept": "HMGB1 as a DAMP in sterile necrosis",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Inflammatory Mediators Lesson 56 p29, p31, p32",
+   "flags": [
+    "Culture results are a supplied detail."
+   ],
+   "topic": "Sterile inflammation and DAMPs"
+  },
+  {
+   "id": "S2-W09-07",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Icterus with markedly elevated liver enzymes and normal kidney function localize the problem to the liver.",
+    "Among NSAID adverse effects the slides list hepatotoxicity as an idiosyncratic reaction to carprofen and phenylbutazone."
+   ],
+   "stem": "A 7-year-old Labrador retriever started carprofen for hip osteoarthritis 3 weeks ago. It now has anorexia, vomiting, and yellow mucous membranes. Liver enzyme activities are markedly elevated, urine concentrating ability is normal, there is no melena, and the dog receives no other drugs. Which adverse effect best explains these findings?",
+   "options": [
+    "Idiosyncratic hepatotoxicity",
+    "Gastric ulceration",
+    "Acute tubular injury",
+    "Impaired platelet aggregation",
+    "Iatrogenic hyperadrenocorticism"
+   ],
+   "why": "Yellow mucous membranes with markedly elevated liver enzyme activity point to the liver, and normal urine concentrating ability argues against kidney injury. Among NSAID adverse effects the lecture lists hepatotoxicity as an idiosyncratic reaction to phenylbutazone and carprofen. The timing, weeks after starting carprofen with no other drugs, fits a drug reaction. Gastric and renal adverse effects are also important with NSAIDs, but these findings do not support them.",
+   "wrong": [
+    "Stomach ulceration is the most familiar NSAID concern, and vomiting fits. It does not explain icterus with markedly elevated liver enzymes, and there is no melena.",
+    "NSAIDs can cause acute tubular injury and papillary necrosis. Normal urine concentrating ability makes kidney damage unlikely, and kidney injury would not cause icterus.",
+    "NSAIDs inhibit platelet aggregation and prolong bleeding time. That causes bleeding tendencies, not yellow mucous membranes.",
+    "Iatrogenic Cushing's disease is a glucocorticoid adverse effect. Carprofen is an NSAID, and this dog receives no steroids."
+   ],
+   "concept": "carprofen idiosyncratic hepatotoxicity",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Lesson 69 anti-inflammatory drugs p15, p19, p29",
+   "flags": [
+    "'No melena' and normal urine concentrating ability are supplied exclusion details; the link from ulcers to melena is general clinical knowledge."
+   ],
+   "topic": "Recognizing NSAID hepatotoxicity"
+  },
+  {
+   "id": "S2-W09-08",
+   "lec": "W9: Abortions at Happy Heel Farm CBL",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "steps": [
+    "Near-term abortions, placentitis with red cotyledons and intercotyledonary exudate, and Gram-negative intracellular organisms on a placental smear indicate enzootic abortion (Chlamydia abortus), spread by aborted material and vaginal discharge.",
+    "The agent is already in the flock, so biocontainment, not bioexclusion, is needed: separate aborting ewes from the rest of the flock."
+   ],
+   "stem": "In a 220-ewe Dorset flock, 9 ewes aborted near term over 2 weeks. Aborted placentas have red cotyledons with thickened, exudate-covered tissue between them, and a placental smear shows organisms compatible with a Gram-negative intracellular bacterium. The aborted ewes are still penned with ewes yet to lamb. Which measure should start now to limit spread within the flock?",
+   "options": [
+    "Isolating aborted ewes",
+    "Quarantining new purchases",
+    "Sourcing accredited replacements",
+    "Paired serology of all ewes",
+    "Retaining aborters' ewe lambs"
+   ],
+   "why": "Near-term abortions, placentitis with red cotyledons and intercotyledonary exudate, and organisms compatible with a Gram-negative intracellular bacterium on a placental smear fit Chlamydia abortus. It spreads through exposure to aborted materials and vaginal discharge, so penning aborted ewes with ewes yet to lamb exposes the susceptible group. Because the agent has already entered the flock, this is a biocontainment problem. The first biocontainment measure on the slides is to separate sick and aborting ewes from the rest of the flock.",
+   "wrong": [
+    "Quarantine is a bioexclusion measure that keeps new pathogens out. The agent is already in this flock, so quarantine does nothing for the ewes at risk now.",
+    "Buying from accredited sources prevents introduction and is good long-term advice. It is still bioexclusion and does not stop spread among the current ewes.",
+    "Paired serology 2 to 3 weeks apart can show seroconversion and define the problem. It is a diagnostic step, not a control measure, and results take about 3 weeks.",
+    "Keeping ewe lambs from aborted ewes as replacements is specifically listed as something not to do. It would carry infection into the next breeding group."
+   ],
+   "concept": "biocontainment by isolating aborting ewes",
+   "disc": "One Health and public health",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "In-class sheep abortion for students Fall 2026.pdf p10, p18, p32, p35, p36, p38, p50, p53",
+   "flags": [
+    "The flock details are new; the teaching point (aborted ewes housed with pregnant ewes) parallels the CBL history but the case is not copied."
+   ],
+   "topic": "Biocontainment in an abortion outbreak"
+  },
+  {
+   "id": "S2-W09-09",
+   "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Shock calls for a short (1 to 2 day) IV or IM course with a water-soluble preparation.",
+    "Succinate and phosphate esters are very soluble and released within minutes, whereas acetate, phenylpropionate, and acetonide esters release over days to weeks."
+   ],
+   "stem": "A 5-year-old Boxer collapses with pale mucous membranes, weak pulses, and hypotension minutes after a wasp sting. Intravenous fluids are started, and the clinician adds a glucocorticoid for a short 1 to 2 day course. Which formulation best fits this situation?",
+   "options": [
+    "Prednisolone sodium succinate",
+    "Prednisolone acetate",
+    "Triamcinolone acetonide",
+    "Dexamethasone phenylpropionate",
+    "Fludrocortisone"
+   ],
+   "why": "Shock calls for a short course (1 to 2 days) given IV or IM, and the treatment-length table pairs shock with a water-soluble preparation. Succinate and phosphate esters are very soluble and released within minutes, so prednisolone sodium succinate acts quickly after IV injection. Acetate and phenylpropionate esters are moderately soluble and released over days to weeks, and acetonides are released over weeks, which suits sustained or local effects rather than an emergency.",
+   "wrong": [
+    "This is the same steroid in a different ester. Acetate is only moderately soluble and is released over days or weeks, too slowly for shock.",
+    "Acetonides are poorly soluble and released over weeks, which suits long local effects. They are the wrong choice for an emergency.",
+    "Dexamethasone is highly potent, which tempts students who equate potency with speed. The phenylpropionate ester is released over days to weeks, so onset is not rapid.",
+    "Fludrocortisone has by far the highest mineralocorticoid potency on the potency table. Potency is not the property this emergency requires, and the slides give it no role in shock."
+   ],
+   "concept": "rapid-release glucocorticoid ester for shock",
+   "disc": "Pharmacology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Lesson 69 anti-inflammatory drugs p27, p28, p33",
+   "flags": [
+    "The wasp sting trigger is a non-deciding detail. The treatment-length table (p33) is used only for its shock, IV/IM, water-soluble row."
+   ],
+   "topic": "Matching glucocorticoid ester to urgency"
+  },
+  {
+   "id": "S2-W09-10",
+   "lec": "W9: B-Lymphocytes and Antibody Production",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "IgM and IgG differ in class (isotype), and class is defined by the Fc heavy-chain constant region; this class switch changes the Fc while the Fab, and so antigen specificity, stays the same."
+   ],
+   "stem": "A gilt's first antibody against a viral capsid epitope is IgM. Two weeks later, after cytokine signals from T-helper cells, her B cells produce IgG that binds the same epitope. Which part of the antibody molecule differs between her early and later antibody?",
+   "options": [
+    "Fc region",
+    "Fab region",
+    "Variable light chain",
+    "Epitope specificity",
+    "Secretory component"
+   ],
+   "why": "Class switching changes the Fc region, which defines the antibody class and its biological activity. The Fab region, the antigen-binding part made of light and heavy chains, stays the same, so the antibody still recognizes the same epitope. That is why the gilt's IgG binds the same capsid epitope as her earlier IgM. The switch depends on cytokine help from T-helper cells, which is available for protein antigens.",
+   "wrong": [
+    "The Fab binds antigen and is identical to the BCR of the B cell that made it. It stays the same during class switching, which is why the epitope recognized is unchanged.",
+    "Light chains are part of the Fab region, which does not change in class switching. The Fc region consists of heavy chains only.",
+    "The stem shows IgG binding the same epitope, so specificity did not change. Class switching alters function, not what is recognized.",
+    "Secretory component protects dimeric IgA from proteases in the intestine. It is not part of IgM or IgG and plays no role in class switching."
+   ],
+   "concept": "class switching changes Fc not Fab",
+   "disc": "Immunology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "B-cells and antibodies Student copy.pdf p22, p23, p36 to p40, p46",
+   "flags": [],
+   "topic": "What changes in class switching"
+  },
+  {
+   "id": "S2-W09-11",
+   "lec": "W9: Lesson 51 B- and T-Cell Development",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "Secondary follicles with germinal centers and node enlargement develop when antigen stimulates lymphocyte proliferation; an unstimulated node is small with primary follicles."
+   ],
+   "stem": "A dog has had a draining wound on its left forelimb for 1 week. The left superficial cervical lymph node is enlarged. A biopsy shows the cortex filled with large follicles containing germinal centers, an expanded paracortex, and many plasma cells in the medulla. What does this pattern indicate?",
+   "options": [
+    "Antigenic stimulation",
+    "Unstimulated resting node",
+    "Primary lymphoid tissue function",
+    "Severe combined immunodeficiency",
+    "Thymic involution"
+   ],
+   "why": "Lymph nodes filter lymph and are the major site where antigen stimulates the adaptive immune system. Without antigenic stimulation a node is small and contains primary follicles of naive lymphocytes. After infection or vaccination the node enlarges and secondary follicles with germinal centers develop in the B-cell cortex, the T-cell paracortex expands, and plasma cells accumulate in the medulla. Lymph draining from the infected wound explains the stimulation.",
+   "wrong": [
+    "A resting node is small with primary follicles of naive lymphocytes. This node is enlarged and has germinal centers.",
+    "Lymph nodes are secondary lymphoid tissues, where mature naive cells meet antigen. B- and T-cell development takes place in primary tissues such as bone marrow and thymus.",
+    "SCID foals lack functional B and T cells, so their nodes could not form follicles or plasma cells. This node is full of activated lymphocytes.",
+    "The thymus involutes at puberty and is replaced mainly by adipose tissue. It is a separate organ and does not explain changes in a peripheral node."
+   ],
+   "concept": "reactive lymph node histology",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Lesson 51 B & T in-class Student.pdf p3, p7, p11, p19, p20",
+   "flags": [
+    "The draining wound history is a non-deciding detail; germinal centers are labeled 'FYI: GC' on p20."
+   ],
+   "topic": "Reading a reactive lymph node"
+  },
+  {
+   "id": "S2-W09-12",
+   "lec": "W9: Mucosal and Neonatal Immunity",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "A first vaccination needs about 7 to 10 days before adaptive immunity is detectable, whereas passively transferred antitoxin antibody takes effect immediately."
+   ],
+   "stem": "An unvaccinated 8-year-old horse has a deep puncture wound in the sole of its hoof. The owner wants protection against tetanus starting today, and the horse's vaccine series will also begin. What should be given now for immediate protection?",
+   "options": [
+    "Antitoxin antibody",
+    "Toxoid vaccine alone",
+    "Second toxoid dose",
+    "Oral equine colostrum",
+    "Immune cell transfer"
+   ],
+   "why": "Passive immunity is the transfer of antibodies made by one individual to another; it takes effect immediately but is short-lived because the antibodies are not replenished. The slides use tetanus antitoxin, antibodies against tetanus toxin made in one animal and injected into another, as an example of treating or preventing disease. A first vaccination starts a primary response that takes about 7 to 10 days before adaptive immunity is detectable. Antitoxin now covers that gap while the horse's own response develops.",
+   "wrong": [
+    "Vaccination gives lasting active immunity, which is why the series is started too. A primary response takes 7 to 10 days, too slow for a wound that needs protection today.",
+    "A second dose boosts a memory response in a previously vaccinated horse. This horse is unvaccinated, so there are no memory cells to recall.",
+    "Colostrum delivers antibody to neonates before gut closure. An adult horse's gut does not absorb antibody into circulation.",
+    "The slides note passive transfer rarely involves immune cells. Preformed antibody is what protects immediately against the toxin."
+   ],
+   "concept": "passive immunity with tetanus antitoxin",
+   "disc": "Immunology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Fall2026 Mucosal Neonatal Immunity p15, p23; B-cells and antibodies p24",
+   "flags": [
+    "A hoof puncture as a tetanus risk is a non-deciding clinical detail."
+   ],
+   "topic": "Passive immunity for immediate protection"
+  },
+  {
+   "id": "S2-W09-13",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "steps": [
+    "Fungal hyphae are too large for efficient phagocytosis, so innate killing is often ineffective even with phagocytes present."
+   ],
+   "stem": "A pet parrot has a fungal lung infection, and airway samples show long, branching hyphae. Neutrophils and macrophages surround the fungal elements, but few are destroyed. Why do these phagocytes fail to clear the infection?",
+   "options": [
+    "Excessive organism size",
+    "Intracellular residence",
+    "Antigenic variation",
+    "Cyst wall sequestration",
+    "Rapid cell-to-cell spread"
+   ],
+   "why": "Fungi are difficult to control because of their large size. The slides use Aspergillus lung infection as the example: phagocytes can ingest fungal elements, but killing is often ineffective, and hyphae are too large for efficient phagocytosis. The innate response therefore commonly results in acute inflammation, and the most effective adaptive response is Th1 activation with IFN-gamma-enhanced macrophage killing.",
+   "wrong": [
+    "Some fungi, such as Histoplasma, can live inside cells. These hyphae lie outside cells, surrounded by phagocytes.",
+    "Antigenic variation lets parasites and viruses escape antibody. It does not explain why phagocytes surrounding hyphae fail to kill them.",
+    "A cyst wall hides Trichinella larvae, a parasite strategy. No cyst is described here.",
+    "Rapid spread from one host cell to another is the 'catch me if you can' strategy of some intracellular bacteria and viruses. Hyphae grow outside cells."
+   ],
+   "concept": "hyphae too large for phagocytosis",
+   "disc": "Mycology",
+   "species": "Bird",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Immune responses to Microbes Student copy.pdf p15, p44, p45, p58",
+   "flags": [
+    "The parrot species framing is outside the slides (non-deciding); the slide example is Aspergillus lung infection in general."
+   ],
+   "topic": "Why phagocytes fail against fungal hyphae"
+  },
+  {
+   "id": "S2-W09-14",
+   "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 2,
+   "steps": [
+    "The main shock organ in anaphylaxis varies by species: the dog's is the liver and GI tract, while the cat's is the respiratory tract (bronchoconstriction, acute dyspnea, wheezing), so the cat should not be expected to mirror the dog."
+   ],
+   "stem": "A 3-year-old cat collapses within minutes of a drug injection, and anaphylaxis is recognized. The owner's dog reacted to the same drug last year with vomiting and diarrhea, and she asks whether the cat will react the same way. Which organ system is the expected main shock organ in this cat?",
+   "options": [
+    "Respiratory tract",
+    "Liver and GI tract",
+    "Pulmonary vasculature",
+    "Skin",
+    "Kidney"
+   ],
+   "why": "Anaphylaxis is not simply a histamine disease: the main shock organ varies by species. The species table lists the liver and GI tract for the dog, which fits the owner's dog, but the respiratory tract for the cat, with bronchoconstriction, acute dyspnea, wheezing, and often minimal GI signs. The clinician should therefore expect this cat's reaction to center on the airways rather than mirror the dog's.",
+   "wrong": [
+    "The liver and GI tract are the shock organ in the dog, which explains the owner's dog's vomiting, diarrhea, and collapse. The cat's main shock organ is different.",
+    "Pulmonary vascular effects and pulmonary hypertension are the pattern listed for cattle and pigs. The cat's pattern is airway bronchoconstriction with wheezing.",
+    "Wheals and pruritus can occur with histamine release. The species table does not list skin as any species' shock organ.",
+    "No species in the anaphylaxis table has the kidney as its shock organ. Nothing in this cat points to the kidney."
+   ],
+   "concept": "feline anaphylaxis shock organ",
+   "disc": "General pathology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Inflammatory Mediators Lesson 56 p12",
+   "flags": [
+    "The drug injection trigger and the owner's dog are non-deciding framing details."
+   ],
+   "topic": "Species shock organs in anaphylaxis"
+  },
+  {
+   "id": "S2-W09-15",
+   "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+   "weeks": [
+    9
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "mechanism",
+   "level": 1,
+   "steps": [
+    "No reasoning step: Th-2 cells are defined by IL-4 and IL-5."
+   ],
+   "stem": "A goat with a heavy intestinal worm burden mounts a strong T-helper 2 response. Which pair of cytokines characterizes this T-helper subset?",
+   "options": [
+    "IL-4 and IL-5",
+    "IFN-gamma and IL-2",
+    "IL-10 and TGF-beta",
+    "IL-1 and IL-6",
+    "CXCL8 and CCL11"
+   ],
+   "why": "T-helper cells are divided by the cytokines they make: Th-1 cells make IFN-gamma and IL-2, and Th-2 cells make IL-4 and IL-5. Th-2 cytokines promote humoral (antibody) immunity, and helminths drive a predominant Th2 response with IgE production.",
+   "wrong": [
+    "IFN-gamma and IL-2 are the Th-1 cytokines. They promote cell-mediated immunity and macrophage activation, not the Th2 response to worms.",
+    "IL-10 and TGF-beta are anti-inflammatory and regulatory mediators. They are not the defining Th2 pair.",
+    "IL-1 and IL-6 are pro-inflammatory cytokines from activated macrophages. They drive fever and the acute-phase response.",
+    "These are chemokines that recruit neutrophils and eosinophils. They guide cell migration rather than define a T-helper subset."
+   ],
+   "concept": "Th2 cytokines IL-4 and IL-5",
+   "disc": "Immunology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Immune responses to Microbes Student copy.pdf p39, p42; Lesson 51 p23, p24",
+   "flags": [],
+   "topic": "Th1 versus Th2 cytokines"
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Fab region",
+   "def": "Antigen-binding part of an antibody, made of light and heavy chains; identical to the BCR of the B cell that made it."
+  },
+  {
+   "term": "Fc region",
+   "def": "Heavy-chain tail of an antibody that defines its class and biological activity, such as binding phagocyte Fc receptors or complement."
+  },
+  {
+   "term": "Class switching",
+   "def": "Change of the Fc region (for example IgM to IgG) driven by T-helper cytokines; antigen specificity does not change."
+  },
+  {
+   "term": "Monoclonal antibody",
+   "def": "Antibody from a single B-cell clone, made by a hybridoma (a plasma cell fused with a cancer B cell)."
+  },
+  {
+   "term": "Gut closure",
+   "def": "Loss of neonatal absorption of maternal IgG by about 24 hours after birth, when new enterocytes lack FcRn."
+  },
+  {
+   "term": "Failure of passive transfer",
+   "def": "The neonate absorbs too little maternal antibody; in foals, IgG below 400 mg/dL (800 mg/dL or more is adequate)."
+  },
+  {
+   "term": "Window of susceptibility",
+   "def": "Period when maternal antibody is too low to protect but high enough to block vaccination; usually 8 to 12 weeks in puppies and kittens."
+  },
+  {
+   "term": "Cross-presentation",
+   "def": "Dendritic cells and macrophages move engulfed extracellular antigen onto MHC-I to activate CTLs."
+  },
+  {
+   "term": "Delayed-type hypersensitivity",
+   "def": "Antigen-specific cell-mediated response in which Th-1 cells release IFN-gamma to activate macrophages; the basis of TB skin tests."
+  },
+  {
+   "term": "Interferon-gamma release assay",
+   "def": "In vitro TB test: whole blood incubated with M. bovis antigen and IFN-gamma measured; one visit, results in about 24 hours."
+  },
+  {
+   "term": "Titer",
+   "def": "The reciprocal of the highest serum dilution that gives a positive test result."
+  },
+  {
+   "term": "Seroconversion",
+   "def": "The point at which specific antibody becomes detectable in serum after infection or vaccination."
+  },
+  {
+   "term": "Serovar (serotype)",
+   "def": "A grouping within a microbial species defined by surface antigens that trigger distinct, non-cross-reactive antibody."
+  },
+  {
+   "term": "HMGB1",
+   "def": "Nuclear protein released from necrotic cells that acts as a DAMP (alarmin) through RAGE and TLR2/TLR4."
+  },
+  {
+   "term": "Leukotrienes",
+   "def": "Lipoxygenase products of arachidonic acid; LTB4 attracts neutrophils, and LTC4 to LTE4 cause bronchoconstriction and mucus secretion."
+  },
+  {
+   "term": "Biocontainment",
+   "def": "Internal biosecurity: measures that stop an agent already on a farm from spreading, such as separating aborting ewes."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W9: B-Lymphocytes and Antibody Production",
+    "questions": [
+     {
+      "q": "Why can B cells responding to a protein antigen make IgG and memory cells, while B cells responding to LPS make only IgM each time?",
+      "hint": "Think about which B cells can present peptide to T-helper cells, and what that help makes possible.",
+      "strong": "A strong answer includes that B cells whose BCRs recognize protein antigens internalize and process the protein, present peptides to activated T-helper cells, and receive cytokine help, which allows clonal expansion into plasma cells and memory B cells, class switching (for example to IgG), and affinity maturation. B cells responding to non-protein antigens such as LPS of Gram-negative bacteria get no T-helper help, so there is no class switching (only IgM), no memory, and the response is the same each time, although that IgM is still specific.",
+      "push": "Since memory occurs primarily in response to protein antigens, what kind of antigen would a vaccine need to include to produce a memory response?"
+     },
+     {
+      "q": "Why does class switching change what an antibody does without changing what it binds?",
+      "hint": "Separate what the antibody binds from what the antibody does.",
+      "strong": "A strong answer includes that the Fc region (heavy-chain constant region) defines the class and the biological activity, such as complement binding and Fc receptors on phagocytes or mast cells, and it is the part that changes in class switching. The Fab region (light and heavy chains) binds antigen and stays the same, so specificity does not change. In serum IgM appears first and class-switched IgG predominates later, and switching depends on T-helper cytokines (Th1 cytokines favor opsonizing IgG).",
+      "push": "A cow's early IgM and later IgG bind the same epitope. Which of the two can bind Fc receptors on her neutrophils, and what does that add to her defense?"
+     },
+     {
+      "q": "A reagent is labeled 'rabbit anti-cat IgM.' Which animal made it, what was injected, and which part of the cat antibody does it bind?",
+      "hint": "Read the name from left to right: the first species made the antibody, and the target after 'anti' was injected into it.",
+      "strong": "A strong answer includes that a rabbit made the antibody after being injected with cat IgM, which it saw as a foreign protein; the rabbit antibody's Fab binds the Fc region of cat IgM, because the class name refers to the Fc. Because it is polyclonal it recognizes multiple epitopes on that Fc. In a test, cat serum is added to wells coated with the known pathogen antigen, and a labeled (for example HRP) rabbit anti-cat IgM reveals any bound cat IgM by a color change after substrate is added.",
+      "push": "Why would a lab choose an anti-IgM reagent rather than an anti-IgG reagent when it wants evidence of a recent first exposure?"
+     },
+     {
+      "q": "Why would a single narrow spike in the gamma region of a serum protein electrophoresis worry you more than a broad rise in that region?",
+      "hint": "Recall which fraction holds most antibody, and what 'monoclonal' means.",
+      "strong": "A strong answer includes that most antibody is in the gamma globulin fraction. A single narrow spike means a large amount of one type of antibody from one B-cell clone, which the slides describe as suggestive of a plasma cell tumor. A broad rise reflects polyclonal antibody from many clones, each recognizing a different epitope, as in a normal response to a pathogen or vaccine.",
+      "push": "How would the gamma fraction of a newborn calf look before suckling compared with after colostrum, and why?"
+     },
+     {
+      "q": "Why is IgA, rather than IgM, the antibody best suited to protecting mucosal surfaces?",
+      "hint": "Compare where each class can go and what protects it there.",
+      "strong": "A strong answer includes that dimeric IgA is transported across mucosal surfaces and has a secretory component that prevents degradation by intestinal proteases; it passes into milk, saliva, tears, and bile and prevents bacteria and viruses from adhering to epithelium (immune exclusion). IgM is pentameric, and its large size restricts tissue penetration, so it stays mainly in blood and lymph.",
+      "push": "Why does maternal IgA in milk protect a newborn's gut even though it is never absorbed into the circulation?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 51 B- and T-Cell Development",
+    "questions": [
+     {
+      "q": "Why do SCID foals stay healthy for the first few weeks of life even though they have no functional B or T cells?",
+      "hint": "List what still works in a foal born without functional B and T cells.",
+      "strong": "A strong answer includes that the innate immune system is intact as the first line of defense and that the foal receives passive maternal antibody from colostrum. Maternal antibody is short-lived and the foal cannot make its own adaptive response, so at 2 to 8 weeks signs such as fever, respiratory stress, and diarrhea appear, and the foals die of overwhelming infections.",
+      "push": "Which zones of a SCID foal's lymph nodes would you expect to be poorly populated, given where B and T cells sit in a normal node?"
+     },
+     {
+      "q": "Where do B cells develop in a chicken, a calf, and a mouse, and why does that matter when you read about the 'primary' lymphoid tissues of a species?",
+      "hint": "Match each species to bone marrow, Peyer's patches, or the bursa.",
+      "strong": "A strong answer includes that in the chicken the bursa (found only in birds) is the primary site of B-cell development, with immature B cells migrating there from the bone marrow; in the calf, Peyer's patches are the primary B-cell tissue and shrink as the animal matures; in the mouse, bone marrow is primary and Peyer's patches act mainly as secondary lymphoid tissue. Primary tissues are where cells develop and mature; secondary tissues are where mature, naive cells meet antigen.",
+      "push": "Where do T cells develop in all three species, and what happens to that organ after puberty?"
+     },
+     {
+      "q": "Why does a positive tuberculin skin test take about 72 hours to reach peak swelling?",
+      "hint": "Ask which cells respond to the injected PPD and what they must recruit.",
+      "strong": "A strong answer includes that the reaction is a DTH response: antigen-specific memory Th1 cells recognize the injected tuberculin, become activated, secrete IFN-gamma, and call in and activate macrophages, producing local inflammation. Recruiting and activating cells takes time, so peak swelling is at about 72 hours after injection.",
+      "push": "Why would a cow that cleared an M. bovis infection still react on the skin test?"
+     },
+     {
+      "q": "A cow has a positive caudal fold test. What would you do next, and why is the caudal fold result not enough on its own?",
+      "hint": "Ask what the test detects and what antigens were injected.",
+      "strong": "A strong answer includes that a positive caudal fold test identifies the cow as a suspect for exposure; PPD contains antigens common to all Mycobacterium, so the test is not specific for M. bovis and does not mean current infection or disease. The next step is the Comparative Cervical test, performed by federal or state veterinarians, with one neck site injected with M. bovis antigens and one with M. avium complex antigens, read at about 72 hours.",
+      "push": "What would you tell the owner if the Comparative Cervical test then shows no exposure to M. bovis?"
+     },
+     {
+      "q": "Why might a cow exposed to M. bovis earlier today test negative on a skin test?",
+      "hint": "How long does a first adaptive response take before memory cells exist?",
+      "strong": "A strong answer includes that a cow exposed for the first time today has not had time to generate an adaptive response, so she has no memory Mycobacterium-specific Th1 cells to respond to the injected PPD; a primary response takes about 7 to 10 days to become detectable.",
+      "push": "What exactly does the IFN-gamma release assay measure, and which cells in the blood sample produce it?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Mucosal and Neonatal Immunity",
+    "questions": [
+     {
+      "q": "Why are newborn foals and calves totally dependent on colostrum for maternal antibody, while puppies receive a little before birth?",
+      "hint": "Count the cell layers between maternal and fetal circulation.",
+      "strong": "A strong answer includes that prenatal antibody transfer depends on placentation: primates (no layers) have transfer, dogs and cats (1 layer) slight, horses (3 layers) and ruminants (2 layers) none. Newborn horses and ruminants are totally devoid of maternal antibody and receive all of it after birth through colostrum and milk.",
+      "push": "What would serum protein electrophoresis of a calf show before suckling compared with after colostrum?"
+     },
+     {
+      "q": "Why does the timing of the first colostrum feeding matter so much in a newborn foal or calf?",
+      "hint": "Think about FcRn and how long the neonatal gut keeps it.",
+      "strong": "A strong answer includes that maternal IgG binds FcRn on the neonate's intestinal epithelial cells, is taken in by pinocytosis, and enters lacteals and capillaries. Permeability is highest right after birth and declines after about 8 to 12 hours; by 24 hours (gut closure) there is little to no absorption because the enterocytes have sloughed and the new ones lack FcRn. The optimal time for absorption is the first 12 hours.",
+      "push": "After gut closure, what good does colostrum or milk still do for the neonate?"
+     },
+     {
+      "q": "A 6-hour-old foal has a serum IgG below 400 mg/dL. What would you do next, and why?",
+      "hint": "Is the gut still open, and what can be given by mouth?",
+      "strong": "A strong answer includes that IgG below 400 mg/dL is failure of passive transfer (800 mg/dL or more is adequate). At 6 hours gut closure has not occurred, so antibody can be given orally by tube or bottle: colostrum, commercial antibody, or plasma from the same species, with the dam's being best. The sample is the foal's serum and the test measures IgG, for example an ELISA with 400 and 800 mg/dL standards.",
+      "push": "Which reasons for FPT would make you look at the mare rather than the foal?"
+     },
+     {
+      "q": "Why does maternal IgA in milk protect the neonatal gut even after gut closure?",
+      "hint": "Is IgA absorbed, and where does it work?",
+      "strong": "A strong answer includes that IgA is not absorbed into the circulation and stays in the gut, and after gut closure every ingested class of maternal antibody stays in the gut. Maternal antibody there, especially IgA, binds enteric pathogens and blocks their entry, preventing adherence to the epithelium (immune exclusion), and the secretory component protects dimeric IgA from intestinal proteases.",
+      "push": "In which domestic species does IgG rather than IgA dominate both colostrum and milk?"
+     },
+     {
+      "q": "Why are puppies and kittens given a series of core vaccine doses rather than a single dose at 8 weeks?",
+      "hint": "Think about maternal antibody waning at different rates in different puppies.",
+      "strong": "A strong answer includes that maternally derived antibody gives immediate passive protection but can neutralize vaccine antigen and block an active response. The window of susceptibility is the period when MDA is too low to protect but high enough to interfere, usually 8 to 12 weeks in most puppies and kittens, and it varies with the antibody in the colostrum, the amount ingested, and MDA half-life. A series at 8, 12, and 14 to 16 weeks makes it likely at least one dose works soon after MDA wanes, since some individuals still have interfering MDA at 12 weeks.",
+      "push": "Why might a puppy that drank very little colostrum have an earlier window of susceptibility?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 65 Adaptive Immune Responses to Pathogens",
+    "questions": [
+     {
+      "q": "Why does an extracellular bacterial infection usually generate mainly antibody, while a viral infection generates mainly CTLs?",
+      "hint": "Ask which MHC class each kind of antigen ends up on, and which T cell reads it.",
+      "strong": "A strong answer includes that proteins from extracellular microbes are engulfed by professional and semi-professional APCs and presented on MHC-II to CD4 T-helper cells, whose cytokines help B cells make antibody, so humoral immunity dominates. Viral proteins made inside infected nucleated cells are presented on MHC-I to CD8 CTLs, which kill the infected cells, so cell-mediated immunity dominates. Both responses occur in any infection, but one dominates.",
+      "push": "Which innate cell kills virus-infected cells before CTLs are ready, and what does that killing release?"
+     },
+     {
+      "q": "How can antigens from a virus growing inside host cells end up helping B cells make antibody?",
+      "hint": "What happens to the viral proteins when the infected cell dies?",
+      "strong": "A strong answer includes that CTLs or NK cells kill the infected host cell, releasing the microbial antigens into the extracellular space. Pro and semi-pro APCs (dendritic cells, macrophages, B cells) then engulf them and present peptides to T-helper cells, and the T-helper cytokines help B cells with BCRs for the viral proteins become plasma cells making antibody that can neutralize virus, opsonize, and activate complement.",
+      "push": "What is cross-presentation, and why does a killed virus vaccine still generate CTLs?"
+     },
+     {
+      "q": "Why can a dog with a high antibody titer to an intracellular protozoan still have progressive disease?",
+      "hint": "Which T-helper subset helps macrophages kill organisms living inside them?",
+      "strong": "A strong answer includes that once intracellular protozoa are inside host cells, a Th-1 cytokine response with good cell-mediated immunity (CTLs and IFN-gamma activated macrophages) is most effective. Susceptible dogs mount a Th-2 response that produces lots of antibody, but antibody is not very helpful against organisms inside cells; resistant dogs have a strong Th-1 response with IFN-gamma activation of macrophages.",
+      "push": "In the Leishmania example on the slides, what must happen to macrophages before they can kill the organisms they have phagocytosed?"
+     },
+     {
+      "q": "Why is eosinophilia commonly seen with helminth infection?",
+      "hint": "Trace the path from helminth antigen to IgE to mast cells to eosinophils.",
+      "strong": "A strong answer includes that helminth antigens presented to T-helper cells drive a predominant Th2 response and IgE production; parasite-specific IgE binds mast cells, which are plentiful in the intestinal mucosa; antigen binding triggers degranulation, and mast cell mediators cause vasodilation, edema, and eosinophil recruitment. Eosinophils bind IgE and IgG on the helminths and release toxic granules, and inflammation promotes detachment while increased peristalsis aids expulsion.",
+      "push": "Why can the immune response to helminths itself contribute to disease?"
+     },
+     {
+      "q": "Why is antibody given soon after a rabies exposure useful before the virus reaches nerve cells?",
+      "hint": "Where is the virus during the first few days, and what can reach it there?",
+      "strong": "A strong answer includes that rabies virus stays outside host cells for at least a few days before infecting nerve cells, so antibody can bind it and neutralize it before it infects cells. Post-exposure treatment of unvaccinated people includes anti-rabies antibody made in another human, given as soon as possible, which is passive immunity. NK cells and CTLs target infected cells, so they do not help before the virus enters cells.",
+      "push": "Once the virus is inside cells, which adaptive mechanism must the host rely on, and which MHC class does it read?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Serology",
+    "questions": [
+     {
+      "q": "Why can a single negative antibody test early in an illness fail to rule out a pathogen?",
+      "hint": "Compare the incubation period plus days of illness with the 7 to 10 day primary lag.",
+      "strong": "A strong answer includes that a primary antibody response takes about 7 to 10 days to become detectable and seroconversion usually occurs within 1 to 2 weeks of exposure, so early in illness the test may be negative even if the animal is infected. If the incubation period plus the days of illness clearly exceed that lag and a valid test is still negative, the pathogen becomes unlikely.",
+      "push": "Which kinds of animals, according to the lecture, may never seroconvert even when infected?"
+     },
+     {
+      "q": "Why do acute and convalescent samples need to be tested in parallel?",
+      "hint": "Think about what a single titer at one point in time cannot tell you.",
+      "strong": "A strong answer includes that acute serum is collected early in illness and convalescent serum 14 to 21 days later, and the two must be tested in parallel. A four-fold or greater rise, or seroconversion from undetectable to positive, is compatible with active infection, usually a primary one. Titers that stay level or fall suggest past infection, past vaccination, or background or cross-reacting antibody, making that agent unlikely to be the cause.",
+      "push": "In the slide example the acute titer was 1:2 and the convalescent titer 1:64. Is that a diagnostic rise, and why?"
+     },
+     {
+      "q": "Why do veterinarians not use serum antibody to diagnose clinical rabies in animals?",
+      "hint": "Do animals with clinical rabies reliably make detectable antibody?",
+      "strong": "A strong answer includes that many animals develop clinical rabies and never seroconvert, even with a long incubation period, so a negative antibody test cannot rule rabies out; a suspect dog is euthanized and its brain checked for virus. Serology is used instead to determine whether an animal responded to rabies vaccination.",
+      "push": "A vaccinated dog seroconverts by about 10 to 14 days. Why is it not considered protected until day 28?"
+     },
+     {
+      "q": "Why is a positive antibody test for bovine leukemia virus not the same as a diagnosis of disease?",
+      "hint": "Separate infection from disease.",
+      "strong": "A strong answer includes that cattle infected with bovine leukemia virus are infected for life, but most never develop disease due to BLV. Antibody to BLV reflects infection, not disease, and herd BLV status is determined by detecting antibody.",
+      "push": "What other example from the lecture shows that infection does not always equal disease?"
+     },
+     {
+      "q": "In a flock with abortions, why might paired serology still be useful when PCR or culture is available?",
+      "hint": "Consider the samples needed, the number of animals, and the number of possible agents.",
+      "strong": "A strong answer includes that PCR or culture need the correct sample (and a viable organism for culture), and a negative result does not rule the pathogen out. Paired serology (acute and convalescent samples) can look for antibody to several agents in many animals at once, can show timing of infection through seroconversion or rising titers, and is useful when highly contagious infections require quarantine of exposed animals.",
+      "push": "In the sheep abortion case, why is paired serology listed as not definitive while PCR on the placenta is definitive?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 56 Inflammatory Mediators and Immunomodulators",
+    "questions": [
+     {
+      "q": "Why does histamine act within seconds while prostaglandins and cytokines take minutes to hours?",
+      "hint": "Which mediators are stored, and which must be made after the cell is activated?",
+      "strong": "A strong answer includes that histamine is preformed and stored in mast cell (and basophil and platelet) granules and released within seconds, whereas prostaglandins, leukotrienes, cytokines, chemokines, and nitric oxide are newly synthesized after activation by gene transcription or lipid metabolism and peak at minutes to hours. Preformed mediators give the immediate response; newly synthesized mediators sustain and amplify it.",
+      "push": "Why are most inflammatory mediators short-lived? Name two of the mechanisms that switch them off."
+     },
+     {
+      "q": "Why does anaphylaxis look different in a dog, a cat, and a cow?",
+      "hint": "The shock organ differs by species.",
+      "strong": "A strong answer includes that anaphylaxis is not simply a histamine disease: the main shock organ and the relative importance of histamine, leukotrienes, prostanoids, and PAF vary by species. The dog's shock organ is the liver and GI tract (portal congestion, vomiting, diarrhea, shock); the cat's is the respiratory tract (bronchoconstriction, acute dyspnea, wheezing); the horse shows respiratory plus cardiovascular signs; and cattle and pigs have pulmonary involvement (dyspnea, pulmonary vascular effects, pulmonary hypertension).",
+      "push": "Serotonin is stored in mast cells only in some species. Which species does the lecture name, and what does serotonin add to the reaction?"
+     },
+     {
+      "q": "Why can complement both protect the host and injure it?",
+      "hint": "List what C3b, C3a and C5a, and C5b to C9 each do.",
+      "strong": "A strong answer includes that C3b (and C4b) coat microbes as opsonins and bind complement receptors on phagocytes; C3a and C5a are anaphylatoxins that cause mast cell degranulation, vasodilation, and increased permeability, and C5a is a potent neutrophil chemoattractant and activator; C5b to C9 form the membrane attack complex that lyses susceptible cells, especially Gram-negative bacteria. Excessive activation can also injure host tissues, and endogenous inhibitors such as C1 inhibitor limit it.",
+      "push": "Which complement fragment binds CR2 on B cells, and how does that link innate and adaptive immunity?"
+     },
+     {
+      "q": "Why is resolution of inflammation described as an active process rather than simply the fading of signals?",
+      "hint": "Look at what lipoxins do to neutrophils and to macrophages.",
+      "strong": "A strong answer includes that resolution is actively programmed: the trigger is removed, neutrophil influx stops, mediators switch from pro-inflammatory (for example LTB4, C5a, IL-8, TNF) to pro-resolving (lipoxins, resolvins, protectins, IL-10, TGF-beta), macrophages clear apoptotic neutrophils by efferocytosis, and repair restores function. Lipoxins, made from arachidonic acid by 12/15-lipoxygenase, inhibit neutrophil recruitment and activation and promote efferocytosis.",
+      "push": "What happens to the tissue if resolution fails?"
+     },
+     {
+      "q": "In Gram-negative sepsis, why does local inflammation become a whole-body problem?",
+      "hint": "Follow LPS from the bacterium to its receptor, then to the cytokines and the plasma cascades.",
+      "strong": "A strong answer includes that LPS released during bacterial growth and lysis binds TLR4 (with MD-2 and CD14) on macrophages, dendritic cells, and endothelial cells, activating NF-kB and release of TNF, IL-1, and IL-6, while complement generates C3a and C5a and the kinin system generates bradykinin. The local mediator network becomes systemic: widespread vasodilation (hypotension), increased permeability (edema), leukocyte activation, microthrombosis, and multi-organ dysfunction.",
+      "push": "What role does excessive nitric oxide from inducible NOS play in septic hypotension?"
+     }
+    ]
+   },
+   {
+    "lec": "W9: Lesson 69 Anti-inflammatory Drugs",
+    "questions": [
+     {
+      "q": "Why does inhibiting COX-1 cause stomach and kidney adverse effects while inhibiting COX-2 mainly reduces inflammation?",
+      "hint": "Which isoform is constitutive, and in which tissues?",
+      "strong": "A strong answer includes that COX-1 is constitutively expressed in the stomach, intestine, kidney, platelets, and endothelium, where it supports mucosal cytoprotection and renal perfusion and function, while COX-2 expression rises at inflammatory sites. Blocking COX-1 removes protective prostaglandins, leading to stomach ulceration, kidney damage, and impaired platelet aggregation; blocking COX-2 mainly reduces inflammatory prostaglandins (fever, pain, edema).",
+      "push": "Why do NSAIDs tend to accumulate in inflamed tissue?"
+     },
+     {
+      "q": "A dehydrated horse is in pain. Why would you hesitate to give an NSAID right away?",
+      "hint": "Find the patient conditions on the NSAID contraindication list.",
+      "strong": "A strong answer includes that patients with reduced cardiac output (dehydration, hypovolemia) are listed NSAID contraindications. COX-1 prostaglandins support renal perfusion and function, so blocking them in a dehydrated patient risks kidney damage such as acute tubular injury and papillary necrosis.",
+      "push": "Which NSAIDs on the slides are listed for use in horses?"
+     },
+     {
+      "q": "Why is prednisolone, rather than prednisone, preferred in cats and horses?",
+      "hint": "Prednisone is not the active drug.",
+      "strong": "A strong answer includes that prednisone must be converted in the liver into the active prednisolone, and that conversion is reduced in cats and horses, so giving prednisolone directly ensures the active drug is present.",
+      "push": "Which glucocorticoids on the potency table have minimal mineralocorticoid potency?"
+     },
+     {
+      "q": "Why must a glucocorticoid be tapered after a long course rather than stopped abruptly?",
+      "hint": "Think about feedback on the pituitary.",
+      "strong": "A strong answer includes that exogenous glucocorticoids decrease ACTH secretion from the pituitary by feedback inhibition, so the adrenal glands stop producing natural glucocorticoid. Stopping the drug abruptly causes iatrogenic Addison's disease; tapering the dose gives the HPA axis time to return to normal function.",
+      "push": "Which iatrogenic disease results from too much glucocorticoid, rather than from stopping it too quickly?"
+     },
+     {
+      "q": "Why would you choose a sodium succinate glucocorticoid for shock but an acetonide for a long local effect?",
+      "hint": "Match solubility to how long the drug is released.",
+      "strong": "A strong answer includes that succinate and phosphate esters are very soluble and released over minutes, which suits a short IV course for shock, whereas acetate, phenylpropionate, and isonicotinate esters are moderately soluble and released over days or weeks, and acetonides are poorly soluble and released over weeks, which suits a long local effect such as intra-articular use.",
+      "push": "Name two glucocorticoid contraindications from the slides you would check before giving a long-acting product."
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "A heifer calf is born unobserved during the night. At about 8 hours of age she is weak and has not been seen nursing. The dam has colostrum. What sample would you collect, what would you measure, and what would you do if the result shows failure of passive transfer?",
+     "guide": "Facilitator guide: the group should decide to collect the calf's serum and measure IgG. Ruminants receive no maternal antibody before birth, so her circulating antibody depends entirely on colostrum. At about 8 hours she is still before gut closure (little to no absorption by 24 hours; best within the first 12), so failure of passive transfer is treated by giving antibody orally by tube or bottle: colostrum from her dam, commercial antibody, or plasma from the same species. The slides give IgG cut-offs only for foals (below 400 mg/dL is FPT; 800 mg/dL or more is adequate), so groups should not apply those numbers to a calf without a reference."
+    },
+    {
+     "prompt": "At 3 days of age the calf is depressed, febrile, and has cold extremities. Blood culture grows Gram-negative rods. Which bacterial component and which host receptor would you expect to drive her systemic signs, and which mediators follow?",
+     "guide": "Facilitator guide: the group should name LPS from the Gram-negative outer membrane and TLR4 (with MD-2 and CD14) on macrophages, dendritic cells, and endothelial cells. NF-kB activation drives TNF, IL-1, and IL-6; complement generates C3a and C5a; and the kinin system generates bradykinin. When this network becomes systemic it causes widespread vasodilation (hypotension), increased permeability (edema), fever, leukocyte activation, and microthrombosis. For the follow-up, LPS is released during bacterial growth and lysis, and excessive nitric oxide also contributes to hypotension."
+    },
+    {
+     "prompt": "The calf is dehydrated and painful. A colleague suggests giving an NSAID immediately. What would you decide, and why?",
+     "guide": "Facilitator guide: the group should decide to hold the NSAID. The slides list patients with reduced cardiac output (dehydration, hypovolemia) among NSAID contraindications, along with GI ulcerative disease, renal insufficiency, and concurrent corticosteroids. COX-1 is constitutive in the kidney and supports renal perfusion and function, so inhibiting it in a dehydrated calf risks acute tubular injury and papillary necrosis."
+    },
+    {
+     "prompt": "Over the next two weeks several adult cows develop fever and a drop in milk yield. You suspect one of two viral agents with similar signs. Design a serologic plan that could rule each agent in or out.",
+     "guide": "Facilitator guide: the group should plan acute serum now from several affected cows and convalescent serum 14 to 21 days later, with both samples tested in parallel for antibody to each agent. A four-fold or greater rise, or seroconversion, for one agent supports active infection with it; titers that stay level or fall point to past infection, vaccination, or cross-reacting antibody, so that agent is unlikely to be the cause. Serology on many animals at once suits a herd outbreak, while PCR or culture is quicker if the right samples are available. A single sample cannot rule an agent in or out."
+    },
+    {
+     "prompt": "The owner wants to buy a cow from another state and add her to the herd. Her caudal fold tuberculin test is positive at 72 hours. What would you advise as the next step before she joins the herd?",
+     "guide": "Facilitator guide: the group should advise keeping her out of the herd until the Comparative Cervical test is done by federal or state veterinarians, with one neck site injected with M. bovis antigens and one with M. avium complex antigens and the result read at about 72 hours. A positive caudal fold test makes her a suspect for exposure to Mycobacterium, because PPD contains antigens common to all Mycobacterium; it does not mean current infection or disease. If the Comparative Cervical test shows no M. bovis exposure everyone relaxes; if it is positive for M. bovis exposure it is a serious matter for the herd and the state."
+    }
+   ]
+  }
+ }
+}

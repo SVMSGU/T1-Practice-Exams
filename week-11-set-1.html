@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 11 Systems 1 I&amp;I: Set 1 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 11 Systems 1 I&amp;I: Set 1</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w11s1", "title": "Week 11 Systems 1 I&I: Set 1", "other": "week-11-set-2.html", "otherLabel": "Try Set 2 for Week 11"};
+var QS = [{"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "A 9-year-old cat had a malignant mass removed from the flank. Six months later a new mass appears at the same site. Molecular testing finds many mutations absent from the original tumor, and different regions of the new mass carry different sets of mutations. Several cell lines present in the first mass are now missing, while one line has expanded. Which stage of carcinogenesis best explains these features?", "options": ["Promotion", "Progression", "Initiation", "Intravasation", "Metaplasia"], "correct": 1, "why": "The recurrent mass has gained new mutations, differs from region to region, and has lost some cell lines while one expands. The lecture describes progression as the stage in which neoplastic cells become genetically unstable and heterogeneous, so not all the neoplastic cells are the same. Some variants die off and the robust ones keep proliferating, which is exactly the pattern in this recurrent mass. Initiation and promotion come earlier, before an established neoplasm with diverse cell populations exists.", "wrong": {"0": "Promotion is tempting because it involves proliferation and additional mutations. It describes the proliferative advantage of the initiated cell on the way to neoplasia, not competing heterogeneous populations within an established malignant mass.", "2": "Initiation is the first DNA-altering event caused by a physical, chemical, or viral carcinogen. Initiated cells may look normal for years, so initiation cannot explain visibly different groups of neoplastic cells in this mass.", "3": "Intravasation is tempting because a recurrent malignant tumor raises concern about spread. It is a step of metastasis, invasion into a vessel lumen, and does not describe genetic diversity among cells at the original site.", "4": "Metaplasia is the replacement of one mature cell type by another and can be pre-neoplastic. It is a reversible adaptation, not a stage within an established malignant neoplasm."}}, {"lec": "Lesson 77 RBC Morphology and Blood Groups", "stem": "A healthy 2-year-old dog has a pre-anesthetic CBC. Hct, plasma sodium, and hydration are normal, and there is no snake exposure. The blood film was left on the bench for a long time before staining and shows many echinocytes. What should be done next?", "options": ["Repeat electrolyte panel", "Saline agglutination test", "Fresh rapidly dried smear", "Antivenom treatment", "Bone marrow aspirate"], "correct": 2, "why": "Echinocytes (crenated or burr cells) are red cells with spiny projections. The lecture lists their significance as a slow drying artifact, hyponatremic dehydration, or rattlesnake venom, and explains that the alkaline pH of the glass leads to the membrane change. With normal sodium, normal hydration, and no snake exposure, the slowly handled film is the likely cause. A fresh, rapidly dried smear should be made before the change is interpreted.", "wrong": {"0": "Hyponatremic dehydration is a stated cause of echinocytes, so rechecking electrolytes is tempting. Sodium and hydration are already normal, and the slowly handled film explains the change.", "1": "The saline agglutination test separates agglutination from rouleaux. These are single spiny cells, not clumps or chains.", "3": "Rattlesnake venom causes echinocytes, so treating envenomation comes to mind. This dog is healthy and has no snake exposure.", "4": "Bone marrow examination investigates nonregenerative anemia. This dog is not anemic, and echinocytes reflect a smear or plasma change, not a marrow problem."}}, {"lec": "Lesson 78 Classifying Anemias", "stem": "A 5-year-old beef cow had a Hct of 32% at a herd check 2 weeks ago. Today she is weak with pale mucous membranes. Hct is 14% (24 to 46) with marked reticulocytosis, and total protein is within the reference interval. No external or internal bleeding is found on examination, and the sclerae are not yellow. Which sample evaluation best shows whether red cells are lysing inside blood vessels?", "options": ["Fecal flotation", "Bone marrow aspirate", "Coagulation testing", "Spun plasma color", "Saline agglutination test"], "correct": 3, "why": "A strongly regenerative anemia with normal total protein and no bleeding points to hemolysis, because blood loss lowers both red cells and plasma protein. The lecture separates the two hemolytic routes: extravascular hemolysis produces bilirubin and icterus, while intravascular hemolysis releases free hemoglobin into plasma (hemoglobinemia) and then urine (hemoglobinuria). Looking at the plasma in a spun tube directly shows whether hemoglobin is free in the blood. The absence of icterus makes the intravascular route the one to confirm.", "wrong": {"0": "Fecal flotation belongs in the workup for blood loss from GI parasites. Total protein is normal and no bleeding is found, so hemolysis is more likely than parasite blood loss.", "1": "Bone marrow examination belongs in the workup of nonregenerative anemia. Marked reticulocytosis already shows the marrow is responding.", "2": "Coagulation tests look for coagulopathies that cause internal bleeding. No bleeding is found, and these tests cannot show where red cells are lysing.", "4": "The saline agglutination test separates agglutination from rouleaux to support immune-mediated hemolysis. It detects antibody bridging, not whether lysis happens inside vessels."}}, {"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "A 4-year-old sow has been housed for 3 years in a poorly ventilated barn with heavy dust. She is culled for poor body condition, and the trachea is examined at necropsy. Histology shows a tracheal lining of several layers of mature, flattened cells without cilia. The cells are uniform in size and shape, organization is normal, and there is no invasion. Which change is present?", "options": ["Dysplasia", "Hyperplasia", "Squamous cell carcinoma", "Metaplasia", "Atrophy"], "correct": 3, "why": "The trachea normally carries ciliated columnar epithelium, and here one mature cell type has been replaced by another, squamous epithelium. That is metaplasia, which can follow chronic injury such as years of inhaled dust because the new cell type gives the mucosa more protection. The lecture used a dog living in a coal mine (or a chronic smoker) to show respiratory ciliated columnar epithelium changing to squamous epithelium. The uniform cells, normal organization, and lack of invasion keep this an adaptive change, and it is reversible if the inciting cause goes away.", "wrong": {"0": "Dysplasia is tempting because it often follows metaplasia and sits between metaplasia and neoplasia. It requires alterations in organization, cell size, and shape, and this lining has uniform cells with normal organization.", "1": "Hyperplasia also thickens epithelium after chronic irritation, because epithelium is made of labile cells that divide quickly. It is an increase in the number of the same cell type, whereas here the ciliated columnar cells have been replaced by a different type.", "2": "Squamous cell carcinoma is tempting because the new cells are squamous and metaplasia can be a pre-neoplastic lesion. A carcinoma would show malignant features such as anaplasia and invasion, and neither is present.", "4": "Atrophy follows decreased workload, starvation, pressure, or loss of hormonal stimulation, so poor body condition might bring it to mind. Atrophy is a decrease in cell size, not the replacement of one cell type by another."}}, {"lec": "Lesson 77 RBC Morphology and Blood Groups", "stem": "A 5-year-old cat needs a blood transfusion for severe anemia. Blood typing shows the cat is type B in the AB system. Several typed donor cats are available, along with blood from the clinic's canine donor program. Which donor is the best choice?", "options": ["Type A donor cat", "Type AB donor cat", "Type B donor cat", "DEA 1.1-negative donor dog", "Any untyped donor cat"], "correct": 2, "why": "Cats have naturally occurring alloantibodies against the red cell antigens they lack. The lecture notes that type B cats carry a high titer of anti-A hemagglutinins and hemolysins, so type A or AB red cells would be attacked. A type B donor is the only choice that avoids the antigen this recipient lacks.", "wrong": {"0": "Type A is the most familiar feline blood type, which makes it tempting. A type B recipient has high titer anti-A antibodies that would destroy type A cells.", "1": "AB can seem like a safe middle option because it carries both antigens. Those A antigens are exactly what the recipient's high titer anti-A antibodies target.", "3": "DEA 1.1-negative dogs are universal donors for dogs, which makes this tempting in an emergency. Blood groups are species-specific, so a canine donor does not fit a feline recipient.", "4": "Using any available donor is tempting when time is short. Cats have naturally occurring antibodies, so even a first transfusion with mismatched blood can cause a reaction."}}, {"lec": "Lesson 78 Classifying Anemias", "stem": "A 4-year-old dog had a large external bleed from a cut foot pad, which was controlled. Reticulocytes rose from day 4 and peaked on day 8. On day 14 the Hct has risen from 21% to 33% (37 to 55), while reticulocytes have fallen to 70 x 10^3/uL (0 to 80). Which explanation best fits the day 14 results?", "options": ["Erythroid exhaustion after the peak", "Developing iron deficiency", "Anemia of inflammation", "Renewed hemodilution", "More effective erythropoiesis"], "correct": 4, "why": "After blood loss in dogs and cattle, reticulocytes appear at 3 to 4 days and peak at 7 to 8 days. The lecture explains that later the marrow expands and develops the ability to produce more erythrocytes, so it releases more mature cells and fewer reticulocytes while the Hct keeps increasing. The slides call this erythroid hyperplasia with reduced reticulocytosis. A failing marrow would not let the Hct climb from 21% to 33%.", "wrong": {"0": "A falling reticulocyte count can look like the marrow giving up. The Hct is rising steadily, which shows red cell production is continuing and improving.", "1": "Iron loss can follow bleeding, and iron deficiency causes a nonregenerative anemia. This was a single controlled external bleed, not chronic loss over weeks to months, and the Hct is rising.", "2": "Inflammation makes erythroid cells less responsive to Epo, and a wound might suggest it. Anemia of inflammation lowers red cell production, which does not fit a Hct climbing toward normal.", "3": "Hemodilution after acute bleeding lowers the Hct in the first hours as fluid shifts into the vessels. It cannot explain a Hct that is rising two weeks later."}}, {"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "A dog with a tumor develops systemic disease in organs far from the mass, caused by chemical signaling molecules released by the tumor cells. Which term describes this?", "options": ["Metastatic disease", "Direct compression effect", "Anaplastic transformation", "Tumor-associated necrosis", "Paraneoplastic syndrome"], "correct": 4, "why": "The lecture defines paraneoplastic syndrome as systemic disease caused by chemical signaling molecules from tumor cells or by an immune response against the tumor. Here the disease is far from the mass and is driven by released molecules rather than by tumor cells arriving in those organs. That distinction separates it from metastasis.", "wrong": {"0": "Metastasis also affects distant organs, which makes it the closest neighbor. It requires tumor cells to travel through lymphatic or blood vessels and grow at the distant site, not signaling molecules acting at a distance.", "1": "Compression is a direct effect of tumors, including benign ones such as meningioma. It affects tissue next to the mass, not distant organs through released molecules.", "2": "Anaplasia is the loss of normal structural and cytologic features in malignant cells. It describes the tumor's own appearance, not systemic disease elsewhere.", "3": "Necrosis occurs when a rapidly growing malignant tumor outgrows its blood supply. It is a change inside the mass, not disease in distant organs."}}, {"lec": "Lesson 78 Classifying Anemias", "stem": "A 12-year-old Thoroughbred gelding bled heavily from a deep laceration 5 days ago, and the bleeding was controlled. Hct was 20% (32 to 48) on day 2 and is 22% today. The analyzer reports no reticulocytes, and the film shows no polychromasia. A colleague concludes the anemia is nonregenerative. Which value should be followed over the next week to judge the marrow response?", "options": ["Reticulocyte concentration", "Polychromasia on Diff-Quik", "Rising MCV", "Basophilic stippling", "Plasma protein concentration"], "correct": 2, "why": "Reticulocytosis is not commonly found in horses, so a horse can be regenerating while the analyzer shows no reticulocytes and the film shows no polychromasia. The lecture states that macrocytosis is usually the best evidence of marrow responsiveness in horses, and macrocytes correlate with an increased MCV. Following the MCV over the coming days therefore tests the colleague's conclusion. A rising MCV alongside a rising Hct would confirm the marrow is responding.", "wrong": {"0": "Reticulocyte concentration is the standard measure of regeneration in dogs, cats, and cattle. Horses rarely release reticulocytes into the blood, so a normal count does not exclude regeneration.", "1": "Polychromatophils are reticulocytes seen on Diff-Quik, so this is the same problem in another form. Their absence in a horse does not rule out a marrow response.", "3": "Basophilic stippling is an additional indicator of regeneration, which makes it tempting. The slides describe it in cattle, not horses.", "4": "Plasma protein falls after blood loss through hemodilution, so it is useful early after a bleed. It tracks fluid shifts and protein loss, not marrow production of new red cells."}}, {"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "A 9-year-old dog has bone pain and several lytic bone lesions. Bone marrow aspirate and biopsy show sheets of neoplastic plasma cells, and the pathologist reports that the tumor is malignant and present in multiple sites. Which name should appear on the report?", "options": ["Plasmacytoma", "Multiple myeloma", "Lymphoma", "Histiocytic sarcoma", "Lymphocytic leukemia"], "correct": 1, "why": "The cell of origin is the plasma cell and the behavior is malignant. In the round cell nomenclature table, the benign plasma cell tumor is a plasmacytoma and the malignant one is multiple myeloma. Naming follows the cell type first and then the behavior, so this malignant plasma cell neoplasm is multiple myeloma.", "wrong": {"0": "Plasmacytoma is a plasma cell tumor name, which makes it the closest neighbor. It is the benign form, and this tumor is reported as malignant.", "2": "Lymphoma is a malignant round cell tumor found in multiple tissues, so it shares the behavior. It arises from lymphocytes, not plasma cells.", "3": "Histiocytic sarcoma is also a malignant round cell tumor in multiple tissues. Its cell of origin is the macrophage or dendritic cell, not the plasma cell.", "4": "Leukemia refers to neoplastic round cells in the blood, and marrow involvement can make it tempting. Lymphocytic leukemia arises from lymphoid cells, not plasma cells."}}, {"lec": "Lesson 77 RBC Morphology and Blood Groups", "stem": "A 3-year-old Shiba Inu is presented for a pre-anesthetic check before dental cleaning. She is bright with pink mucous membranes. Hct is 45% (37 to 55), MCV 56 fL (60 to 77), and MCHC 34 g/dL (32 to 36). The blood film shows uniformly small red cells with normal color and no polychromasia. Fecal flotation is negative, no fleas are found, and liver values are normal. Which interpretation is most likely?", "options": ["Breed-related microcytosis", "Chronic blood loss microcytosis", "Liver failure", "Regenerative response", "Agglutination artifact"], "correct": 0, "why": "This dog is not anemic, and her red cells are small but normally colored, so the low MCV stands alone. The lecture lists breed variation in Akita and Shiba dogs as a cause of microcytosis, alongside iron deficiency from chronic blood loss and the age variation in foals under 6 months. With a normal Hct, normal MCHC, no polychromasia, and no evidence of parasites or fleas, the breed pattern is the best explanation. Recognizing it avoids an unnecessary blood loss workup.", "wrong": {"1": "Chronic blood loss is the main pathologic cause of microcytosis, so it is the first neighbor to consider. It produces a nonregenerative anemia that is often hypochromic, and this dog has a normal Hct, a normal MCHC, a negative fecal flotation, and no fleas.", "2": "Liver failure appears on the slides as a cause of microcytic normochromic indices, which matches these normally colored cells. This dog is bright, is not anemic, and has normal liver values, and her breed gives a stated explanation for small cells.", "3": "Regeneration changes red cell size, which makes it tempting. A regenerative response releases larger young cells with polychromasia and raises the MCV, whereas this dog has a low MCV and no polychromasia.", "4": "Agglutination interferes with analyzer cell sizing, so an artifact can seem possible. Clumps are counted as large cells and raise the MCV, the opposite of this result."}}, {"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "A 15-year-old gelding has a skin mass on the neck that doubled in size in 3 weeks. Histology confirms a malignant neoplasm with many mitoses and a large central area of dead tissue, while blood vessels within the mass are sparse. Which mechanism best explains the central lesion?", "options": ["Paraneoplastic immune attack", "Growth outpacing blood supply", "Pressure atrophy of tumor cells", "Excess tumor angiogenesis", "Carcinogen-induced cell death"], "correct": 1, "why": "Malignant neoplasms grow rapidly and may outgrow their blood supply, leading to areas of necrosis, whereas benign neoplasms grow slowly with little to no necrosis. The lecture explains that aggressive neoplastic cells proliferate at an increased rate while blood vessel growth remains at a normal physiologic rate, so cells farthest from the supply die. The rapid doubling, many mitoses, and sparse vessels in this mass fit that pattern, as shown on the basal cell carcinoma slide.", "wrong": {"0": "Paraneoplastic syndrome can involve an immune response against the tumor, so immune damage seems possible. It is defined as systemic disease caused by tumor signaling molecules or immunity, not central necrosis within the mass.", "2": "Pressure is a listed cause of atrophy, as in hydrocephalus compressing brain tissue, and a large mass does create pressure. Atrophy is a decrease in cell size, not a central zone of dead tissue inside a rapidly growing tumor.", "3": "Angiogenesis is the production of vessels that sustain cell proliferation, so it is linked to tumor blood supply. Excess vessel growth would protect the center of the mass, and this mass has sparse vessels.", "4": "Aflatoxin can cause metabolic chaos and cell death in the liver, so carcinogens can kill cells. Nothing in this case points to a toxin, and the slides tie central necrosis in malignant tumors to growth outpacing the blood supply."}}, {"lec": "Lesson 77 RBC Morphology and Blood Groups", "stem": "A 6-year-old dog has had a draining wound on the hind limb for 6 weeks. She is well hydrated. Total protein is 9.0 g/dL (6.0 to 7.5) and albumin is within the reference interval. The blood film shows red cells stacked in coin-like chains, and the chains disperse when the blood is mixed with saline. Which finding best explains the red cell arrangement?", "options": ["Anti-red cell antibodies", "Hemoconcentration from dehydration", "Slow smear drying", "Increased plasma globulins", "Oxidant exposure"], "correct": 3, "why": "Coin-like stacks that disperse in saline are rouleaux, which form when red cells lose their repelling forces. The lecture links rouleaux mostly to hyperglobulinemia and/or hyperfibrinogenemia, usually due to inflammation or dehydration. This dog is well hydrated, and a high total protein with normal albumin means the extra protein is globulin, fitting the chronic draining wound. Unlike horses, healthy dogs do not form rouleaux easily, so the finding is meaningful here.", "wrong": {"0": "Antibodies bridging red cells cause agglutination, the key differential for any red cell clumping. Agglutination fails to disperse in saline, and these chains dispersed.", "1": "Dehydration is a listed cause of rouleaux and raises total protein, so it is a strong neighbor. This dog is well hydrated, so water loss does not explain the high protein.", "2": "Slow drying is a smear artifact, which makes it tempting for any unusual red cell finding. On the slides it produces echinocytes (crenated cells), not coin-like chains.", "4": "Oxidants damage hemoglobin and membranes, producing Heinz bodies, eccentrocytes, and pyknocytes. They do not make red cells stack in chains."}}, {"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "A 9-year-old dog has never had a palpable left testicle. Ultrasound finds a mass in the abdomen at the site of the retained testicle, and it is removed. Histology shows a neoplasm of the cells that normally facilitate sperm maturation. The dog has no history of toxin, drug, or radiation exposure. Which factor most likely contributed to this tumor?", "options": ["Persistent estrogen output", "Retroviral gene insertion", "Chronic parasitic irritation", "Aflatoxin electrophiles", "Ionizing radiation damage"], "correct": 0, "why": "The tumor arises from the cells that facilitate sperm maturation, the Sertoli cells, in a testicle retained in the abdomen. The lecture states that Sertoli cells produce low amounts of estrogen in immature animals and that Sertoli cell tumors can arise in retained testicles due to sustained estrogen production. Estrogen increases mitochondrial metabolism and ROS production, which damages DNA and supports neoplastic growth. The lack of toxin, drug, or radiation exposure points away from the other carcinogen categories.", "wrong": {"1": "Retroviruses do cause neoplasia by random insertion next to a proto-oncogene, so a viral cause can seem plausible. The slides link retroviruses to leukemia and lymphoma in cats, cattle, primates, and birds, not to Sertoli cell tumors in a retained testicle.", "2": "Chronic irritation is a physical carcinogen, as with Spirocerca lupi nodules transforming to sarcomas in the esophagus. Nothing in this case suggests a parasite, and the tumor arose from Sertoli cells in a retained testis.", "3": "Aflatoxin is an indirect chemical carcinogen whose electrophiles bind DNA after biotransformation in the liver. Its target on the slides is hepatocellular carcinoma, and this dog has no toxin exposure.", "4": "Radiation is a physical carcinogen that damages DNA, which makes it a reasonable general cause. The history rules out radiation exposure, and the retained testicle gives a more specific explanation."}}, {"lec": "Lesson 78 Classifying Anemias", "stem": "A 6-year-old cat with anemia had a Hct of 15% (30 to 45) five days ago. Today the Diff-Quik film shows many purple polychromatophils. The clinician wants a manual count of these young cells per 1000 red cells to confirm the regenerative response. Which stain should be used?", "options": ["New methylene blue", "Diff-Quik", "Wright-Giemsa", "Ziehl-Neelsen acid-fast", "Gram technique"], "correct": 0, "why": "Polychromatophils on Diff-Quik are the same immature RNA-rich cells that appear as reticulocytes with new methylene blue. The lecture states that new methylene blue stains intracellular RNA as blue aggregates for counting, and the reticulocyte percentage is reticulocytes per 1000 red cells times 100. Cats have two types, aggregate and punctate reticulocytes, both shown by this stain.", "wrong": {"1": "Diff-Quik already shows polychromatophils as purple cells, so it seems sufficient. The slides name new methylene blue as the stain that demonstrates RNA aggregates for reticulocyte counting.", "2": "Wright and Giemsa stains show polychromasia, just as Diff-Quik does. They are routine film stains, not the stain the slides specify for counting reticulocytes.", "3": "Acid-fast staining is used to detect certain bacteria. It does not demonstrate RNA in red cells.", "4": "Gram staining classifies bacteria by cell wall. It plays no role in counting reticulocytes."}}, {"lec": "Lesson 63 Disturbances of Cell Growth and Neoplasia", "stem": "Over 2 years, several adult cows in a dairy herd have developed firm masses in multiple lymph nodes and lost weight. Biopsies show sheets of neoplastic lymphocytes. Testing finds an RNA virus of the retrovirus group circulating in the herd, and tumor cells carry viral genes nearly identical to host genes. Which mechanism most likely transformed the lymphocytes?", "options": ["Viral transforming protein synthesis", "Electrophile binding to host DNA", "Chronic mechanical irritation", "Ultraviolet DNA cross-linking", "Insertion next to a proto-oncogene"], "correct": 4, "why": "The herd pattern, lymphoid neoplasia, and an RNA retrovirus whose genes are nearly identical to host genes all point to a retroviral carcinogen, and bovine leukemia virus is listed on the slides. The lecture explains that retroviruses carry viral oncogenes nearly identical with the host, and random insertion next to a proto-oncogene causes unregulated production of viral and host genome. That unregulated growth signaling drives the lymphocytes toward neoplasia. DNA viruses work differently, because they carry genes with no known host homology that code for transforming proteins.", "wrong": {"0": "This is the DNA virus mechanism, as with papillomaviruses in horses and dogs, so it is tempting for any virus-associated tumor. DNA viruses carry genes with no known homology to the host, whereas this virus is an RNA retrovirus with host-like genes.", "1": "Electrophiles are the mechanism of chemical carcinogens such as aflatoxin after biotransformation in the liver. A spreading herd problem linked to a retrovirus does not fit a chemical exposure.", "2": "Chronic irritation is a physical carcinogen, as with Spirocerca lupi in the esophagus or Helicobacter in the stomach. It produces tumors at the irritated site, not lymphoid tumors in many nodes linked to a virus.", "3": "UV radiation is a physical carcinogen that damages DNA in exposed skin, as in solar dysplasia progressing to squamous cell carcinoma. Lymph node tumors carrying viral genes are not explained by sunlight."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-03-26";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

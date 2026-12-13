@@ -1,0 +1,1075 @@
+{
+ "week": 6,
+ "lectures": [
+  {
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "file": "Antibiotic Decision Making-Lesson 30_Student version.pdf",
+   "outcomes": [
+    "Describe the classification of antibiotics.",
+    "Describe commonly used groups of antibacterial agents, their general mechanisms of action, and their spectrum of activity.",
+    "Describe antibacterial agents used in food animals versus companion animals.",
+    "Describe and compare the adverse effects of commonly used groups of antibiotics.",
+    "Describe rational and ethical drug use in veterinary medicine.",
+    "Describe antimicrobial resistance."
+   ]
+  },
+  {
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "file": "SVM_Systems_1 Biosecurity, Sterilization & Disinfection lesson 31.pdf",
+   "outcomes": [
+    "Define biosecurity, biosafety, sterilization and disinfection.",
+    "Describe biosecurity and laboratory biosafety levels.",
+    "Describe the rationale for sterilization and disinfection.",
+    "Describe appropriate methods of sterilization.",
+    "Describe different disinfection methods (physical and chemical)."
+   ]
+  },
+  {
+   "lec": "W6: Introduction to Mycology",
+   "file": "Mycology Lesson 38 student Copy-1.pdf",
+   "outcomes": [
+    "Describe the basic structures, morphology and characteristics of fungi.",
+    "Describe pathogenic fungi and the disease they cause in animals.",
+    "Describe the principles of specimen collection and submission for fungal isolation.",
+    "Determine the diagnosis of diseases associated with fungal pathogens.",
+    "Describe and differentiate the major classification of fungal infections."
+   ]
+  },
+  {
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "file": "Week 6 - Concepts of Antifungal Therapies & Decision making In-Class.pdf",
+   "outcomes": [
+    "Classify antifungal drugs, their general mechanism of action, indications, and pharmacokinetics.",
+    "Understand principles of antifungal therapy.",
+    "Describe mechanisms of antifungal resistance.",
+    "Describe the adverse effects of commonly used antifungal drugs."
+   ]
+  },
+  {
+   "lec": "W6: Introduction to Helminths",
+   "file": "Week 6 - Introduction to Helminths In-class.pdf",
+   "outcomes": [
+    "Define the basic biology of the three major groups of helminths (nematode, cestode, trematode).",
+    "Recognize the difference between a direct and an indirect life cycle of helminths.",
+    "Describe how helminth parasites are identified."
+   ]
+  },
+  {
+   "lec": "W6: Anthelmintic Therapy",
+   "file": "Week 6 General Aspects of Anthelmintic Therapy In-Class.pdf",
+   "outcomes": [
+    "Describe the targets for anthelmintic drugs.",
+    "Describe adverse effects and drug-drug interactions of the major groups of anthelmintic drugs.",
+    "Describe the relationship between pharmacokinetic characteristics and pharmacodynamics of the major groups of anthelmintic drugs.",
+    "Describe the major mechanisms of resistance against anthelmintic drug groups."
+   ]
+  },
+  {
+   "lec": "W6: Introduction to Protozoa",
+   "file": "Week 6 Protozoa In-Class.pdf",
+   "outcomes": [
+    "Define the basic biology and life cycle of the major groups of protozoa.",
+    "Recognize the difference between the life cycle of arthropod-borne protozoa.",
+    "Describe how protozoan parasites are identified.",
+    "Demonstrate the transmission and reproduction of protozoan."
+   ]
+  },
+  {
+   "lec": "W6: Antiprotozoal Therapy",
+   "file": "Week 6 General aspects of antiprotozoal therapy In-Class.pdf; Antiprotozoal Drugs.docx",
+   "outcomes": [
+    "Compare the indications, pharmacokinetic/pharmacodynamic characteristics, adverse effects and drug-drug interactions of the major groups of antiprotozoal drugs."
+   ]
+  },
+  {
+   "lec": "W6: Bacteriology Lab Techniques",
+   "file": "VM510 Infection and Immunity Lesson 38 Introduction to Laboratory techniques in Bacteriology.pdf; T1 Lab Manual In-Class-1.pdf",
+   "outcomes": [
+    "Describe and perform the Gram staining method.",
+    "Distinguish between Gram-positive and Gram-negative bacteria using the Gram-staining technique.",
+    "Interpret basic bacterial culture results.",
+    "Describe and perform the four-quadrant streak plate method.",
+    "Describe and perform the KOH test.",
+    "Distinguish between Gram-positive and Gram-negative bacteria using the KOH test."
+   ]
+  },
+  {
+   "lec": "W6: Mycology Lab",
+   "file": "VM510-Mycology Lab-Fall 2025.pdf",
+   "outcomes": [
+    "Define and describe the techniques used to examine specimens for fungal isolation and identification: yeast (Candida and Malassezia), mold (dermatophytes).",
+    "Describe the sample submission process for fungal diagnostics."
+   ]
+  }
+ ],
+ "module": [
+  {
+   "id": "M2-W06-01",
+   "exam": "M",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Purple-staining cocci on Gram stain are Gram-positive cocci",
+    "With the pathogen and susceptibility known, therapy is targeted and rational use prefers the narrowest effective drug; penicillin G acts mainly on Gram-positive bacteria",
+    "Lincosamides and macrolides risk fatal enterocolitis or colitis in adult horses, and enrofloxacin and oxytetracycline are broad-spectrum"
+   ],
+   "stem": "An 8-year-old Quarter Horse gelding has a hot, draining swelling over the left shoulder 4 days after a kick. Rectal temperature is 39.4 C. A Gram stain of the aspirate shows purple cocci in clusters. Two days later, culture and susceptibility testing reports the isolate susceptible to penicillin G, clindamycin, erythromycin, enrofloxacin, and oxytetracycline. Which antimicrobial is the most appropriate choice for this horse?",
+   "options": [
+    "Penicillin G",
+    "Clindamycin",
+    "Erythromycin",
+    "Enrofloxacin",
+    "Oxytetracycline"
+   ],
+   "why": "Purple cocci are Gram-positive, and with susceptibility results in hand this is targeted therapy, where rational use calls for the narrowest effective drug. The slides give penicillin G as the example of a narrow-spectrum drug acting mainly on Gram-positive bacteria, and penicillins are bactericidal cell wall inhibitors that are generally well tolerated.",
+   "wrong": [
+    "Clindamycin covers Gram-positive cocci, but lincosamides are contraindicated in horses because of the risk of potentially fatal enterocolitis.",
+    "Erythromycin is active against Gram-positive bacteria, but some macrolides can cause severe, potentially fatal colitis in adult horses such as this gelding.",
+    "Enrofloxacin would kill the organism, but it is a broad-spectrum, critically important fluoroquinolone whose routine use should be avoided when a narrow-spectrum drug works.",
+    "Oxytetracycline is effective on the report, but it is broad-spectrum and bacteriostatic; unnecessary broad-spectrum use disrupts the microbiota and promotes resistance."
+   ],
+   "concept": "narrow-spectrum targeted therapy in a horse",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "Antibiotic Decision Making-Lesson 30_Student version.pdf pp. 11, 12, 13, 33, 53, 54, 55, 61, 65, 70, 71; VM510 Infection and Immunity Lesson 38 Introduction to Laboratory techniques in Bacteriology.pdf pp. 21, 31",
+   "flags": [
+    "Kick wound abscess, rectal temperature, and the cluster arrangement are added clinical details; the deciding facts are on the slides."
+   ]
+  },
+  {
+   "id": "M2-W06-02",
+   "exam": "M",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 3,
+   "steps": [
+    "A bacterium handled at BSL-3, listed as a high-risk bioterrorism agent, and surviving decades in soil is Bacillus anthracis",
+    "Anthrax contamination needs a sporicidal method; alcohols, phenolics, chlorhexidine, and boiling do not destroy spores",
+    "The slides specify 5% formalin spray with 4 hours of exposure for anthrax"
+   ],
+   "stem": "Three steers on a beef farm are found dead overnight. The regional laboratory isolates a bacterium that must be handled at biosafety level 3, appears on lists of high-risk bioterrorism agents, and can survive in soil for decades. The carcasses are being buried deeply, and the stall floor and gates are contaminated with blood. Which disinfection plan best fits these contaminated surfaces?",
+   "options": [
+    "5% formalin spray, 4 hours",
+    "70% alcohol, 30 minutes",
+    "Phenolic spray, 30 minutes",
+    "Chlorhexidine, 30 minutes",
+    "Boiling water, 30 minutes"
+   ],
+   "why": "BSL-3 handling, bioterrorism listing, and survival in soil for more than 50 years point to Bacillus anthracis, whose spores resist most disinfectants. The disinfection slide states that 5% formalin spray with 4 hours of exposure is used for anthrax, and that alcohols and phenolics are not suitable to destroy spores.",
+   "wrong": [
+    "Alcohol is a common disinfectant and 70% is better than 100%, but soluble alcohols are not sporicidal.",
+    "Phenolics act in the presence of organic matter, which is tempting with blood on the floor, but they are not sporicidal.",
+    "Chlorhexidine is a widely used detergent disinfectant, but the slides state it is not sporicidal.",
+    "Heat is a physical inactivation method, but boiling allows spores to survive; autoclaving, not boiling, is the moist-heat method that kills spores."
+   ],
+   "concept": "sporicidal disinfection after anthrax",
+   "disc": "One Health and public health",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "SVM_Systems_1 Biosecurity, Sterilization & Disinfection lesson 31.pdf pp. 13, 21, 29, 31, 32, 34, 35",
+   "flags": [
+    "Contact times for the alcohol, phenolic, chlorhexidine, and boiling distractors are supplied to keep options parallel (the slides give a minimum 30 minute contact time for disinfection); the slides state only that spores survive boiling."
+   ]
+  },
+  {
+   "id": "M2-W06-03",
+   "exam": "M",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "diagnosis",
+   "level": 2,
+   "steps": [
+    "Purple budding yeast shaped like peanuts or footprints in an ear sample from an atopic dog identifies Malassezia pachydermatis"
+   ],
+   "stem": "A 4-year-old dog with atopic dermatitis is presented for head shaking, ear scratching, and a foul-smelling brown ear discharge. A Gram-stained ear swab shows numerous purple budding yeast cells shaped like peanuts or footprints. Which organism is most likely?",
+   "options": [
+    "Malassezia pachydermatis",
+    "Candida albicans",
+    "Cryptococcus neoformans",
+    "Trichophyton mentagrophytes",
+    "Aspergillus fumigatus"
+   ],
+   "why": "Malassezia pachydermatis is a lipophilic, peanut or footprint-shaped budding yeast that lives on the ear canal and overgrows in dogs with predisposing factors such as canine atopy. Head shaking, scratching, foul odor, and brown discharge are the otitis externa signs listed on the slides.",
+   "wrong": [
+    "Candida is also a budding yeast that stains purple, but its cells are oval and it forms pseudohyphae rather than peanut or footprint shapes.",
+    "Cryptococcus is a yeast too, but it is recognized by its thick capsule on wet mount and causes nasal disease mainly in cats.",
+    "Trichophyton mentagrophytes is a dermatophyte mold infecting keratinized tissue, identified by hyphae, arthrospores, and cigar-shaped macroconidia, not budding yeast.",
+    "Aspergillus fumigatus is a mold with septate hyphae that causes nasal aspergillosis in dogs, not budding yeast in the ear canal."
+   ],
+   "concept": "Malassezia yeast morphology in otitis externa",
+   "disc": "Mycology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Mycology Lesson 38 student Copy-1.pdf pp. 10, 13, 14, 15; VM510-Mycology Lab-Fall 2025.pdf pp. 7, 8",
+   "flags": []
+  },
+  {
+   "id": "M2-W06-04",
+   "exam": "M",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Encapsulated yeast in nasal discharge from a cat exposed to pigeon droppings indicates Cryptococcus neoformans",
+    "Sudden blindness and seizures mean the infection has reached the central nervous system, so the drug must penetrate the CNS",
+    "Amphotericin B is dose-dependently nephrotoxic, and this cat is already azotemic"
+   ],
+   "stem": "A 6-year-old indoor-outdoor cat that spends time in a pigeon loft has 3 weeks of sneezing and bloody nasal discharge. A wet mount of the discharge shows yeast cells surrounded by a thick capsule. Two weeks later the cat develops sudden blindness and seizures. Serum creatinine is 3.6 mg/dL (reference 0.8 to 2.4). Which antifungal is the most appropriate choice?",
+   "options": [
+    "Fluconazole",
+    "Amphotericin B",
+    "Itraconazole",
+    "Griseofulvin",
+    "Nystatin"
+   ],
+   "why": "A capsule on wet mount, pigeon droppings, and nasal signs that progress to blindness and seizures fit cryptococcosis spreading to the CNS. The azole slide lists fluconazole for cryptococcosis because of its good CNS penetration, and the toxicity table rates fluconazole as generally safer, which matters in a cat with raised creatinine.",
+   "wrong": [
+    "Amphotericin B is used for severe systemic infections such as cryptococcosis, but it is nephrotoxic in a large percentage of patients, which rules it out in this azotemic cat.",
+    "Itraconazole is a systemic azole, but the slides list it first-line for histoplasmosis, blastomycosis, and dermatophytosis, and it is fluconazole that is noted for CNS penetration.",
+    "Griseofulvin is a systemic antifungal, but it acts only on dermatophytes and its most serious adverse effects occur in cats.",
+    "Nystatin is a polyene like amphotericin B, but it is narrow-spectrum for Candida and Malassezia and is poorly absorbed after oral dosing."
+   ],
+   "concept": "antifungal choice for CNS cryptococcosis",
+   "disc": "Pharmacology",
+   "species": "Cat",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Mycology Lesson 38 student Copy-1.pdf pp. 36, 37, 38; Week 6 - Concepts of Antifungal Therapies & Decision making In-Class.pdf pp. 15, 23, 24, 28, 30",
+   "flags": [
+    "Creatinine value and reference interval are supplied, not from the slides."
+   ]
+  },
+  {
+   "id": "M2-W06-05",
+   "exam": "M",
+   "lec": "W6: Introduction to Helminths",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 2,
+   "steps": [
+    "A non-operculated cestode egg containing a hexacanth oncosphere comes from a cyclophyllidean tapeworm, which uses one intermediate host"
+   ],
+   "stem": "A diagnostic laboratory examines feces from a dog and finds tapeworm eggs without an operculum, each containing a hexacanth embryo (oncosphere). Which life cycle feature applies to the tapeworm group that produces these eggs?",
+   "options": [
+    "One intermediate host",
+    "Two or more intermediate hosts",
+    "Plerocercoid stage in fish",
+    "Mollusk as first host",
+    "Free-living L3 larva"
+   ],
+   "why": "Eggs that contain an oncosphere (hexacanth) and lack an operculum are cyclophyllidean, the true and most common tapeworms. The cestode comparison slide states that cyclophyllideans have suckers and hooks and use one intermediate host.",
+   "wrong": [
+    "Two or more intermediate hosts is the pseudophyllidean pattern, and pseudophyllidean eggs have an operculum, which these eggs lack.",
+    "The plerocercoid in a second intermediate host such as fish belongs to the pseudophyllidean (primitive) tapeworms, not the group producing oncosphere eggs.",
+    "A mollusk as the first intermediate host is the rule for trematodes, not cestodes.",
+    "A free-living L3 infective larva belongs to the nematode life cycle, not to tapeworms."
+   ],
+   "concept": "cyclophyllidean versus pseudophyllidean eggs",
+   "disc": "Parasitology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "Week 6 - Introduction to Helminths In-class.pdf pp. 30, 48, 50, 51, 58",
+   "flags": []
+  },
+  {
+   "id": "M2-W06-06",
+   "exam": "M",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Flat worms with two suckers in the liver of sheep on snail-infested marshy pasture are liver flukes (Fasciola hepatica)",
+    "Flukes about 4 weeks old are immature and still migrating, and fenbendazole targets rumen flukes",
+    "Only triclabendazole is effective against all fluke stages; the other flukicides need older flukes"
+   ],
+   "stem": "Several ewes grazing a wet, marshy pasture with many snails die suddenly. The flock was dosed with fenbendazole 10 days ago. Necropsy shows small flat worms with two suckers tunneling through liver tissue, and the pathologist estimates the worms are about 4 weeks old. Which drug is the best choice for the flock now?",
+   "options": [
+    "Triclabendazole",
+    "Clorsulon plus ivermectin",
+    "Nitroxynil",
+    "Closantel",
+    "Albendazole"
+   ],
+   "why": "Two suckers, a snail habitat, and worms migrating through the liver identify young Fasciola hepatica, and fenbendazole is listed only for rumen flukes. The trematode benzimidazole slide states that triclabendazole is effective against all stages of liver flukes, which is needed when the flukes are only 4 weeks old.",
+   "wrong": [
+    "Clorsulon combined with ivermectin is a flukicide, but the efficacy table shows it works only on older flukes, not 4-week-old immature flukes.",
+    "Nitroxynil targets adult Fasciola but is not effective against immature flukes younger than 7 weeks.",
+    "Closantel reaches some immature flukes, but only from about 6 weeks of age, so 4-week-old flukes are too young.",
+    "Albendazole treats both nematodes and flukes, but it is effective only against adult flukes older than 12 weeks."
+   ],
+   "concept": "flukicide choice by fluke age",
+   "disc": "Parasitology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 6 General Aspects of Anthelmintic Therapy In-Class.pdf pp. 9, 25, 26, 27, 28, 29; Week 6 - Introduction to Helminths In-class.pdf pp. 30, 32, 42",
+   "flags": [
+    "Exact age cut-offs for closantel and albendazole differ between the efficacy table and the drug slides; at 4 weeks all sources agree they are ineffective.",
+    "Sudden death and the pathologist's age estimate are supplied clinical details."
+   ]
+  },
+  {
+   "id": "M2-W06-07",
+   "exam": "M",
+   "lec": "W6: Introduction to Protozoa",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "test",
+   "level": 1,
+   "steps": [
+    "No reasoning step: wet mount or smear shows the motile stage"
+   ],
+   "stem": "A shelter kitten has diarrhea. The technician wants to see the motile, feeding stage of a suspected flagellate in a fresh stool sample. Which test should be performed?",
+   "options": [
+    "Direct wet mount",
+    "Centrifugal flotation",
+    "Blood smear",
+    "PCR assay",
+    "ELISA test"
+   ],
+   "why": "The diagnostic methods slide states that a wet mount or smear is used to see the motile stage. It is quick, easy, and inexpensive and allows visualization of motile protozoal stages, although its sensitivity is low.",
+   "wrong": [
+    "Centrifugal flotation is more sensitive, but it concentrates the resistant cyst stage rather than showing motile organisms.",
+    "Blood smears are for protozoa found in blood, not intestinal flagellates in stool.",
+    "PCR is highly sensitive and specific, but it detects DNA and does not show the living, motile stage.",
+    "ELISA detects antigen and gives fast results, but it does not let the technician see motile organisms."
+   ],
+   "concept": "wet mount for motile protozoal stages",
+   "disc": "Parasitology",
+   "species": "Cat",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 6 Protozoa In-Class.pdf pp. 51, 53, 54",
+   "flags": []
+  },
+  {
+   "id": "M2-W06-08",
+   "exam": "M",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 2,
+   "steps": [
+    "Weakness and an irregular heart rhythm in a horse after eating medicated poultry feed point to polyether ionophore cardiotoxicity"
+   ],
+   "stem": "Two horses on a mixed farm break into the feed room and eat a medicated broiler ration containing an anticoccidial drug. Within 2 days, one horse is weak and has an irregular heart rhythm. Which anticoccidial drug group most likely explains these signs?",
+   "options": [
+    "Polyether ionophores",
+    "Thiamine analogues",
+    "Triazine derivatives",
+    "Quinolones",
+    "Sulphonamides"
+   ],
+   "why": "Polyether ionophores such as monensin and lasalocid are anticoccidials whose listed adverse effect is cardiotoxicity in horses and guinea fowl. Heart rhythm disturbance in a horse after eating poultry feed matches that slide fact.",
+   "wrong": [
+    "Thiamine analogues such as amprolium are anticoccidials, but they have a wide safety margin with no adverse effects reported.",
+    "Triazine derivatives are considered safe with a wide margin of safety, so they would not explain cardiac signs.",
+    "Anticoccidial quinolones such as decoquinate have a wide safety margin with no adverse effects reported.",
+    "Sulphonamides are used against coccidia, but their adverse effects are urinary, hematopoietic, and dermatologic, not cardiac."
+   ],
+   "concept": "ionophore cardiotoxicity in horses",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Week 6 General aspects of antiprotozoal therapy In-Class.pdf pp. 9, 10, 11, 12",
+   "flags": []
+  }
+ ],
+ "final": [
+  {
+   "id": "F-W06-01",
+   "exam": "F",
+   "lec": "W6: Lesson 30 Antibiotic Decision Making",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Fever, cough, and nasal discharge in a pen of slaughter calves is bovine respiratory disease in food-producing animals, so food-animal restrictions and withdrawal periods apply",
+    "Treating the sick calves together with the high-risk calves is metaphylactic use, so a drug suited to group treatment of food animals is needed",
+    "Florfenicol is the amphenicol widely used for BRD, while fluoroquinolones are highly restricted, nitroimidazoles banned, carbapenems not approved, and aminoglycosides limited by long withdrawal and residues"
+   ],
+   "stem": "Two days after arrival at a feedlot, 12 of 60 weaned beef calves have fever, cough, and nasal discharge, and the remaining calves are at high risk of the same disease. All of the calves will go to slaughter. The producer asks for one drug to treat the whole pen. Which antimicrobial is the most appropriate choice for this pen?",
+   "options": [
+    "Florfenicol",
+    "Enrofloxacin",
+    "Metronidazole",
+    "Meropenem",
+    "Gentamicin"
+   ],
+   "why": "These are food-producing calves with respiratory disease, and treating sick and at-risk calves together is metaphylactic use. The amphenicol slide states that florfenicol is preferred in food animals and widely used for BRD, and its withdrawal period must still be observed before slaughter.",
+   "wrong": [
+    "Enrofloxacin is broad-spectrum, but fluoroquinolone use in food animals is highly restricted or prohibited in many jurisdictions.",
+    "Metronidazole is a bactericidal DNA disruptor, but nitroimidazoles are banned in food animals in many countries.",
+    "Meropenem is active against multidrug-resistant bacteria, but carbapenems are not approved for routine use in food-producing animals.",
+    "Gentamicin is bactericidal against Gram-negative bacteria, but aminoglycosides have limited food-animal use because of long withdrawal periods, residues, and nephrotoxicity."
+   ],
+   "concept": "food-animal drug restrictions for BRD",
+   "disc": "Pharmacology",
+   "species": "Cattle",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Antibiotic Decision Making-Lesson 30_Student version.pdf pp. 24, 26, 27, 52, 61, 63, 68, 75",
+   "flags": []
+  },
+  {
+   "id": "F-W06-02",
+   "exam": "F",
+   "lec": "W6: Bacteriology Lab Techniques",
+   "weeks": [
+    5,
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "cause",
+   "level": 3,
+   "steps": [
+    "Staphylococcus is a Gram-positive coccus, so it should retain crystal violet and appear purple; pink cocci mean the primary stain was lost",
+    "A fresh culture, a thin smear, and gentle heat fixing exclude aged cells, a thick smear, and overheating",
+    "The decolorizer step should not exceed 15 seconds, so 60 seconds over-decolorizes"
+   ],
+   "stem": "A technician Gram stains a fresh 18-hour colony of a Staphylococcus aureus quality-control strain. The smear is thin, air dried, and passed through a flame twice so the slide feels warm, not hot. The acetone-alcohol is left on for 60 seconds, then safranin for 1 minute. Under oil immersion, the cocci appear pink. Which error best explains this result?",
+   "options": [
+    "Over-decolorizing",
+    "Overheating during fixing",
+    "Smear too thick",
+    "Aged culture cells",
+    "Counterstain left too long"
+   ],
+   "why": "Staphylococcus spp. are Gram-positive cocci, which keep the crystal violet and appear purple, so pink cocci mean the primary stain was washed out. The lab manual calls decolorization the most critical step and says it should not exceed 15 seconds; 60 seconds over-decolorizes, which is a listed common mistake.",
+   "wrong": [
+    "Overheating changes staining characteristics, but this slide was passed through the flame only twice and felt warm, not hot.",
+    "A thick smear causes stain sediment to be read as positive cocci, the opposite problem, and this smear was thin.",
+    "Aged or damaged Gram-positive cells can appear pink, but this was a fresh 18-hour colony.",
+    "Safranin may stand for up to 3 minutes, so 1 minute of counterstain would not make Gram-positive cells pink."
+   ],
+   "concept": "Gram stain error, over-decolorization",
+   "disc": "Bacteriology",
+   "species": "Multiple",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "T1 Lab Manual In-Class-1.pdf pp. 4, 5, 6; VM510 Infection and Immunity Lesson 38 Introduction to Laboratory techniques in Bacteriology.pdf pp. 21, 31, 32; VM510 Infection and Immunity Week 5 Introduction to Bacteriology Inclass Student.pdf (Staphylococcus spp. Gram-positive cocci in bunches)",
+   "flags": [
+    "Quality-control framing and 18-hour culture age are added details; deciding facts are in the lab manual and the Week 5 bacteriology lecture."
+   ]
+  },
+  {
+   "id": "F-W06-03",
+   "exam": "F",
+   "lec": "W6: Introduction to Mycology",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "interpretation",
+   "level": 3,
+   "steps": [
+    "The urine antigen EIA cross-reacts between Histoplasma and Blastomyces, so it does not settle the agent",
+    "Soil with bat droppings and prominent diarrhea and weight loss favor Histoplasma capsulatum",
+    "Histoplasma appears as small intracellular yeasts in macrophages on microscopy"
+   ],
+   "stem": "A 5-year-old dog that digs under a barn with a large bat colony has 4 weeks of cough, diarrhea, weight loss, and fever, with enlarged lymph nodes. A 10-day antibiotic course produced no improvement. A urine antigen EIA is positive for a dimorphic fungus. Which finding on a lymph node aspirate would best support the most likely agent?",
+   "options": [
+    "Small yeasts within macrophages",
+    "Broad-based budding yeast cells",
+    "Spherules with endospores",
+    "Thick-capsuled yeasts on wet mount",
+    "Cigar-shaped yeast cells"
+   ],
+   "why": "Soil enriched with bat droppings, respiratory signs, and diarrhea with weight loss (common in dogs) fit histoplasmosis, and the urine antigen EIA cross-reacts with Blastomyces so it cannot separate the two. The slides list small intracellular yeasts in macrophages as the microscopic finding for Histoplasma capsulatum.",
+   "wrong": [
+    "Broad-based budding yeast is the hallmark of Blastomyces, the agent the EIA cross-reacts with, but blastomycosis comes from soil conidia and is not linked to bat droppings or prominent diarrhea.",
+    "Spherules with endospores identify Coccidioides, which is diagnosed primarily by serology and comes from soil or dust in the southern USA and South America rather than bat-enriched soil.",
+    "A thick capsule identifies Cryptococcus, which stays in yeast form in both environment and host, so it is not dimorphic.",
+    "Cigar-shaped yeast cells identify Sporothrix, which enters through skin wounds and spreads along lymphatics rather than causing lung and gut disease."
+   ],
+   "concept": "Histoplasma microscopy versus other dimorphic fungi",
+   "disc": "Mycology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "Mycology Lesson 38 student Copy-1.pdf pp. 34, 36, 39, 40, 41, 42, 43, 44",
+   "flags": [
+    "Large bat colony is a supplied history detail consistent with the slide habitat statement."
+   ]
+  },
+  {
+   "id": "F-W06-04",
+   "exam": "F",
+   "lec": "W6: Anthelmintic Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 3,
+   "steps": [
+    "Egg counts that do not fall after each treatment indicate nematodes resistant to each drug used",
+    "Oxfendazole is a benzimidazole (the metabolite of fenbendazole) and doramectin is a macrocyclic lactone, so fenbendazole and moxidectin share the failed groups",
+    "Monepantel is effective against ruminant nematodes resistant to benzimidazoles, levamisole, macrocyclic lactones, and closantel"
+   ],
+   "stem": "Over two years, a meat goat herd with recurring gastrointestinal nematode problems has shown no drop in fecal egg counts after separate treatments with oxfendazole, levamisole, doramectin, and closantel. Kids remain thin and weak despite good nutrition, and the owner asks what to use next. Which anthelmintic is the best choice for this herd?",
+   "options": [
+    "Monepantel",
+    "Moxidectin",
+    "Fenbendazole",
+    "Emodepside",
+    "Praziquantel"
+   ],
+   "why": "Egg counts that do not fall after oxfendazole, levamisole, doramectin, and closantel indicate nematodes resistant to benzimidazoles, levamisole, macrocyclic lactones, and closantel. The slides state that monepantel has broad activity against mature and immature ruminant nematodes and is effective against nematodes resistant to those four groups.",
+   "wrong": [
+    "Moxidectin is a broad-spectrum nematocide, but it is a macrocyclic lactone (milbemycin), the same group as doramectin, which has already failed.",
+    "Fenbendazole treats GI nematodes, but oxfendazole is its metabolite and both are benzimidazoles, a group that has already failed.",
+    "Emodepside is a nematocide, but the slides describe its use orally in dogs and topically in cats, not in ruminants.",
+    "Praziquantel is a safe drug, but it targets tapeworms, not gastrointestinal nematodes."
+   ],
+   "concept": "anthelmintic choice for multidrug-resistant nematodes",
+   "disc": "Pharmacology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "Week 6 General Aspects of Anthelmintic Therapy In-Class.pdf pp. 17, 18, 20, 21, 23, 27, 30",
+   "flags": [
+    "Herd history and kid condition are added clinical details."
+   ]
+  },
+  {
+   "id": "F-W06-05",
+   "exam": "F",
+   "lec": "W6: Lesson 39 Antifungal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Septate hyphae and a white corneal plaque in a horse identify fungal keratitis (keratomycosis), so a topical ocular antifungal is needed; natamycin is the drug given in ocular solutions for keratomycosis"
+   ],
+   "stem": "A 9-year-old Warmblood mare has held her left eye partly closed and tearing for a week after a hay stem scratched the cornea. A white plaque sits on the cornea, and corneal scrapings show branching septate hyphae. Which antifungal best fits topical treatment of this eye?",
+   "options": [
+    "Natamycin",
+    "Griseofulvin",
+    "Nystatin",
+    "Amphotericin B",
+    "Terbinafine"
+   ],
+   "why": "Septate hyphae with a white corneal plaque, squinting, and tearing fit keratomycosis, which the slides list as most common in horses. The polyene slide states that natamycin is used in ocular solutions for keratomycosis, and it is listed for topical use only with limited adverse effects.",
+   "wrong": [
+    "Griseofulvin is used in horses extra-label, but it is given orally and works only against dermatophytes.",
+    "Nystatin is a topical polyene like natamycin, but the slides restrict it to Candida and Malassezia yeast infections.",
+    "Amphotericin B is a broad polyene, but it is toxic, given IV, and kept as the last choice for severe systemic infections.",
+    "Terbinafine works well in skin and hair, but its listed indications are dermatophytosis and Malassezia dermatitis in dogs and cats."
+   ],
+   "concept": "topical antifungal for equine keratomycosis",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "Mycology Lesson 38 student Copy-1.pdf pp. 16, 20; Week 6 - Concepts of Antifungal Therapies & Decision making In-Class.pdf pp. 15, 22, 23, 24, 26, 27",
+   "flags": [
+    "Hay stem injury is an added history detail."
+   ]
+  },
+  {
+   "id": "F-W06-06",
+   "exam": "F",
+   "lec": "W6: Antiprotozoal Therapy",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "management",
+   "level": 2,
+   "steps": [
+    "Sarcocystis neurona is treated with the triazine derivatives, and ponazuril is the triazine among the options"
+   ],
+   "stem": "A 7-year-old Standardbred gelding has a 2-week history of progressive hind limb incoordination and muscle wasting over one hip. Laboratory testing confirms infection with Sarcocystis neurona. The owner asks for an oral treatment. Which antiprotozoal drug is the most appropriate choice for this horse?",
+   "options": [
+    "Ponazuril",
+    "Monensin",
+    "Amprolium",
+    "Metronidazole",
+    "Diminazine diaceturate"
+   ],
+   "why": "The antiprotozoal drug list places Sarcocystis neurona under the triazine derivatives (diclazuril, toltrazuril, and ponazuril), so ponazuril fits this horse. The slides describe triazines as having good oral bioavailability and a large volume of distribution, and as safe with a wide margin of safety.",
+   "wrong": [
+    "Monensin is an anticoccidial polyether ionophore, but it is not listed for Sarcocystis neurona and causes cardiotoxicity in horses.",
+    "Amprolium is a thiamine analogue with a wide safety margin, but it is listed as an anticoccidial, not for Sarcocystis neurona.",
+    "Metronidazole is a nitroimidazole that disrupts protozoal DNA, but it is listed for amoebae and flagellates, not Sarcocystis neurona.",
+    "Diminazine diaceturate is a diamidine derivative listed for piroplasms, not Sarcocystis neurona, and it carries a risk of liver and kidney damage."
+   ],
+   "concept": "drug group for Sarcocystis neurona in a horse",
+   "disc": "Pharmacology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "Week 6 General aspects of antiprotozoal therapy In-Class.pdf pp. 5, 9, 10, 12, 19; Antiprotozoal Drugs.docx (Sarcocystis neurona table)",
+   "flags": [
+    "Hind limb incoordination, muscle wasting, and the oral-treatment request are supplied clinical details; the slides name Sarcocystis neurona in a horse only as a clinical example. The p. 5 classification table is garbled, so the item relies on the Antiprotozoal Drugs worksheet, which clearly lists diclazuril, toltrazuril, and ponazuril under Sarcocystis neurona.",
+    "Replaced the original Babesia item: the slides never state that Babesia is a piroplasm, so the Babesia to diamidine link was not slide-supported."
+   ]
+  },
+  {
+   "id": "F-W06-07",
+   "exam": "F",
+   "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+   "weeks": [
+    6
+   ],
+   "mods": [
+    2
+   ],
+   "construct": "prevention",
+   "level": 1,
+   "steps": [
+    "No reasoning step: keeping pathogens out of a facility is bio-exclusion"
+   ],
+   "stem": "A broiler company restricts visitors, requires dedicated boots and coveralls, and disinfects incoming trucks to keep new pathogens out of its farms. Which biosecurity strategy do these measures represent?",
+   "options": [
+    "Bio-exclusion",
+    "Biocontainment",
+    "Antisepsis",
+    "Sterilization",
+    "Metaphylaxis"
+   ],
+   "why": "Bio-exclusion is the set of strategies that prevent infectious agents from entering a population or facility. The slides list vehicles, personnel, animals, and fomites as on-farm entry points and dedicated protective clothing and hygiene as preventive measures.",
+   "wrong": [
+    "Biocontainment limits spread within and beyond a population already affected, such as movement restrictions during an outbreak.",
+    "Antisepsis is chemical disinfection of living tissue such as skin or wounds, not farm entry control.",
+    "Sterilization is complete destruction of all microbes on instruments and materials, not a farm entry strategy.",
+    "Metaphylaxis is treating a group with antimicrobials when some animals are sick, not a way to keep pathogens out."
+   ],
+   "concept": "bio-exclusion on poultry farms",
+   "disc": "One Health and public health",
+   "species": "Bird",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "SVM_Systems_1 Biosecurity, Sterilization & Disinfection lesson 31.pdf pp. 5, 11, 12, 29; Antibiotic Decision Making-Lesson 30_Student version.pdf p. 24",
+   "flags": []
+  }
+ ],
+ "socratic": {
+  "lectures": [
+   {
+    "lec": "W6: Lesson 30 Antibiotic Decision Making",
+    "outcomes": [
+     "Describe the classification of antibiotics.",
+     "Describe commonly used groups of antibacterial agents, their general mechanisms of action, and their spectrum of activity.",
+     "Describe antibacterial agents used in food animals versus companion animals.",
+     "Describe and compare the adverse effects of commonly used groups of antibiotics.",
+     "Describe rational and ethical drug use in veterinary medicine.",
+     "Describe antimicrobial resistance."
+    ],
+    "questions": [
+     {
+      "q": "Why would you choose a narrow-spectrum drug over a broad-spectrum drug once culture and susceptibility results are available?",
+      "followup": "What harms do the slides link to unnecessary broad-spectrum therapy?"
+     },
+     {
+      "q": "Why are some antibiotics bacteriostatic and others bactericidal, and how does the mechanism of action relate to this?",
+      "followup": "Which mechanism classes on the slides are mainly bactericidal, and which are mainly bacteriostatic?"
+     },
+     {
+      "q": "Why does the same drug class (for example, the amphenicols) have different rules for food animals and companion animals?",
+      "followup": "What public health reasons do the slides give for withdrawal periods?"
+     },
+     {
+      "q": "A horse needs an antibiotic. Which drug classes would you avoid, and why?",
+      "followup": "Which other species share this risk of severe enterocolitis?"
+     },
+     {
+      "q": "How does using antibiotics in animals contribute to antimicrobial resistance that can affect people?",
+      "followup": "Which core stewardship actions would you put in place in a practice?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Lesson 31 Biosecurity, Sterilization and Disinfection",
+    "outcomes": [
+     "Define biosecurity, biosafety, sterilization and disinfection.",
+     "Describe biosecurity and laboratory biosafety levels.",
+     "Describe the rationale for sterilization and disinfection.",
+     "Describe appropriate methods of sterilization.",
+     "Describe different disinfection methods (physical and chemical)."
+    ],
+    "questions": [
+     {
+      "q": "Why does a disinfectant fail when it is applied to a surface still covered in manure or blood?",
+      "followup": "What is the one exception on the slides to cleaning before disinfecting, and why?"
+     },
+     {
+      "q": "Why do laboratories use four biosafety levels instead of one set of rules?",
+      "followup": "What features separate a BSL-3 laboratory from a BSL-4 laboratory?"
+     },
+     {
+      "q": "What is the difference between bio-exclusion and biocontainment on a livestock farm?",
+      "followup": "Which on-farm entry points would you check first on a poultry farm?"
+     },
+     {
+      "q": "Why is autoclaving considered the gold standard for sterilization?",
+      "followup": "Which items should be sterilized by filtration or radiation instead of heat, and what can pass through a filter?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Introduction to Mycology",
+    "outcomes": [
+     "Describe the basic structures, morphology and characteristics of fungi.",
+     "Describe pathogenic fungi and the disease they cause in animals.",
+     "Describe the principles of specimen collection and submission for fungal isolation.",
+     "Determine the diagnosis of diseases associated with fungal pathogens.",
+     "Describe and differentiate the major classification of fungal infections."
+    ],
+    "questions": [
+     {
+      "q": "Why do antibacterial drugs fail against fungi?",
+      "followup": "What structural features of the fungal cell does the lecture describe?"
+     },
+     {
+      "q": "How would you tell Candida from Malassezia on a stained smear?",
+      "followup": "What predisposing factors allow Malassezia to overgrow on canine skin?"
+     },
+     {
+      "q": "Why do you sample from the active edge of a ringworm lesion, and what would you do if the KOH mount is negative?",
+      "followup": "How long does dermatophyte culture take, and at what temperature?"
+     },
+     {
+      "q": "Why is a dimorphic fungus a yeast in the animal but a mold in the environment, and how does that explain the route of infection?",
+      "followup": "What microscopic forms identify Blastomyces, Histoplasma, Coccidioides, and Sporothrix in tissue?"
+     },
+     {
+      "q": "How does mycotoxicosis differ from a fungal infection?",
+      "followup": "How would you confirm mycotoxicosis on a farm, and what control measures would you advise?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Lesson 39 Antifungal Therapy",
+    "outcomes": [
+     "Classify antifungal drugs, their general mechanism of action, indications, and pharmacokinetics.",
+     "Understand principles of antifungal therapy.",
+     "Describe mechanisms of antifungal resistance.",
+     "Describe the adverse effects of commonly used antifungal drugs."
+    ],
+    "questions": [
+     {
+      "q": "Why are there fewer antifungal drug targets than antibacterial targets?",
+      "followup": "Which fungal structures (wall and membrane) do the main antifungal classes target?"
+     },
+     {
+      "q": "When would you choose a fungicidal drug over a fungistatic drug?",
+      "followup": "Which drug on the slides is fungicidal, and what is its major toxicity?"
+     },
+     {
+      "q": "Why would you pick fluconazole for a cat with cryptococcal CNS signs?",
+      "followup": "How do fluconazole and ketoconazole differ in elimination and toxicity?"
+     },
+     {
+      "q": "Why should griseofulvin be avoided in a pregnant animal, and what is its special risk in cats?",
+      "followup": "Which drug would you consider for long-term systemic therapy in dogs or cats, and what must you monitor?"
+     },
+     {
+      "q": "How do fungi become resistant to antifungal drugs?",
+      "followup": "Why is culture and susceptibility testing useful in a fungal infection that does not respond to treatment?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Introduction to Helminths",
+    "outcomes": [
+     "Define the basic biology of the three major groups of helminths (nematode, cestode, trematode).",
+     "Recognize the difference between a direct and an indirect life cycle of helminths.",
+     "Describe how helminth parasites are identified."
+    ],
+    "questions": [
+     {
+      "q": "Why do trematode infections depend on snails, and what does that mean for where outbreaks happen?",
+      "followup": "Which trematode stage is infective to the definitive host, and why can an animal not be infected by eating an infected snail?"
+     },
+     {
+      "q": "How would you tell a cyclophyllidean egg from a pseudophyllidean egg?",
+      "followup": "Which other helminth group has eggs similar to pseudophyllidean eggs?"
+     },
+     {
+      "q": "Why does the prepatent period matter when you plan deworming intervals?",
+      "followup": "How does hypobiosis in Toxocara canis and Ostertagia ostertagi affect when disease appears?"
+     },
+     {
+      "q": "How do the body cavity, gut, and reproduction differ among nematodes, trematodes, and cestodes?",
+      "followup": "Which group has no gut at all, and how does it feed?"
+     },
+     {
+      "q": "Why have few vaccines against helminths been developed?",
+      "followup": "What does it mean that helminths co-evolved with their hosts?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Anthelmintic Therapy",
+    "outcomes": [
+     "Describe the targets for anthelmintic drugs.",
+     "Describe adverse effects and drug-drug interactions of the major groups of anthelmintic drugs.",
+     "Describe the relationship between pharmacokinetic characteristics and pharmacodynamics of the major groups of anthelmintic drugs.",
+     "Describe the major mechanisms of resistance against anthelmintic drug groups."
+    ],
+    "questions": [
+     {
+      "q": "Why does the age of a liver fluke infection change which flukicide you choose?",
+      "followup": "Which flukicide works on all stages, and which need older flukes?"
+     },
+     {
+      "q": "Why might a herding-breed dog react badly to a drug that is safe in most dogs?",
+      "followup": "Which anthelmintic groups cause signs in dogs with the MDR-1 mutation?"
+     },
+     {
+      "q": "If egg counts in a herd stay high after treatment with several drug classes, what would you do next?",
+      "followup": "Which drug is effective against nematodes resistant to benzimidazoles, levamisole, macrocyclic lactones, and closantel?"
+     },
+     {
+      "q": "Why would you choose praziquantel for a dog with tapeworms rather than a macrocyclic lactone?",
+      "followup": "What makes praziquantel a safe drug?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Introduction to Protozoa",
+    "outcomes": [
+     "Define the basic biology and life cycle of the major groups of protozoa.",
+     "Recognize the difference between the life cycle of arthropod-borne protozoa.",
+     "Describe how protozoan parasites are identified.",
+     "Demonstrate the transmission and reproduction of protozoan."
+    ],
+    "questions": [
+     {
+      "q": "How are protozoa grouped, and what feature defines each group?",
+      "followup": "Which group has no motile free-living stage, and how does it reproduce?"
+     },
+     {
+      "q": "Why do protozoal infections make differential diagnosis hard?",
+      "followup": "What three sources of information do you combine to tell protozoal diseases apart?"
+     },
+     {
+      "q": "When would you choose a wet mount over a centrifugal flotation for a fecal sample?",
+      "followup": "What are the trade-offs of immunodiagnostic tests and PCR?"
+     },
+     {
+      "q": "How does a vector-borne protozoan life cycle differ from a direct life cycle?",
+      "followup": "Where does sexual reproduction occur in vector-borne protozoa such as Babesia?"
+     },
+     {
+      "q": "Why do Giardia, Toxoplasma, and Cryptosporidium matter to public health?",
+      "followup": "Which preventive measures would you recommend to limit zoonotic spread?"
+     }
+    ]
+   },
+   {
+    "lec": "W6: Antiprotozoal Therapy",
+    "outcomes": [
+     "Compare the indications, pharmacokinetic/pharmacodynamic characteristics, adverse effects and drug-drug interactions of the major groups of antiprotozoal drugs."
+    ],
+    "questions": [
+     {
+      "q": "Why does knowing where the protozoa sit in the body change your choice of drug?",
+      "followup": "How do volume of distribution and passage across membranes affect whether a drug reaches the site?"
+     },
+     {
+      "q": "Why are nitroimidazoles not used in livestock?",
+      "followup": "What adverse effects of nitroimidazoles do the slides list?"
+     },
+     {
+      "q": "A horse eats a medicated poultry ration. What would you be worried about, and why?",
+      "followup": "Which anticoccidial groups are listed as having a wide safety margin?"
+     },
+     {
+      "q": "How do potentiated sulphonamides work against coccidia, and what adverse effects would you watch for?",
+      "followup": "Which body systems are affected by sulphonamide adverse effects?"
+     },
+     {
+      "q": "Which drug group would you choose for a piroplasm infection, and what risks come with it?",
+      "followup": "What pharmacokinetic feature explains the long action of diamidine derivatives?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "title": "Trouble on a Mixed Smallholding",
+   "intro": "You are called to a smallholding that keeps meat goats, a backyard laying flock, and a farm dog. The owner recently bought new goats at a market, and several problems appear over the next month. Work through each stage as a group and decide what to do.",
+   "stages": [
+    {
+     "prompt": "The owner wants to add six market goats to the herd this week. What biosecurity steps would you advise before and during their arrival?",
+     "followup": "Is this bio-exclusion or biocontainment, and which entry points on the farm are you controlling?"
+    },
+    {
+     "prompt": "Two weeks later, several young kids have diarrhea. Which fecal test would you run first, and why?",
+     "followup": "If the first test is negative, which test would you run next, and what stage does it detect?"
+    },
+    {
+     "prompt": "Egg counts in the adult goats stay high after the owner gives ivermectin and then albendazole. What does this suggest, and what drug would you choose next?",
+     "followup": "Why would moxidectin or fenbendazole be a poor choice here?"
+    },
+    {
+     "prompt": "The farm dog now has head shaking and a foul-smelling brown ear discharge. Which sample would you collect, and how would you process it?",
+     "followup": "If you see peanut-shaped budding yeast, would you start antibacterial therapy? Why or why not?"
+    },
+    {
+     "prompt": "A lactating doe has a hoof abscess. Culture grows Gram-positive cocci susceptible to penicillin and to enrofloxacin. Which drug would you choose, and what must you tell the owner about the milk?",
+     "followup": "How does your choice reflect antimicrobial stewardship and food safety?"
+    }
+   ]
+  }
+ },
+ "digest": [
+  "Antibiotics are not effective against viruses, fungi, or parasites (W6 Antibiotic Decision Making, p. 3)",
+  "Bacteriostatic examples: tetracyclines, macrolides; bactericidal: penicillins, cephalosporins, aminoglycosides, fluoroquinolones (W6 Antibiotic Decision Making, p. 9)",
+  "Penicillin G is narrow-spectrum, mainly Gram-positive; tetracyclines and fluoroquinolones are broad-spectrum (W6 Antibiotic Decision Making, p. 11)",
+  "Unnecessary broad-spectrum therapy increases selection pressure, disrupts microbiota, increases adverse effects, and promotes resistance (W6 Antibiotic Decision Making, p. 12)",
+  "Metaphylactic use treats a group when some animals are sick and others at high risk (W6 Antibiotic Decision Making, p. 24)",
+  "Withdrawal period ensures residues fall below the Maximum Residue Limit (W6 Antibiotic Decision Making, p. 27)",
+  "Dysbiosis from antibiotics can cause fatal enterocolitis in horses, rabbits, and guinea pigs (W6 Antibiotic Decision Making, p. 28)",
+  "Aminoglycosides (gentamicin) are nephrotoxic and ototoxic, act on the 30S subunit, are poorly absorbed orally, and target aerobic Gram-negatives (W6 Antibiotic Decision Making, pp. 29, 51)",
+  "Enrofloxacin can cause irreversible blindness in cats at high doses; quinolones damage cartilage in young growing animals (W6 Antibiotic Decision Making, pp. 29, 30)",
+  "Chloramphenicol is prohibited in food animals and carries an aplastic anemia risk for people; florfenicol is widely used for BRD (W6 Antibiotic Decision Making, p. 63)",
+  "Lincosamides cover Gram-positive cocci, anaerobes, and Toxoplasma and are contraindicated in horses and rabbits (W6 Antibiotic Decision Making, p. 65)",
+  "Metronidazole is active against anaerobes, Giardia, and Entamoeba; it is banned in food animals in many countries and neurotoxic at high doses (W6 Antibiotic Decision Making, pp. 67, 68)",
+  "Sulfonamides inhibit folate synthesis, cover coccidia, and risk crystalluria and hypersensitivity (W6 Antibiotic Decision Making, p. 58)",
+  "Tetracyclines cover Mycoplasma, Chlamydia, Rickettsia, and some protozoa; doxycycline is preferred for tick-borne disease in companion animals (W6 Antibiotic Decision Making, pp. 55, 56)",
+  "BSL-3 agents include Bacillus anthracis and Mycobacterium tuberculosis; BSL-4 agents include Ebola virus and Hantavirus (W6 Biosecurity, pp. 21, 22)",
+  "BSL-2 agents include Anaplasma phagocytophilum, Ehrlichia canis, and Salmonella Typhimurium (W6 Biosecurity, p. 20)",
+  "Organic matter, contact time, concentration, temperature, and pathogen type affect disinfection (W6 Biosecurity, p. 25)",
+  "Autoclave: 121 C at 15 psi for 15 to 30 minutes kills all microbes including spores; boiling does not kill spores (W6 Biosecurity, pp. 29, 33)",
+  "Filtration sterilizes serum and injectable solutions, but Mycoplasma passes through filters (W6 Biosecurity, p. 29)",
+  "Bacillus anthracis survives over 50 years in soil; anthrax carcasses are burned or buried at least 6 feet deep (W6 Biosecurity, pp. 34, 35)",
+  "Fungal cell walls contain chitin and beta-1,3-glucan; membranes contain ergosterol instead of cholesterol (W6 Introduction to Mycology, p. 4; W6 Antifungal Therapy, pp. 13, 14)",
+  "Intestinal candidiasis is common after prolonged antibacterial therapy; prolonged antibacterial therapy is a predisposing factor for mycoses (W6 Introduction to Mycology, pp. 12, 52)",
+  "Aspergillus causes brooder pneumonia in chicks, mycotic abortion in cattle, guttural pouch mycosis and keratomycosis in horses, and nasal aspergillosis in dogs (W6 Introduction to Mycology, pp. 17 to 20)",
+  "Microsporum canis is zoophilic, cats are the main source, and it is a frequent cause of human ringworm (W6 Introduction to Mycology, p. 24)",
+  "Cryptococcus neoformans is an encapsulated yeast from pigeon droppings; nasal form is most common in cats (W6 Introduction to Mycology, pp. 36, 37)",
+  "Mycotoxins are non-contagious toxic metabolites; aflatoxins (Aspergillus flavus) affect cattle, pigs, poultry, and dogs; zearalenone affects pigs most (W6 Introduction to Mycology, pp. 46, 47)",
+  "Facial eczema (Pithomyces chartarum, sporidesmin) causes photosensitization in sheep (W6 Introduction to Mycology, pp. 47, 50)",
+  "Amphotericin B binds ergosterol, is fungicidal, and is nephrotoxic; azoles inhibit ergosterol synthesis via CYP450 and are hepatotoxic (W6 Antifungal Therapy, pp. 14, 22, 23, 28, 30)",
+  "Azoles inhibit CYP450 and P-glycoprotein efflux pumps, causing drug interactions (W6 Antifungal Therapy, p. 29)",
+  "Fluconazole has good CNS penetration and is eliminated in urine (W6 Antifungal Therapy, pp. 28, 29)",
+  "Trematodes always use a mollusk as first intermediate host; infection occurs only by ingesting metacercariae (W6 Introduction to Helminths, pp. 30, 37)",
+  "Toxocara canis larvae reactivate about 3 weeks before parturition and infect the fetus (W6 Introduction to Helminths, p. 26)",
+  "Ostertagia ostertagi larvae overwinter in the abomasal glands and resume development in spring (W6 Introduction to Helminths, p. 26; W6 Anthelmintic Therapy, p. 8)",
+  "Fasciola hepatica is taken up orally, crosses the intestinal wall, enters the liver, and leaves via bile ducts (W6 Anthelmintic Therapy, p. 9)",
+  "Macrocyclic lactones are heartworm preventatives; MDR-1 deficiency leads to ataxia, tremors, mydriasis, coma, and death (W6 Anthelmintic Therapy, p. 30)",
+  "Levamisole has cholinergic effects and restores immune function; horses are more susceptible to its toxicity (W6 Anthelmintic Therapy, p. 18)",
+  "Albendazole is teratogenic at higher doses, and sheep are most sensitive (W6 Anthelmintic Therapy, p. 17)",
+  "Giardia, Toxoplasma gondii, and Cryptosporidium are zoonotic protozoa; Toxoplasma also spreads transplacentally and via meat (W6 Introduction to Protozoa, p. 46)",
+  "Sporozoans undergo schizogony (asexual) and syngamy (sexual) forming environmentally resistant oocysts (W6 Introduction to Protozoa, pp. 18, 25, 28)",
+  "Polyether ionophores cause cardiotoxicity in horses and guinea fowl and interact with tiamulin (W6 Antiprotozoal Therapy, p. 9)",
+  "KOH 3% test: Gram-negative bacteria form a viscous gel (string) because KOH breaks the cell wall and releases DNA; 10% KOH is used for hair mounts (W6 Bacteriology Lab, p. 36; Lab Manual, p. 6; Mycology Lab, p. 10)"
+ ],
+ "offlimits": [
+  "Anthelmintic Therapy p. 25 efficacy table versus pp. 27 and 29: albendazole against flukes from about 10 weeks (table) versus older than 12 weeks (text); closantel 6 to 10 weeks (p. 27) versus a table bar starting near 7 weeks. Exact fluke-age cut-offs not tested.",
+  "Anthelmintic Therapy p. 23: 'Not approved for cattle - Anoplocephala in horses' is ambiguous for praziquantel; not tested.",
+  "Anthelmintic Therapy pp. 22, 31 to 33 and Antiprotozoal Therapy pp. 14, 15: poll questions with no answers shown (encysted cyathostomes, sheep nematode plus fluke drug, oxyclozanide); not tested from polls.",
+  "Antiprotozoal Therapy p. 5: classification table text is garbled, and it lists imidocarb as a carbanilide derivative while p. 12 and the Antiprotozoal Drugs worksheet list it as a diamidine derivative; imidocarb class avoided.",
+  "Antiprotozoal Therapy p. 9: ionophores 'distribute to eggs' but 'do not negatively affect egg production', so residue meaning is unclear; avoided.",
+  "Antiprotozoal Drugs.docx: worksheet is blank apart from drug names, and it places parvaquone and buparvaquone under coccidia without indications; avoided.",
+  "Introduction to Mycology p. 1 is titled Lesson 35 while the file name says Lesson 38. Culture temperatures and times differ across slides (Candida 25 C p. 10; SDA 25 to 37 C p. 15; Aspergillus 37 C p. 22; Mycology Lab 25 to 30 C); temperatures not tested.",
+  "Introduction to Mycology p. 24: dermatophyte zoonotic table is garbled three-column text (T. mentagrophytes and the equine genotype); not tested.",
+  "Biosecurity p. 29 (autoclave 120 C for 15 to 20 min, dry heat '190 15 min' with no units) versus p. 33 (121 C, 15 psi, 15 to 30 min); exact settings not tested. BSL polls on pp. 17, 22, 23 and sterilization polls on pp. 37, 38 have no answers shown.",
+  "Introduction to Helminths p. 27: poll states trematodes 'majority reproduce asexually', which conflicts with pp. 32, 33 (hermaphrodites; asexual multiplication only in the snail); not tested.",
+  "Introduction to Protozoa p. 35: the asterisk on Tritrichomonas is unexplained; not tested.",
+  "Bacteriology Lab p. 39: KOH false-positive poll has no answer shown (Lab Manual p. 6 notes only 'except some Bacillus species'); not tested.",
+  "Antifungal Therapy pp. 34 to 38: clinical presentation cases have no answers, and the allylamine high-dose poll (p. 21) conflicts with 'mild effects on the liver' (p. 26); not tested.",
+  "Antibiotic Decision Making p. 30: the adverse effect table has merged rows (quinolones and fluoroquinolones) and a vague macrolide entry; only clearly stated rows were used."
+ ]
+}

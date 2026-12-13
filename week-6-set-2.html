@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Dr. Renae Azziz">
+<title>Week 6 Systems 1 I&amp;I: Set 2 | T1 Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --navy:#14294B; --teal:#1F7A8C; --aqua:#E8F4F6; --yellow:#F5C518; --ink:#16202E; --muted:#4F5D6E; --rule:#C9D6DD;
+  --bg:#FBFCFC; --paper:#FFFFFF; --on:#FFFFFF; --red:#B8392F; --redbg:#FBECEA; --green:#2E7D4F; --greenbg:#E7F3EC;
+  --serif:Caladea, Cambria, Georgia, serif; --sans:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:#A9C7E8; --teal:#62B7C8; --aqua:#1A3140; --ink:#E4EAF0; --muted:#A6B4C2; --rule:#33465C;
+    --bg:#0F1826; --paper:#14202F; --on:#0F1826; --red:#F0948A; --redbg:#3A1F1E; --green:#86CDA2; --greenbg:#17301F;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; font-family:var(--serif); color:var(--ink); background:var(--bg); font-size:17px; line-height:1.55; overflow-wrap:break-word; }
+header { background:var(--bg); border-bottom:3px solid var(--navy); position:sticky; top:0; z-index:5; }
+.hwrap { max-width:760px; margin:0 auto; padding:10px 16px 9px; }
+.kicker { font-family:var(--sans); font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); text-decoration:none; }
+header h1 { font-size:21px; margin:0; color:var(--navy); line-height:1.25; }
+main { max-width:760px; margin:0 auto; padding:18px 16px 32px; }
+section.sheet { background:var(--paper); border:1px solid var(--rule); border-radius:2px; padding:22px 24px; margin-bottom:18px; }
+h2 { color:var(--navy); margin:0 0 12px; font-size:26px; line-height:1.25; }
+h3 { color:var(--navy); margin:22px 0 8px; font-size:19px; padding-bottom:4px; border-bottom:1px solid var(--rule); }
+p { margin:0 0 12px; }
+a { color:var(--teal); font-weight:600; }
+button, .btn { font-family:var(--sans); font-size:16px; font-weight:600; border-radius:3px; border:1px solid var(--navy); background:var(--paper); color:var(--navy); padding:9px 16px; cursor:pointer; line-height:1.3; text-decoration:none; display:inline-block; text-align:center; }
+button.primary { background:var(--navy); color:var(--on); }
+button.teal { background:var(--teal); border-color:var(--teal); color:var(--on); }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+ol.steps { padding-left:22px; }
+ol.steps li { margin-bottom:8px; }
+.notice { border-left:4px solid var(--yellow); background:var(--aqua); padding:14px 16px; margin:0 0 16px; }
+.notice p:last-child { margin-bottom:0; }
+.agree { font-family:var(--sans); font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; margin:6px 0 4px; cursor:pointer; }
+.agree input { width:22px; height:22px; margin:0; accent-color:var(--navy); }
+.qhead { display:flex; justify-content:space-between; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin-bottom:8px; }
+.qnum { color:var(--navy); font-weight:700; font-size:21px; }
+.meta { font-family:var(--sans); color:var(--muted); font-size:14px; }
+.prog { height:8px; background:var(--aqua); border:1px solid var(--rule); overflow:hidden; margin:0 0 14px; }
+.prog i { display:block; height:100%; background:var(--teal); }
+.stem { margin:0 0 16px; padding-top:10px; border-top:1px solid var(--rule); white-space:pre-wrap; }
+.opt { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:1px solid var(--rule); background:var(--paper); color:var(--ink); border-radius:3px; padding:10px 12px; margin-bottom:8px; font-family:var(--serif); font-weight:400; font-size:inherit; }
+.opt .let { flex:0 0 30px; height:30px; border:1px solid var(--navy); border-radius:50%; color:var(--navy); font-family:var(--sans); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.opt.sel { border-color:var(--navy); background:var(--aqua); box-shadow:inset 3px 0 0 var(--navy); }
+.opt.sel .let { background:var(--navy); color:var(--on); }
+.opt.correct { border-color:var(--green); background:var(--greenbg); }
+.opt.correct .let { background:var(--green); border-color:var(--green); color:var(--on); }
+.opt.wrongpick { border-color:var(--red); background:var(--redbg); }
+.opt.wrongpick .let { background:var(--red); border-color:var(--red); color:var(--on); }
+.opt .txt { padding-top:2px; min-width:0; }
+.navrow { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+.grid { display:grid; grid-template-columns:repeat(15, minmax(0, 1fr)); gap:5px; }
+.grid button { padding:6px 0; font-size:14px; font-weight:600; min-width:0; }
+.grid button.cur { outline:3px solid var(--teal); outline-offset:1px; }
+.grid button.r-ok { background:var(--greenbg); border-color:var(--green); color:var(--green); }
+.grid button.r-bad { background:var(--redbg); border-color:var(--red); color:var(--red); }
+.grid button.skip { opacity:.45; }
+.legend { font-family:var(--sans); font-size:14px; color:var(--muted); margin-top:8px; }
+.big { font-size:42px; font-weight:700; color:var(--navy); line-height:1.2; margin-bottom:6px; }
+table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:16px; margin-bottom:10px; }
+th { font-family:var(--sans); font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--navy); text-align:left; padding:6px 8px; border-bottom:2px solid var(--navy); }
+td { border-bottom:1px solid var(--rule); padding:7px 8px; vertical-align:top; }
+td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+th.c1 { width:70%; } th.c2 { width:30%; }
+tr.low td { background:var(--redbg); }
+tr.low td:first-child { box-shadow:inset 4px 0 0 var(--red); }
+.callout { border:1px solid var(--red); background:var(--redbg); padding:12px 14px; margin:12px 0; }
+.callout b { color:var(--red); }
+.callout.ok { border-color:var(--green); background:var(--greenbg); }
+.callout.ok b { color:var(--green); }
+.callout ul { margin:6px 0 0; padding-left:20px; }
+.why { background:var(--aqua); border-left:4px solid var(--navy); padding:12px 14px; margin-top:12px; }
+.why b { color:var(--navy); }
+.pick { border:1px solid var(--red); border-left-width:4px; padding:12px 14px; margin-top:10px; }
+details.others { margin-top:12px; }
+details.others summary { cursor:pointer; font-family:var(--sans); font-weight:600; color:var(--navy); }
+details.others p { margin:10px 0 0; }
+.pill { display:inline-block; font-family:var(--sans); border:1px solid var(--teal); color:var(--teal); border-radius:2px; padding:1px 8px; font-size:14px; font-weight:600; }
+.links { font-family:var(--sans); font-size:16px; margin:16px 0 0; display:flex; gap:8px 18px; flex-wrap:wrap; }
+.hidden { display:none !important; }
+footer { max-width:760px; margin:0 auto; text-align:center; color:var(--muted); font-size:14px; padding:14px 16px 28px; border-top:1px solid var(--rule); }
+@media (max-width:600px) {
+  body { font-size:16px; }
+  .grid { grid-template-columns:repeat(8, minmax(0, 1fr)); }
+  h2 { font-size:22px; }
+  .big { font-size:34px; }
+  section.sheet { padding:16px 14px; }
+  .navrow button { flex:1 1 40%; }
+  header h1 { font-size:18px; }
+  table { font-size:15px; }
+}
+@media print {
+  header { position:static; }
+  .navrow, .grid, .legend, .prog { display:none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap"><a class="kicker" href="index.html">T1 Practice</a><h1>Week 6 Systems 1 I&amp;I: Set 2</h1></div>
+</header>
+<main id="app"></main>
+<footer>Question design framework by Dr. R. Azziz, Board Review Strategist, SGU SVM. Study tool only.</footer>
+<script>
+var CFG = {"id": "t1w6s2", "title": "Week 6 Systems 1 I&I: Set 2", "other": "week-6-set-1.html", "otherLabel": "Try Set 1 for Week 6"};
+var QS = [{"lec": "Antiprotozoal Therapy", "stem": "Several 3-week-old dairy heifer calves have pasty diarrhea. A fresh fecal wet mount shows motile, torpedo-shaped protozoa that swim with whip-like appendages, and a fecal antigen test confirms Giardia. The calves are being raised for the milking herd. Which drug is the most appropriate choice?", "options": ["Metronidazole", "Ronidazole", "Albendazole", "Amprolium", "Fenbendazole"], "correct": 4, "why": "Motile, torpedo-shaped organisms with flagella are flagellates, and Giardia is a flagellate with a direct life cycle. The slides list nitroimidazoles, nitrofurans, paromomycin, benzimidazoles, tetracyclines, and lincosamides for amoebae and flagellates. Nitroimidazoles must not be used in livestock, and among the benzimidazoles albendazole causes myelosuppression and is teratogenic, while fenbendazole is much safer. Fenbendazole therefore fits a food-producing calf.", "wrong": {"0": "Metronidazole is active against Giardia and is common for GI infections in companion animals. Nitroimidazoles are not permitted in food animals in many countries and are carcinogenic, teratogenic, and mutagenic.", "1": "Ronidazole is a nitroimidazole with activity against flagellates. Like metronidazole, it should not be used in livestock.", "2": "Albendazole is a benzimidazole active against amoebae and flagellates. It can cause myelosuppression and is teratogenic, while fenbendazole is much safer.", "3": "Amprolium is a safe antiprotozoal used in livestock. It is a thiamine analogue used against coccidia, not flagellates."}}, {"lec": "Lesson 39 Antifungal Therapy", "stem": "A dog receiving a hepatically metabolized drug for a chronic condition is started on oral ketoconazole for a fungal infection. Within 2 weeks the dog shows signs of overdose of the first drug, although its dose was not changed. Which property of ketoconazole best explains this interaction?", "options": ["Ergosterol binding", "Cytochrome P450 inhibition", "Squalene epoxidase inhibition", "Beta-glucan synthesis inhibition", "Enterohepatic recirculation"], "correct": 1, "why": "Azoles inhibit ergosterol synthesis through cytochrome P450 inhibition, and the slides note that they also inhibit CYP450 and P-glycoprotein efflux pumps, which delays the metabolism of other drugs. A hepatically metabolized drug therefore accumulates even at an unchanged dose. Drug-drug interactions are listed as a key factor when choosing antifungal agents.", "wrong": {"0": "Ergosterol binding is a real antifungal mechanism. It belongs to polyenes such as amphotericin B and does not affect how the host metabolizes other drugs.", "2": "Terbinafine inhibits squalene epoxidase, and the slides note it also inhibits cytochrome P450. Ketoconazole is an azole, and squalene epoxidase is not its target.", "3": "Beta-glucan synthesis inhibition targets the fungal cell wall. It is the mechanism of echinocandins, not azoles, and it does not change host drug metabolism.", "4": "Enterohepatic recirculation is a pharmacokinetic feature on the slides. It is described for griseofulvin, not ketoconazole, and does not raise levels of another drug."}}, {"lec": "Lesson 30 Antibiotic Decision Making", "stem": "A 5-year-old dog from a tick-infested property has fever, lethargy, and reduced appetite. PCR on blood is positive for Ehrlichia canis, a rickettsial organism handled at biosafety level 2. Kidney values are normal, and the owner can give oral tablets at home. Which antibiotic is the best choice?", "options": ["Oxytetracycline", "Amoxicillin", "Gentamicin", "Doxycycline", "Metronidazole"], "correct": 3, "why": "Ehrlichia canis is a rickettsial organism, and tetracyclines are the class whose spectrum includes Mycoplasma, Chlamydia, and Rickettsia. Within that class, the slides state that doxycycline is preferred in companion animals for tick-borne diseases. Doxycycline is better tolerated than older tetracyclines. Tetracyclines are bacteriostatic protein synthesis inhibitors acting on the 30S subunit.", "wrong": {"0": "Oxytetracycline is in the correct class and covers Rickettsia. Doxycycline is the preferred tetracycline for tick-borne disease in companion animals because it is better tolerated than older tetracyclines.", "1": "Amoxicillin is a common first-line option in companion animals. Penicillins inhibit cell wall synthesis and mainly cover Gram-positive bacteria, and their listed spectrum does not include rickettsial organisms.", "2": "Gentamicin is bactericidal and potent. It targets aerobic Gram-negative bacteria, is ineffective orally, and is nephrotoxic, so it fits neither the organism nor home oral treatment.", "4": "Metronidazole is common for GI infections in companion animals. Its spectrum is anaerobic bacteria and protozoa such as Giardia, not rickettsial organisms."}}, {"lec": "Lesson 39 Antifungal Therapy", "stem": "A 7-year-old dog on long-term immunosuppressive therapy for an immune-mediated disease is diagnosed with disseminated histoplasmosis involving the lungs, liver, and spleen. After 3 weeks of oral itraconazole the dog is worse and is hospitalized with IV access. Kidney values are within reference intervals. Which drug is the best choice now?", "options": ["Fluconazole", "Ketoconazole", "Terbinafine", "Higher-dose itraconazole", "Amphotericin B"], "correct": 4, "why": "Immunocompromised patients often require fungicidal therapy, and the azoles are fungistatic in most cases, which helps explain the failure on itraconazole. Amphotericin B is the fungicidal drug on the slides: it binds ergosterol, forms pores, and causes fungal cell death. It is used for severe systemic and disseminated infections and is given IV. Because it is nephrotoxic in a dose-dependent way, the normal kidney values matter and kidney function must be monitored.", "wrong": {"0": "Fluconazole is generally safer than other azoles. It is still fungistatic in most cases, and its listed strength is CNS penetration for cryptococcosis.", "1": "Ketoconazole is broad spectrum and covers many systemic fungi. It is a fungistatic azole with the most severe adverse effects, so it adds no killing power.", "2": "Terbinafine is often well tolerated and has some systemic uses. Its main listed use is dermatophytosis, and it is not the slides' fungicidal choice for disseminated infections.", "3": "Itraconazole is first-line for histoplasmosis in many cases. This immunocompromised dog failed on it, it remains a fungistatic azole, and long-term use can damage the liver."}}, {"lec": "Introduction to Protozoa", "stem": "A pregnant veterinary technician asks how to lower her risk of toxoplasmosis. She often eats rare lamb, and she does not own a cat. She has heard that Toxoplasma gondii can pass to the fetus. Which measure most directly addresses her main exposure route?", "options": ["Screening of blood donors", "Tick repellent use", "Cat litter box hygiene", "Thorough cooking of meat", "Water filtration"], "correct": 3, "why": "The slides list Toxoplasma gondii transmission as fecal-oral, vertical (transplacental), and ingestion of the infective stage in meat or on unwashed fruit and vegetables. Her main exposure is rare meat, and ingestion of raw or undercooked meat containing the infective stage is a listed mode of transmission. Cooking meat thoroughly removes that route, which also lowers the chance of transplacental infection of the fetus.", "wrong": {"0": "Blood transfusion is a listed route for protozoal transmission. It is not her exposure, and the slides list meat, fecal-oral, and transplacental routes for Toxoplasma.", "1": "Vector-borne transmission applies to protozoa such as Babesia and Leishmania. Toxoplasma is not listed as vector-borne.", "2": "Fecal-oral spread is a listed Toxoplasma route, so this is reasonable general advice. She has no cat, so it does not address her main exposure.", "4": "Contaminated water is a fecal-oral route for zoonotic protozoa such as Giardia and Cryptosporidium. Her identified risk is rare meat."}}, {"lec": "Lesson 31 Biosecurity, Sterilization and Disinfection", "stem": "A diagnostic laboratory sterilizes bovine serum for cell culture medium by passing it through a sterile membrane filter, because heat would damage the serum. Cell cultures grown with the new serum look normal at first. Two weeks later, the cultures show contamination that is traced back to the filtered serum. Which organism most likely got through the sterilization step?", "options": ["Bacillus spores", "Mycoplasma", "Fungal spores", "Salmonella", "Leptospira"], "correct": 1, "why": "Serum and injectable solutions are sterilized by filtration because they cannot be heated. The slides note the key limitation of this method: Mycoplasma will pass through the filter. Contamination traced to filtered serum therefore points to Mycoplasma rather than to the organisms a filter holds back. For items that tolerate them, the same slide lists autoclaving and ionizing radiation instead.", "wrong": {"0": "Spores are tempting because they survive boiling and many disinfectants. Spores defeat heat and chemical methods, but the slides single out Mycoplasma, not spores, as passing through filters.", "2": "Fungal spores survive up to 10 months in the environment, so they are a common contaminant. The slides do not list them as passing through filters; Mycoplasma is the organism named.", "3": "Salmonella survives about 8 months in a favorable environment. Its persistence is an environmental issue, and filtration is not described as failing against it.", "4": "Leptospira is a bacterium that survives about 10 days in a favorable environment. It is not the organism the slides name as passing through filters."}}, {"lec": "Lesson 30 Antibiotic Decision Making", "stem": "A dog with bacterial otitis externa is prescribed ear drops containing polymyxin B. By which mechanism does this drug act against bacteria?", "options": ["Cell membrane disruption", "Cell wall synthesis inhibition", "Protein synthesis inhibition", "DNA gyrase inhibition", "Folate synthesis inhibition"], "correct": 0, "why": "Polymyxins are the slides' example of cell membrane disruptors: they disrupt the structural integrity of the bacterial cell membrane and are bactericidal. The slides group antibiotics into five mechanisms, and polymyxins are the only class listed under membrane disruption. Their listed adverse effects are nephrotoxicity, neurotoxicity, and neuromuscular blocking effects.", "wrong": {"1": "Cell wall synthesis inhibition is tempting because it is also a bactericidal mechanism aimed at the bacterial envelope. It belongs to the beta-lactams such as penicillins, cephalosporins, and carbapenems, which block peptidoglycan synthesis, not to polymyxins.", "2": "Protein synthesis inhibition is a common antibiotic mechanism, binding the 30S or 50S ribosomal subunit. It is the mechanism of tetracyclines, macrolides, aminoglycosides, lincosamides, and amphenicols, not polymyxins.", "3": "DNA gyrase inhibition is tempting because it is a bactericidal mechanism of broad-spectrum drugs. Inhibiting DNA gyrase and topoisomerase IV is the fluoroquinolone mechanism, not the polymyxin one.", "4": "Folate synthesis inhibition is one of the five listed mechanisms. It is the antimetabolite mechanism of sulfonamides and trimethoprim, which are mostly bacteriostatic."}}, {"lec": "Introduction to Mycology", "stem": "A 4-year-old dog living in a dusty desert region of the southern USA has cough, fever, and draining skin lesions. A fine-needle aspirate of a lesion shows large, round, thick-walled structures, each packed with many small round bodies. No budding yeast cells or capsules are seen. Which organism is most likely?", "options": ["Blastomyces dermatitidis", "Coccidioides immitis", "Histoplasma capsulatum", "Cryptococcus neoformans", "Aspergillus fumigatus"], "correct": 1, "why": "Large round structures filled with endospores are spherules, the tissue form the slides list for Coccidioides immitis. Coccidioides is a soil or dust-borne dimorphic fungus that occurs mainly in the southern USA and South America, and dogs are commonly affected after inhaling arthrospores. Its clinical signs include respiratory, systemic, cutaneous, and neurologic signs. Serology is the primary diagnostic method, and culture is the gold standard.", "wrong": {"0": "Blastomyces is a dimorphic fungus that commonly causes cough and skin lesions in dogs. In tissue it appears as broad-based budding yeast, which was not seen.", "2": "Histoplasma causes respiratory and systemic disease in dogs. It appears as small intracellular yeasts in macrophages, not spherules, and its source is soil enriched with bat or bird droppings.", "3": "Cryptococcus is an inhaled fungus that causes systemic disease. It is an encapsulated yeast, and no capsules or yeast cells were seen.", "4": "Aspergillus causes respiratory disease after inhalation of spores, including nasal aspergillosis in dogs. It is a mold with septate hyphae, not a fungus that forms spherules."}}, {"lec": "Anthelmintic Therapy", "stem": "A 10-year-old horse is dewormed with levamisole from the farm's cattle supply. Within an hour it is salivating, with muscle tremors, ataxia, frequent urination and defecation, and then it collapses. The cattle dosed the same day show no problems. Which property of this drug explains the horse's reaction?", "options": ["Tubulin binding", "Glycolysis disruption", "Cholinergic effects", "Oxidative phosphorylation uncoupling", "Immune restoration"], "correct": 2, "why": "Levamisole is an imidazothiazole with cholinergic effects, and the slides list salivation, muscle tremors, ataxia, urination, defecation, and collapse as its adverse effects. Cattle are more tolerant and horses are more susceptible, which matches what happened on this farm. Levamisole also modulates and restores immune function, but that is not the cause of these signs.", "wrong": {"0": "Interaction with tubulin is a major nematode drug target. It is the mechanism of benzimidazoles, which are very well tolerated by all domestic animals.", "1": "Disruption of glycolysis is a target in trematodes. It is the mechanism of clorsulon, a safe drug with a high therapeutic index.", "3": "Uncoupling of oxidative phosphorylation causes hyperthermia and hyperpnoea with nitroxynil. That is a flukicide mechanism, and the signs differ from these cholinergic signs.", "4": "Levamisole does modulate and restore immune function, which makes this tempting. That effect does not produce salivation, tremors, urination, and defecation."}}, {"lec": "Lesson 39 Antifungal Therapy", "stem": "Several 3-week-old turkey poults are weak and eating poorly. At necropsy, the crop lining is thickened with white plaques. A Gram-stained crop scraping shows purple, oval budding yeast cells along with chains of elongated cells that resemble hyphae. Culture on Sabouraud agar grows smooth, creamy white colonies. Which antifungal is the best choice for the flock?", "options": ["Nystatin", "Griseofulvin", "Terbinafine", "Clotrimazole", "Amphotericin B"], "correct": 0, "why": "Oval budding yeast with pseudohyphae and smooth, creamy white colonies on Sabouraud agar identify Candida, and crop mycosis (thrush) is the most common Candida disease in poultry, especially chicks and turkeys. Nystatin is a narrow-spectrum polyene for Candida and Malassezia infections only, and the slides list it for Candida albicans infections in turkeys. Nystatin has limited adverse effects and is given topically or orally for the GI tract rather than IV.", "wrong": {"1": "Griseofulvin is a narrow-spectrum oral antifungal. It is used for ringworm only and distributes mainly to skin, hair, and nails.", "2": "Terbinafine is often well tolerated. Its listed indications are dermatophytosis and Malassezia dermatitis in dogs and cats, not Candida in poultry.", "3": "Clotrimazole is an azole with antifungal activity. It is for topical use only, listed for dermatophytes, filamentous fungi, nasal aspergillosis, and otitis externa.", "4": "Amphotericin B is a polyene like nystatin and binds ergosterol. It is toxic, given IV, and kept as a last choice for severe systemic infections, not crop infection in a flock."}}, {"lec": "Mycology Lab", "stem": "A student is preparing a wet mount of hairs plucked from the edge of a scaly, hairless patch on a kitten to look for dermatophyte arthrospores. She reaches for the potassium hydroxide bottle used earlier that day for the bacterial string test. Which reagent should she use for the hair mount?", "options": ["3% KOH", "Crystal violet", "10% KOH", "Lactophenol cotton blue", "Safranin"], "correct": 2, "why": "The mycology lab specifies 10% KOH for hair mounts and warns not to use 3% KOH, which is the concentration for differentiating Gram-positive from Gram-negative bacteria. The 10% KOH dissolves keratin and reveals fungal hyphae and arthrospores. The slide is left 10 to 20 minutes for the KOH to react with the hair shaft and is examined at 40x without oil.", "wrong": {"0": "3% KOH is the same chemical and is already on the bench. It is the concentration for the bacterial KOH string test, and the lab says not to use it for hair mounts.", "1": "Crystal violet is the primary stain in the Gram stain. Gram stain is used for yeasts and bacteria, not for clearing hair to see dermatophyte elements.", "3": "Lactophenol cotton blue stains fungal chitin blue and is used in mycology. It is applied to material from a fungal colony grown in culture, not to raw hair samples.", "4": "Safranin is the Gram stain counterstain. It does not dissolve keratin to reveal fungal elements in hair."}}, {"lec": "Anthelmintic Therapy", "stem": "A dairy herd of lactating cows has reduced milk yield, and fecal egg counts show a heavy gastrointestinal nematode burden with no fluke eggs. Milk from every cow is shipped daily for human consumption, and the farmer wants to avoid discarding milk. Which drug is the best choice?", "options": ["Doramectin", "Nitroxynil", "Closantel", "Eprinomectin", "Praziquantel"], "correct": 3, "why": "Heavy gastrointestinal nematode counts with no fluke eggs call for a nematode drug, and milk entering the food chain makes residues the deciding issue. Among the macrocyclic lactones, which are broad spectrum against mature and immature nematodes, eprinomectin has limited distribution into milk and is eliminated with bile and faeces. Withdrawal periods exist so that residues fall below the Maximum Residue Limit before milk is used, so a drug that stays out of milk fits a milking herd.", "wrong": {"0": "Doramectin is tempting because it is a macrocyclic lactone with broad activity against mature and immature nematodes. The slides describe limited distribution into milk only for eprinomectin, so doramectin has no listed advantage for a herd whose milk is shipped daily.", "1": "Nitroxynil is effective against abomasal nematodes as well as flukes. It is not approved for dairy cattle.", "2": "Closantel is effective against some nematodes as well as flukes. It is mainly a flukicide, is extensively bound to plasma proteins, and has no listed advantage for milk residues.", "4": "Praziquantel is a very safe drug with a high therapeutic index. It treats tapeworms, not gastrointestinal nematodes."}}, {"lec": "Introduction to Helminths", "stem": "Yearling heifers grazed a wet pasture through autumn and were then housed on clean bedding with no grazing all winter. In late winter, several develop diarrhea and weight loss. Fecal tests find no fluke eggs, and none of the heifers coughs. Necropsy of one heifer shows many encysted larvae in the gastric glands of the abomasal wall. Which condition is most likely?", "options": ["Type 2 ostertagiosis", "Type 1 ostertagiosis", "Fasciolosis", "Dictyocaulus infection", "Coccidiosis"], "correct": 0, "why": "Larvae of Ostertagia ostertagi ingested in autumn overwinter in the gastric glands of the abomasum and resume development in spring, which the slides describe as seasonal arrested development. Type 2 disease occurs in late winter or spring and involves encysted larvae in the stomach wall. Disease after months of housing with no new larval intake fits these reactivated larvae. The absence of fluke eggs and cough argues against fasciolosis and lungworm.", "wrong": {"1": "Type 1 ostertagiosis involves the same parasite, so it is the closest neighbor. These heifers had no grazing for months, and the slides tie late winter or spring disease from encysted larvae to Type 2.", "2": "Wet pasture suggests snails and liver fluke. Fasciola moves to the liver and leaves via the bile ducts, not the abomasal wall, and no fluke eggs were found.", "3": "Dictyocaulus lungworm larvae migrate through the body to their predilection site in the respiratory tract. These heifers have no cough, and the lesions are in the abomasum.", "4": "Coccidia such as Eimeria have a direct life cycle completed in a single host. They are protozoa that form oocysts, not nematode larvae encysted in abomasal glands."}}, {"lec": "Lesson 31 Biosecurity, Sterilization and Disinfection", "stem": "A dairy barn is being decontaminated after cattle were confirmed with Mycobacterium bovis, which can survive about 6 months in a favorable environment. Stalls have already been cleaned of manure and bedding. The team needs a disinfectant that is tuberculocidal for the stall surfaces. Which product should be applied?", "options": ["Household soap", "Chlorhexidine", "Plain hot water", "Quaternary ammonium", "Peracetic acid"], "correct": 4, "why": "The slides state that peracetic acid and chlorine dioxide are tuberculocidal. Mycobacterium bovis can survive about 6 months in a favorable environment, so effective disinfection of the barn matters. Cleaning first was correct, because organic matter inactivates many chemicals, and a minimum of 30 minutes contact time is required.", "wrong": {"0": "Household soap is a detergent used in cleaning, which already happened here. Detergents are listed for pathogen inactivation, but the slides name only peracetic acid and chlorine dioxide as tuberculocidal.", "1": "Chlorhexidine is a widely used detergent-type antiseptic. It is not listed as tuberculocidal.", "2": "Hot water helps rinse surfaces after cleaning. It is not a chemical disinfectant and is not listed as tuberculocidal.", "3": "Quaternary ammonium compounds are listed among detergents for pathogen inactivation. The slides name only peracetic acid and chlorine dioxide as tuberculocidal."}}, {"lec": "Introduction to Protozoa", "stem": "Alpaca crias on a farm that hosts school visits have diarrhea. A rapid enzyme immunoassay on feces is positive for a zoonotic protozoan, but a fecal flotation is negative. Two children who visited last week are also ill. Public health officials want to confirm the crias' result and know whether the crias' and children's parasites match. Which test should be performed next?", "options": ["Repeat rapid EIA", "Direct wet mount", "PCR", "Blood smear", "Centrifugal flotation"], "correct": 2, "why": "Immunodiagnostic tests are inexpensive, fast, and user-friendly, but the slides list false positives as a disadvantage, so a positive rapid test with a negative flotation needs confirmation. PCR has high sensitivity and specificity and can identify parasites at the genus, species, or strain level, which is what source tracing requires. Its disadvantages are cost, complexity, risk of cross contamination, and the need for laboratory proficiency.", "wrong": {"0": "Repeating a fast, inexpensive test is tempting. It carries the same false positive risk and cannot identify species or strain.", "1": "A wet mount is quick and shows motile stages. It has low sensitivity and only shows presence or absence, not species or strain.", "3": "Blood smears are a listed diagnostic method for protozoa. They suit parasites that develop in blood, not an intestinal protozoan in diarrheic feces.", "4": "Centrifugal concentration is more sensitive than direct microscopy for resistant stages, and a flotation was already negative. It also needs an experienced examiner and does not identify strain level."}}];
+var LET = ["A", "B", "C", "D", "E"];
+var N = QS.length;
+
+function pctOf(right, n) { return n ? Math.round(100 * right / n) : 0; }
+function band(p) { return p < 50 ? "under-50" : (p < 70 ? "50-69" : (p < 85 ? "70-84" : "85-up")); }
+function gc(name) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } } catch (e) {} }
+function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function toTop() { try { window.scrollTo(0, 0); } catch (e) {} }
+function blank() { var a = []; for (var i = 0; i < N; i++) a.push(null); return a; }
+function allIdx() { var a = []; for (var i = 0; i < N; i++) a.push(i); return a; }
+
+// first: first-try answer per question for this attempt; answers: latest answer (retries update it)
+// round: question indices in the current pass; fired: GoatCounter events already sent this attempt
+function freshAttempt() { return { first: blank(), answers: blank(), round: allIdx(), retry: false, cur: 0, sel: null, done: false, fired: {}, roundDone: {} }; }
+var S = freshAttempt();
+S.screen = "disclaimer";
+var KEY = "t4-weekly-" + CFG.id;
+function store(val) { try { window.localStorage.setItem(KEY, JSON.stringify(val)); } catch (e) {} }
+function loadSaved() { try { var v = window.localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+function save() { store({ first: S.first, answers: S.answers, round: S.round, retry: S.retry, cur: S.cur, done: S.done, fired: S.fired, roundDone: S.roundDone || {} }); }
+function validSaved(v) { return v && v.first && v.first.length === N && v.answers && v.answers.length === N && v.round && v.round.length && v.fired; }
+function fire(ev) { if (S.fired[ev]) return; S.fired[ev] = true; gc(CFG.id + "-" + ev); }
+
+function roundAnswered() { return S.round.filter(function (i) { return isCheckedInRound(i); }).length; }
+function isCheckedInRound(i) { return S.retry ? !!(S.roundDone && S.roundDone[i]) : S.first[i] !== null; }
+function shownAnswer(i) { return S.retry && S.round.indexOf(i) >= 0 && !(S.roundDone && S.roundDone[i]) ? null : S.answers[i]; }
+
+function score() {
+  var R = { right: 0, now: 0, byLec: {}, order: [] };
+  QS.forEach(function (q, i) {
+    var ok = S.first[i] === q.correct;
+    if (ok) R.right++;
+    if (S.answers[i] === q.correct) R.now++;
+    if (!R.byLec[q.lec]) { R.byLec[q.lec] = { right: 0, n: 0 }; R.order.push(q.lec); }
+    R.byLec[q.lec].n++; if (ok) R.byLec[q.lec].right++;
+  });
+  R.pct = pctOf(R.right, N);
+  R.review = R.order.filter(function (l) { return R.byLec[l].right < R.byLec[l].n; });
+  return R;
+}
+function stillMissed() { var m = []; QS.forEach(function (q, i) { if (S.answers[i] !== q.correct) m.push(i); }); return m; }
+
+var app = document.getElementById("app");
+
+function disclaimerScreen() {
+  app.innerHTML = '<section class="sheet"><h2>Before you start</h2><div class="notice">' +
+    '<p>This practice set is a resource to help you pinpoint where to spend more time fixing knowledge gaps.</p>' +
+    '<p>The questions are AI generated and based on the lecture slides. Faculty are the experts. They likely shared more context in lecture that is not on the slides.</p>' +
+    '<p><b>Best practice:</b> review your class notes and talk with faculty about any topic you are unsure about.</p>' +
+    '<p>Think of this resource as a tool to help you decide how to spend your study time. Do not make this resource, or any AI resource, the only tool you use to prepare for your final exam.</p>' +
+    '<p><b>Your privacy:</b> your answers and scores are not collected, saved by us, or shared. They stay in this browser on your device. The site only counts visits anonymously, with no names or personal information.</p></div>' +
+    '<label class="agree"><input type="checkbox" id="agree"> I understand</label>' +
+    '<div class="navrow"><span></span><button class="primary" type="button" id="cont" disabled>Continue</button></div></section>';
+  var a = document.getElementById("agree"), c = document.getElementById("cont");
+  a.onchange = function () { c.disabled = !a.checked; };
+  c.onclick = function () {
+    if (!a.checked) return;
+    gc(CFG.id + "-disclaimer-ok");
+    var v = loadSaved();
+    if (validSaved(v) && (v.done || v.first.some(function (x) { return x !== null; }))) { S.screen = "resume"; S.saved = v; }
+    else beginAttempt();
+    render(); toTop();
+  };
+}
+
+function resumeScreen() {
+  var v = S.saved, n = v.first.filter(function (x) { return x !== null; }).length;
+  app.innerHTML = '<section class="sheet"><h2>' + esc(CFG.title) + '</h2>' +
+    '<p>' + (v.done ? "You finished this set on this device before." : "You have checked " + n + " of " + N + " questions in this set on this device.") + '</p>' +
+    '<div class="navrow"><button type="button" id="fresh">Start over</button><button class="primary" type="button" id="resume">' + (v.done ? "See your results" : "Resume where you left off") + '</button></div></section>';
+  document.getElementById("fresh").onclick = function () { beginAttempt(); render(); toTop(); };
+  document.getElementById("resume").onclick = function () {
+    S.first = v.first; S.answers = v.answers; S.round = v.round; S.retry = !!v.retry; S.cur = v.cur || 0; S.done = !!v.done; S.fired = v.fired; S.sel = null;
+    S.roundDone = {};
+    if (S.retry) S.round.forEach(function (i) { if (S.answers[i] !== null && v.roundDone && v.roundDone[i]) S.roundDone[i] = true; });
+    S.screen = S.done && !S.retry ? "results" : "quiz";
+    if (S.screen === "quiz") fire("start");
+    render(); toTop();
+  };
+}
+
+function beginAttempt() {
+  S = freshAttempt(); S.screen = "quiz";
+  fire("start"); save();
+}
+
+function gridHtml() {
+  var h = '<div class="grid">';
+  QS.forEach(function (q, i) {
+    var c = [], a = shownAnswer(i), out = S.retry && S.round.indexOf(i) < 0;
+    if (a !== null) c.push(a === q.correct ? "r-ok" : "r-bad");
+    if (out) c.push("skip");
+    if (S.screen === "quiz" && i === S.cur) c.push("cur");
+    var st = a === null ? "not answered" : (a === q.correct ? "correct" : "missed");
+    h += '<button type="button" class="' + c.join(" ") + '" data-go="' + i + '" aria-label="Question ' + (i + 1) + ', ' + st + '">' + (i + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function bindGrid() { Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.onclick = function () { S.cur = +b.getAttribute("data-go"); S.sel = null; S.screen = "quiz"; save(); render(); toTop(); }; }); }
+
+function nextUnanswered() { for (var k = 0; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) return S.round[k]; } return -1; }
+
+function quizScreen() {
+  var i = S.cur, q = QS[i], a = shownAnswer(i), done = a !== null, inRound = S.round.indexOf(i) >= 0;
+  var cnt = roundAnswered(), tot = S.round.length;
+  var h = '<section class="sheet"><div class="qhead"><span class="qnum">Question ' + (i + 1) + ' of ' + N + '</span><span class="meta">' + (S.retry ? "Retry round: " : "") + cnt + ' of ' + tot + ' checked</span></div>' +
+    '<div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + tot + '" aria-valuenow="' + cnt + '"><i style="width:' + pctOf(cnt, tot) + '%"></i></div>' +
+    '<p class="stem">' + esc(q.stem) + '</p>';
+  if (!done && !inRound) {
+    h += '<p class="meta">This question is not part of the retry round.</p>';
+  }
+  if (!done) {
+    q.options.forEach(function (o, j) { h += '<button type="button" class="opt' + (S.sel === j ? " sel" : "") + '" data-opt="' + j + '" aria-pressed="' + (S.sel === j) + '"' + (inRound ? "" : " disabled") + '><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '</span></button>'; });
+  } else {
+    q.options.forEach(function (o, j) {
+      var c = j === q.correct ? " correct" : (j === a ? " wrongpick" : "");
+      var tag = j === q.correct ? " (correct answer)" : (j === a ? " (your answer)" : "");
+      h += '<div class="opt' + c + '"><span class="let">' + LET[j] + '</span><span class="txt">' + esc(o) + '<b>' + tag + '</b></span></div>';
+    });
+    var ok = a === q.correct;
+    h += '<div class="callout' + (ok ? " ok" : "") + '" id="verdict"><b>' + (ok ? "Correct." : "Not quite. The answer is " + LET[q.correct] + ".") + '</b></div>' +
+      '<p><span class="meta">Lecture:</span> <span class="pill" id="lec">' + esc(q.lec) + '</span></p>' +
+      '<div class="why"><b>Why ' + LET[q.correct] + '. ' + esc(q.options[q.correct]) + ' is correct:</b> ' + esc(q.why) + '</div>';
+    if (!ok) h += '<div class="pick"><b>Why your answer, ' + LET[a] + '. ' + esc(q.options[a]) + ', misses:</b> ' + esc(q.wrong[a]) + '</div>';
+    h += '<details class="others" id="others"><summary>Why the other options miss</summary>';
+    q.options.forEach(function (o, j) { if (j !== q.correct) h += '<p><b>' + LET[j] + '. ' + esc(o) + ':</b> ' + esc(q.wrong[j]) + '</p>'; });
+    h += '</details>';
+  }
+  var nu = nextUnanswered(), pos = S.round.indexOf(i);
+  h += '<div class="navrow"><span></span>';
+  if (!done && inRound) h += '<button type="button" class="primary" id="check"' + (S.sel === null ? " disabled" : "") + '>Check answer</button>';
+  else if (nu < 0) h += '<button type="button" class="teal" id="finish">See results</button>';
+  else h += '<button type="button" class="primary" id="next">Next question</button>';
+  h += '</div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Question navigator</h3>' + gridHtml() +
+    '<div class="legend">Green = correct, red = missed. Select a number to go to that question.</div></section>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-opt]"), function (b) { b.onclick = function () { S.sel = +b.getAttribute("data-opt"); render(); }; });
+  var ck = document.getElementById("check");
+  if (ck) ck.onclick = function () {
+    if (S.sel === null) return;
+    S.answers[i] = S.sel;
+    if (!S.retry) S.first[i] = S.sel; else S.roundDone[i] = true;
+    S.sel = null; save(); render();
+  };
+  var nx = document.getElementById("next");
+  if (nx) nx.onclick = function () {
+    var target = -1;
+    for (var k = pos + 1; k < S.round.length; k++) { if (!isCheckedInRound(S.round[k])) { target = S.round[k]; break; } }
+    if (target < 0) target = nu;
+    S.cur = target; S.sel = null; save(); render(); toTop();
+  };
+  var fn = document.getElementById("finish");
+  if (fn) fn.onclick = finish;
+  bindGrid();
+}
+
+function finish() {
+  S.done = true; S.screen = "results"; S.sel = null;
+  if (!S.fired.complete) { var R = score(); fire("complete"); fire("score-" + band(R.pct)); }
+  if (S.retry) S.lastRetry = { right: S.round.filter(function (i) { return S.answers[i] === QS[i].correct; }).length, n: S.round.length };
+  S.retry = false; S.round = allIdx(); S.roundDone = {};
+  save(); render(); toTop();
+}
+
+function resultsScreen() {
+  var R = score(), miss = stillMissed();
+  var h = '<section class="sheet"><h2>Your results</h2><div class="big" id="score">' + R.right + ' of ' + N + ' (' + R.pct + '%)</div>' +
+    '<p class="meta">First try on each question.' + (R.now !== R.right ? ' After retrying missed questions: ' + R.now + ' of ' + N + '.' : '') + '</p>';
+  if (S.lastRetry) h += '<p class="meta">Last retry round: ' + S.lastRetry.right + ' of ' + S.lastRetry.n + ' correct.</p>';
+  if (R.review.length) {
+    h += '<div class="callout" id="review"><b>Review these lectures</b><ul>';
+    R.review.forEach(function (l) { h += '<li>' + esc(l) + ' (' + R.byLec[l].right + ' of ' + R.byLec[l].n + ')</li>'; });
+    h += '</ul></div>';
+  } else h += '<div class="callout ok" id="review"><b>No misses in this set.</b> Try the other set for this week to keep testing yourself.</div>';
+  h += '<h3>Score by lecture</h3><table id="bylec"><tr><th class="c1">Lecture</th><th class="num c2">Score</th></tr>';
+  R.order.forEach(function (l) { var r = R.byLec[l]; h += '<tr class="' + (r.right < r.n ? "low" : "") + '"><td>' + esc(l) + '</td><td class="num">' + r.right + ' / ' + r.n + '</td></tr>'; });
+  h += '</table>' +
+    '<h3>What to do next</h3><ol class="steps"><li><b>Go back to the lectures listed above.</b> Check those topics against your class notes and bring questions to faculty.</li>' +
+    '<li><b>Retry your misses.</b> Read the last line of the question first, then read the case looking for the clues it asks about.</li>' +
+    '<li><b>Try the other set.</b> It covers the same week with new questions.</li></ol>' +
+    '<div class="navrow"><button type="button" id="again">Start over</button>' + (miss.length ? '<button type="button" class="primary" id="retry">Retry missed questions only (' + miss.length + ')</button>' : '<span></span>') + '</div>' +
+    '<div class="links"><a href="' + CFG.other + '">' + esc(CFG.otherLabel) + '</a><a href="index.html">All T1 practice</a></div></section>' +
+    '<section class="sheet"><h3 style="margin-top:0">Review any question</h3>' + gridHtml() + '<div class="legend">Green = correct, red = missed. Select a number to see the question and explanation.</div></section>';
+  app.innerHTML = h;
+  var rt = document.getElementById("retry");
+  if (rt) rt.onclick = function () {
+    S.round = stillMissed(); S.retry = true; S.roundDone = {}; S.done = false; S.cur = S.round[0]; S.sel = null; S.screen = "quiz"; S.lastRetry = null;
+    save(); render(); toTop();
+  };
+  document.getElementById("again").onclick = function () { beginAttempt(); render(); toTop(); };
+  bindGrid();
+}
+
+function render() {
+  if (S.screen === "disclaimer") disclaimerScreen();
+  else if (S.screen === "resume") resumeScreen();
+  else if (S.screen === "quiz") quizScreen();
+  else resultsScreen();
+}
+render();
+</script>
+<script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var OPEN="2027-02-19";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+</body>
+</html>

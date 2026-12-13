@@ -1,0 +1,1605 @@
+{
+ "set1": [
+  {
+   "id": "S1-W03-01",
+   "exam": "S1",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Bovine ocular squamous cell carcinoma",
+   "steps": [
+    "Cohesive sheets of cells in an eyelid mass indicate an epithelial origin rather than fat, fluid, or caseous debris",
+    "Obvious variation in nuclear and cellular size in a bovine eyelid mass matches the slide example of squamous cell carcinoma"
+   ],
+   "stem": "A 7-year-old beef cow has a raised, slowly enlarging mass on the lower eyelid. The mass is firm, not greasy, and contains no dry, crumbly material or fluid. Cytology shows cohesive sheets of epithelial cells with obvious variation in nuclear size and in cellular size. Which lesion is most likely?",
+   "options": [
+    "Squamous cell carcinoma",
+    "Lipoma",
+    "Caseous tuberculous granuloma",
+    "Fat necrosis",
+    "Liquefactive abscess"
+   ],
+   "why": "The eyelid location in a cow, the cohesive epithelial sheets, and the obvious variation in nuclear and cellular size all point to squamous cell carcinoma. The lecture shows this tumor from the eyelid of a cow and highlights obvious variation in nuclear and cellular size as its key feature. The slides describe bovine ocular squamous cell carcinoma as relatively common, with economic implications. The absence of fat cells, cheesy material, or fluid excludes the other lesions.",
+   "wrong": [
+    "A lipoma is tempting because it is a common, slowly enlarging mass. The slides define it as a benign tumor of adipose tissue (fatty lumps in older dogs), so it would yield fat cells, not cohesive epithelial sheets.",
+    "Tuberculosis in cattle is a major slide example, which makes this tempting. Caseous necrosis looks like milk curd or cheese and is dry and breaks easily, which this mass lacks.",
+    "Fat necrosis can form firm white masses, which is why it may come to mind. It is necrotic adipose tissue with saponification and shadowy cell outlines, not sheets of living epithelial cells that vary in size.",
+    "An abscess is a common cause of a swelling, so it is a reasonable first thought. Liquefactive necrosis produces cavities containing yellowish fluid, whereas this mass is firm and made of cohesive epithelial cells."
+   ],
+   "concept": "bovine ocular squamous cell carcinoma cytology",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 In Class Lesson 13 Epithelium p22; Connective Tissue p28; Cell injury p28, p33, p37",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-02",
+   "exam": "S1",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Basement membrane in epithelial regrowth",
+   "steps": [
+    "A thin layer beneath the epithelium that needs a special stain and that basal cells attach to by hemidesmosomes is the basement membrane",
+    "The basement membrane is the substrate on which epithelium attaches, grows, and regenerates after injury"
+   ],
+   "stem": "A dairy goat scraped one teat on a feeder, removing the surface lining over a small area. A specially stained biopsy shows a thin layer still in place beneath the lost cells, above the dermis; basal cells at the margin attach to it by hemidesmosomes. A week later the lining has regrown. Which structure provided the substrate for this regrowth?",
+   "options": [
+    "Basement membrane",
+    "Hemidesmosomes",
+    "Lamina propria",
+    "Dense irregular dermis",
+    "Ground substance"
+   ],
+   "why": "The thin layer beneath the epithelium that needs special staining to be seen, and to which basal cells attach by hemidesmosomes, is the basement membrane. The slides state that all epithelium rests on a basement membrane, which is the substrate on which epithelium can attach, grow, and regenerate after injuries. It also guides cell repair, growth, shape, and polarization through cell signaling. Because it stayed in place under the lost cells, the lining could regrow across it within days.",
+   "wrong": [
+    "Hemidesmosomes are named in the stem and are part of the attachment, which makes them tempting. They are the junctions that connect basal epithelial cells to the basement membrane, not the layer the new cells grow across.",
+    "The lamina propria is loose connective tissue found close to epithelium, so it is a near neighbor. The slides place it in mucous membranes, and in any case it is connective tissue, not the specially stained layer named as the substrate for epithelial regrowth.",
+    "The deep dermis lies under skin epithelium and is strong dense irregular connective tissue, which makes it plausible. The stem places the intact thin layer between the lost cells and the dermis, and the slides name the basement membrane, not the dermis, as the regrowth substrate.",
+    "Ground substance is a gel that fills connective tissue and supports diffusion, so it seems supportive. It occupies the space between cells and fibers of connective tissue and is not the thin layer that epithelium rests on and regrows across."
+   ],
+   "concept": "basement membrane as substrate for epithelial regeneration",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "VM510 In Class Lesson 13 Epithelium p6, p7, p8; Connective Tissue p8, p26",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-03",
+   "exam": "S1",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Peroxisome function in the proximal tubule",
+   "steps": [
+    "A lysosome-like spherical organelle with a crystalline core and catalase and oxidase activity is a peroxisome",
+    "In proximal convoluted tubule cells, peroxisomes break down excess purines to uric acid, whereas in hepatocytes they make bile acids"
+   ],
+   "stem": "A diagnostic lab reviews electron micrographs of proximal convoluted tubule cells from a pig kidney. The cells contain many small, spherical, membrane-bound organelles that resemble lysosomes but have a crystalline core. Histochemistry shows catalase and oxidase activity within them. Which process do these organelles carry out in this cell type?",
+   "options": [
+    "Purine breakdown",
+    "Bile acid synthesis",
+    "Macromolecule digestion",
+    "Detoxification",
+    "ATP production"
+   ],
+   "why": "A small spherical membrane-bound organelle that resembles a lysosome but has a crystalline core and contains catalases and oxidases is a peroxisome. The slides state that peroxisomes are abundant in the proximal convoluted tubules of the kidney, where they break down excess purines to uric acid. In hepatocytes the same organelle takes part in bile acid synthesis, so the cell type decides the answer. The crystalline core and enzyme content separate it from a true lysosome.",
+   "wrong": [
+    "Bile acid synthesis is a peroxisome job on the slides, which makes it the closest neighbor. That role belongs to peroxisomes in hepatocytes, while these organelles sit in proximal convoluted tubule cells.",
+    "Digesting macromolecules is the role of lysosomes, which these organelles closely resemble. Lysosomes are rich in hydrolytic enzymes such as proteases, nucleases, and lipases and lack the crystalline core of catalases and oxidases seen here.",
+    "Detoxification is a tempting metabolic role for a kidney cell organelle. The slides assign it to smooth endoplasmic reticulum, a network of short anastomosing tubules, not discrete spherical bodies with a crystalline core.",
+    "ATP production is a major job in busy tubule cells, so it may come to mind. It belongs to mitochondria, which have two membranes with an inner membrane folded into cristae rather than a crystalline core."
+   ],
+   "concept": "peroxisome purine breakdown in proximal tubule",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 Cytology p26, p27, p28, p30, p32",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-04",
+   "exam": "S1",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 1,
+   "topic": "Ribosome distribution",
+   "steps": [],
+   "stem": "A clinical pathology student reviews which components of a dog blood smear and a liver biopsy contain ribosomes for protein synthesis. Which of these lacks ribosomes?",
+   "options": [
+    "Mature erythrocyte",
+    "Lymphocyte",
+    "Segmented neutrophil",
+    "Hepatocyte",
+    "Fibroblast"
+   ],
+   "why": "The slides state that ribosomes are found in all cells except mature mammalian erythrocytes. A dog is a mammal, so its mature red blood cells lack ribosomes and cannot synthesize new protein. Every other option is a cell that carries ribosomes, free in the cytoplasm or on rough endoplasmic reticulum.",
+   "wrong": [
+    "Lymphocytes have only a thin rim of cytoplasm, which can make them seem organelle-poor. They still contain ribosomes, because the slide exception covers only mature mammalian erythrocytes.",
+    "Neutrophils share the blood smear with erythrocytes, which makes them a near neighbor. They are leukocytes, and the slide exception applies only to mature mammalian erythrocytes.",
+    "Hepatocytes may come to mind because the liver biopsy was mentioned. They are active cells with ribosomes and are not part of the slide exception.",
+    "Fibroblasts might seem like simple spindle cells with few organelles. The slides describe them as metabolically active cells that synthesize collagen, elastic fibers, and ground substance, which requires ribosomes."
+   ],
+   "concept": "ribosomes absent from mature mammalian erythrocytes",
+   "disc": "Histology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 Cytology p23; Connective Tissue p9, p15",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-05",
+   "exam": "S1",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Heparin as an anticoagulant",
+   "steps": [
+    "A connective tissue cell whose granules hold an itch-causing vasodilator is a mast cell, and the anticoagulant in mast cell granules is heparin"
+   ],
+   "stem": "A horse develops a clot in the jugular vein after repeated catheter placement. The clinician chooses an anticoagulant that a large ovoid connective tissue cell naturally stores in its basophilic granules, together with a mediator that causes itching, swelling, and redness. Which agent fits this description?",
+   "options": [
+    "Heparin",
+    "Histamine",
+    "Fibrinogen",
+    "Albumin",
+    "Hyaluronan"
+   ],
+   "why": "Large ovoid connective tissue cells whose basophilic granules also hold an itch-causing vasodilator are mast cells. The slides state that mast cell granules contain histamine and heparin, and that heparin is an anticoagulant useful for the treatment of thrombosis. A jugular clot is a thrombosis, so heparin is the mast cell product that fits.",
+   "wrong": [
+    "Histamine is tempting because it is stored in the same mast cell granules. It is the mediator that causes vasodilation, itching, swelling, and redness, and the slides give it no anticoagulant role.",
+    "Fibrinogen is a blood protein named on the slides, so it sounds related to clotting. It is a plasma protein, not a mast cell granule product, and it is not described as an anticoagulant.",
+    "Albumin is another blood protein the slides list as part of blood as a connective tissue. It is not stored in mast cell granules and is not described as an anticoagulant.",
+    "Hyaluronan is a glycosaminoglycan in cartilage ground substance, which shares a chemical family with heparin. The slides do not place it in mast cell granules or give it an anticoagulant action."
+   ],
+   "concept": "mast cell heparin as therapeutic anticoagulant",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 14 Connective Tissue p13, p34; Cartilage and Bone p5",
+   "flags": [
+    "Jugular thrombosis after catheter placement is a non-deciding clinical detail not on the slides."
+   ]
+  },
+  {
+   "id": "S1-W03-06",
+   "exam": "S1",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Plasma cell origin",
+   "steps": [
+    "Large basophilic ovoid cells with considerable cytoplasm and an eccentric spherical nucleus in intestinal loose connective tissue are plasma cells",
+    "Plasma cells are derived from B lymphocytes"
+   ],
+   "stem": "A 4-year-old dairy cow has chronic diarrhea. An intestinal biopsy shows numerous large, ovoid, basophilic cells in the loose connective tissue beneath the lining. Each has considerable cytoplasm and a spherical, eccentrically positioned nucleus. From which precursor do these cells arise?",
+   "options": [
+    "B lymphocytes",
+    "Blood monocytes",
+    "Mesenchymal stem cells",
+    "Marrow hemopoietic cells",
+    "Capillary pericytes"
+   ],
+   "why": "Large basophilic ovoid cells with considerable cytoplasm and a spherical, eccentrically positioned nucleus are plasma cells. The slides state that plasma cells are a prominent constituent of loose connective tissue where pathogens tend to enter the body, such as the gastrointestinal and respiratory tracts. Plasma cells are derived from B lymphocytes. Chronic intestinal disease in this cow fits their location in intestinal loose connective tissue.",
+   "wrong": [
+    "Monocytes are tempting because they leave the blood and become resident connective tissue cells. They differentiate into macrophages, which are large cells with a round nucleus, not eccentric-nucleus plasma cells.",
+    "Mesenchyme is the stem cell line for connective tissue, so it seems a plausible origin. The slides derive adipocytes and connective tissue cells from it, but plasma cells come from B lymphocytes.",
+    "Hemopoietic cells give rise to mast cells and, by fusion, to osteoclasts, which makes them a near neighbor. Mast cells have granules full of histamine and heparin, whereas these cells match the plasma cell description, which the slides derive from B lymphocytes.",
+    "Pericytes are relatively undifferentiated connective tissue cells, so they seem a possible precursor. The slides say they give rise to fibroblasts and smooth muscle cells during repair, not plasma cells."
+   ],
+   "concept": "plasma cell recognition and B lymphocyte origin",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 14 Connective Tissue p6, p11, p12, p13, p15, p16; Cartilage and Bone p20",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-07",
+   "exam": "S1",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "management",
+   "level": 2,
+   "topic": "Lipoma management",
+   "steps": [
+    "A soft fatty lump of fat-storing cells in an older dog is a lipoma, which the slides say can become very large and cause discomfort if not removed"
+   ],
+   "stem": "A 10-year-old Labrador retriever has a soft, fatty lump near the axilla. A needle aspirate yields only fat-storing cells. Over 6 months the lump has doubled in size and now rubs the leg during walking, causing discomfort. Which management step is most appropriate?",
+   "options": [
+    "Surgical removal",
+    "Continued monitoring only",
+    "Antibiotic therapy",
+    "Heparin therapy",
+    "Vitamin E supplementation"
+   ],
+   "why": "A soft fatty lump made of fat-storing cells in an older dog fits a lipoma, which the slides describe as a very common benign tumor of adipose tissue. The slides add that lipomas can become very large if not removed and, depending on their position, may cause discomfort. This lump is enlarging and already causing discomfort during walking, so removal is the appropriate step. Benign behavior does not mean the mass can be ignored when its position causes problems.",
+   "wrong": [
+    "Monitoring is tempting because a lipoma is benign. The slides warn that lipomas can become very large if not removed and cause discomfort, which is already happening here.",
+    "Antibiotics may seem reasonable for any swelling. This mass is a tumor of adipose tissue, not an infection or abscess, so antibiotics would not shrink it.",
+    "Heparin is a mast cell product used for thrombosis, which makes it a familiar drug from this lecture. It has no role in treating a fatty tumor.",
+    "Vitamin E is an antioxidant on the slides, so it can seem relevant to a fat-related problem. It protects membranes from oxidant injury but does not remove an enlarging benign adipose tumor."
+   ],
+   "concept": "lipoma growth and removal",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 14 Connective Tissue p13, p28; Cell injury p11",
+   "flags": [
+    "Needle aspirate result is a non-deciding detail; removal as the management step is inferred from the slide statement that lipomas become very large if not removed."
+   ]
+  },
+  {
+   "id": "S1-W03-08",
+   "exam": "S1",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Osteoclast bone resorption",
+   "steps": [
+    "Large multinucleated cells bordering a bone surface at a remodeling site are osteoclasts",
+    "Osteoclasts resorb bone matrix during development, remodeling, and repair"
+   ],
+   "stem": "A 3-year-old Thoroughbred racehorse has a bone biopsy taken from a remodeling site in the cannon bone. Lining the bone surface are large cells, each containing many nuclei, sitting in shallow pits in the matrix. Smaller single-nucleus cells sit in lacunae deep within the matrix. Which activity are the large surface cells performing?",
+   "options": [
+    "Matrix resorption",
+    "Osteoid deposition",
+    "Canalicular communication",
+    "Chondroblast generation",
+    "Osteoprogenitor division"
+   ],
+   "why": "Large multinucleated cells bordering a bone surface are osteoclasts. The slides describe them as large multinucleated cells, derived from fusion of hemopoietic cells in bone marrow, that resorb bone matrix as necessary during development, remodeling, and repair. A remodeling site is exactly where this resorption occurs. The single-nucleus cells in lacunae deep in the matrix are osteocytes, which serves as the comparison clue.",
+   "wrong": [
+    "Depositing osteoid is the job of osteoblasts, which also sit on the bone surface and make this the closest neighbor. Osteoblasts are basophilic cells, and the slides do not describe them as multinucleated.",
+    "Neighboring osteocytes communicate through canaliculi, so this fits bone cells in general. That role belongs to the small cells confined to lacunae within the matrix, not to the large surface cells.",
+    "The inner layers of the perichondrium generate new chondroblasts, a known repair activity. That happens around cartilage, not at the surface of remodeling bone.",
+    "Osteoprogenitor cells divide to give rise to osteoblasts and live in the periosteum and endosteum, so they are a near neighbor. They are not described as large multinucleated cells sitting in pits on the matrix."
+   ],
+   "concept": "osteoclast morphology and bone resorption",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 15 Cartilage and Bone p8, p19, p20, p25",
+   "flags": [
+    "Cannon bone remodeling in a racehorse is a non-deciding clinical detail."
+   ]
+  },
+  {
+   "id": "S1-W03-09",
+   "exam": "S1",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Osteoarthritis progression",
+   "steps": [
+    "Chronic, worsening hip pain with worn cartilage fragments in an older dog indicates osteoarthritis of articular hyaline cartilage",
+    "Cartilage fragments trigger macrophages in adjacent tissues to secrete matrix metalloproteinases that exacerbate the damage"
+   ],
+   "stem": "A 12-year-old Labrador retriever has had stiffness in both hips for a year. This month the lameness is worse, and the joints are painful and swollen. Joint fluid contains fragments of worn articular cartilage. Which factor, released by cells in the adjacent tissues in response to these fragments, most directly worsens the cartilage damage?",
+   "options": [
+    "Matrix metalloproteinases",
+    "Histamine",
+    "Caspase enzymes",
+    "Reactive oxygen species",
+    "Lysosomal hydrolytic enzymes"
+   ],
+   "why": "Slowly progressive pain and swelling in the weight-bearing joints of an aging dog fit osteoarthritis, the gradual loss of articular hyaline cartilage. The slides state that fragments released by wear and tear trigger secretion of matrix metalloproteinases and other factors from macrophages in adjacent tissues. These factors exacerbate damage and cause pain and inflammation within the joint. Hips are weight-bearing joints, which the slides list as most prone to cartilage degeneration.",
+   "wrong": [
+    "Histamine is tempting because it drives swelling and redness. The slides attribute it to mast cells, not to macrophages responding to cartilage fragments.",
+    "Caspases are enzymes tied to cell death, so they may seem to explain tissue loss. On the slides they form the enzyme cascade inside apoptotic cells, not a macrophage secretion in osteoarthritis.",
+    "Free radicals are produced in inflammatory disease and damage cells, which makes this a strong near neighbor. The slides name matrix metalloproteinases, not reactive oxygen species, as the macrophage factor that worsens osteoarthritis.",
+    "Macrophages are rich in lysosomes, so their hydrolytic enzymes seem a natural answer. Lysosomal enzymes digest material inside the cell, whereas the slides name secreted matrix metalloproteinases as the factor worsening joint damage."
+   ],
+   "concept": "osteoarthritis cartilage fragments and macrophage metalloproteinases",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Lesson 15 Cartilage and Bone p14; Connective Tissue p11, p13; Cell injury p8, p9; Cytology p28",
+   "flags": [
+    "Joint fluid containing cartilage fragments is a stem detail built from the slide mechanism."
+   ]
+  },
+  {
+   "id": "S1-W03-10",
+   "exam": "S1",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Sarcoplasmic reticulum and calcium",
+   "steps": [
+    "Short anastomosing membrane tubules lacking ribosomes are smooth endoplasmic reticulum",
+    "In muscle fibers this specialized smooth endoplasmic reticulum is the sarcoplasmic reticulum, which stores and controls the release of calcium ions"
+   ],
+   "stem": "A meat science lab examines skeletal muscle from market pigs by electron microscopy. Around each myofibril runs a network of short, anastomosing membrane tubules that lack ribosomes. Numerous mitochondria lie between the myofibrils, and the sarcolemma is intact. Which function does the tubular network serve in these fibers?",
+   "options": [
+    "Calcium storage and release",
+    "Detoxification",
+    "Steroid metabolism",
+    "ATP production",
+    "Secretory protein synthesis"
+   ],
+   "why": "Short anastomosing tubules that lack ribosomes are smooth endoplasmic reticulum. In muscle, the slides call the specialized smooth endoplasmic reticulum that stores and controls the release of calcium ions the sarcoplasmic reticulum. Its position wrapped around each myofibril fits that role. The mitochondria (sarcosomes) and cell membrane (sarcolemma) are separate structures named in the stem.",
+   "wrong": [
+    "Detoxification is the principal function the slides give for smooth endoplasmic reticulum in general, which makes it the strongest near neighbor. In muscle fibers, the slides describe the specialized smooth endoplasmic reticulum as the calcium store, not a detoxifying organelle.",
+    "Smooth endoplasmic reticulum is abundant in cells involved in lipid and steroid metabolism, so this is tempting. Those are cells that synthesize fatty acids and phospholipids, while the network wrapped around myofibrils is the calcium-handling sarcoplasmic reticulum.",
+    "ATP production is essential for contraction, so it may come to mind. In muscle it is carried out by mitochondria, called sarcosomes, which the stem lists separately from the tubular network.",
+    "Protein synthesis for export is a membrane-network function on the slides. It belongs to rough endoplasmic reticulum, whose cisternae are studded with ribosomes, and these tubules lack ribosomes."
+   ],
+   "concept": "sarcoplasmic reticulum calcium storage",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM 510 Foundations In Class Lesson 16 Muscular Tissue p5, p11; Cytology p24, p25",
+   "flags": [
+    "Market pig meat science frame is a non-deciding framing detail."
+   ]
+  },
+  {
+   "id": "S1-W03-11",
+   "exam": "S1",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Ventral horn motor neurons",
+   "steps": [
+    "The two gray matter projections on the belly side of the H-shaped gray matter are the ventral horns",
+    "Ventral horns contain the cell bodies of large motor neurons whose axons form the ventral roots"
+   ],
+   "stem": "A 6-month-old calf is necropsied after a localized spinal cord lesion. On cross section, the peripheral white matter is intact. Of the four projections of the deeper H-shaped gray matter, the two pointing toward the belly side of the animal have lost their large cell bodies, while the other two are intact. Which neurons were lost?",
+   "options": [
+    "Motor neurons",
+    "Sensory neurons",
+    "Interneurons",
+    "Bipolar neurons",
+    "Pseudounipolar neurons"
+   ],
+   "why": "The ventral projections of the H-shaped gray matter are the ventral horns. The slides state that the ventral horns contain cell bodies of large motor neurons whose axons make up the ventral roots of spinal nerves. Losing these cells removes the efferent output from that segment to its target muscles. The intact peripheral white matter and the ventral location exclude myelin-forming cells and sensory structures.",
+   "wrong": [
+    "Sensory neurons carry information toward the CNS, so they are a natural pair to motor neurons. Their cell bodies lie in the spinal (dorsal root) ganglia outside the cord, not in the ventral horns.",
+    "Interneurons sit in spinal cord gray matter, which makes them the strongest near neighbor. The slides place them in the dorsal horns, where they receive sensory fibers, not in the ventral horns.",
+    "Bipolar neurons are a recognized neuron type, but the slides restrict them to the retina, olfactory epithelium, and inner ear. They are not the large cells of the ventral horn.",
+    "Pseudounipolar neurons are linked to spinal nerves, which makes them tempting. They are found in the dorsal root ganglia and sensory ganglia of cranial nerves, outside the cord."
+   ],
+   "concept": "ventral horn motor neuron cell bodies",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p13, p17, p19",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-12",
+   "exam": "S1",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Apoptosis and the caspase cascade",
+   "steps": [
+    "Single shrunken cells with condensed chromatin and cytoplasm that fragment into membrane-bound bodies, with no inflammation, are undergoing apoptosis",
+    "The activation phase of apoptosis is carried out by a caspase enzyme cascade"
+   ],
+   "stem": "A liver biopsy is taken from a 3-year-old ewe during a flock health investigation. Scattered single hepatocytes are shrunken, with condensed chromatin and condensed cytoplasm, and some have broken into small membrane-bound fragments. Neighboring hepatocytes are intact, and no inflammatory cells are present. Which enzyme system carries out this form of cell death?",
+   "options": [
+    "Caspase cascade",
+    "Lysosomal hydrolases",
+    "Matrix metalloproteinases",
+    "Peroxisomal catalases",
+    "Glutathione peroxidase"
+   ],
+   "why": "Single shrunken cells with condensed chromatin and cytoplasm that fragment into small membrane-bound apoptotic bodies, with no inflammation, show the morphology of apoptosis. The slides describe apoptosis as programmed cell death with an initiation phase (intrinsic or extrinsic pathway) followed by an activation phase driven by a caspase enzyme cascade (8, 9, 10, 3). Necrosis, by contrast, features membrane rupture, protein denaturation, and inflammation in contiguous cells. The scattered single-cell pattern without inflammation therefore points to caspase activity.",
+   "wrong": [
+    "Lysosomal enzymes allow orderly digestion of cell components in autophagy, which makes them a near neighbor. The slides describe that as recycling of components without damage to the whole cell, while the cell death program here runs through caspases.",
+    "Matrix metalloproteinases are destructive enzymes on the slides, so they seem to fit tissue loss. They are secreted by macrophages responding to cartilage fragments in osteoarthritis, not the enzymes that dismantle single apoptotic cells.",
+    "Catalases are abundant in hepatocyte peroxisomes, so they may come to mind in a liver biopsy. They are organelle enzymes involved in normal metabolism such as bile acid synthesis, not a cell death pathway.",
+    "Glutathione peroxidase appears in the cell injury lecture, which makes it familiar. Selenium is its cofactor in the antioxidant defense against free radicals, so it protects cells rather than carrying out their death."
+   ],
+   "concept": "apoptosis morphology and caspase cascade",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In-class Cell injury, Adaptation, Healing and Repair p7, p10, p17; Cytology p26, p27, p28; Cartilage and Bone p14",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-13",
+   "exam": "S1",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Wet versus dry gangrene",
+   "steps": [
+    "Wet and dry gangrene differ by bacterial infection of the necrotic tissue, so a bacterial culture distinguishes them"
+   ],
+   "stem": "A dairy cow developed mastitis in one quarter 4 days ago. Today that quarter is cold and discolored, and the owner asks whether this is the wet or the dry form of gangrene. Which test best distinguishes these two forms?",
+   "options": [
+    "Tissue bacterial culture",
+    "Serum creatine kinase activity",
+    "Parvovirus antigen ELISA",
+    "Feed mycotoxin assay",
+    "Skin scrape"
+   ],
+   "why": "The slides separate gangrene by bacterial involvement: dry gangrene follows loss of blood supply with no bacterial involvement, while wet gangrene ensues after infection of necrotic tissue by certain bacteria. Culturing the affected tissue for bacteria therefore answers the owner's question. The slides use Staphylococcus infection of the mammary gland as their wet gangrene example, with red-black, wet tissue.",
+   "wrong": [
+    "Creatine kinase is a blood marker of tissue damage on the slides. It indicates muscle damage and cannot tell whether necrotic mammary tissue is infected.",
+    "An antigen snap test is a quick confirmatory test, which makes it attractive. It detects canine parvovirus, not bacteria in a cow's udder.",
+    "Feed testing is how aflatoxins were found in the slide pig case, so it is a familiar step. Gangrene type depends on bacterial infection of the tissue, not on toxins in feed.",
+    "A skin scrape is a cheap microscope test for skin issues. It samples the skin surface and does not show whether the deeper necrotic tissue is infected."
+   ],
+   "concept": "wet versus dry gangrene by bacterial involvement",
+   "disc": "General pathology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": true,
+   "described": false,
+   "source": "In-class Cell injury p39, p40, p41, p50, p58, p68; In Class Lab 3 Epithelium Lab p5",
+   "flags": []
+  },
+  {
+   "id": "S1-W03-14",
+   "exam": "S1",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Monitoring muscle necrosis",
+   "steps": [
+    "Pale muscle with increased eosinophilia and preserved fiber architecture is coagulative necrosis of skeletal muscle, and increased creatine kinase indicates muscle damage"
+   ],
+   "stem": "Two days after browsing an unfamiliar shrub, a 3-year-old goat is weak and trembling. A limb muscle biopsy shows pale streaks in which the fibers have increased eosinophilia but preserved architecture. The veterinarian wants one blood value to track this injury over the coming week. Which value fits best?",
+   "options": [
+    "Creatine kinase",
+    "Alkaline phosphatase",
+    "Total white blood cell count",
+    "Lymphocyte count",
+    "Band neutrophil count"
+   ],
+   "why": "Pale muscle with increased eosinophilia and preserved myofiber architecture is the slide picture of coagulative necrosis of striated muscle. The slides use increased creatine kinase on blood chemistry as the indicator of muscle damage in a toxic plant case that caused skeletal and cardiac muscle necrosis. Tracking creatine kinase over the week therefore follows this goat's muscle injury directly. The other values on the slides are tied to different injuries: liver enzymes to liver necrosis and white cell counts to loss of labile marrow cells.",
+   "wrong": [
+    "Alkaline phosphatase is a blood enzyme on the slides, which makes it a near neighbor. It was used with AST to indicate liver necrosis, not muscle damage.",
+    "The total white blood cell count is followed in the slide parvovirus case, so it is a familiar monitoring value. It reflects necrosis of labile marrow cells, not necrosis of muscle fibers.",
+    "Lymphocytes appear on the same blood count table. A lymphocyte count reflects immune cells and does not measure damage to muscle fibers.",
+    "Band neutrophils are part of the leukocyte differential and may seem to flag tissue injury. The slides do not use them to indicate muscle damage."
+   ],
+   "concept": "creatine kinase monitoring of muscle necrosis",
+   "disc": "Clinical pathology",
+   "species": "Small ruminant",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "In-class Cell injury p23, p26, p27, p53, p62, p67, p68, p69",
+   "flags": [
+    "Shrub browsing history is a non-deciding detail; the toxic cause is not tested."
+   ]
+  },
+  {
+   "id": "S1-W03-15",
+   "exam": "S1",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Caseous necrosis histology",
+   "steps": [
+    "Dry, greasy, cheese-like necrotic tissue that breaks easily is caseous necrosis, which histologically shows loss of cell outline and granular purple-staining material"
+   ],
+   "stem": "A 6-year-old goat is culled for weight loss. At slaughter, an enlarged lymph node contains dry, greasy material that looks like cheese and breaks easily. The meat inspector submits a section so the pathologist can confirm the type of necrosis. Which histologic finding would confirm it?",
+   "options": [
+    "Granular purple material",
+    "Preserved cell outlines",
+    "Clear empty spaces",
+    "Saponified fat cells",
+    "Hypereosinophilic cytoplasm"
+   ],
+   "why": "Necrotic tissue that looks like milk curd or cheese, is dry and greasy, and breaks easily is caseous necrosis. The slides describe its histology as loss of cell outline and normal tissue architecture, with material that is granular and stains purple. The slides list toxins of certain microorganisms as its common cause, and the cattle and antelope tuberculosis lesions in the lecture show this pattern. Finding granular purple material without preserved outlines confirms the gross impression.",
+   "wrong": [
+    "A preserved tissue outline is the classic histologic clue to necrosis on the slides, which makes it tempting. It marks coagulative necrosis, as in an infarct, whereas caseous necrosis loses cell outlines and architecture.",
+    "Clear spaces are the histologic picture of liquefactive necrosis, which also occurs in infected lesions such as abscesses. Grossly that pattern gives cavities with yellowish fluid, not dry, crumbly, cheese-like material.",
+    "Saponification is a histologic hallmark of necrosis, so it may come to mind. It is the feature of fat necrosis in adipose tissue, with shadowy outlines and bluish calcification, not a lesion inside a lymph node.",
+    "Strongly eosinophilic cytoplasm is a feature the slides emphasize for necrotic cells. It belongs to coagulative necrosis, which keeps the tissue outline, whereas caseous material is granular and stains purple."
+   ],
+   "concept": "caseous necrosis histology",
+   "disc": "General pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "In-class Cell injury p23, p24, p25, p28, p29, p30, p33, p37",
+   "flags": []
+  }
+ ],
+ "set2": [
+  {
+   "id": "S2-W03-01",
+   "exam": "S2",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Simple squamous epithelium locations",
+   "steps": [
+    "One layer of flat cells wider than they are tall lining alveoli and capillaries is simple squamous epithelium",
+    "In the kidney, simple squamous epithelium lines Bowman's capsule, while kidney tubules are simple cuboidal"
+   ],
+   "stem": "Lung tissue is collected for a teaching set at necropsy of a ewe that died of an unrelated injury. The air spaces are lined by one layer of flat cells that are wider than they are tall, and the same thin lining is seen in nearby capillary walls. The lab wants a kidney sample showing this same epithelium. Which renal structure should be sampled?",
+   "options": [
+    "Bowman's capsule",
+    "Kidney tubules",
+    "Urinary bladder",
+    "Thyroid follicles",
+    "Pancreatic ducts"
+   ],
+   "why": "One layer of cells wider than they are tall is simple squamous epithelium, which the slides place where passive diffusion of gases occurs: capillary walls and lung alveoli. The same slide lists Bowman's capsule of the kidney as a third site, and the lab slides show simple squamous epithelium lining the glomerular capsule. A single thin layer limits obstacles to passive transport. Of the options, only Bowman's capsule is both renal and lined by this epithelium.",
+   "wrong": [
+    "Kidney tubules are renal and lined by a single layer, so they are the closest neighbor. The slides line them with simple cuboidal epithelium, whose cells are as tall as they are wide.",
+    "The urinary bladder belongs to the urinary system, which makes it tempting. It is lined by transitional epithelium, a stratified lining that changes shape with the state of the organ.",
+    "Thyroid follicles are lined by a single layer of cells, which can mislead. The slides list them with simple cuboidal epithelium, and they are not part of the kidney.",
+    "Pancreatic secretory ducts are small, single-layered tubes. The slides line them with simple cuboidal epithelium, and they are not renal structures."
+   ],
+   "concept": "simple squamous epithelium at diffusion sites",
+   "disc": "Histology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": true,
+   "source": "VM510 In Class Lesson 13 Epithelium p10, p11, p12, p14, p19",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-02",
+   "exam": "S2",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Sampling transitional epithelium",
+   "steps": [
+    "A stratified epithelium that changes shape with organ state is transitional epithelium, found only in the urinary system and lining the lower urinary tract"
+   ],
+   "stem": "A pathology lab is preparing a teaching slide from a horse at necropsy. They need the stratified lining epithelium that transforms its shape depending on the state of the organ. Which organ should be sampled?",
+   "options": [
+    "Urinary bladder",
+    "Trachea",
+    "Esophagus",
+    "Kidney tubules",
+    "Small intestine"
+   ],
+   "why": "A stratified epithelium that transforms its shape based on the state of the organ is transitional epithelium (urothelium). The slides state that it is found exclusively within the urinary system, lining the lower urinary tract, so the urinary bladder is the right sample. Its ability to change shape suits an organ that fills and empties.",
+   "wrong": [
+    "The trachea has a distinctive lining that is often used in teaching sets. It is lined by pseudostratified respiratory epithelium, not transitional epithelium.",
+    "The esophagus has a stratified lining, which makes it a near neighbor. Its stratified squamous epithelium withstands abrasion but is not described as changing shape with organ state.",
+    "Kidney tubules belong to the urinary system, so they are tempting. The slides line them with simple cuboidal epithelium, a single layer rather than a stratified transitional lining.",
+    "The small intestine is a hollow organ that distends, which might suggest a stretchy lining. It is lined by simple columnar epithelium with microvilli for absorption."
+   ],
+   "concept": "transitional epithelium location for sampling",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "VM510 In Class Lesson 13 Epithelium p10, p11, p16, p18, p20",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-03",
+   "exam": "S2",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Tight junctions in intestinal epithelium",
+   "steps": [
+    "A belt-like junction with actin bundles parallel to the membrane is the zonula adherens, and spot junctions with plaques anchoring intermediate filaments are desmosomes, both intact",
+    "The apical belt that seals cells and prevents passage of water-soluble molecules is the zonula occludens, so it is the junction that failed"
+   ],
+   "stem": "In a piglet gut permeability study, a water-soluble marker placed in the intestinal lumen leaks between neighboring lining cells. Electron microscopy shows an intact belt junction lower down with actin bundles parallel to the membrane, and intact spot junctions with dense plaques anchoring intermediate filaments. The belt junction nearest the lumen is disrupted. Which junction has failed?",
+   "options": [
+    "Zonula occludens",
+    "Zonula adherens",
+    "Macula adherens",
+    "Communicating junctions",
+    "Hemidesmosomes"
+   ],
+   "why": "Tight junctions (zonula occludens) are belts of anastomosing transmembrane ridges that seal neighboring cells together at the apical part of intestinal cells and prevent the passage of water-soluble molecules. The lower belt with actin filaments parallel to the membrane is the zonula adherens, and spot junctions with plaques anchoring intermediate filaments are desmosomes; both are intact. Leakage of a water-soluble marker with only the apical belt disrupted therefore points to the zonula occludens. The apical location is the key clue on the slides.",
+   "wrong": [
+    "The zonula adherens is also a belt in intestinal lining cells, which makes it the closest neighbor. It is the lower belt with actin bundles parallel to the membrane, which the stem reports as intact.",
+    "Desmosomes (macula adherens) are strong anchors between cells, so their failure could seem to open the space. They are the spot junctions with electron-dense plaques and intermediate filaments, which are normal here.",
+    "Gap junctions bridge the intercellular space, which could seem to close it. They permit direct passage of inorganic ions and water-soluble molecules from cell to cell, the opposite of a seal.",
+    "Hemidesmosomes are another epithelial anchor students recall. They attach cells to the basal lamina, are not true intercellular junctions, and do not seal the apical space."
+   ],
+   "concept": "tight junction structure and barrier function",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 Cytology p44, p45",
+   "flags": [
+    "Piglet gut permeability marker study is a hypothetical research frame not on the slides."
+   ]
+  },
+  {
+   "id": "S2-W03-04",
+   "exam": "S2",
+   "lec": "W3: Lesson 14 Cytology",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Lipofuscin, the age pigment",
+   "steps": [
+    "No hemorrhage or red cell breakdown excludes hemosiderin, and unaffected skin, hair, and retina exclude melanin",
+    "Brown-yellow granules accumulating over a long life in neurons and cardiac muscle are lipofuscin, the age pigment"
+   ],
+   "stem": "A 27-year-old pony is euthanized for age-related decline. Neurons and cardiac muscle cells contain many brown-yellow cytoplasmic granules. There is no history of hemorrhage or red cell breakdown, and the skin, hair, and retina have normal pigmentation. Which pigment is most likely?",
+   "options": [
+    "Lipofuscin",
+    "Hemosiderin",
+    "Melanin",
+    "Glycogen",
+    "Lipid droplets"
+   ],
+   "why": "Brown-yellow granules that accumulate over time are lipofuscin, which the slides call the age pigment and describe as possibly autofluorescent. The pony's advanced age fits this gradual accumulation. The absence of red cell breakdown argues against hemosiderin, and the normal skin, hair, and retina argue against melanin. Lipofuscin is one of the pigments the slides list as cell inclusions.",
+   "wrong": [
+    "Hemosiderin forms dark brown granules and is the pigment students recall most. It forms from an indigestible residue of hemoglobin after phagocytosis of red cells, and this pony has no hemorrhage or red cell breakdown.",
+    "Melanin is a brown pigment, which makes it a near neighbor. It is found in skin, hair, and the epithelium of the retina within melanosomes, and those sites are unaffected here.",
+    "Glycogen is an inclusion abundant in striated muscle, which may draw attention in heart tissue. It is not stained with routine H&E and is not a brown-yellow fluorescent pigment.",
+    "Lipid inclusions are listed beside pigments as cell inclusions. They provide energy for cellular metabolism and are not described as a brown-yellow age pigment."
+   ],
+   "concept": "lipofuscin recognition as age pigment",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM510 Veterinary Foundation In Class Lesson 14 Cytology p40, p41, p42",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-05",
+   "exam": "S2",
+   "lec": "W3: Lesson 13 Epithelium",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 1,
+   "topic": "Simple microscope tests",
+   "steps": [],
+   "stem": "A goat has crusting, itchy dermatologic lesions on the face and neck. The clinic wants a simple, inexpensive microscope-based test to look for the cause in the affected area. Which test fits best?",
+   "options": [
+    "Skin scrape",
+    "Fecal float",
+    "Ear swab",
+    "Parvovirus antigen ELISA",
+    "Serum creatine kinase"
+   ],
+   "why": "The slides describe the microscope as a simple, cheap diagnostic tool and name the skin scrape as the way to diagnose a plethora of skin issues. Crusting, itchy facial lesions in a goat are a skin issue, so a skin scrape is the first microscope test. Fecal floats and ear swabs appear on the same slide but are paired with intestinal parasites and ear issues.",
+   "wrong": [
+    "A fecal float is another cheap microscope test on the slides. It diagnoses intestinal parasites, not lesions in the skin.",
+    "Ear swabs are quick and microscope-based, so they seem interchangeable. The slides use them for ear issues, and this goat's lesions are on the face and neck.",
+    "A snap test is fast and simple, which makes it attractive. It detects canine parvovirus antigen and is not a microscope test for goat skin lesions.",
+    "Creatine kinase is a blood test for tissue damage. It indicates muscle damage and does not examine the lesions themselves."
+   ],
+   "concept": "skin scrape as microscope diagnostic",
+   "disc": "Clinical pathology",
+   "species": "Small ruminant",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Lab 3 Epithelium Lab p5; Cell injury p50, p68",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-06",
+   "exam": "S2",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Brown adipose tissue",
+   "steps": [
+    "Cells with many small lipid droplets and many mitochondria are multilocular brown adipocytes",
+    "Brown adipose tissue is thermogenic and releases heat as fats break down, which matters most in the newborn"
+   ],
+   "stem": "A newborn cria born on a cold night is examined for a teaching study. A biopsy of fat between the shoulder blades shows cells that hold their fat as many small droplets and contain many mitochondria, unlike the single large droplet in adult body fat. What is the main function of this tissue?",
+   "options": [
+    "Heat production",
+    "Long-term lipid storage",
+    "Mechanical cushioning",
+    "Glycogen storage",
+    "Mineral storage"
+   ],
+   "why": "Cells that store lipid as many small droplets and contain many mitochondria are multilocular brown adipocytes, which the slides describe as having high metabolic activity. Brown adipose tissue is more common in infants and is thermogenic, releasing heat on the breakdown of fats. A newborn exposed to cold relies on this heat production. Adult white fat, with its single large droplet, mainly stores lipid and insulates.",
+   "wrong": [
+    "Lipid storage is the main role of adipose tissue, so it is the strongest near neighbor. The slides assign it mostly to white unilocular adipocytes with a single large droplet, not to the multilocular cells described here.",
+    "White adipose tissue can insulate against cold and mechanical injury, which makes this tempting. The many mitochondria point to the thermogenic brown form, not a cushioning role.",
+    "Glycogen is a storage inclusion and could seem similar to lipid stores. The slides place large amounts of glycogen in liver and striated muscle, not in adipocytes.",
+    "Storing calcium and phosphorus is a function the slides assign to bone, another specialized connective tissue. Adipocytes store neutral fat, not minerals."
+   ],
+   "concept": "brown adipose thermogenesis in neonates",
+   "disc": "Histology",
+   "species": "Camelid",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 14 Connective Tissue p12, p27; Cartilage and Bone p18; Cytology p41",
+   "flags": [
+    "Cria species, cold night, and the biopsy site between the shoulder blades are non-deciding details not on the slides."
+   ]
+  },
+  {
+   "id": "S2-W03-07",
+   "exam": "S2",
+   "lec": "W3: Connective Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 3,
+   "topic": "Pericytes in tissue repair",
+   "steps": [
+    "Pale-staining connective tissue cells lying directly against capillary endothelium are pericytes",
+    "Pericytes are relatively undifferentiated and can give rise to fibroblasts and smooth muscle cells in areas of tissue repair"
+   ],
+   "stem": "A 6-year-old gelding has a forearm laceration that is healing well. A biopsy at day 5 shows new capillaries growing into the wound, with pale-staining, relatively undifferentiated cells lying directly against the capillary endothelium. The clinician expects these cells to supply new cells for the repair. Which cells can they give rise to?",
+   "options": [
+    "Fibroblasts and smooth muscle",
+    "Macrophages and osteoclasts",
+    "Osteoblasts and chondroblasts",
+    "Plasma cells and lymphocytes",
+    "Adipocytes and mast cells"
+   ],
+   "why": "Pale-staining connective tissue cells lying adjacent to the capillary endothelium are pericytes. The slides describe them as relatively undifferentiated cells that can give rise both to fibroblasts and to smooth muscle cells in areas of tissue repair. They also assist in the revascularization and repair of damaged blood vessels, which fits the new capillaries in this healing wound. Their position against the endothelium is the deciding clue.",
+   "wrong": [
+    "Macrophages are abundant in healing wounds, which makes them tempting. The slides derive macrophages from blood monocytes and osteoclasts from fused hemopoietic marrow cells, not from perivascular cells.",
+    "Osteoblasts and chondroblasts are also made during repair, so they seem plausible. The slides derive them from osteoprogenitor cells and the inner perichondrium, not from cells against capillary endothelium.",
+    "Plasma cells and lymphocytes are common in loose connective tissue near sites of injury. Plasma cells are derived from B lymphocytes, which are white blood cells, not products of perivascular cells.",
+    "Adipocytes and mast cells are resident connective tissue cells, so they seem possible. The slides derive adipocytes from mesenchymal stem cells and mast cells from hematopoietic cells."
+   ],
+   "concept": "pericytes as repair precursors beside capillaries",
+   "disc": "Histology",
+   "species": "Horse",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "In Class Lesson 14 Connective Tissue p6, p11, p12, p13, p15, p16; Cartilage and Bone p8, p19, p20",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-08",
+   "exam": "S2",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Growth plate zones",
+   "steps": [
+    "Columns of repeatedly dividing chondrocytes are the zone of proliferation, and the band where dying chondrocytes start matrix calcification is the zone of calcified cartilage",
+    "The zone lying between proliferation and calcified cartilage is the zone of hypertrophy"
+   ],
+   "stem": "A 5-month-old beef calf with a mild limb deformity has a growth plate biopsy. One band shows columns of repeatedly dividing chondrocytes. Further toward the shaft, a band in which chondrocytes die and release substances that start matrix calcification lies next to a band where bone first appears. A lesion is confined to the band between the columns and the calcifying band. Which zone is affected?",
+   "options": [
+    "Zone of hypertrophy",
+    "Zone of proliferation",
+    "Zone of calcified cartilage",
+    "Zone of reserve cartilage",
+    "Zone of ossification"
+   ],
+   "why": "Columns of repeatedly dividing chondrocytes form the zone of proliferation, and the band where chondrocytes die and release substances that begin matrix calcification is the zone of calcified cartilage. The slides list the zones in order as reserve cartilage, proliferation, hypertrophy, calcified cartilage, and ossification. The band between proliferation and calcified cartilage is therefore the zone of hypertrophy, where chondrocytes are swollen and dying. Together these zones of the epiphyseal plate drive growth in length.",
+   "wrong": [
+    "The zone of proliferation is adjacent and its chondrocytes also enlarge, which makes it tempting. It is the band of dividing cells in columns, which the stem describes as separate from the lesion.",
+    "The zone of calcified cartilage also contains dying chondrocytes, so it is a close neighbor. It is the band where calcification starts, which the stem places on the far side of the lesion.",
+    "Reserve cartilage is the starting zone of the growth plate. It is typical hyaline cartilage lying before the proliferating columns, not between them and the calcifying band.",
+    "The zone of ossification is where bone tissue first appears and capillaries invade empty lacunae. The stem places it beyond the calcifying band, not where the lesion sits."
+   ],
+   "concept": "epiphyseal plate zone of hypertrophy",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "In Class Lesson 15 Cartilage and Bone p32, p33",
+   "flags": [
+    "Limb deformity is a non-deciding clinical detail."
+   ]
+  },
+  {
+   "id": "S2-W03-09",
+   "exam": "S2",
+   "lec": "W3: Lesson 15 Cartilage and Bone",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "test",
+   "level": 2,
+   "topic": "Sampling elastic cartilage",
+   "steps": [
+    "Cartilage with a dense network of branching elastic fibers is elastic cartilage, found in the external ear, external acoustic meatus, and epiglottis"
+   ],
+   "stem": "A teaching lab needs a sample of cartilage whose matrix contains a dense network of branching fibers that make it resilient and pliable. Pig carcasses from a slaughterhouse are available. Which site should be sampled?",
+   "options": [
+    "External ear",
+    "Tracheal rings",
+    "Intervertebral disc",
+    "Articular joint surface",
+    "Pubic symphysis"
+   ],
+   "why": "Cartilage with a dense network of branching and anastomosing elastic fibers is elastic cartilage, which the slides describe as resilient and pliable. It is found where some degree of stretch is important: the external ear, the walls of the external acoustic meatus, and the epiglottis. Of the listed sites, only the external ear contains it.",
+   "wrong": [
+    "Tracheal rings are cartilage and are often sampled for histology. They are hyaline cartilage, which has a homogeneous, glassy matrix rather than a branching elastic network.",
+    "Intervertebral discs are a classic cartilage site, which makes them tempting. The slides list them as fibrocartilage, a combination of hyaline cartilage and dense connective tissue.",
+    "Articular surfaces provide a smooth cartilage cap that is easy to collect. They are covered by hyaline cartilage, which provides a low friction surface rather than stretch.",
+    "The pubic symphysis is a firm cartilage joint. The slides list it as a fibrocartilage site, not elastic cartilage."
+   ],
+   "concept": "elastic cartilage location for sampling",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": true,
+   "described": false,
+   "source": "In Class Lesson 15 Cartilage and Bone p6, p7, p8, p10, p11",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-10",
+   "exam": "S2",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "Desmosomes in intercalated discs",
+   "steps": [
+    "Dense cross-bands joining cardiac cells end to end are intercalated discs containing gap junctions and desmosomes",
+    "Normal action potential spread spares gap junctions, while cells pulling apart points to failed desmosomal anchoring"
+   ],
+   "stem": "In a research herd, several young pigs with an inherited heart disorder die suddenly. In their myocardium, action potentials still spread quickly from cell to cell, but the ends of the cardiac muscle cells pull apart at the densely staining cross-bands during contraction. Which component of these cross-bands is defective?",
+   "options": [
+    "Desmosomes",
+    "Gap junctions",
+    "Zonula occludens",
+    "Hemidesmosomes",
+    "Z lines"
+   ],
+   "why": "The densely staining cross-bands that join cardiac muscle cells end to end are intercalated discs, which contain gap junctions and desmosomes. The slides state that desmosomes anchor the ends of cardiac muscle fibers together so the cells do not pull apart during contraction. Gap junctions allow quick transmission of action potentials, and that function is preserved here. Cells pulling apart with normal electrical spread therefore points to defective desmosomes.",
+   "wrong": [
+    "Gap junctions are the other key intercalated disc component and the one students recall first. They allow quick transmission of action potentials, which is still normal in these pigs.",
+    "Tight junctions are sealing junctions, which can sound like an anchor. The slides place them in the apical part of intestinal epithelium, where they block water-soluble molecules, not in intercalated discs.",
+    "Hemidesmosomes share both the anchoring role and the name of desmosomes. They attach epithelial cells to the basal lamina and are not true intercellular junctions.",
+    "Z lines are dense lines in striated muscle, so they can be confused with cross-bands. They mark the ends of each sarcomere within a myofibril and do not join one cell to the next."
+   ],
+   "concept": "intercalated disc desmosome anchoring",
+   "disc": "Histology",
+   "species": "Pig",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "VM 510 Foundations In Class Lesson 16 Muscular Tissue p13, p24, p25; Cytology p44, p45",
+   "flags": [
+    "Inherited pig heart disorder is a hypothetical research frame not on the slides."
+   ]
+  },
+  {
+   "id": "S2-W03-11",
+   "exam": "S2",
+   "lec": "W3: Lesson 16 Muscular Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 2,
+   "topic": "Smooth muscle identification",
+   "steps": [
+    "Non-striated spindle cells with a single central nucleus in a hollow organ wall are smooth muscle"
+   ],
+   "stem": "A uterine wall biopsy is taken from a 5-year-old dairy cow. The main layer consists of sheets of spindle-shaped cells with finely tapered ends, each with a single centrally placed nucleus. No cross-striations are seen. Which tissue forms this layer?",
+   "options": [
+    "Smooth muscle",
+    "Skeletal muscle",
+    "Cardiac muscle",
+    "Dense regular connective tissue",
+    "Fibrocartilage"
+   ],
+   "why": "Spindle-shaped cells with finely tapered ends, a single central nucleus, and no striations are smooth muscle. The slides place smooth muscle in the walls of organs with a lumen, such as the uterus, urinary bladder, stomach, intestines, and blood vessels. It is specialized for slow, prolonged contraction under the influence of autonomic nerves and hormones.",
+   "wrong": [
+    "Skeletal muscle is the muscle type most often sampled. It is striated and multinucleated with peripheral nuclei, which this tissue is not.",
+    "Cardiac muscle also has a central nucleus, which makes it a near neighbor. It is striated, joined by intercalated discs, and found only in the heart.",
+    "Dense regular connective tissue also has aligned cells between fibers, which can mimic smooth muscle. Its prominent feature is parallel collagen bundles in tendons, ligaments, and aponeuroses, not sheets of contractile cells in an organ wall.",
+    "Fibrocartilage contains orderly collagen fibers and might be considered for a firm tissue. It is found in sites such as intervertebral discs and the pubic symphysis, not the uterine wall."
+   ],
+   "concept": "smooth muscle histologic features",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": true,
+   "source": "VM 510 Foundations In Class Lesson 16 Muscular Tissue p6, p19, p20, p22, p23; Connective Tissue p32; Cartilage and Bone p10",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-12",
+   "exam": "S2",
+   "lec": "W3: Lesson 17 Nervous Tissue",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "cause",
+   "level": 3,
+   "topic": "CNS myelin loss",
+   "steps": [
+    "Loss of myelin in spinal cord white matter with normal peripheral nerve myelin localizes the defect to CNS myelin",
+    "CNS myelin is formed by oligodendrocytes, while Schwann cells myelinate the PNS"
+   ],
+   "stem": "A 4-month-old calf has progressive incoordination over 3 weeks. At necropsy, the spinal cord shows loss of myelin in the peripheral white matter tracts, while the gray matter cell bodies and the myelin of peripheral nerves are normal. Loss of which cell type best explains this pattern?",
+   "options": [
+    "Oligodendrocytes",
+    "Schwann cells",
+    "Astrocytes",
+    "Microglia",
+    "Ependymal lining cells"
+   ],
+   "why": "Myelin is formed by oligodendrocytes in the CNS and by Schwann cells in the PNS. The slides state that the main components of white matter are myelinated axons and myelin-producing oligodendrocytes, and that white matter is peripheral in the spinal cord. Loss of CNS myelin with normal peripheral nerve myelin therefore points to oligodendrocytes. Myelin sheaths increase conduction velocity, so their loss fits the progressive incoordination.",
+   "wrong": [
+    "Schwann cells form myelin, which makes them the closest neighbor. They myelinate axons in the PNS, and peripheral nerve myelin was normal in this calf.",
+    "Astrocytes are the most numerous glial cell in the CNS, so they are tempting. They form the blood-brain barrier and are not described as producing myelin.",
+    "Microglia are CNS glial cells that respond to injury. They are macrophages derived from monocytes, not myelin-forming cells.",
+    "Ependymal cells are glia found in the spinal cord, which makes them plausible. They line the brain ventricles and the central canal and do not form myelin."
+   ],
+   "concept": "oligodendrocytes as CNS myelin source",
+   "disc": "Histology",
+   "species": "Cattle",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": false,
+   "source": "Veterinary foundation In Class Nervous Tissue Lesson 17 p12, p13, p27, p28",
+   "flags": []
+  },
+  {
+   "id": "S2-W03-13",
+   "exam": "S2",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "diagnosis/identification",
+   "level": 3,
+   "topic": "Enzymatic fat necrosis",
+   "steps": [
+    "A swollen, edematous, hemorrhagic pancreas indicates acute pancreatitis",
+    "White, opaque, firm, granular foci in adjacent mesenteric fat during acute pancreatitis are enzymatic fat necrosis"
+   ],
+   "stem": "A 7-year-old Miniature Schnauzer has had vomiting and abdominal pain for 2 days. At exploratory surgery, the pancreas is swollen, edematous, and hemorrhagic. The adjacent mesenteric fat contains white, opaque, firm, granular foci. They contain no fluid-filled cavities, no cheese-like material, and no red-black wet tissue. Which lesion is present in the mesentery?",
+   "options": [
+    "Fat necrosis",
+    "Coagulative necrosis",
+    "Liquefactive necrosis",
+    "Caseous necrosis",
+    "Wet gangrene"
+   ],
+   "why": "A swollen, edematous, hemorrhagic pancreas is the slide picture of acute pancreatitis, which the slides use as the example of enzymatic fat necrosis in adjacent mesenteric fat. Grossly, fat necrosis is white, opaque, firm, and granular. Histologically, affected cells would show a large shadowy outline with bluish or purple material (calcification) and saponification. The absence of fluid, cheese-like material, or wet red-black tissue excludes the other patterns.",
+   "wrong": [
+    "Coagulative necrosis is gray or white, so it overlaps grossly. It preserves the tissue outline with strongly eosinophilic cytoplasm and is typical of infarcts, not saponified adipose tissue.",
+    "Liquefactive necrosis is common in abscesses, which makes it tempting near an inflamed organ. It forms cavities containing yellowish fluid, not firm granular white foci.",
+    "Caseous necrosis can also look white and crumbly, so it is a near neighbor. It looks like milk curd or cheese, is caused by toxins of certain microorganisms, and shows no saponification.",
+    "Wet gangrene follows infection of necrotic tissue, which can seem possible in an acute abdomen. It is red-black and wet and occurs in extremities or dependent organs such as the mammary gland."
+   ],
+   "concept": "enzymatic fat necrosis in pancreatitis",
+   "disc": "General pathology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": true,
+   "action": false,
+   "described": true,
+   "source": "In-class Cell injury p20, p21, p28, p33, p37, p38, p39, p41",
+   "flags": [
+    "Breed is a non-deciding detail."
+   ]
+  },
+  {
+   "id": "S2-W03-14",
+   "exam": "S2",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "mechanism",
+   "level": 2,
+   "topic": "Parvovirus leukopenia",
+   "steps": [
+    "Canine parvovirus infects labile cells, and bone marrow white blood cell precursors are labile cells whose necrosis causes leukopenia"
+   ],
+   "stem": "A 12-week-old unvaccinated puppy in a shelter tests positive on a parvovirus antigen ELISA snap test. Its total white blood cell count is 1,700/uL (reference interval 5,700 to 14,200), with low neutrophil and lymphocyte counts. Which mechanism best explains the low white cell count?",
+   "options": [
+    "Bone marrow necrosis",
+    "Immune cell consumption",
+    "Intestinal mucosal loss",
+    "Fibrous scar replacement",
+    "Permanent cell injury"
+   ],
+   "why": "Canine parvovirus infects rapidly dividing labile cells, and the slides list bone marrow with skin and mucosa as labile tissues. The slides state that parvovirus can also invade labile white blood cells, and necrosis of white blood cells in the bone marrow leaves no inflammatory cells to fight infection. That marrow necrosis explains the severe leukopenia. Because progenitor cells and the supportive structure stay intact, the labile cells repopulate once the virus runs its course in about 7 to 10 days.",
+   "wrong": [
+    "Consumption of immune cells is the other explanation raised in the lecture, so it is the closest neighbor. The slides answer that the leukopenia comes from necrosis of labile white blood cells in the marrow.",
+    "Parvovirus does destroy the intestinal mucosa, which makes this tempting. Loss of mucosal epithelial cells explains the bloody diarrhea, not the drop in circulating white blood cells.",
+    "Fibrous scarring replaces tissue when progenitor cells and supportive tissue are lost. In parvovirus the slides state that progenitor cells and supporting structure remain intact, so the marrow regenerates instead.",
+    "Permanent cells have little to no regenerative capacity, which could seem to explain a lasting drop. Bone marrow cells are labile, not permanent, and the slides list permanent cells as skeletal and cardiac muscle and CNS cells."
+   ],
+   "concept": "parvovirus leukopenia from marrow labile cell necrosis",
+   "disc": "Virology",
+   "species": "Dog",
+   "icva": "Data Gathering and Interpretation",
+   "evolving": false,
+   "action": false,
+   "described": false,
+   "source": "In-class Cell injury p50, p51, p53, p54, p55, p56, p57, p58, p69",
+   "flags": [
+    "Reference interval is from the slide CBC; the patient value is supplied."
+   ]
+  },
+  {
+   "id": "S2-W03-15",
+   "exam": "S2",
+   "lec": "W3: Cell Injury and Healing",
+   "weeks": [
+    3
+   ],
+   "mods": [
+    1
+   ],
+   "construct": "monitoring",
+   "level": 2,
+   "topic": "Monitoring liver necrosis",
+   "steps": [
+    "Coalescing pale areas with loss of intracellular detail but retained architecture are hepatic coagulative necrosis, and elevated AST indicates liver necrosis"
+   ],
+   "stem": "A 6-year-old alpaca has been anorexic and lethargic for a week. A liver biopsy shows coalescing pale areas in which hepatocytes have lost intracellular detail but the tissue architecture is retained. The clinician wants a blood value to follow this injury now and again in 2 weeks. Which value fits best?",
+   "options": [
+    "Aspartate transaminase",
+    "Creatine kinase",
+    "Total white blood cell count",
+    "Lymphocyte count",
+    "Band neutrophil count"
+   ],
+   "why": "Coalescing pale areas with loss of intracellular detail but retention of tissue architecture are the slide picture of hepatic coagulative necrosis. The slides state that mild to severe elevation of the liver enzymes aspartate transaminase (AST) and alkaline phosphatase (ALP) indicates liver necrosis. Measuring AST now and again in 2 weeks shows whether the liver injury is progressing or settling. Because hepatocytes are stable cells, the trend also helps when discussing whether the liver can regenerate.",
+   "wrong": [
+    "Creatine kinase is a blood enzyme the slides use to flag tissue damage. It indicates muscle damage, not liver necrosis.",
+    "A total white blood cell count is followed in the slide parvovirus case for labile marrow loss. It does not measure hepatocyte injury.",
+    "Lymphocyte counts appear on the same blood count table. They reflect immune cells, not liver enzyme release.",
+    "Band neutrophils are part of the leukocyte differential and may seem to flag tissue injury. They are not the liver enzymes the slides use to indicate liver necrosis."
+   ],
+   "concept": "AST monitoring of hepatic necrosis",
+   "disc": "Clinical pathology",
+   "species": "Camelid",
+   "icva": "Health Maintenance and Problem Management",
+   "evolving": true,
+   "action": true,
+   "described": true,
+   "source": "In-class Cell injury p23, p59, p60, p61, p62, p63, p68",
+   "flags": [
+    "Alpaca case and clinical history are non-deciding details; the slide example was a pig herd."
+   ]
+  }
+ ],
+ "keyterms": [
+  {
+   "term": "Basement membrane",
+   "def": "Thin extracellular layer of basal lamina and reticular lamina beneath all epithelium; the substrate on which epithelium grows and regenerates after injury."
+  },
+  {
+   "term": "Transitional epithelium",
+   "def": "Stratified epithelium (urothelium) found exclusively in the urinary system that transforms its shape with the state of the organ."
+  },
+  {
+   "term": "Holocrine secretion",
+   "def": "Secretion in which an entire gland cell dies and sloughs off, releasing its contents into the lumen."
+  },
+  {
+   "term": "Peroxisome",
+   "def": "Small spherical membrane-bound organelle with a crystalline core of catalases and oxidases, abundant in hepatocytes and proximal convoluted tubules."
+  },
+  {
+   "term": "Tight junction (zonula occludens)",
+   "def": "Apical belt of anastomosing ridges sealing neighboring epithelial cells and preventing passage of water-soluble molecules."
+  },
+  {
+   "term": "Lipofuscin",
+   "def": "Brown-yellow, autofluorescent pigment that accumulates over time, called the age pigment."
+  },
+  {
+   "term": "Plasma cell",
+   "def": "Large basophilic ovoid cell with an eccentric spherical nucleus, derived from B lymphocytes, prominent in loose connective tissue of the GI and respiratory tracts."
+  },
+  {
+   "term": "Pericyte",
+   "def": "Pale connective tissue cell beside capillary endothelium that can give rise to fibroblasts and smooth muscle cells during repair."
+  },
+  {
+   "term": "Brown adipose tissue",
+   "def": "Multilocular fat with many mitochondria, more common in infants, that releases heat on the breakdown of fats."
+  },
+  {
+   "term": "Elastic cartilage",
+   "def": "Resilient, pliable cartilage with branching elastic fibers, found in the external ear, external acoustic meatus, and epiglottis."
+  },
+  {
+   "term": "Osteoclast",
+   "def": "Large multinucleated cell from fused hemopoietic marrow cells that resorbs bone matrix during development, remodeling, and repair."
+  },
+  {
+   "term": "Zone of hypertrophy",
+   "def": "Growth plate zone in which chondrocytes are swollen and dying."
+  },
+  {
+   "term": "Sarcoplasmic reticulum",
+   "def": "Specialized smooth endoplasmic reticulum of muscle that stores and controls the release of calcium ions."
+  },
+  {
+   "term": "Intercalated disc",
+   "def": "Densely staining cross-band joining cardiac muscle cells, containing gap junctions for action potential spread and desmosomes for anchoring."
+  },
+  {
+   "term": "Oligodendrocyte",
+   "def": "CNS glial cell that forms myelin sheaths around axons; Schwann cells do this in the PNS."
+  },
+  {
+   "term": "Fat necrosis",
+   "def": "Necrosis of adipose tissue, white, opaque, firm, and granular, with shadowy cell outlines, calcification, and saponification."
+  }
+ ],
+ "facilitator": {
+  "lectures": [
+   {
+    "lec": "W3: Lesson 13 Epithelium",
+    "questions": [
+     {
+      "q": "Why does the lining of an alveolus or a capillary need to be a single layer of flat cells, and what would change if it were stratified?",
+      "hint": "Think about what a gas has to cross to get from air to blood, and how many cells that is.",
+      "strong": "A strong answer includes that simple squamous epithelium is one layer of flat cells wider than they are tall, so it limits obstacles to passive transport and lets oxygen, carbon dioxide, and nutrients diffuse freely; it lines capillaries (endothelium), alveoli, and Bowman's capsule, and a stratified lining would add layers that slow diffusion.",
+      "push": "Mesothelium is also simple squamous; what does it line, and why would a thin, smooth lining suit those cavities?"
+     },
+     {
+      "q": "Why is stratified squamous epithelium the lining of the oral cavity, esophagus and skin rather than simple epithelium?",
+      "hint": "Ask what these surfaces are exposed to every day.",
+      "strong": "A strong answer includes that stratified squamous epithelium has multiple layers so that surface layers can be abraded and lost without exposing subepithelial layers, which suits sites facing mechanical or chemical insult such as the oral cavity, esophagus, epidermis, and vagina; it is named only by the shape of its surface cells.",
+      "push": "Bovine ocular squamous cell carcinoma arises in this kind of lining; what cytologic feature did the slides highlight for it?"
+     },
+     {
+      "q": "Why can epithelium regrow after a shallow injury, and what role does the basement membrane play in that?",
+      "hint": "Recall what every epithelium sits on and what that layer is said to do.",
+      "strong": "A strong answer includes that all epithelium rests on a basement membrane (basal lamina plus reticular lamina) that anchors it, acts as a selective barrier, guides repair and polarization by signaling, and is the substrate on which epithelium attaches, grows, and regenerates after injury; hemidesmosomes attach basal cells to it.",
+      "push": "Epithelium is avascular; where must its nutrients come from, and which basement membrane function makes that possible?"
+     },
+     {
+      "q": "Why do the slides separate merocrine, apocrine, holocrine and cytocrine secretion, and how would you tell them apart?",
+      "hint": "Focus on how much of the cell leaves with the product in each mode.",
+      "strong": "A strong answer includes the slide definitions: merocrine releases product by exocytosis of vesicles, apocrine releases budding vesicles that include apical cytoplasm, holocrine releases the whole dead cell, and cytocrine transfers material from one cell to another, as melanin passes from melanocytes to keratinocytes.",
+      "push": "Which mode releases the whole dead cell, and which mode releases only the apical cytoplasm with the product?"
+     }
+    ]
+   },
+   {
+    "lec": "W3: Lesson 14 Cytology",
+    "questions": [
+     {
+      "q": "Why can oxygen and steroid hormones cross the cell membrane quickly while ions and sugars cannot?",
+      "hint": "Think about what the core of the membrane is made of and what dissolves in it.",
+      "strong": "A strong answer includes that the membrane is a phospholipid bilayer that regulates diffusion by charge, lipid solubility, and size; small hydrophobic molecules such as steroids and gases cross quickly, small polar molecules cross more slowly, and highly charged ions and large molecules such as sugars and amino acids need specific transport proteins.",
+      "push": "Which integral proteins (pumps, channels, receptors, linkers, enzymes, structural proteins) would a cell use to move glucose versus to sense a hormone?"
+     },
+     {
+      "q": "Why would a cell that makes large amounts of secretory protein be rich in rough endoplasmic reticulum and Golgi?",
+      "hint": "Follow a secretory protein from where it is made to where it is packaged.",
+      "strong": "A strong answer includes that rough ER, studded with ribosomes, synthesizes membrane and secretory proteins, and these move to the Golgi apparatus, which attaches sugars to make glycoproteins and condenses and packages proteins into membrane-bound secretory granules.",
+      "push": "Lysosomal enzymes follow the same route; where are they made and where are they packaged?"
+     },
+     {
+      "q": "Why would hepatocytes and kidney tubule cells have many peroxisomes, while a detoxifying cell has abundant smooth endoplasmic reticulum?",
+      "hint": "Match each organelle's job to what the liver and kidney do.",
+      "strong": "A strong answer includes that peroxisomes contain catalases and oxidases and are abundant in hepatocytes (bile acid synthesis) and proximal convoluted tubules (breakdown of excess purines to uric acid), while smooth ER is the principal organelle of detoxification and is abundant in lipid and steroid metabolizing cells.",
+      "push": "How would you tell a peroxisome from a lysosome on an electron micrograph?"
+     },
+     {
+      "q": "If a liver section on routine H&E showed pale cells and you suspected glycogen, what would you do next?",
+      "hint": "Ask whether routine H&E can show glycogen at all.",
+      "strong": "A strong answer includes that glycogen is not stained with routine H&E, so the next step is a PAS stain, since liver and striated muscle normally hold large amounts of glycogen that PAS shows.",
+      "push": "Hemosiderin, lipofuscin, and melanin are all brown; which history or tissue site would point you to each?"
+     },
+     {
+      "q": "Why does cardiac muscle need gap junctions while the epidermis relies on desmosomes?",
+      "hint": "Think about what each tissue must do: pass a signal or resist pulling.",
+      "strong": "A strong answer includes that gap junctions bridge the intercellular space and let ions and water-soluble molecules pass directly from cell to cell, which coordinates cardiac muscle, while desmosomes hold cells together with a protein linker and plaque anchored to intermediate filaments, which suits the mechanically stressed epidermis.",
+      "push": "Where would you find tight junctions and the zonula adherens in an intestinal cell, and what does each do?"
+     }
+    ]
+   },
+   {
+    "lec": "W3: Connective Tissue",
+    "questions": [
+     {
+      "q": "Why is ground substance important for cells that sit far from a capillary?",
+      "hint": "Consider how oxygen and nutrients reach a cell that is not touching a vessel.",
+      "strong": "A strong answer includes that ground substance is an aqueous gel of glycoproteins and proteoglycans that fills the space between cells and fibers and acts as a reservoir for interstitial fluid, providing the medium through which oxygen, nutrients, and metabolic by-products diffuse between cells and the vascular system.",
+      "push": "Cartilage has no blood vessels at all; how does that make its matrix composition even more critical?"
+     },
+     {
+      "q": "Why does a tendon use dense regular connective tissue while the deep dermis uses dense irregular connective tissue?",
+      "hint": "Picture the direction of pull on a tendon versus on skin.",
+      "strong": "A strong answer includes that dense regular connective tissue has tightly bundled collagen fibers in parallel arrays, giving excellent tensile strength in one direction for tendons, ligaments, and aponeuroses, while dense irregular connective tissue has bundles running in different directions for multidirectional strength in the deep dermis, submucosa, and organ capsules.",
+      "push": "Which cell type fills dense irregular connective tissue, and why are so few cells needed?"
+     },
+     {
+      "q": "Why do mast cells cause redness, swelling and itching when triggered, and what else do they release?",
+      "hint": "Name what is inside the mast cell granules.",
+      "strong": "A strong answer includes that mast cells have basophilic granules containing histamine, which causes vasodilation and increased blood flow with itching, swelling, and redness (an allergic response), and heparin, an anticoagulant useful for treating thrombosis.",
+      "push": "Mast cells come from hematopoietic cells; which other connective tissue cells on the slides arrive from the blood rather than forming locally?"
+     },
+     {
+      "q": "If you needed to show the supportive framework of a lymph node or spleen, what would you request and why?",
+      "hint": "Think about which fiber forms the scaffold of soft organs and how it is made visible.",
+      "strong": "A strong answer includes that reticular connective tissue, made of reticular fibers and stellate reticular cells, forms the supportive network of the spleen, lymph node, and liver, and that reticular fibers are type III collagen shown by the silver salt method, in which they appear black.",
+      "push": "Reticular fibers are also prominent in early wound healing; what does that suggest about the first fibers laid down in a wound?"
+     },
+     {
+      "q": "Why would brown adipose tissue matter more for a newborn than white adipose tissue?",
+      "hint": "Compare what each fat type does with the energy it stores.",
+      "strong": "A strong answer includes that brown adipose tissue is more common in infants, has many mitochondria, and is thermogenic, releasing heat on fat breakdown, whereas white adipose tissue mainly stores lipid and insulates; white adipocytes are unilocular with a single droplet and low activity, brown adipocytes are multilocular with high activity.",
+      "push": "A lipoma is a benign tumor of adipose tissue; what do the slides say can happen if it is not removed?"
+     }
+    ]
+   },
+   {
+    "lec": "W3: Lesson 15 Cartilage and Bone",
+    "questions": [
+     {
+      "q": "Why does cartilage heal so slowly compared with bone?",
+      "hint": "Compare the blood supply of the two tissues.",
+      "strong": "A strong answer includes that cartilage is avascular, so all nutrients must diffuse through the matrix to the chondrocytes, which is a major contributor to its very slow healing, whereas bone is well vascularized and has osteoprogenitor cells in the periosteum, endosteum, and marrow cavity, giving it an excellent capacity for repair.",
+      "push": "Which layer around cartilage can still generate new chondroblasts, and from which part of it?"
+     },
+     {
+      "q": "Why is fibrocartilage found in intervertebral discs and the pubic symphysis, while elastic cartilage is in the external ear and epiglottis?",
+      "hint": "Think about the forces at each site: compression and tension versus bending and springing back.",
+      "strong": "A strong answer includes that fibrocartilage combines hyaline cartilage with dense connective tissue and orderly collagen fibers, suiting sites where tendons attach to bone such as the intervertebral discs and pubic symphysis, while elastic cartilage contains elastin and a dense network of branching elastic fibers, making it resilient and pliable for the external ear, external acoustic meatus, and epiglottis.",
+      "push": "Where is hyaline cartilage found after birth, and what job does it do on articular surfaces?"
+     },
+     {
+      "q": "If a young animal's limb grew shorter after an injury but the bone kept its normal width, which structure would you suspect and why?",
+      "hint": "Separate growth in length from growth in width.",
+      "strong": "A strong answer includes that growth in length depends on the epiphyseal plate (epiphyseal cartilage) through endochondral ossification, while growth in width is appositional growth from osteoprogenitor cells in the periosteum, so shortening with normal width points to damage of the epiphyseal plate.",
+      "push": "When does the epiphyseal plate disappear, and which process would still let an adult bone grow in width?"
+     },
+     {
+      "q": "Why does the growth plate show chondrocytes that are dividing at one level and swollen and dying at another?",
+      "hint": "Walk through the plate from the epiphysis toward the diaphysis.",
+      "strong": "A strong answer includes the five zones in order: reserve cartilage (typical hyaline cartilage), proliferation (chondrocytes divide repeatedly and form columns), hypertrophy (chondrocytes are swollen and dying), calcified cartilage (chondrocytes die and release substances that start calcification), and ossification (bone first appears, capillaries and osteoprogenitor cells invade lacunae, and woven bone is laid down).",
+      "push": "Which zone would a biopsy show as columns of stacked, repeatedly dividing cells, and which zone follows it?"
+     },
+     {
+      "q": "Why does bone have an excellent capacity for repair, and what tissue would you protect during fracture surgery?",
+      "hint": "List where bone keeps its repair cells.",
+      "strong": "A strong answer includes that bone repairs well because of excellent vascularization and osteoprogenitor cells in the periosteum, endosteum, and marrow cavity, so the periosteum (dense fibrous sheath with osteoprogenitor cells) should be protected during surgery; woven bone has interlacing collagen, more cells, randomly arranged cells, and more ground substance than organized lamellar bone.",
+      "push": "Which cell resorbs bone during remodeling and repair, and where does it come from?"
+     }
+    ]
+   },
+   {
+    "lec": "W3: Lesson 16 Muscular Tissue",
+    "questions": [
+     {
+      "q": "Why does skeletal muscle look striated under the microscope?",
+      "hint": "Think about how thick and thin filaments line up inside each myofibril.",
+      "strong": "A strong answer includes that sarcomeres, the basic contractile units between two Z lines, contain thick filaments of myosin and thin filaments of actin, troponin, and tropomyosin, and their overlapping arrangement creates density differences that appear as cross-striations.",
+      "push": "Cardiac muscle is also striated; what does it share with skeletal muscle at the sarcomere level?"
+     },
+     {
+      "q": "Why does the heart need intercalated discs, and what two structures inside them do different jobs?",
+      "hint": "Ask what the heart needs to do as a pump and what could go wrong at the cell ends.",
+      "strong": "A strong answer includes that intercalated discs let cardiac cells contract in a coordinated way; their gap junctions allow quick transmission of action potentials from cell to cell, and their desmosomes anchor the ends of fibers so cells do not pull apart during contraction.",
+      "push": "Where else on the slides are desmosomes and gap junctions found outside the heart?"
+     },
+     {
+      "q": "If a heart muscle injury is followed by scar tissue months later, what feature of cardiac muscle explains it?",
+      "hint": "Recall which repair cell skeletal muscle has that cardiac muscle lacks.",
+      "strong": "A strong answer includes that cardiac muscle lacks satellite cells and shows very little regenerative capacity, so damage is replaced by proliferating fibroblasts and connective tissue, forming myocardial scars.",
+      "push": "Smooth muscle cells can divide; how does that change their repair after injury?"
+     },
+     {
+      "q": "Why can smooth muscle stay contracted for long periods, and where in the body would that be useful?",
+      "hint": "Consider what organs with a lumen must do for long periods.",
+      "strong": "A strong answer includes that smooth muscle is specialized for slow, prolonged contraction, may remain contracted for long periods without fatiguing, and can contract in a wave to produce peristalsis, which suits the walls of the stomach, intestines, urinary bladder, uterus, and blood vessels.",
+      "push": "Which intermediate filaments and attachment sites give smooth muscle its internal framework?"
+     },
+     {
+      "q": "If you had an unlabeled striated muscle sample, what would you look for to decide whether it is skeletal or cardiac?",
+      "hint": "Look at nuclei position, branching, and cross-bands.",
+      "strong": "A strong answer includes that skeletal muscle fibers are multinucleated with peripheral nuclei and unbranched, while cardiac muscle cells are shorter, branched, have one central nucleus, and are joined by densely staining intercalated discs.",
+      "push": "What connective tissue layers (epimysium, perimysium, endomysium) would also help you confirm skeletal muscle?"
+     }
+    ]
+   },
+   {
+    "lec": "W3: Lesson 17 Nervous Tissue",
+    "questions": [
+     {
+      "q": "Why is CNS white matter white and gray matter gray?",
+      "hint": "Think about what is concentrated in each region and what myelin is made of.",
+      "strong": "A strong answer includes that the gray and white pattern comes from the distribution of lipid-rich myelin: white matter is mainly myelinated axons in tracts with myelin-producing oligodendrocytes, while gray matter contains abundant neuronal cell bodies.",
+      "push": "Which cells in white matter make the myelin, and what would losing them do to conduction?"
+     },
+     {
+      "q": "If you needed cerebrospinal fluid, between which meningeal layers would it be found, and why does that matter for collection?",
+      "hint": "Name the three meninges from outside to inside.",
+      "strong": "A strong answer includes that the meninges are the dura mater, the nonvascular arachnoid, and the vascular pia mater, and that cerebrospinal fluid lies between the arachnoid and the pia mater, so a needle must reach that space to collect it.",
+      "push": "Which cells line the central canal and the brain ventricles that also contain cerebrospinal fluid?"
+     },
+     {
+      "q": "Why are the neurons of the dorsal root ganglia pseudounipolar, and where would you find bipolar neurons instead?",
+      "hint": "Count the processes on each neuron type and where each is located.",
+      "strong": "A strong answer includes that pseudounipolar neurons have a dendrite and axon fused into a single process and sit in the dorsal root ganglia and sensory ganglia of cranial nerves, bipolar neurons (one axon, one dendrite) are found in the retina, olfactory epithelium, and inner ear, and multipolar neurons are the most common, found in the CNS.",
+      "push": "Which spinal cord horn holds the large motor neurons, and where do their axons go?"
+     },
+     {
+      "q": "Why does myelin speed conduction, and which cell forms it in a peripheral nerve versus the brain?",
+      "hint": "Think of myelin as an insulator with gaps.",
+      "strong": "A strong answer includes that myelin is a lipid insulator that increases the conduction velocity of the impulse along the axon; Schwann cells form myelin in the PNS and oligodendrocytes in the CNS, and the node of Ranvier is the gap where one Schwann cell's myelin ends and the next begins.",
+      "push": "Which CNS glial cell forms the blood-brain barrier, and which acts as the resident macrophage?"
+     },
+     {
+      "q": "Why is a synapse one-way, and what is found on each side of it?",
+      "hint": "Follow a signal from the axon terminal to the next cell.",
+      "strong": "A strong answer includes that the synapse converts an electrical signal into a chemical one: the presynaptic terminal contains mitochondria and synaptic vesicles that release neurotransmitter, and the postsynaptic membrane holds receptors for it, so transmission is unidirectional.",
+      "push": "Axodendritic, axosomatic, and axoaxonic synapses are named by which parts of the neurons meet; which is the classic route described on the slides?"
+     }
+    ]
+   },
+   {
+    "lec": "W3: Cell Injury and Healing",
+    "questions": [
+     {
+      "q": "Why does necrosis cause inflammation while apoptosis does not?",
+      "hint": "Compare what happens to the cell membrane in each type of death.",
+      "strong": "A strong answer includes that necrosis features membrane rupture, protein denaturation, and inflammation, while apoptosis features cell shrinkage, condensation of chromatin and cytoplasm, and fragmentation into membrane-bound apoptotic bodies without inflammation; necrosis also shows pyknosis, karyorrhexis, and karyolysis and affects contiguous cells.",
+      "push": "Which caspase cascade and initiation pathways do the slides name for apoptosis?"
+     },
+     {
+      "q": "Why would vitamin E or selenium deficiency lead to an acute, often fatal muscle disease?",
+      "hint": "Link each nutrient to the body's antioxidant defense.",
+      "strong": "A strong answer includes that free radicals damage cells and that vitamin E helps neutralize them while selenium is an essential cofactor for glutathione peroxidase, so deficiency of either leaves muscle open to acute oxidative injury, producing coagulative necrosis of striated muscle in white muscle disease.",
+      "push": "Free radical sources include metal cations, inflammatory disease, toxins, and radiation; which of these would you ask a producer about?"
+     },
+     {
+      "q": "Why does dead brain tissue liquefy while dead kidney tissue keeps its outline?",
+      "hint": "Think about the lipid and connective tissue content of each organ.",
+      "strong": "A strong answer includes that CNS tissue liquefies because it has high lipid content and poor connective tissue, while coagulative necrosis in kidney preserves the tissue outline with eosinophilic cytoplasm; abscesses also liquefy because of bacterial toxins and hydrolytic enzymes from leukocytes.",
+      "push": "Why does the CNS heal with a glial scar rather than a fibrous scar?"
+     },
+     {
+      "q": "If you found cheese-like lesions in cattle that graze with antelope, what would you tell the producer and why?",
+      "hint": "Recall which disease the slides show causing caseous necrosis in both cattle and antelope.",
+      "strong": "A strong answer includes that cheese-like, dry, crumbly lesions are caseous necrosis, shown in tuberculosis of cattle and lechwe antelope, and that cattle and antelope grazing together create an opportunity for bovine tuberculosis transmission, so the veterinarian has an essential role at the wildlife-livestock interface.",
+      "push": "How would caseous necrosis look under the microscope compared with coagulative necrosis?"
+     },
+     {
+      "q": "Why does liver sometimes regenerate and sometimes scar after necrosis?",
+      "hint": "Ask what survives the injury: progenitor cells and supporting tissue.",
+      "strong": "A strong answer includes that hepatocytes are stable cells that regenerate when stimulated, so mild necrosis that spares progenitor cells and the underlying connective tissue heals by regeneration, while severe necrosis that destroys them heals by repair with scar; labile cells (skin, mucosa, bone marrow) turn over constantly and permanent cells (cardiac and CNS) have little to no regenerative capacity.",
+      "push": "Canine parvovirus clinical signs last about 7 to 10 days; how does labile cell regeneration explain that time course?"
+     }
+    ]
+   }
+  ],
+  "case": {
+   "stages": [
+    {
+     "prompt": "The skin edges of the wound are scraped and the surface layers are lost, but the deeper layers look intact. Decide whether you expect this surface to heal by regeneration or by repair, and justify the choice using the epithelium type and the cells involved.",
+     "guide": "Facilitator guide: The group should decide that the scraped surface will heal by regeneration. Skin is covered by stratified squamous epithelium, whose surface layers can be lost without exposing deeper layers, and skin and mucosa are labile tissues with high regenerative capacity. Regeneration requires progenitor cells and intact supportive tissue, and here the deeper layers and the basement membrane remain as the substrate for regrowth, with hemidesmosomes anchoring the new basal cells."
+    },
+    {
+     "prompt": "A torn tendon is visible in the wound. Decide which connective tissue type you expect to find in the tendon and what feature you would look for to confirm it on histology.",
+     "guide": "Facilitator guide: The group should decide that the tendon is dense regular connective tissue. On histology they should look for tightly bundled collagen fibers arranged in parallel arrays, with little extracellular matrix and fibroblasts packed and aligned between the bundles. This parallel arrangement gives excellent tensile strength in one direction, which is why tendons, ligaments, and aponeuroses are built this way."
+    },
+    {
+     "prompt": "Radiographs show a fracture near the end of the tibia that crosses the growth plate. Decide which structure you most need to monitor over the coming months and why, given the foal's age.",
+     "guide": "Facilitator guide: The group should decide to monitor the epiphyseal plate (growth plate). In a young animal, growth in length of a long bone depends on epiphyseal cartilage through endochondral ossification, and the plate disappears only at adulthood. Damage to it could limit growth in length, while growth in width continues by appositional growth from the periosteum, so a shorter bone of normal width would point to growth plate injury."
+    },
+    {
+     "prompt": "During surgery the surgeon must handle the fibrous sheath covering the bone fragments and the nearby joint cartilage. Decide which tissue must be preserved most carefully to support fracture healing, and which one you expect to heal slowly if damaged.",
+     "guide": "Facilitator guide: The group should decide that the periosteum must be preserved most carefully, because it is dense fibrous connective tissue containing osteoprogenitor cells, and bone repairs well thanks to its vascularization and these cells in the periosteum, endosteum, and marrow. The articular cartilage is the tissue expected to heal slowly if damaged, because cartilage is avascular and its nutrients must diffuse through the matrix."
+    }
+   ]
+  }
+ }
+}

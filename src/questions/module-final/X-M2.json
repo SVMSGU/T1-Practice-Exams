@@ -1,0 +1,357 @@
+[
+ {
+  "id": "M2-X-01",
+  "exam": "M",
+  "lec": "Integration: W5 + W6",
+  "weeks": [
+   5,
+   6
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "Pleomorphic organisms that do not stain with the Gram stain point to a bacterium lacking a rigid cell wall, such as Mycoplasma",
+   "Penicillin acts by blocking cell wall (peptidoglycan) synthesis, so it cannot work on a wall-less organism; the replacement must cover Mycoplasma and be usable in a food animal, which fits a tetracycline"
+  ],
+  "stem": "Six adult does in a commercial dairy goat herd develop fever, cough, and nasal discharge. They receive penicillin for 5 days with no improvement. A transtracheal wash from one doe shows many inflammatory cells, but the Gram stain shows no bacteria. On enriched media the lab grows tiny colonies of small, irregularly shaped organisms that again fail to take the Gram stain. Which drug is the most appropriate replacement?",
+  "options": [
+   "Tetracycline",
+   "Ceftiofur",
+   "Amoxicillin",
+   "Enrofloxacin",
+   "Gentamicin"
+  ],
+  "why": "Small pleomorphic organisms that never take the Gram stain fit a bacterium without a rigid cell wall, such as Mycoplasma, which explains why penicillin, a cell wall synthesis inhibitor, failed. Tetracyclines (such as oxytetracycline) inhibit protein synthesis at the 30S subunit, list Mycoplasma in their spectrum, and are widely used in food animals.",
+  "wrong": [
+   "Ceftiofur is tempting as a broader drug used in food animals, but cephalosporins also inhibit cell wall synthesis, so a wall-less organism is unaffected, just as with penicillin.",
+   "Amoxicillin seems like a reasonable step up, but it is a penicillin that inhibits cell wall synthesis, the same mechanism that already failed against this wall-less organism.",
+   "Enrofloxacin does cover Mycoplasma, which makes it tempting, but fluoroquinolones are restricted in food animals, and these are dairy goats.",
+   "Gentamicin is a protein synthesis inhibitor like the tetracyclines, but its spectrum is aerobic Gram-negative bacteria, and food animal use is limited by long withdrawal periods and residues."
+  ],
+  "concept": "antibiotic choice for a wall-less (Mycoplasma) respiratory infection in a food animal",
+  "disc": "Pharmacology",
+  "species": "Small ruminant",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": true,
+  "action": true,
+  "described": true,
+  "source": "Introduction to Bacteriology (W5) pp. 19 to 20; Antibiotic Decision Making Lesson 30 (W6) pp. 16, 51 to 52, 55 to 56, 60, 70, 72",
+  "flags": [
+   "Herd size, 5-day course, and transtracheal wash are invented non-deciding details",
+   "Macrolides (tylosin) also cover Mycoplasma on the slides and were deliberately kept out of the options",
+   "Enriched culture media detail is a non-deciding outside detail"
+  ]
+ },
+ {
+  "id": "M2-X-02",
+  "exam": "M",
+  "lec": "Integration: W7 + W10",
+  "weeks": [
+   7,
+   10
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "prevention",
+  "level": 3,
+  "steps": [
+   "Abortions and persistently infected calves point to a virus transmitted vertically across the placenta, which can cause embryonic death, abortion, congenital disease, or immunotolerant persistently infected calves (BVD is the slide example) (W7).",
+   "The live vaccine agent can itself cause disease (residual virulence) and may pose a risk to the fetus, so modified live vaccines are in general not given to pregnant animals; the other modified live drawbacks concern people, handling, or immunocompromised animals, not these pregnant heifers (W10)."
+  ],
+  "stem": "A beef producer has 40 heifers that are 4 months pregnant. A neighboring herd recently had abortions, and several calves born there since were found to be persistently infected with a virus that spreads among cattle. The producer asks you to vaccinate the heifers this week with a modified live vaccine against that virus because it needs no adjuvant. Which property of that vaccine is the main reason to advise against it?",
+  "options": [
+   "Residual virulence",
+   "Vaccinator injection risk",
+   "Cold-chain dependence",
+   "Risk to immunocompromised hosts",
+   "Need for boosters"
+  ],
+  "why": "Abortions and persistently infected calves fit a virus that crosses the placenta, and vertical transmission can cause abortion, congenital disease, or immunotolerant persistently infected calves, as in bovine viral diarrhea. A modified live vaccine agent can itself cause disease through residual virulence and may pose a risk to the fetus, which is why the slides say modified live vaccines are generally not given to pregnant animals.",
+  "wrong": [
+   "Accidental self-injection is a real modified live vaccine risk to the veterinarian, but it concerns people, not the pregnant heifers or their fetuses.",
+   "Modified live vaccines do need careful handling such as refrigeration, but a well-handled vaccine would still carry the fetal risk, so storage is not the reason to decline.",
+   "Risk to immunocompromised individuals is a listed modified live drawback, but healthy pregnant heifers are not immunocompromised; the slides treat pregnancy and immunocompromise as separate considerations.",
+   "Needing several doses or boosters is a listed drawback of killed vaccines, not of the modified live product requested."
+  ],
+  "concept": "modified live vaccine risk in pregnant cattle exposed to a vertically transmitted virus",
+  "disc": "Virology",
+  "species": "Cattle",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "Lesson 41 Viral pathogenesis (W7) p17; Vaccines Student Copy Inclass (W10) pp. 18 to 19 (modified live pros and cons), p22; Student version Lesson 72 Viral Vaccines part 2 (W10) p9 (pregnant versus immunocompromised status)",
+  "flags": [
+   "Herd size and gestation stage are invented non-deciding details",
+   "Virus left unnamed in the stem; persistent infection is the slide's BVD example"
+  ]
+ },
+ {
+  "id": "M2-X-03",
+  "exam": "M",
+  "lec": "Integration: W9 + W11",
+  "weeks": [
+   9,
+   11
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Small, round, dense red cells without central pallor in a dog are spherocytes, which form when splenic macrophages remove antibody-coated membrane; with icterus and straw-colored urine this points to immune-mediated extravascular hemolysis",
+   "Saline dispersal shows no agglutination, so antibody on the red cells must be shown another way: adding an anti-dog IgG reagent to the dog's own red cells (direct antiglobulin or Coombs test)"
+  ],
+  "stem": "A 4-year-old spayed female dog has had lethargy for 5 days. Mucous membranes are pale and icteric; urine is straw-colored. Hct is 14% (37 to 55), reticulocytes 210 x 10^3/uL (0 to 80). The smear shows many small, round, dense red cells lacking central pallor and no blood parasites. Blood diluted with isotonic fluid on a slide shows red cells separating, without clumps. Which test should be performed next?",
+  "options": [
+   "Direct antiglobulin test",
+   "Indirect ELISA",
+   "Indirect fluorescent antibody test",
+   "Saline agglutination test",
+   "Fecal flotation"
+  ],
+  "why": "Small dense red cells without central pallor are spherocytes, seen only in dogs, formed when splenic macrophages remove antibody-coated membrane; with icterus and normal urine color this is immune-mediated extravascular hemolysis. Because the red cells dispersed when diluted (a negative saline agglutination test), the next step is the direct antiglobulin (Coombs) test, in which an anti-dog IgG reagent clumps the dog's red cells if they are coated with its own IgG.",
+  "wrong": [
+   "An indirect ELISA is an antibody test and feels relevant, but it detects serum antibody against a known antigen, not IgG already attached to the dog's own red cells.",
+   "Indirect fluorescent antibody testing measures serum antibody to pathogens such as Babesia, which is tempting for hemolysis, but no parasites were seen and it does not show IgG on the red cells.",
+   "The saline agglutination test is essentially what was already done; the cells dispersed, so repeating it cannot show antibody on cells that do not autoagglutinate.",
+   "Fecal flotation belongs to the workup of chronic blood loss with microcytic hypochromic cells, not a regenerative anemia with spherocytes and icterus."
+  ],
+  "concept": "confirming antibody-coated red cells after spherocytes with negative saline agglutination",
+  "disc": "Clinical pathology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": true,
+  "described": true,
+  "source": "B-cells and antibodies (W9) pp. 52 to 54, 56; Erythrocyte Morphology (W11) pp. 25, 34; Lesson 78 Classifying Anemias (W11) pp. 27, 32 to 33, 48; Immunodiagnostics II (W10) p. 7 supports one distractor; Complement System and Interactions (W8) Coombs (direct antiglobulin) test slide",
+  "flags": [
+   "Reticulocyte and Hct values are invented, consistent with the slide teaching case"
+  ]
+ },
+ {
+  "id": "M2-X-04",
+  "exam": "M",
+  "lec": "Integration: W8 + W11",
+  "weeks": [
+   8,
+   11
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "interpretation",
+  "level": 3,
+  "steps": [
+   "Mature neutrophilia without bands plus lymphocytosis in an agitated animal, gone after rest, is the transient catecholamine pattern rather than cortisol (which causes lymphopenia) or inflammation",
+   "A high Hct in a horse that normalizes after a quiet night fits relative erythrocytosis from splenic contraction with exercise, not dehydration or erythropoietin-driven erythrocytosis; both changes come from excitement and exertion"
+  ],
+  "stem": "A 3-year-old gelding is sampled for a pre-purchase exam right after a 20-minute chase to catch him; he is sweating and agitated. Hct is 54% (32 to 48), segmented neutrophils 10.1 x 10^3/uL (2.3 to 8.6), bands 0, and lymphocytes 6.8 x 10^3/uL (1.5 to 5.0). He is drinking normally. Repeat blood taken the next morning after a quiet night is entirely within reference intervals. What best explains the first results?",
+  "options": [
+   "Excitement and exertion",
+   "Endogenous cortisol release",
+   "Dehydration",
+   "Acute bacterial inflammation",
+   "Hypoxia-driven erythrocytosis"
+  ],
+  "why": "Mature neutrophilia with lymphocytosis and no left shift, resolving quickly, is the catecholamine leukogram, a transient shift of cells into the circulating pool in an excited animal. In horses and dogs, splenic contraction with exercise adds red cells to the blood, a relative erythrocytosis, so both abnormalities reflect the excitement and exertion of the chase.",
+  "wrong": [
+   "Cortisol also gives a mature neutrophilia, but it causes lymphopenia and eosinopenia, while this horse has lymphocytosis.",
+   "Dehydration is the other common cause of relative erythrocytosis, but it does not explain lymphocytosis, and the values normalized overnight in a horse that was drinking normally.",
+   "Acute inflammation can raise neutrophils, but the robust inflammatory pattern brings increased immature forms with low or normal lymphocytes, and it would not resolve completely within one night.",
+   "Secondary erythrocytosis from hypoxia raises erythropoietin and red cell production, a slow absolute increase that would not disappear overnight and accounts for only about 1% of cases."
+  ],
+  "concept": "catecholamine leukogram with splenic contraction erythrocytosis in an excited horse",
+  "disc": "Clinical pathology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "Leukocytes and Protein In-Class (W8) pp. 24 to 28; Lesson 78 Classifying Anemias (W11) pp. 30, 52 to 53",
+  "flags": [
+   "Equine leukocyte reference intervals and values are supplied outside the slides; 'drinking normally' is a non-deciding outside detail"
+  ]
+ },
+ {
+  "id": "M2-X-05",
+  "exam": "M",
+  "lec": "Integration: W10 + W11",
+  "weeks": [
+   10,
+   11
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Pale, icteric membranes with anemia in a horse, no blood parasites, no drugs, and recurring fevers shared by herdmates point to an infectious viral hemolysis: equine infectious anemia virus",
+   "The official gold standard test for equine infectious anemia is the Coggins test, an agar gel (double) immunodiffusion test"
+  ],
+  "stem": "A 9-year-old gelding has had three bouts of fever over 2 months; two other horses on the farm had similar recurring fevers last year. Today he is dull, with pale, slightly icteric mucous membranes. Hct is 21% (32 to 48). The blood smear shows no blood parasites, and he has received no drugs. The owner wants the official confirmatory test for the most likely cause. Which test is it?",
+  "options": [
+   "Agar gel immunodiffusion",
+   "Indirect fluorescent antibody test",
+   "Direct antiglobulin test",
+   "Western blot",
+   "Virus neutralization test"
+  ],
+  "why": "Hemolytic anemia with recurring fever in a horse, no hemoparasites, no drug exposure, and affected herdmates fits the infectious hemolysis caused by equine infectious anemia virus. The slides name the Coggins test, an agar gel double immunodiffusion test, as the official gold standard for equine infectious anemia, detecting infection about 2 weeks after exposure.",
+  "wrong": [
+   "Indirect fluorescent antibody testing detects serum antibody to Babesia and other agents, but no blood parasites were seen and it is not the official test for this virus.",
+   "The direct antiglobulin test looks for immune-mediated hemolysis, but recurring fevers in several horses point to an infectious cause with its own official test.",
+   "Western blot is used to confirm glanders in horses and detect FIV proteins, so it is a confirmatory tool for other diseases, not the official test here.",
+   "Virus neutralization is the gold standard for identifying viruses such as BVDV, IBR, and equine influenza, but the official test for this equine anemia virus is immunodiffusion."
+  ],
+  "concept": "official confirmatory test for infectious hemolytic anemia in a horse",
+  "disc": "Immunology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Immunodiagnostics II (W10) pp. 7, 13 to 14, 30, 39, 48; Lesson 78 Classifying Anemias (W11) pp. 27, 32, 48",
+  "flags": [
+   "Number of fever bouts and herdmate history are invented details"
+  ]
+ },
+ {
+  "id": "M2-X-06",
+  "exam": "M",
+  "lec": "Integration: W8 + W10",
+  "weeks": [
+   8,
+   10
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "diagnosis/identification",
+  "level": 3,
+  "steps": [
+   "Blood packed with neutrophils while infected tissue has very few means neutrophils cannot adhere and leave the vessels, a failure of the leukocyte adhesion cascade (as in leukocyte adhesion deficiency, BLAD in cattle)",
+   "A defect present from birth in half-siblings is genetic, and neutrophil emigration is innate immunity, so this is a primary innate immunodeficiency; normal lymphoid zones and persistence beyond the colostral period exclude adaptive defects and failure of passive transfer"
+  ],
+  "stem": "Two 10-week-old calves by the same sire have had repeated pneumonia and nonhealing skin wounds since the first weeks of life despite good colostrum intake and antibiotics. Three CBCs show a persistent, marked mature neutrophilia. A skin ulcer biopsy shows many bacteria and very few neutrophils in the tissue, while dermal vessels are packed with neutrophils. Lymph node B-cell and T-cell zones are normal. Which category best describes this disorder?",
+  "options": [
+   "Primary innate immunodeficiency",
+   "Primary adaptive immunodeficiency",
+   "Secondary immunodeficiency",
+   "Failure of passive transfer",
+   "Primary autoimmune disease"
+  ],
+  "why": "Neutrophils crowd the vessels but do not reach infected tissue, so they fail to adhere to endothelium and emigrate, the defect of leukocyte adhesion deficiency (BLAD in cattle, lacking the beta2 integrin CD18). Because it is inherited and involves neutrophils, it is a primary immunodeficiency of innate immunity, like canine leukocyte adhesion deficiency.",
+  "wrong": [
+   "A primary adaptive defect such as SCID leaves no functional B or T cells, but these calves have normal B-cell and T-cell zones.",
+   "Secondary immunodeficiency is acquired from external factors such as FIV destroying CD4+ T cells, whereas half-siblings affected from early life point to an inherited defect.",
+   "Failure of passive transfer is tempting in young calves with infections, but these calves had good colostrum, and FPT does not trap neutrophils inside vessels.",
+   "Primary autoimmunity, such as pemphigus foliaceus, involves autoantibodies against self tissue, not neutrophils that cannot leave the blood."
+  ],
+  "concept": "classifying leukocyte adhesion deficiency as a primary innate immunodeficiency",
+  "disc": "Immunology",
+  "species": "Cattle",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "L47 Acute Inflammation (W8) pp. 31, 33, 46; Immunologic disease in-class (W10) pp. 34 to 35, 37; Mucosal Neonatal Immunity (W9) failure of passive transfer (supports one distractor only)",
+  "flags": [
+   "Ages and CBC count are invented; CD18 named only in feedback"
+  ]
+ },
+ {
+  "id": "M2-X-07",
+  "exam": "M",
+  "lec": "Integration: W6 + W7",
+  "weeks": [
+   6,
+   7
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "prevention",
+  "level": 3,
+  "steps": [
+   "Rice-grain segments whose crushed contents show eggs in discrete packets identify Dipylidium caninum, a tapeworm that praziquantel treats",
+   "Dark specks that run reddish-brown on wet paper are flea dirt; fleas are the intermediate host for Dipylidium, so the cat is being reinfected and flea control is needed to stop recurrence"
+  ],
+  "stem": "A 2-year-old indoor-outdoor cat passes small, rice-grain-shaped segments near the tail. Crushing one reveals eggs grouped in discrete packets. A single dose of praziquantel stops the segments. Five weeks later the segments return. Combing the coat collects dark specks that turn reddish-brown on a wet white paper towel. Which step best prevents another recurrence?",
+  "options": [
+   "Flea control",
+   "Double dose",
+   "Switch to pyrantel",
+   "Emodepside combination",
+   "Monthly fecal flotation"
+  ],
+  "why": "Rice-grain proglottids releasing egg packets identify Dipylidium caninum, and the specks that run reddish-brown on wet paper are flea dirt. Fleas are the intermediate host for Dipylidium, so the cat keeps reinfecting itself by ingesting fleas; praziquantel worked, and only controlling the fleas breaks the cycle.",
+  "wrong": [
+   "Doubling the praziquantel dose assumes drug failure, but the first dose cleared the segments, and the tapeworm returned because of reinfection from fleas.",
+   "Pyrantel is a common dewormer for cats, but its indications are nematodes such as ascarids and hookworms, not tapeworms, and it does nothing about the source of reinfection.",
+   "An emodepside-praziquantel combination does treat cestodes, but it only clears the current worms again and leaves the flea intermediate host in place.",
+   "Repeated fecal flotation can find tapeworm eggs, but monitoring does not stop the cat from swallowing infected fleas."
+  ],
+  "concept": "flea intermediate host as cause of recurrent Dipylidium infection",
+  "disc": "Parasitology",
+  "species": "Cat",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": true,
+  "action": true,
+  "described": true,
+  "source": "General Aspects of Anthelmintic Therapy (W6) pp. 10, 19, 21, 23; Week 7 Entomology (W7) pp. 8, 16 to 17; Introduction to Helminth lab manual (W7) pp. 5 to 6",
+  "flags": [
+   "Interval to recurrence is an invented detail"
+  ]
+ },
+ {
+  "id": "M2-X-08",
+  "exam": "M",
+  "lec": "Integration: W9 + W10",
+  "weeks": [
+   9,
+   10
+  ],
+  "mods": [
+   2
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Signs within about 15 minutes of a second exposure to an injected drug tolerated 3 weeks earlier match the sensitization then rapid effector timing of type I hypersensitivity (about 30 minutes), not types II, III, or IV",
+   "Vomiting, diarrhea, and collapse without respiratory signs still fit anaphylaxis because in the dog the shock organ is the liver and GI tract; the mechanism is IgE-triggered mast cell degranulation"
+  ],
+  "stem": "A 6-year-old dog receives a second injection of a drug that it first received 3 weeks ago without any problem. About 15 minutes later it vomits, passes watery diarrhea, and collapses with weak pulses and pale mucous membranes. Respiratory rate, breathing effort, and lung sounds are normal. Which mechanism best explains these clinical signs?",
+  "options": [
+   "Mast cell degranulation",
+   "Immune complex deposition",
+   "Antibody-coated host cells",
+   "Delayed T-cell response",
+   "Complement-mediated lysis"
+  ],
+  "why": "A reaction within minutes of re-exposure after a sensitizing first dose fits type I hypersensitivity, in which allergen binds IgE on mast cells and triggers degranulation with vasodilation, hypotension, and shock. The absence of respiratory signs does not argue against it, because in the dog the main anaphylactic shock organ is the liver and GI tract, with portal congestion, GI signs, and shock.",
+  "wrong": [
+   "Immune complex deposition (type III) produces vasculitis in skin, kidneys, and joints over about 2 to 8 hours, not collapse within 15 minutes.",
+   "IgG binding host cells (type II) destroys those cells over about 5 to 8 hours, as in hemolytic anemia, which does not match this rapid shock.",
+   "A delayed T-cell response (type IV) takes 24 to 72 hours to develop, far slower than this reaction.",
+   "Complement-mediated lysis is a type II outcome on antibody-coated cells and is too slow to explain shock beginning within minutes."
+  ],
+  "concept": "canine anaphylaxis with GI shock organ as type I hypersensitivity",
+  "disc": "Immunology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "Inflammatory Mediators and Immunomodulators Lesson 56 (W9) p. 12; Immunologic disease in-class (W10) pp. 11, 13, 15 to 16, 19, 26 to 27, 29",
+  "flags": [
+   "Drug left unnamed; timings are invented within slide ranges"
+  ]
+ }
+]

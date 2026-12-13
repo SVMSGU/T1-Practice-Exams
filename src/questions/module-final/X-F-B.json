@@ -1,0 +1,591 @@
+[
+ {
+  "id": "F-X-14",
+  "exam": "F",
+  "lec": "Integration: W5 + W14",
+  "weeks": [
+   5,
+   14
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Sneezing, nasal discharge, and snout deviation in young pigs indicate atrophic rhinitis caused by toxigenic Bordetella bronchiseptica and Pasteurella multocida (W14).",
+   "B. bronchiseptica grows on MacConkey agar as a non-lactose fermenter, while P. multocida does not grow on MacConkey (W5), so this one plate separates them."
+  ],
+  "stem": "A farrow-to-finish unit reports that many 4-week-old pigs are sneezing and snorting with serous to mucopurulent nasal discharge, and several older pigs show lateral deviation of the snout. Nasal swabs are submitted, and the laboratory is asked to separate the two toxigenic bacteria usually involved by growth versus no growth on a single plate. Which medium should be used?",
+  "options": [
+   "MacConkey agar",
+   "Blood agar",
+   "Xylose-lysine-deoxycholate agar",
+   "Brilliant green agar",
+   "Mueller-Hinton agar"
+  ],
+  "why": "Sneezing and snout deviation in young pigs point to atrophic rhinitis, caused by toxigenic Bordetella bronchiseptica and Pasteurella multocida. On the Gram-negative rod flowchart, B. bronchiseptica grows on MacConkey agar as a non-lactose fermenter, while P. multocida shows no growth on MacConkey, so this single plate separates the two agents.",
+  "wrong": [
+   "Tempting as the standard first plate, but blood agar is non-selective and grows a wide range of fastidious and non-fastidious organisms, so both agents would grow on it.",
+   "Tempting as a selective Gram-negative medium, but XLD agar is designed to select Salmonella and Shigella from clinical and food specimens, not to separate these respiratory pathogens.",
+   "Tempting because it is also selective, but brilliant green agar is a primary plating medium for Salmonella that inhibits most Gram-negative bacteria, so it gives no useful contrast here.",
+   "Tempting because it is a routine laboratory agar, but Mueller-Hinton agar is used for antimicrobial susceptibility testing, not for differentiating isolates by growth."
+  ],
+  "concept": "MacConkey growth separates the two atrophic rhinitis agents",
+  "disc": "Bacteriology",
+  "species": "Pig",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Lesson 83 Teaching In class Upper Respiratory Tract p15; VM510 Week 5 Sample Collection, Transportation, Submission, Culture p54 (Gram-negative rod flowchart, image page); Agar plates p1 to p4",
+  "flags": [
+   "Lesson 83 p15 progressive versus nonprogressive assignment is a faculty offlimits item; this item uses only the two named agents and the shared clinical signs."
+  ]
+ },
+ {
+  "id": "F-X-15",
+  "exam": "F",
+  "lec": "Integration: W6 + W14",
+  "weeks": [
+   6,
+   14
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "diagnosis",
+  "level": 3,
+  "steps": [
+   "A diverticulum of the auditory tube divided by the stylohyoid bone, lying against the internal carotid artery and cranial nerves IX and XII, is the equine guttural pouch (W14).",
+   "A plaque in the guttural pouch with nasal bleeding and neurologic dysfunction is guttural pouch mycosis, which the slides attribute to Aspergillus (W6)."
+  ],
+  "stem": "A 10-year-old Thoroughbred gelding has had two episodes of severe unilateral nasal bleeding in one week and now drops feed while eating. Endoscopy of the diverticulum of the auditory tube, which the stylohyoid bone divides into medial and lateral compartments, shows a dark raised plaque on the wall overlying the internal carotid artery and cranial nerves IX and XII. Which organism is most likely?",
+  "options": [
+   "Aspergillus spp.",
+   "Cryptococcus neoformans",
+   "Candida albicans",
+   "Blastomyces dermatitidis",
+   "Histoplasma capsulatum"
+  ],
+  "why": "The diverticulum of the auditory tube split by the stylohyoid bone is the equine guttural pouch, which lies against the internal carotid artery and cranial nerves IX and XII. A plaque there with nasal bleeding and neurologic dysfunction is guttural pouch mycosis: the slides describe inhaled Aspergillus spores colonizing the pouch mucosa, forming fungal plaques, and eroding arteries and cranial nerves.",
+  "wrong": [
+   "Tempting because it is inhaled and causes bloody nasal discharge, but the slides describe Cryptococcus as an encapsulated yeast forming polyp-like masses in the nasal passages and sinuses of cats, not plaques in the equine guttural pouch.",
+   "Tempting because horses get oral and esophageal candidiasis and this horse drops feed, but Candida is a budding yeast of the alimentary and genital tracts, not the agent of guttural pouch plaques that erode arteries.",
+   "Tempting as another inhaled fungal pathogen, but Blastomyces is a dimorphic fungus whose main host on the slides is the dog, and it is not linked to guttural pouch disease.",
+   "Tempting as a dimorphic respiratory fungus, but Histoplasma appears as small yeasts inside macrophages and is not the organism the slides link to plaques in the guttural pouch."
+  ],
+  "concept": "guttural pouch mycosis agent identified from pouch anatomy",
+  "disc": "Mycology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "Lesson 83 Teaching In class Upper Respiratory Tract p33 to p35; Mycology Lesson 38 p19 (guttural pouch mycosis), p10 to p12 (Candida), p36 to p37 (Cryptococcus), p39 (Blastomyces), p41 to p42 (Histoplasma)",
+  "flags": [
+   "Dropping feed while eating is a non-deciding clinical detail added from outside the slides to illustrate the neurologic dysfunction the slides list."
+  ]
+ },
+ {
+  "id": "F-X-16",
+  "exam": "F",
+  "lec": "Integration: W6 + W16",
+  "weeks": [
+   6,
+   16
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "management",
+  "level": 2,
+  "steps": [
+   "Calves in a group where some are clinically affected with BRD and the rest share the same high-risk exposure are treated as a group, which is metaphylactic use (W6, W16)."
+  ],
+  "stem": "Two days after a long truck journey, weaning, and mixing into a crowded feedlot pen, 14 of 120 calves have fever, cough, and nasal discharge consistent with bovine respiratory disease complex. The veterinarian gives an antibiotic to all 120 penmates. Which type of antibiotic use is this?",
+  "options": [
+   "Metaphylactic use",
+   "Prophylactic use",
+   "Therapeutic use",
+   "Culture-guided targeted use",
+   "Narrow-spectrum use"
+  ],
+  "why": "Transport, weaning, and crowding are the named triggers of bovine respiratory disease complex, so the healthy penmates are at high risk of the same infection. Treating a group in which some animals are clinically affected and others are at high risk is metaphylactic use, which aims to treat the sick and reduce spread in the group.",
+  "wrong": [
+   "Tempting because most of the calves are still healthy, but prophylactic use is prevention in high-risk animals with a clear indication, such as certain surgical procedures; once some group members are already sick, group treatment is metaphylaxis.",
+   "Tempting because 14 calves are clinically ill, but therapeutic use means treating clinically affected animals only, and here the healthy penmates were treated as well.",
+   "Fails because the slides describe culture-and-sensitivity targeted therapy as the companion-animal strategy for individual patients, not group treatment of a feedlot pen.",
+   "Fails because the slides reserve a small spectrum for a single known isolate, whereas BRD involves several agents (Mannheimia haemolytica, Pasteurella multocida, and viruses) and no isolate is identified."
+  ],
+  "concept": "metaphylactic antibiotic use in a BRD outbreak",
+  "disc": "Pharmacology",
+  "species": "Cattle",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Antibiotic Decision Making Lesson 30 p22 to p24, p26; Respiratory drugs Lesson 96 p6, p14",
+  "flags": [
+   "The Lesson 30 p25 poll (cattle pneumonia outbreak) has no answer shown; the item relies on the p24 definition and uses a new feedlot case."
+  ]
+ },
+ {
+  "id": "F-X-17",
+  "exam": "F",
+  "lec": "Integration: W7 + W14",
+  "weeks": [
+   7,
+   14
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "cause",
+  "level": 3,
+  "steps": [
+   "Yellow larvae with large black oral hooks from a goat with purulent rhinitis are Oestrus ovis nasal bots, an obligatory respiratory myiasis of caprids (W7).",
+   "Nasal bots live in the nasal passages and sinuses; new CNS signs indicate penetration of the cribriform plate (W14)."
+  ],
+  "stem": "A 2-year-old doe in a small goat herd has had sneezing, purulent nasal discharge, and foul breath for several weeks. The owner finds yellow larvae with large black oral hooks in the discharge. Ten days later the doe circles, presses her head against the wall, and then becomes recumbent. Penetration of which structure best explains these new signs?",
+  "options": [
+   "Cribriform plate",
+   "Frontal sinus wall",
+   "Ethmoidal conchae",
+   "Auditory tube",
+   "Dorsal turbinate"
+  ],
+  "why": "Yellow larvae with large black oral hooks from a goat with purulent rhinitis and sneezing are nasal bots (Oestrus ovis), an obligatory respiratory myiasis of caprids. These larvae inhabit the nasal passages and sinuses, and the upper respiratory tract slides state that penetration of the cribriform plate results in CNS signs and even death.",
+  "wrong": [
+   "Tempting because the larvae crawl into the sinuses, but sinus involvement explains the nasal discharge, reduced airflow, and foul breath, not circling and head pressing.",
+   "Tempting because they lie deep in the nasal cavity near the ethmoid bone, but the conchae are scroll-like projections within the nasal cavity; the slides tie CNS signs specifically to cribriform plate penetration.",
+   "Tempting because its slit-like opening lies in the nasopharynx, but the slides do not link nasal bots to the auditory tube, and it would not explain the CNS signs.",
+   "Tempting because the dorsal nasal concha (turbinate) lines the nasal passages the larvae occupy, but damage there stays within the nasal cavity and does not produce CNS signs."
+  ],
+  "concept": "Oestrus ovis CNS signs from cribriform plate penetration",
+  "disc": "Parasitology",
+  "species": "Small ruminant",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": true,
+  "source": "Week 7 Entomology In-Class p37, p40; Lesson 83 Teaching In class Upper Respiratory Tract p28 (Oestrus ovis, cribriform plate), p13, p32",
+  "flags": [
+   "Circling and head pressing are outside examples of the CNS signs the slides name",
+   "Related to M2-W07-06 (sheep flock, nasal bot identification); here the identity is only a step, and the larval description was shortened to keep the case distinct"
+  ]
+ },
+ {
+  "id": "F-X-18",
+  "exam": "F",
+  "lec": "Integration: W8 + W12",
+  "weeks": [
+   8,
+   12
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Specific gravity below 1.012 with low protein and few leukocytes is a transudate, which rules out increased vascular permeability; normal albumin rules out low oncotic pressure (W8, W12).",
+   "A failing right heart dams blood upstream, raising portal venous hydrostatic pressure by passive congestion, which produces ascites (W12)."
+  ],
+  "stem": "A 9-year-old mixed-breed dog has a progressively distended abdomen. Echocardiography shows a markedly dilated, poorly contracting right atrium and ventricle with a normal left heart. Abdominocentesis yields clear, pale yellow fluid with specific gravity 1.009, low protein, and very few leukocytes. Serum albumin is 3.1 g/dL (reference interval 2.7 to 3.8). Which mechanism best explains this fluid?",
+  "options": [
+   "Passive venous congestion",
+   "Increased vascular permeability",
+   "Decreased plasma oncotic pressure",
+   "Reduced lymphatic drainage",
+   "Active inflammatory hyperemia"
+  ],
+  "why": "Specific gravity below 1.012 with low protein and few leukocytes identifies a transudate, not an inflammatory exudate. With a failing right heart, blood dams up before the failing side, so decreased outflow and stasis raise hydrostatic pressure in the portal venous system (passive congestion), and the slides state that right heart failure causes ascites.",
+  "wrong": [
+   "Tempting because it is the main mechanism of inflammatory edema, but increased permeability produces a protein-rich exudate with specific gravity above 1.02, unlike this low-protein fluid.",
+   "Tempting because low oncotic pressure also produces a transudate, but it requires albumin loss or reduced production, and this dog's albumin is within the reference interval.",
+   "Tempting as the fourth basic cause of edema, but the slides link it to obstructing masses or intestinal lymphangiectasia with panhypoproteinemia, whereas this dog has normal albumin and a failing right heart.",
+   "Tempting because hyperemia can also raise hydrostatic pressure, but it accompanies inflammation and increased blood flow, and this low-protein, low-cell fluid is not inflammatory."
+  ],
+  "concept": "transudative ascites from passive congestion in right heart failure",
+  "disc": "General pathology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "L47 Acute Inflammation p23, p78, p82; CVR in class Lesson 80 Edema p7, p12, p13, p15, p26",
+  "flags": [
+   "Albumin value and reference interval are supplied in the stem."
+  ]
+ },
+ {
+  "id": "F-X-19",
+  "exam": "F",
+  "lec": "Integration: W9 + W14",
+  "weeks": [
+   9,
+   14
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 2,
+  "steps": [
+   "IgA in the airway mucus is the dominant mucosal antibody and protects mainly by immune exclusion, preventing bacterial adherence to the epithelium (W9, W14)."
+  ],
+  "stem": "Samples of tracheal mucus from a healthy 4-month-old foal contain IgA covalently attached to the mucus proteoglycans. Inhaled bacteria land on this mucous layer. What is the main protective action of this antibody at the airway surface?",
+  "options": [
+   "Blocking microbial adherence",
+   "Opsonization for phagocytes",
+   "Classical complement activation",
+   "Mast cell sensitization",
+   "NK cell-mediated cytotoxicity"
+  ],
+  "why": "The airway mucous layer carries IgA bound covalently to proteoglycans, and IgA is the dominant antibody on mucosal surfaces, including nasal and tracheal secretions. Its most important function is immune exclusion: it binds bacteria and viruses and prevents their adherence to the epithelial surface.",
+  "wrong": [
+   "Tempting because opsonization is a key antibody function, but the slides assign opsonizing activity to Th1-driven antibodies such as IgG, whereas mucosal IgA protects mainly by immune exclusion.",
+   "Tempting because antibodies can trigger the classical pathway and membrane attack complex, but the slides give preventing adherence, not complement activation, as the main role of mucosal IgA.",
+   "Fails because binding to mast cells is the role of IgE in type I hypersensitivity, not of IgA in airway mucus.",
+   "Fails because helping NK cells kill infected or tumor host cells is antibody-dependent cell-mediated cytotoxicity, which does not act on bacteria in surface mucus."
+  ],
+  "concept": "immune exclusion by IgA in airway mucus",
+  "disc": "Immunology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "Student Version Lesson 85 Structure Function of the Upper Airways p25; Mucosal Neonatal Immunity p9, p11; B-cells and antibodies p9, p21; Immunologic disease p16",
+  "flags": []
+ },
+ {
+  "id": "F-X-20",
+  "exam": "F",
+  "lec": "Integration: W10 + W16",
+  "weeks": [
+   10,
+   16
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "diagnosis",
+  "level": 3,
+  "steps": [
+   "Recurrent episodes of expiratory effort with airway eosinophilia indicate obstructive lower airway disease (feline asthma), which the slides describe as a type I hypersensitivity (W16).",
+   "Onset about 30 minutes after re-exposure to an inhaled allergen fits the immediate IgE and mast cell effector phase rather than the slower type II, III, or IV reactions (W10)."
+  ],
+  "stem": "A 4-year-old indoor cat has recurrent episodes of coughing and labored breathing with obvious effort during expiration. Each episode begins within about 30 minutes after the owner pours a dusty clay litter, and the cat is normal between episodes. Thoracic radiographs show no cardiac enlargement, and an airway wash contains many eosinophils. Which immune mechanism best accounts for this disease?",
+  "options": [
+   "Immediate IgE allergy",
+   "IgG cytotoxic reaction",
+   "Antigen-antibody complex deposition",
+   "Delayed T cell reaction",
+   "Autoimmune attack on airways"
+  ],
+  "why": "Expiratory effort from narrowed airways with many eosinophils marks obstructive lower airway disease such as feline asthma, which the slides describe as a type I hypersensitivity: Th2 IL-4 drives allergen-specific IgE that binds mast cells, and chemokines recruit eosinophils. Signs about 30 minutes after re-exposure to an inhaled allergen match the immediate type I effector phase.",
+  "wrong": [
+   "Tempting because it is also antibody mediated, but type II reactions involve IgG binding host cells, as in autoimmune hemolytic anemia, and take about 5 to 8 hours.",
+   "Tempting because type III reactions cause tissue inflammation, but they come from IgG complexes with soluble antigen depositing in tissues or vessels over about 2 to 8 hours, as in serum sickness.",
+   "Tempting because inhaled antigens can engage T cells, but type IV reactions are driven by Th1 cells, CTLs, and macrophages over 24 to 72 hours, too slow for these episodes.",
+   "Tempting because the airway is the damaged tissue, but autoimmunity targets self antigens, whereas this cat reacts to an external inhaled allergen."
+  ],
+  "concept": "feline asthma as type I hypersensitivity",
+  "disc": "Immunology",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "Immunologic disease in-class p11, p13 to p16; Week 16 Non-Respiratory Functions of the Respiratory System p16, p17, p21, p22",
+  "flags": [
+   "Dusty litter as the trigger is an illustrative detail; the slides list inhaled allergens (pollen, dander, mold) generally.",
+   "Related to M2-X-08 (canine anaphylaxis as type I, mechanism, answer mast cell degranulation) and F-W09-04 (IgE in helminth immunity); this item uses a different case, construct (classification), and answer."
+  ]
+ },
+ {
+  "id": "F-X-21",
+  "exam": "F",
+  "lec": "Integration: W11 + W16",
+  "weeks": [
+   11,
+   16
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Onion ingestion with denatured hemoglobin inclusions (Heinz bodies) indicates oxidants overwhelming red cell reductive capacity and converting Fe2+ to Fe3+ (W11).",
+   "Chocolate-brown blood and a low SpO2 that does not respond to oxygen indicate methemoglobin, whose Fe3+ cannot carry oxygen (W16)."
+  ],
+  "stem": "A 6-year-old cat ate leftover stew containing onions 2 days ago and is now lethargic and tachypneic with brownish-blue mucous membranes. A venous blood sample looks chocolate-brown, and the blood film shows small round inclusions of denatured hemoglobin in many erythrocytes. On supplemental oxygen, the pulse oximeter still reads about 85%. Which change best explains the impaired oxygen delivery?",
+  "options": [
+   "Heme iron oxidized to Fe3+",
+   "Carbon monoxide bound to heme",
+   "Rightward dissociation curve shift",
+   "Iron deficiency",
+   "Antibody-mediated red cell removal"
+  ],
+  "why": "Onions are an oxidant; the slides state oxidants overwhelm the red cell's reductive capacity, converting Fe2+ to Fe3+ and forming Heinz bodies, which are common in cats. Ferric iron forms methemoglobin, which cannot carry oxygen, turns blood chocolate-brown, and is listed with onions and garlic as a cause especially in cats, so supplemental oxygen does not correct the reading.",
+  "wrong": [
+   "Tempting because carboxyhemoglobin also impairs oxygen transport, but it follows smoke inhalation and gives a falsely high SpO2, not a low reading with chocolate-brown blood.",
+   "Tempting because altered oxygen affinity changes delivery, but methemoglobin shifts the dissociation curve to the left, increasing affinity and decreasing oxygen release.",
+   "Tempting because anemia lowers oxygen capacity, but iron deficiency from chronic blood loss gives microcytic hypochromic cells, not Heinz bodies after an oxidant toxin.",
+   "Tempting because immune-mediated hemolysis also causes anemia, but antibody-driven membrane removal produces spherocytes, not denatured hemoglobin inclusions after onion ingestion."
+  ],
+  "concept": "oxidant (onion) methemoglobinemia in a cat",
+  "disc": "Clinical pathology",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": true,
+  "source": "Erythrocyte Morphology p34 (spherocytes), p40, p43; Lesson 78 Classifying Anemias p42; In Class Respiratory System Evaluation p35, p38",
+  "flags": [
+   "Respiratory System Evaluation p35 lists 'Methemoglobin (80-85%)' without units; the stem's 85% reading is illustrative and not the deciding fact."
+  ]
+ },
+ {
+  "id": "F-X-22",
+  "exam": "F",
+  "lec": "Integration: W5 + W15",
+  "weeks": [
+   5,
+   15
+  ],
+  "mods": [
+   2,
+   3
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Propofol without intubation suppresses protective airway reflexes; vomiting during recovery followed by fever, cough and a cranioventral alveolar pattern indicates aspiration pneumonia (W15).",
+   "Aspiration pneumonia suggests anaerobic infection; transtracheal aspiration is a suitable anaerobic specimen, while tracheal swabs, naso-tracheal aspirates and saliva are unsuitable, and there is no pleural fluid (W5)."
+  ],
+  "stem": "A 12-year-old cat is sedated with propofol, without an endotracheal tube, for a brief procedure and vomits during recovery. Two days later it has fever, a moist cough, and tachypnea, and thoracic radiographs show a cranioventral alveolar pattern with no pleural effusion. The clinician wants a lower airway sample suitable for culturing the bacteria this pneumonia suggests. Which specimen should be collected?",
+  "options": [
+   "Transtracheal aspirate",
+   "Tracheal swab",
+   "Nasotracheal aspirate",
+   "Saliva sample",
+   "Pleural fluid by thoracocentesis"
+  ],
+  "why": "Propofol suppresses protective airway reflexes and raises aspiration risk in non-intubated patients, and vomiting during recovery followed by a cranioventral alveolar pattern fits aspiration pneumonia. The sample collection slides list aspiration pneumonia as suggestive of anaerobic infection and name transtracheal aspiration as a suitable specimen for anaerobic culture.",
+  "wrong": [
+   "Tempting because it samples the same airway, but tracheal swabs are listed as unsuitable specimens for anaerobic culture.",
+   "Tempting because it is also an airway aspirate, but naso-tracheal aspirates are specifically listed as unsuitable for anaerobic culture.",
+   "Fails because saliva is listed as unsuitable for anaerobic culture and does not sample the lung lesion.",
+   "Tempting because normally sterile pleural fluid is a suitable anaerobic specimen, but the radiographs show no pleural effusion to sample."
+  ],
+  "concept": "anaerobic culture specimen for aspiration pneumonia",
+  "disc": "Bacteriology",
+  "species": "Cat",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": true,
+  "described": true,
+  "source": "CVR in class Lesson 92 Regulation of the Respiratory function p20; Lab 18 monitor slides p3; VM510 Week 5 Sample Collection p19, p20, p23",
+  "flags": [
+   "Fever, cough and the cat signalment are outside, non-deciding details",
+   "Lab 18 p3 and p5 show cranioventral alveolar patterns for both aspiration and bacterial pneumonia; the anesthetic history decides",
+   "Case rewritten (cat, no lobe list) to keep it distinct from F-W15-05 (Labrador, propofol, lobe distribution, diagnosis construct); this item tests specimen choice",
+   "Near neighbor of M2-W05-03 (anaerobic abscess sample selection); different site and answer"
+  ]
+ },
+ {
+  "id": "F-X-23",
+  "exam": "F",
+  "lec": "Integration: W4 + W14",
+  "weeks": [
+   4,
+   14
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Dyspnea, orthopnea, crackles and pulmonary edema are left-sided congestive heart failure; a drug given to lower plasma volume and preload that causes brisk diuresis and a fall in potassium is a loop diuretic (furosemide), not the potassium-sparing spironolactone (W14).",
+   "The drug targets slides name the Na+/K+/2Cl- symport as the site of action of furosemide (W4)."
+  ],
+  "stem": "A 10-year-old Cavalier King Charles spaniel with a known heart murmur has acute dyspnea, orthopnea, and pulmonary crackles, and radiographs show pulmonary edema. The clinician gives an IV drug to cut plasma volume and preload. Urine output rises sharply within an hour, and the next day serum potassium has fallen from 4.6 to 3.2 mmol/L (3.5 to 5.5). Which molecular target does this drug act on?",
+  "options": [
+   "Na+/K+/2Cl- symporter",
+   "Aldosterone receptor",
+   "Na+/K+ ATPase",
+   "Angiotensin-converting enzyme",
+   "Phosphodiesterase 3"
+  ],
+  "why": "Dyspnea, orthopnea, crackles, and pulmonary edema are signs of left-sided congestive heart failure, and the heart failure drug slides state that loop diuretics (furosemide) lower blood and plasma volume to reduce preload. A brisk diuresis with falling potassium fits a loop diuretic rather than a potassium-sparing one, and the drug targets slides list the Na+/K+/2Cl- symport as the site of action of furosemide.",
+  "wrong": [
+   "Tempting because spironolactone is also a diuretic used in heart failure, but it is a potassium-sparing aldosterone receptor antagonist, which does not fit the fall in potassium.",
+   "Tempting because it is the other membrane transport target listed for heart failure drugs, but the Na+/K+ ATPase is the site of action of digitalis (digoxin), a positive inotrope, not a diuretic.",
+   "Tempting because ACE inhibitors such as benazepril and enalapril are heart failure drugs, but they are enzyme inhibitors used as neurohormonal modulators and vasodilators, not diuretics.",
+   "Tempting because pimobendan is a key heart failure drug, but it is an inodilator that inhibits phosphodiesterase III and sensitizes troponin C to calcium, not a diuretic."
+  ],
+  "concept": "furosemide molecular target (Na+/K+/2Cl- symport)",
+  "disc": "Pharmacology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "CVR in class Lesson 82 Drugs and Congestive Heart Failure p3, p15, p17, p19, p21, p33; Week 4 Lesson 25 Ligands and Drug targets p17",
+  "flags": [
+   "Breed, murmur and potassium values with reference interval are supplied; that loop diuretics lower potassium is not stated in slide text (inferred from spironolactone being named potassium sparing), so faculty should confirm",
+   "Related to M3-W14-02 (furosemide management) and F-W14-02 (spironolactone after loop-diuretic hypokalemia); this item tests the W4 molecular target",
+   "Replaces original W1 + W12 climate change item, a second heartworm case close to F-W12-03; no slide-supported W1 to Module 3 link remained"
+  ]
+ },
+ {
+  "id": "F-X-24",
+  "exam": "F",
+  "lec": "Integration: W2 + W15",
+  "weeks": [
+   2,
+   15
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 2,
+  "steps": [
+   "The effector is the component that produces the corrective response; here the diaphragm, the main inspiratory muscle with aortic, esophageal, and caval openings, increases ventilation (W2, W15)."
+  ],
+  "stem": "During anesthetic recovery, a horse's PaCO2 rises. CO2 diffuses into the cerebrospinal fluid, its pH falls, chemosensitive cells in the medulla oblongata excite brainstem respiratory neurons, and these neurons increase contraction of the dome-shaped muscle with aortic, esophageal, and caval openings. In this negative feedback loop, what is the effector?",
+  "options": [
+   "Diaphragm",
+   "Central chemoreceptors",
+   "Pre-Botzinger complex",
+   "Retrotrapezoid nucleus",
+   "Carotid bodies"
+  ],
+  "why": "In a feedback loop the effector produces the response that forces the variable back to its normal range. The dome-shaped muscle with aortic, esophageal, and caval openings is the diaphragm, the main inspiratory muscle, and its stronger contraction increases ventilation to lower PaCO2.",
+  "wrong": [
+   "Tempting because they start the response, but central chemoreceptors sense CO2 as cerebrospinal fluid pH, which is the receptor role.",
+   "Tempting because it controls inspiratory movements, but as part of the brainstem respiratory center it integrates the signal, which is the control center role.",
+   "Tempting because these brainstem neurons respond to CSF acidosis, but they relay the signal onward to the pre-Botzinger complex, so they belong to the sensing and integrating side of the loop, not the effector.",
+   "Fails because the carotid bodies are peripheral receptors with only a small role in the CO2 response, and the stem describes central sensing."
+  ],
+  "concept": "feedback loop components in CO2 control of breathing",
+  "disc": "Physiology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "Homeostasis In-Class p7, p14; Lesson 89 Mechanics of Ventilation p5, p8; CVR in class Lesson 92 Regulation of the Respiratory function p3, p11, p12",
+  "flags": [
+   "Lesson 92 p6 labeling of the pre-Botzinger complex is a faculty offlimits item; only p12 (pre-Botzinger complex controls inspiratory movements) is used."
+  ]
+ },
+ {
+  "id": "F-X-25",
+  "exam": "F",
+  "lec": "Integration: W3 + W12",
+  "weeks": [
+   3,
+   12
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Fibers made of elastin in a branching three-dimensional network that stain poorly with H&E and allow stretch are elastic fibers (W3).",
+   "The aorta and large arteries are rich in elastin, so they distend in systole and recoil in diastole, converting intermittent cardiac output into steady capillary flow (Windkessel effect) and reducing cardiac work (W12)."
+  ],
+  "stem": "At necropsy of an adult horse, a section from the wall of the large vessel leaving the left ventricle contains abundant fibers made of elastin. They form a branching three-dimensional network, stain poorly with H&E, and let the wall stretch and then recoil. In the living horse, what is the main hemodynamic role of this wall component?",
+  "options": [
+   "Damping of pulsatile flow",
+   "Highest vascular resistance",
+   "Resistance to tensile forces",
+   "Distribution of flow to capillary beds",
+   "Gas and fluid exchange"
+  ],
+  "why": "Elastin fibers arranged in a branching network that stain poorly with H&E and allow tissues to respond to stretch are elastic fibers. The aorta and its major branches have a large amount of elastin, so they distend during systole and recoil during diastole, converting the intermittent output of the heart into steady capillary flow and reducing the work of the heart.",
+  "wrong": [
+   "Tempting because resistance is a key vessel property, but the slides assign the greatest resistance to blood flow to the arterioles, not to the elastic large arteries.",
+   "Tempting because it is a structural fiber role, but resisting tensile forces is the function of collagen fibers, which stain pink with eosin, not of the poorly staining elastic fibers described.",
+   "Tempting because the arterial system distributes blood, but regulating flow to the various capillary beds is the role of the high-resistance arterioles.",
+   "Fails because passive diffusion occurs across the simple squamous endothelium of capillaries, not through the thick elastic wall of the aorta."
+  ],
+  "concept": "aortic elastic fibers and the Windkessel effect",
+  "disc": "Cardiovascular",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "In Class Lesson 14 Connective Tissue p18, p21, p22; VM510 In Class Lesson 13 Epithelium p11; Student Version Lesson 77 Biophysics and CVR p6 to p8; CVR in class Lesson 78 Blood pressure and venous return p10",
+  "flags": [
+   "Lesson 77 p9 (loss of arterial elasticity) is an unanswered think-pair-share; only the stated functions on p7 and p8 are used."
+  ]
+ },
+ {
+  "id": "F-X-26",
+  "exam": "F",
+  "lec": "Integration: W4 + W14",
+  "weeks": [
+   4,
+   14
+  ],
+  "mods": [
+   1,
+   3
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "A dilated, thin-walled left ventricle with ejection fraction 22% is systolic heart failure (HFrEF), a pumping problem that needs more contractility (W14).",
+   "Dobutamine is a beta1 inotrope given IV in congestive heart failure with heart rhythm not altered, unlike isoproterenol (tachycardia, arrhythmias) or phenylephrine (vasoconstriction only) (W4)."
+  ],
+  "stem": "A 7-year-old dog with cough and exercise intolerance has a dilated left ventricle with thin walls and an ejection fraction of 22%; the ECG shows sinus rhythm with occasional ventricular premature complexes. One week after starting oral therapy, the dog is weak and hypotensive. The clinician wants an IV agent that strengthens contraction without promoting arrhythmias. Which drug fits best?",
+  "options": [
+   "Dobutamine",
+   "Isoproterenol",
+   "Phenylephrine",
+   "Terbutaline",
+   "Dexmedetomidine"
+  ],
+  "why": "A dilated, thin-walled left ventricle with an ejection fraction under 40% is systolic failure (HFrEF), a pumping problem that needs more contractility. Dobutamine is a beta1-receptor inotrope used IV in congestive heart failure, and the slides note that heart rhythm is not altered.",
+  "wrong": [
+   "Tempting because it is a strong beta1 inotrope, but as a non-selective beta agonist it also increases rate and conduction and lists tachycardia and arrhythmias as adverse effects.",
+   "Tempting because it treats anesthetic hypotension, but as a selective alpha1 agonist it raises pressure by vasoconstriction and adds no contractility for a failing ventricle.",
+   "Tempting as a beta agonist, but it is beta2 selective, relaxing bronchial, vascular, and uterine smooth muscle rather than strengthening the myocardium, and it causes tachycardia.",
+   "Fails because this alpha2 agonist lowers sympathetic tone and is used for sedation and premedication, not for inotropic support."
+  ],
+  "concept": "beta1-selective IV inotrope without arrhythmogenic effects in systolic failure",
+  "disc": "Pharmacology",
+  "species": "Dog",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": true,
+  "action": true,
+  "described": false,
+  "source": "Week 4 Sympathetic Nervous System and Drugs p5, p21, p23, p25 to p27; CVR in class Lesson 82 Drugs and Congestive Heart Failure p5, p27",
+  "flags": [
+   "Lesson 82 p32 (image summary) lists dobutamine as raising heart rate while Week 4 p26 says heart rhythm is not altered; the item tests rhythm and arrhythmia risk only.",
+   "Related to M3-W14-03 (pimobendan for canine DCM); this item tests acute IV beta1 inotrope choice, with a different answer and drug class.",
+   "Ventricular premature complexes and oral therapy are non-deciding context."
+  ]
+ }
+]

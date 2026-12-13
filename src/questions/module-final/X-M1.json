@@ -1,0 +1,370 @@
+[
+ {
+  "id": "M1-X-01",
+  "exam": "M",
+  "lec": "Integration: W2 + W3",
+  "weeks": [
+   2,
+   3
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "diagnosis/identification",
+  "level": 3,
+  "steps": [
+   "Dark brown cytoplasmic granules in cells at an old bruise site are hemosiderin, the iron-storage residue of hemoglobin whose presence is related to phagocytosis of red blood cells (W3).",
+   "Cells that have phagocytosed red cells in connective tissue are macrophages, which are phagocytic cells derived from monocytes (W3).",
+   "Monocytes are the circulating leukocytes that migrate into tissues to form macrophages (W2)."
+  ],
+  "stem": "A 7-year-old Quarter Horse gelding was kicked on the thigh 3 weeks ago. The swelling has subsided, but a firm subcutaneous nodule remains at the site and is excised. Histology shows many large cells with a round nucleus whose cytoplasm is packed with dark brown granules, among fibroblasts and new collagen; no organisms or tumor cells are seen. Which circulating leukocyte gave rise to these pigment-laden cells?",
+  "options": [
+   "Monocyte",
+   "Neutrophil",
+   "Lymphocyte",
+   "Basophil",
+   "Eosinophil"
+  ],
+  "why": "Dark brown cytoplasmic granules at an old bruise are hemosiderin, which the slides describe as an indigestible residue of hemoglobin related to phagocytosis of red blood cells, so these are macrophages that ingested the extravasated blood. Macrophages are phagocytes derived from monocytes, the leukocytes that migrate from the blood into tissues to form macrophages.",
+  "wrong": [
+   "Neutrophils are phagocytic, which makes them tempting, but the slides describe them as small-granule blood granulocytes and do not list them as the source of the large tissue phagocytes that hold hemosiderin.",
+   "Lymphocytes do give rise to a tissue cell, the plasma cell from B lymphocytes, but plasma cells produce antibody rather than phagocytosing red cells.",
+   "Basophils resemble mast cells in tissue, but their deep purple granules contain histamine, not an iron residue from ingested red cells.",
+   "Eosinophils have intensely orange granules, a pigment-like color that is tempting, but they respond to helminths and allergies and do not become hemosiderin-laden macrophages."
+  ],
+  "concept": "hemosiderin-laden macrophages arise from blood monocytes",
+  "disc": "Histology",
+  "species": "Horse",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology Spring 26 (1).pdf p42 (hemosiderin); In Class Lesson 14 Connective Tissue.pdf p11 (macrophages from monocytes), p15 (plasma cells); Blood and Cardiovascular Respiratory In-Class.pdf p8 to p12 (neutrophils, basophils, eosinophils, lymphocytes, monocytes form macrophages)",
+  "flags": [
+   "Replacement item. Kick injury, 3-week timing, fibroblasts and collagen are non-deciding context; histology of a resolving bruise is described, not shown"
+  ]
+ },
+ {
+  "id": "M1-X-02",
+  "exam": "M",
+  "lec": "Integration: W1 + W4",
+  "weeks": [
+   1,
+   4
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "With no drug, vaccine, or medicated feed given, the residue must come from the fly-control spray, a pesticide; residues of both antimicrobials and pesticides in foods of animal origin are a public health concern (W4).",
+   "Among US agencies, the EPA regulates pesticide use and monitoring, while FDA and CVM cover milk safety, animal drugs, and drug residue tolerances (W1)."
+  ],
+  "stem": "A dairy herd's bulk-tank milk screen detects a chemical residue. No cow has received any drug, vaccine, or medicated feed in the past 6 months. One week earlier, the farmer sprayed the barn walls and stalls with a fly-control product, and some spray drifted onto the feed bunks. Investigators must identify the federal agency that regulates use of the product responsible for the residue. Which agency is it?",
+  "options": [
+   "Environmental Protection Agency",
+   "FDA Center for Veterinary Medicine",
+   "Food and Drug Administration",
+   "Food Safety and Inspection Service",
+   "Animal and Plant Health Inspection Service"
+  ],
+  "why": "The residue comes from a fly spray, which is a pesticide, because no drug or feed additive was given. The slides list the EPA as the agency that regulates pesticide use and monitoring, and the residue lecture names pesticide residues in foods of animal origin as a public health concern that the FDA and EPA help control.",
+  "wrong": [
+   "CVM approves animal drugs and monitors drug residues in food animals, which is tempting for a milk residue, but no animal drug was used here.",
+   "The FDA is responsible for milk safety and sets antimicrobial residue tolerances, but the product responsible is a pesticide, whose use the EPA regulates.",
+   "FSIS oversees meat, poultry and processed egg inspection, not milk or pesticide use.",
+   "APHIS covers animal health and approval of veterinary biologics such as vaccines, and no vaccine or disease agent is involved."
+  ],
+  "concept": "EPA regulates pesticides causing residues in animal-origin food",
+  "disc": "One Health and public health",
+  "species": "Cattle",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": false,
+  "described": false,
+  "source": "One Health_Instructor version.pdf p32, p33, p34, p35; Week 4 Case Based Learning - Broody In-Class.pdf p43",
+  "flags": [
+   "Bulk-tank screening and spray drift onto feed bunks are non-deciding details",
+   "W4 link is the general residue slide (antimicrobials and pesticides); Broody case itself not copied",
+   "Stem no longer names the residue as an insecticide, so the pesticide source must be inferred; agency name prefixes (USDA) removed to avoid a repeated-term pair"
+  ]
+ },
+ {
+  "id": "M1-X-03",
+  "exam": "M",
+  "lec": "Integration: W2 + W4",
+  "weeks": [
+   2,
+   4
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "management",
+  "level": 3,
+  "steps": [
+   "High T4 with a heart rate of 260 bpm is hyperthyroidism, where excess thyroid hormone raises heart rate and increases beta-adrenergic receptors in the heart (W2).",
+   "Recurrent coughing and wheezing relieved by an inhaled bronchodilator is lower airway obstruction (asthma), which depends on beta2-mediated bronchodilation (W2, W4).",
+   "A non-selective beta blocker causes bronchoconstriction, so the oral choice to slow the sinus rate is the beta1-selective blocker atenolol (W4)."
+  ],
+  "stem": "A 12-year-old domestic shorthair cat has lost weight despite a good appetite. Heart rate is 260 bpm, and serum T4 is above the reference interval. The cat has a 3-year history of episodic coughing and expiratory wheezes that resolve with an inhaled bronchodilator. While definitive treatment is arranged, the clinician wants an oral drug, given at home, to slow the heart rate. Which drug fits best?",
+  "options": [
+   "Atenolol",
+   "Propranolol",
+   "Sotalol",
+   "Esmolol",
+   "Prazosin"
+  ],
+  "why": "The high T4 and marked tachycardia reflect thyroid hormone driving heart rate, partly through more beta-adrenergic receptors, while the cat's history fits lower airway obstruction (asthma). The slides list bronchoconstriction as an adverse effect of non-selective beta blockade and describe atenolol as a beta1-selective blocker commonly given to dogs and cats to slow the sinus rate.",
+  "wrong": [
+   "Propranolol does slow the heart, but as a non-selective blocker it also blocks beta2 receptors and causes bronchoconstriction, a risk in this cat's airways.",
+   "Sotalol is another non-selective beta blocker, used for ventricular tachycardia in dogs, so it shares the bronchoconstriction risk.",
+   "Esmolol is beta1-selective, which is tempting, but it is ultra short acting and does not suit oral home treatment.",
+   "Prazosin is an alpha1 blocker that lowers peripheral resistance and blood pressure; it does not block the beta1 drive raising this heart rate."
+  ],
+  "concept": "beta1-selective blocker for hyperthyroid tachycardia with lower airway disease",
+  "disc": "Pharmacology",
+  "species": "Cat",
+  "icva": "Health Maintenance and Problem Management",
+  "evolving": false,
+  "action": true,
+  "described": false,
+  "source": "Homeostasis In-Class.pdf p16, p17, p18; Blood and Cardiovascular Respiratory In-Class.pdf p27; Week 4 - Sympathetic Nervous System and Drugs In-Class.pdf p11, p35, p42, p43, p44",
+  "flags": [
+   "Weight loss with good appetite is a non-deciding outside detail",
+   "Sotalol's bronchoconstriction risk is inferred from its non-selective class (p35, p43) and the propranolol prototype (p42), not stated for sotalol by name",
+   "Esmolol exclusion rests on 'ultra short acting' (p44) plus the stem's oral home-use requirement"
+  ]
+ },
+ {
+  "id": "M1-X-04",
+  "exam": "M",
+  "lec": "Integration: W2 + W4",
+  "weeks": [
+   2,
+   4
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Blood loss lowers arterial pressure, sensed by aortic and carotid baroreceptors, which trigger sympathetic increases in heart rate, contractility and vasoconstriction (W2).",
+   "The sympathetic rise in heart rate is beta1-mediated, while vasoconstriction is alpha1-mediated (W4).",
+   "Atenolol is a beta1-selective blocker used to slow the sinus rate, so the heart rate component is blunted while vasoconstriction (cool extremities) persists (W4)."
+  ],
+  "stem": "A 9-year-old Boxer has received oral atenolol for 3 months to slow a persistently fast sinus rate. Today she is hit by a car and loses a large volume of blood from a hind limb laceration before a bandage controls it. Mucous membranes are pale, extremities are cool, and arterial blood pressure is low. Which part of her compensatory response is most likely blunted?",
+  "options": [
+   "Heart rate acceleration",
+   "Arteriolar vasoconstriction",
+   "Baroreceptor stretch sensing",
+   "Central sympathetic activation",
+   "Adrenal epinephrine release"
+  ],
+  "why": "After hemorrhage, baroreceptors in the aorta and carotid arteries trigger sympathetic signals that raise heart rate and contractility and cause vasoconstriction. The slides tie the heart rate increase to beta1 receptors and describe atenolol as a beta1-selective blocker used to slow the sinus rate, so this is the component she cannot mount; her cool extremities show alpha1 vasoconstriction is still working.",
+  "wrong": [
+   "Vasoconstriction is alpha1-mediated, which atenolol does not block, and her cool extremities show it is occurring.",
+   "Baroreceptors are stretch receptors in the aorta and carotid arteries that sense the pressure drop; atenolol acts on cardiac beta1 receptors, not on these sensors.",
+   "Brain centers still receive baroreceptor signals and activate sympathetic output; the block sits downstream at the beta1 receptor.",
+   "Adrenal medulla chromaffin cells release epinephrine after preganglionic acetylcholine acts on nicotinic receptors, a step a beta1 blocker does not prevent."
+  ],
+  "concept": "beta1 blockade blunts baroreflex heart rate response to hemorrhage",
+  "disc": "Physiology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "Homeostasis In-Class.pdf p22, p23, p24, p25; Week 4 - Sympathetic Nervous System and Drugs In-Class.pdf p10, p11, p35, p44",
+  "flags": [
+   "Breed and trauma details are non-deciding",
+   "Concept is distinct from M1-W02-01 (baroreceptor identity in a hemorrhaging horse); different species and decision"
+  ]
+ },
+ {
+  "id": "M1-X-05",
+  "exam": "M",
+  "lec": "Integration: W3 + W4",
+  "weeks": [
+   3,
+   4
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Short, branched, cross-striated cells with one central nucleus joined end to end by densely staining cross-bands are cardiac muscle with intercalated discs (W3).",
+   "Intercalated discs contain gap junctions that form channels between cells for quick action potential transmission (W3).",
+   "Gap junctions are electrical synapses: connexons allow bidirectional ionic current without neurotransmitter release (W4)."
+  ],
+  "stem": "During a histology review of necropsy tissue from a 4-year-old alpaca, a section shows short, branched cells with cross-striations, each with one centrally placed nucleus. The cells are joined end to end by densely staining cross-bands, and no nerve end plates are seen on individual cells. The instructor asks how excitation spreads so that these cells contract together. Which mechanism passes the action potential from cell to cell?",
+  "options": [
+   "Ion flow through connexons",
+   "Calcium-triggered transmitter release",
+   "Saltatory conduction between nodes",
+   "Acetylcholine binding at end plates",
+   "Desmosomal cell anchoring"
+  ],
+  "why": "Branched striated cells with a central nucleus joined by densely staining cross-bands are cardiac muscle with intercalated discs, which the slides say contain gap junctions allowing quick transmission of action potentials. The synapse lecture defines these as electrical synapses in which connexons let ionic current flow to the neighboring cell, coordinating cardiac contraction without any neurotransmitter.",
+  "wrong": [
+   "Calcium-dependent exocytosis of transmitter is the chemical synapse mechanism, whereas electrical synapses work without releasing neurotransmitter into a cleft.",
+   "Saltatory conduction is how action potentials jump between nodes of Ranvier along myelinated axons, not how they pass between muscle cells.",
+   "Acetylcholine release at end plates drives skeletal muscle at the neuromuscular junction, and these branched cells with intercalated discs are not skeletal muscle.",
+   "Desmosomes are also in intercalated discs, which makes them tempting, but they anchor cell ends so cells do not pull apart rather than carry current."
+  ],
+  "concept": "gap junction (connexon) electrical coupling in cardiac muscle",
+  "disc": "Physiology",
+  "species": "Camelid",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": false,
+  "described": true,
+  "source": "VM 510 Foundations In Class Lesson 16.pdf p23, p24, p25; Week 4 Propagation of Impulses and Synapses In-class.pdf p7, p9, p10, p11",
+  "flags": [
+   "Alpaca necropsy setting is non-deciding",
+   "Distinct from M1-W03-09 (intercalated disc identifies cardiac origin of pig meat); this item tests the transmission mechanism",
+   "'No nerve end plates on individual cells' is a non-deciding exclusion clue"
+  ]
+ },
+ {
+  "id": "M1-X-06",
+  "exam": "M",
+  "lec": "Integration: W2 + W3",
+  "weeks": [
+   2,
+   3
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "test",
+  "level": 3,
+  "steps": [
+   "Cytoplasm packed with short anastomosing tubules lacking ribosomes is smooth endoplasmic reticulum, abundant in cells involved in steroid metabolism (W3).",
+   "The steroid-producing cells of the testis are the Leydig cells of the interstitial compartment, which make testosterone under pituitary control (W2).",
+   "So the hormone that reflects this population's secretory output is testosterone, not the pituitary gonadotropins that act on it (W2)."
+  ],
+  "stem": "A 3-year-old Angus bull has shown poor libido for two breeding seasons. A testicular biopsy is examined by electron microscopy. One cell population has cytoplasm packed with short, anastomosing membrane tubules that lack ribosomes; these cells lie outside the tubules where spermatogenesis occurs. Which serum hormone measurement best reflects the secretory output of this cell population?",
+  "options": [
+   "Testosterone",
+   "Estrogen",
+   "Progesterone",
+   "Luteinizing hormone",
+   "Follicle-stimulating hormone"
+  ],
+  "why": "Short anastomosing tubules without ribosomes are smooth ER, which the slides say is abundant in cells involved in lipid and steroid metabolism. In the testis, the steroid-producing cells outside the seminiferous tubules are the Leydig cells of the interstitial compartment, the site of testosterone production, so serum testosterone reflects their output.",
+  "wrong": [
+   "Estrogen is a steroid, which fits the smooth ER, but the slides attribute it to ovarian follicular cells, not testicular cells.",
+   "Progesterone is also a steroid, but the slides place it in ovarian luteal cells and the placenta, not the testis.",
+   "LH acts on the testis to stimulate testosterone production, but it is a pituitary gonadotropin, not a product of these testicular cells.",
+   "FSH is a pituitary hormone that acts on the tubular compartment to support spermatogenesis; it is not secreted by these cells."
+  ],
+  "concept": "smooth ER identifies steroid-secreting Leydig cells",
+  "disc": "Histology",
+  "species": "Cattle",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": false,
+  "action": true,
+  "described": true,
+  "source": "VM510 Veterinary Foundation In Class Lesson 14 FinalCytology Spring 26 (1).pdf p25, p26; Reproduction and Musculoskeletal Systems In-Class.pdf p4, p5, p6, p12, p13",
+  "flags": [
+   "Poor libido and electron microscopy setting are non-deciding details",
+   "W2 p13 pairs FSH and LH with Sertoli and Leydig cells in one sentence (respective order); answer does not depend on that pairing"
+  ]
+ },
+ {
+  "id": "M1-X-07",
+  "exam": "M",
+  "lec": "Integration: W2 + W3",
+  "weeks": [
+   2,
+   3
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "mechanism",
+  "level": 3,
+  "steps": [
+   "Edema with low plasma protein in an animal with liver disease, normal heart and no urinary protein loss points to hypoalbuminemia from reduced hepatic synthesis, lowering colloid osmotic pressure (W2).",
+   "Albumin is a secretory protein, and secretory proteins are synthesized by the rough endoplasmic reticulum (W3)."
+  ],
+  "stem": "A 6-year-old Boer doe was diagnosed with chronic liver disease by biopsy 2 months ago. She now has soft, pitting swelling under the jaw and along the ventral abdomen. Heart sounds and rate are normal, urine dipstick protein is negative, and fecal egg count is low. Serum total protein is below the reference interval. Which hepatocyte organelle normally synthesizes the protein whose deficit best explains this swelling?",
+  "options": [
+   "Rough endoplasmic reticulum",
+   "Smooth endoplasmic reticulum",
+   "Golgi apparatus",
+   "Peroxisomes",
+   "Lysosomes"
+  ],
+  "why": "Plasma proteins maintain colloid osmotic pressure, the liver makes albumin, and the slides give hypoalbuminemia as a cause of edema, so failing hepatocytes explain this swelling. Albumin is a secreted protein, and the cytology slides state that the rough ER, studded with ribosomes, synthesizes membrane and secretory proteins.",
+  "wrong": [
+   "Smooth ER lacks ribosomes and handles lipid and steroid metabolism and detoxification, not secretory protein synthesis.",
+   "The Golgi apparatus processes and packages proteins made by the rough ER into secretory granules, but it does not synthesize them.",
+   "Peroxisomes are abundant in hepatocytes, which makes them tempting, but their role there is bile acid synthesis.",
+   "Lysosomes contain hydrolytic enzymes that degrade macromolecules rather than produce plasma proteins."
+  ],
+  "concept": "hepatic albumin synthesis by rough ER and hypoalbuminemic edema",
+  "disc": "Histology",
+  "species": "Small ruminant",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "Blood and Cardiovascular Respiratory In-Class.pdf p6, p7; VM510 Veterinary Foundation In Class Lesson 14 FinalCytology Spring 26 (1).pdf p25, p26, p27, p28, p30",
+  "flags": [
+   "Urine dipstick and fecal egg count are non-deciding outside exclusion details",
+   "Albumin as the main deficient protein is implied by p7 (hypoalbuminemia) with p6"
+  ]
+ },
+ {
+  "id": "M1-X-08",
+  "exam": "M",
+  "lec": "Integration: W2 + W4",
+  "weeks": [
+   2,
+   4
+  ],
+  "mods": [
+   1
+  ],
+  "construct": "cause",
+  "level": 3,
+  "steps": [
+   "Normal blood pressure and heart exclude pre-renal AKI, and a small bladder with free urine flow excludes post-renal AKI, so the injury is renal (W2).",
+   "Of the dog's exposures, the slides name NSAID toxicity as a renal AKI cause; myoglobinuria is excluded by no muscle injury and normal urine color (W2).",
+   "NSAIDs act by inhibiting the enzyme cyclooxygenase, while the heartburn tablet would target the proton pump (W4)."
+  ],
+  "stem": "An 8-year-old Labrador retriever has vomiting and poor appetite. For 5 days the owner has given two of her own medications: an anti-inflammatory pain tablet for a limp and a heartburn tablet. Serum creatinine is above the reference interval. Blood pressure and heart are normal, the bladder is small, urine passes freely and is normal in color, and there is no muscle injury. Which molecular target of the responsible medication fits?",
+  "options": [
+   "Cyclooxygenase",
+   "Proton pump",
+   "Angiotensin-converting enzyme",
+   "Na+/K+/2Cl- symporter",
+   "Na+/K+ ATPase"
+  ],
+  "why": "Normal blood pressure and heart rule out a pre-renal cause, and free urine flow rules out obstruction, leaving renal acute kidney injury, for which the slides list NSAID toxicity and myoglobinuria. With no muscle injury, the anti-inflammatory tablet is responsible, and the drug target slides list cyclooxygenase as the enzyme NSAIDs act on.",
+  "wrong": [
+   "The proton pump is the target of the heartburn tablet, which the slides do not link to acute kidney injury.",
+   "ACE is the target of benazepril and enalapril, which this dog was not given.",
+   "The Na+/K+/2Cl- symporter is a kidney carrier, which makes it tempting, but it is the site of furosemide, not of an anti-inflammatory drug.",
+   "Na+/K+ ATPase is the target of digitalis, a cardiac glycoside that was not given."
+  ],
+  "concept": "NSAID renal AKI and cyclooxygenase target",
+  "disc": "Pharmacology",
+  "species": "Dog",
+  "icva": "Data Gathering and Interpretation",
+  "evolving": true,
+  "action": false,
+  "described": false,
+  "source": "Hormones and GI Renal In-Class.pdf p24; Week 4 - Lesson 25 Ligands and Drug targets F26 In-Class.pdf p17",
+  "flags": [
+   "Owner-medication history and heartburn tablet are outside details used for exclusion; the proton pump is a slide-listed target",
+   "Slides do not state that COX inhibition is the mechanism of renal injury; the item asks only for the responsible drug's target"
+  ]
+ }
+]
