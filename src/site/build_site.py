@@ -92,6 +92,6 @@ for m in (1, 2, 3):
              % (md or "", S.get("close", {}).get("modules") or "", m, m, m, m, m, html.escape(COURSE[m])))
 fd = S["final"]
 home = open(os.path.join(HERE, "index-template.html")).read()
-home = home.replace("__MODULES__", mods.rstrip("\n")).replace("__FINAL_OPEN__", fd or "").replace("__FINAL_CLOSE__", S.get("close", {}).get("final") or "")
+home = home.replace("__MODULES__", mods.rstrip("\n")).replace("__FINAL_OPEN__", fd or "").replace("__FINAL_CLOSE__", S.get("close", {}).get("final") or "").replace("__SOC_OPEN__", (S.get("socratic") or {}).get("open") or "").replace("__SOC_CLOSE__", (S.get("socratic") or {}).get("close") or "")
 open(os.path.join(OUT, "index.html"), "w").write(home); built.append("index.html")
 print(len(built), "files")

@@ -73,8 +73,8 @@ span.set.locked { font-family:var(--sans); font-weight:700; font-size:15px; colo
       <li>Use this as one tool for planning your study time, not the only way you prepare for your exams.</li>
     </ul>
   </section>
-  <h2 style="margin-top:26px">Weekly practice sets</h2>
-  <p class="note">Take a week's set after you review that week. Your score by lecture shows what to reread. After you reread, talk through that week's Socratic questions (PDF) out loud, without your notes. Sets that have not opened yet show their opening date.</p>
+  <h2 id="wkhead" style="margin-top:26px">Weekly practice sets</h2>
+  <p class="note" id="wknote">Take a week's set after you review that week. Your score by lecture shows what to reread. After you reread, talk through that week's Socratic questions (PDF) out loud, without your notes. Sets that have not opened yet show their opening date.</p>
   <section class="mod" aria-labelledby="mod1">
     <h2 id="mod1">Module 1 VF: Weeks 1-4</h2>
     <div class="week" data-open="2027-01-15"><span class="wk"><b>Week 1 Systems 1 VF</b><span class="when"></span></span><span class="sets"><a class="set" href="week-1-set-1.html" data-ev="t1-open-w1s1" data-open="2027-01-15" data-later="" aria-label="Week 1 Systems 1 VF, Set 1">Set 1</a><a class="set" href="week-1-set-2.html" data-ev="t1-open-w1s2" data-open="2027-01-15" data-later="" aria-label="Week 1 Systems 1 VF, Set 2">Set 2</a><a class="set" href="week-1-socratic.pdf" data-ev="t1-open-soc-w1" data-open="2027-01-15" data-later="" aria-label="Week 1 Systems 1 VF, Socratic questions (PDF)">Socratic</a></span></div>
@@ -120,12 +120,26 @@ function lockLinks(box) {
     s.setAttribute("aria-disabled", "true"); a.parentNode.replaceChild(s, a);
   });
 }
+var SOC_OPEN = "2026-12-14", SOC_CLOSE = "2026-12-18T17:00:00-04:00";
+var socNow = isOpen(SOC_OPEN) && !(SOC_CLOSE && new Date() >= new Date(SOC_CLOSE));
+var anyWeekOpen = false;
 Array.prototype.forEach.call(document.querySelectorAll(".week[data-open]"), function (row) {
   var d = row.getAttribute("data-open");
-  if (isOpen(d)) return;
+  if (isOpen(d)) { anyWeekOpen = true; return; }
+  if (socNow) {
+    Array.prototype.forEach.call(row.querySelectorAll("a.set"), function (a) {
+      if (!/socratic\.pdf$/.test(a.getAttribute("href"))) a.parentNode.removeChild(a);
+    });
+    row.querySelector(".when").textContent = "";
+    return;
+  }
   row.classList.add("locked"); lockLinks(row.querySelector(".sets"));
   row.querySelector(".when").textContent = d ? "Opens " + nice(d) : "Opening date to come";
 });
+if (socNow && !anyWeekOpen) {
+  document.getElementById("wkhead").textContent = "Socratic study questions";
+  document.getElementById("wknote").textContent = "Pick a week, open its Socratic questions (PDF) and talk through them out loud, without your notes. The weekly practice sets open in January.";
+}
 Array.prototype.forEach.call(document.querySelectorAll(".modexam[data-open], .finalrow[data-open]"), function (p) {
   var d = p.getAttribute("data-open"), c = p.getAttribute("data-close");
   var shut = !!c && new Date() >= new Date(c);

@@ -73,8 +73,8 @@ span.set.locked { font-family:var(--sans); font-weight:700; font-size:15px; colo
       <li>Use this as one tool for planning your study time, not the only way you prepare for your exams.</li>
     </ul>
   </section>
-  <h2 style="margin-top:26px">Weekly practice sets</h2>
-  <p class="note">Take a week's set after you review that week. Your score by lecture shows what to reread. After you reread, talk through that week's Socratic questions (PDF) out loud, without your notes. Sets that have not opened yet show their opening date.</p>
+  <h2 id="wkhead" style="margin-top:26px">Weekly practice sets</h2>
+  <p class="note" id="wknote">Take a week's set after you review that week. Your score by lecture shows what to reread. After you reread, talk through that week's Socratic questions (PDF) out loud, without your notes. Sets that have not opened yet show their opening date.</p>
 __MODULES__
   <section class="sheet" aria-labelledby="final">
     <h2 id="final">Final Mock Exam</h2>
@@ -94,12 +94,26 @@ function lockLinks(box) {
     s.setAttribute("aria-disabled", "true"); a.parentNode.replaceChild(s, a);
   });
 }
+var SOC_OPEN = "__SOC_OPEN__", SOC_CLOSE = "__SOC_CLOSE__";
+var socNow = isOpen(SOC_OPEN) && !(SOC_CLOSE && new Date() >= new Date(SOC_CLOSE));
+var anyWeekOpen = false;
 Array.prototype.forEach.call(document.querySelectorAll(".week[data-open]"), function (row) {
   var d = row.getAttribute("data-open");
-  if (isOpen(d)) return;
+  if (isOpen(d)) { anyWeekOpen = true; return; }
+  if (socNow) {
+    Array.prototype.forEach.call(row.querySelectorAll("a.set"), function (a) {
+      if (!/socratic\.pdf$/.test(a.getAttribute("href"))) a.parentNode.removeChild(a);
+    });
+    row.querySelector(".when").textContent = "";
+    return;
+  }
   row.classList.add("locked"); lockLinks(row.querySelector(".sets"));
   row.querySelector(".when").textContent = d ? "Opens " + nice(d) : "Opening date to come";
 });
+if (socNow && !anyWeekOpen) {
+  document.getElementById("wkhead").textContent = "Socratic study questions";
+  document.getElementById("wknote").textContent = "Pick a week, open its Socratic questions (PDF) and talk through them out loud, without your notes. The weekly practice sets open in January.";
+}
 Array.prototype.forEach.call(document.querySelectorAll(".modexam[data-open], .finalrow[data-open]"), function (p) {
   var d = p.getAttribute("data-open"), c = p.getAttribute("data-close");
   var shut = !!c && new Date() >= new Date(c);
