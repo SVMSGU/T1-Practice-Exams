@@ -29,20 +29,22 @@ def nice(d):
     return t.strftime("%a, %b ") + str(t.day)
 def safe_json(v): return json.dumps(v, ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 
-def lock_script(open_date, later_text):
+def lock_script(open_date, later_text, close_at=None):
     """Hide a page's content until its open date (client-side)."""
     od = json.dumps(open_date)
     msg = html.escape(later_text)
-    return ('<script>(function(){var OPEN=' + od + ';var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;'
-            'if(t&&new Date()>=t)return;'
-            'var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":' + json.dumps(msg) + ';'
+    cl = json.dumps(close_at)
+    return ('<script>(function(){var OPEN=' + od + ';var CLOSE=' + cl + ';var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;'
+            'var shut=CLOSE&&new Date()>=new Date(CLOSE);'
+            'if(t&&new Date()>=t&&!shut)return;'
+            'var when=(OPEN&&!shut)?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":' + json.dumps(msg) + ';'
             'document.body.innerHTML=\'<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px">'
             '<h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>\'+when+\'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>\';'
             '})();</script>\n')
 
-def add_lock(page_html, open_date, later_text):
+def add_lock(page_html, open_date, later_text, close_at=None):
     i = page_html.rfind("</body>")
-    return page_html[:i] + lock_script(open_date, later_text) + page_html[i:]
+    return page_html[:i] + lock_script(open_date, later_text, close_at) + page_html[i:]
 
 built = []
 # weekly set pages
@@ -61,12 +63,12 @@ for w in WEEKS:
 for m in (1, 2, 3):
     fn = "module-%d.html" % m
     p = open(os.path.join(PAGES, fn)).read()
-    p = add_lock(p, S["modules"][str(m)], "The Module %d Practice Exam opens the week before the Module %d exam." % (m, m))
+    p = add_lock(p, S["modules"][str(m)], "The Module %d Practice Exam opens the week before the Module %d exam." % (m, m), S.get("close", {}).get("modules"))
     open(os.path.join(OUT, fn), "w").write(p); built.append(fn)
 for b in (1, 2):
     fn = "final-block-%d.html" % b
     p = open(os.path.join(PAGES, fn)).read()
-    p = add_lock(p, S["final"], "The Final Mock Exam opens about three weeks before finals.")
+    p = add_lock(p, S["final"], "The Final Mock Exam opens about three weeks before finals.", S.get("close", {}).get("final"))
     open(os.path.join(OUT, fn), "w").write(p); built.append(fn)
 for f in os.listdir(PAGES):
     if f.endswith((".pdf", ".jpg")): shutil.copy(os.path.join(PAGES, f), OUT); built.append(f)
@@ -85,11 +87,11 @@ for m in (1, 2, 3):
                  btn("week-%d-set-2.html" % w, "Set 2", "t1-open-w%ds2" % w, wlabel(w) + ", Set 2", d, "") +
                  btn(soc, "Socratic", "t1-open-soc-w%d" % w, wlabel(w) + ", Socratic questions (PDF)", d, "") + "</span></div>\n")
     md = S["modules"][str(m)]
-    mods += ('    <p class="note modexam" data-open="%s" data-later="Opens the week before the Module %d exam.">When every week in Module %d is done, take the '
+    mods += ('    <p class="note modexam" data-open="%s" data-close="%s" data-later="Opens the week before the Module %d exam.">When every week in Module %d is done, take the '
              '<a href="module-%d.html" data-ev="t1-open-module-%d">Module %d %s Practice Exam</a>.<span class="when"></span></p>\n  </section>\n'
-             % (md or "", m, m, m, m, m, html.escape(COURSE[m])))
+             % (md or "", S.get("close", {}).get("modules") or "", m, m, m, m, m, html.escape(COURSE[m])))
 fd = S["final"]
 home = open(os.path.join(HERE, "index-template.html")).read()
-home = home.replace("__MODULES__", mods.rstrip("\n")).replace("__FINAL_OPEN__", fd or "")
+home = home.replace("__MODULES__", mods.rstrip("\n")).replace("__FINAL_OPEN__", fd or "").replace("__FINAL_CLOSE__", S.get("close", {}).get("final") or "")
 open(os.path.join(OUT, "index.html"), "w").write(home); built.append("index.html")
 print(len(built), "files")

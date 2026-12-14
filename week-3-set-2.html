@@ -319,6 +319,6 @@ function render() {
 render();
 </script>
 <script data-goatcounter="https://learningwithdra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script>(function(){var OPEN="2027-01-29";var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;if(t&&new Date()>=t)return;var when=OPEN?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
+<script>(function(){var OPEN="2027-01-29";var CLOSE=null;var t=OPEN?new Date(OPEN+"T00:00:00-04:00"):null;var shut=CLOSE&&new Date()>=new Date(CLOSE);if(t&&new Date()>=t&&!shut)return;var when=(OPEN&&!shut)?"This practice set opens on "+new Date(OPEN+"T12:00:00-04:00").toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+".":"";document.body.innerHTML='<main style="max-width:640px;margin:60px auto;padding:0 16px;font-family:Caladea,Cambria,Georgia,serif;font-size:18px"><h1 style="color:#14294B;font-size:26px">Not open yet</h1><p>'+when+'</p><p><a href="index.html" style="color:#1F7A8C;font-weight:700">Back to T1 Practice</a></p></main>';})();</script>
 </body>
 </html>

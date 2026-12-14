@@ -7,7 +7,7 @@ Practice materials for Systems 1 (VM510) at SGU SVM: weekly practice sets, Socra
 Open dates live in `src/site/schedule.json` (America/Grenada time):
 
 - Weekly Set 1, Set 2 and Socratic questions open the Friday of their week (term starts Monday, January 11, 2027). The Weeks 12 and 13 block opens the Friday of Week 13.
-- The three module practice exams and the Final Mock Exam are open now (open date 2026-12-14 in `schedule.json`). Set a date there to change when an item opens, or `null` to hide it.
+- The three module practice exams and the Final Mock Exam opened 2026-12-14 for the December break and lock again automatically at 5:00 pm (Grenada time) on Friday, December 18, 2026 (the `close` entry in `schedule.json`). To reopen them later, set new open dates and remove or change `close`, then rebuild.
 
 To change a date: edit `schedule.json`, run `python3 src/site/build_site.py <output folder>`, and copy the built files to the repo root.
 

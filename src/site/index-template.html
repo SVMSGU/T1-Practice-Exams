@@ -78,7 +78,7 @@ span.set.locked { font-family:var(--sans); font-weight:700; font-size:15px; colo
 __MODULES__
   <section class="sheet" aria-labelledby="final">
     <h2 id="final">Final Mock Exam</h2>
-    <p class="finalrow" data-open="__FINAL_OPEN__" data-later="Opens about three weeks before finals.">Two timed blocks of 65 new questions across all of Systems 1 (VF, I&amp;I and CVR), 78 minutes each: <a href="final-block-1.html" data-ev="t1-open-final-b1">Block 1</a> and <a href="final-block-2.html" data-ev="t1-open-final-b2">Block 2</a>.<span class="when"></span></p>
+    <p class="finalrow" data-open="__FINAL_OPEN__" data-close="__FINAL_CLOSE__" data-later="Opens about three weeks before finals.">Two timed blocks of 65 new questions across all of Systems 1 (VF, I&amp;I and CVR), 78 minutes each: <a href="final-block-1.html" data-ev="t1-open-final-b1">Block 1</a> and <a href="final-block-2.html" data-ev="t1-open-final-b2">Block 2</a>.<span class="when"></span></p>
   </section>
   <p class="note" style="margin-top:18px">Questions? Email <a href="mailto:razziz@sgu.edu">razziz@sgu.edu</a></p>
 </main>
@@ -101,10 +101,11 @@ Array.prototype.forEach.call(document.querySelectorAll(".week[data-open]"), func
   row.querySelector(".when").textContent = d ? "Opens " + nice(d) : "Opening date to come";
 });
 Array.prototype.forEach.call(document.querySelectorAll(".modexam[data-open], .finalrow[data-open]"), function (p) {
-  var d = p.getAttribute("data-open");
-  if (isOpen(d)) return;
+  var d = p.getAttribute("data-open"), c = p.getAttribute("data-close");
+  var shut = !!c && new Date() >= new Date(c);
+  if (isOpen(d) && !shut) return;
   lockLinks(p);
-  p.querySelector(".when").textContent = " " + (d ? "Opens " + nice(d) + "." : p.getAttribute("data-later"));
+  p.querySelector(".when").textContent = " " + (d && !shut ? "Opens " + nice(d) + "." : p.getAttribute("data-later"));
 });
 Array.prototype.forEach.call(document.querySelectorAll("a[data-ev]"), function (a) { a.addEventListener("click", function () { gc(a.getAttribute("data-ev")); }); });
 </script>
